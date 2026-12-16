@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65290,
+  "id": "bepMarineCzoneModuleAnnounce",
+  "name": "BEP Marine: CZone Module Announce",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 295,
+      "matchLabel": "BEP Marine 2"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Unique",
+      "startBit": 16,
+      "bitLength": 20,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1048572,
+      "description": "Stable identifier set by the module. The plotter treats it as opaque."
+    },
+    {
+      "name": "Field B",
+      "startBit": 36,
+      "bitLength": 18,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 262140,
+      "description": "Purpose unknown. Observed as 0 in YDAB-01."
+    },
+    {
+      "name": "Field C",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "description": "Purpose unknown. Observed as 0 in YDAB-01."
+    },
+    {
+      "name": "Dipswitch",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "8-bit dipswitch value that this module claims."
+    }
+  ],
+  "explanation": "CZone module announcement that it is present. A module sends one shortly after coming online, and the plotter builds its list of recognized CZone modules from it. The 20-bit Unique field should stay constant when the same module restarts, so the plotter's check for previously seen modules stays consistent. Field B (18 bits) and Field C (2 bits) have not been observed populated, and their meaning is unknown. The Dipswitch byte is sent directly, with no bit reversal. In the CZone Configuration Tool, the binary string '00011000' appears for a Dipswitch byte of 0x18 (24)."
+}

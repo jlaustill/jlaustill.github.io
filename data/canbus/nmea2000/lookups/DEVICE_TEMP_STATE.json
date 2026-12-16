@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "DEVICE_TEMP_STATE",
+  "kind": "states",
+  "values": {
+    "0": "Cold",
+    "1": "Warm",
+    "2": "Hot"
+  }
+}

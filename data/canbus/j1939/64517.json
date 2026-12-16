@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64517,
+  "name": "Vehicle Electrical Power 12",
+  "acronym": "VEP12",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7919,
+      "name": "SLI Battery Pack 1 Battery 3 State of Charge"
+    },
+    {
+      "spn": 7920,
+      "name": "SLI Battery Pack 1 Battery 3 Capacity"
+    },
+    {
+      "spn": 7921,
+      "name": "SLI Battery Pack 1 Battery 3 Health"
+    },
+    {
+      "spn": 7922,
+      "name": "SLI Battery Pack 1 Battery 3 Predicted Minimum Cranking Voltage"
+    },
+    {
+      "spn": 7923,
+      "name": "SLI Battery Pack 1 Sensor 3 Initialization Status"
+    }
+  ]
+}

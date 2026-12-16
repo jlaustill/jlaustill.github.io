@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61706,
+  "name": "High Voltage Energy Storage System Data 8",
+  "acronym": "HVESSD8",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8236,
+      "name": "HVESS Highest Cell Voltage Module Number"
+    },
+    {
+      "spn": 8237,
+      "name": "HVESS Highest Cell Voltage Cell Number"
+    },
+    {
+      "spn": 8238,
+      "name": "HVESS Lowest Cell Voltage Module Number"
+    },
+    {
+      "spn": 8239,
+      "name": "HVESS Lowest Cell Voltage Cell Number"
+    },
+    {
+      "spn": 8240,
+      "name": "HVESS Average Cell Voltage"
+    }
+  ]
+}

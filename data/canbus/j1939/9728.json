@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 9728,
+  "name": "Motor/Generator 1 Inverter Control",
+  "acronym": "MG1IC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10157,
+      "name": "Motor/Generator 1 Inverter Control CRC"
+    },
+    {
+      "spn": 10158,
+      "name": "Motor/Generator 1 Inverter Control Counter"
+    },
+    {
+      "spn": 10159,
+      "name": "Motor/Generator 1 Inverter Control Limits Request Override Mode"
+    },
+    {
+      "spn": 10160,
+      "name": "Motor/Generator 1 Inverter Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 10161,
+      "name": "Motor/Generator 1 Inverter Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 24335,
+      "name": "Motor/Generator 1 Rotor Position Sensing Request"
+    },
+    {
+      "spn": 10162,
+      "name": "Motor/Generator 1 Inverter Control Setpoint Mode Request"
+    },
+    {
+      "spn": 10163,
+      "name": "Motor/Generator 1 Inverter Control Setpoint Request"
+    }
+  ]
+}

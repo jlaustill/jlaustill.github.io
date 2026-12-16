@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64189,
+  "name": "Motor/Generator 1 Lifetime Data",
+  "acronym": "MG1LD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13081,
+      "name": "Motor/Generator 1 Total Energy Consumed"
+    },
+    {
+      "spn": 13082,
+      "name": "Motor/Generator 1 Total Energy Generated"
+    },
+    {
+      "spn": 13083,
+      "name": "Motor/Generator 1 Total Charge Consumed"
+    },
+    {
+      "spn": 13084,
+      "name": "Motor/Generator 1 Total Charge Generated"
+    }
+  ]
+}

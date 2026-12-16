@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61771,
+  "name": "Engine Cylinder 7 Combustion Pressures",
+  "acronym": "ECCP7",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9878,
+      "name": "Engine Cylinder 7 Timing 2 Pressure"
+    },
+    {
+      "spn": 9879,
+      "name": "Engine Cylinder 7 Timing 3 Pressure"
+    },
+    {
+      "spn": 9880,
+      "name": "Engine Cylinder 7 Timing 4 Pressure"
+    },
+    {
+      "spn": 9877,
+      "name": "Engine Cylinder 7 Timing 1 Pressure"
+    }
+  ]
+}

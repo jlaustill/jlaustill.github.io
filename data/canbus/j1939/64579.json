@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64579,
+  "name": "Tire Configuration Status Information",
+  "acronym": "TCSI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6979,
+      "name": "Tire Location"
+    },
+    {
+      "spn": 6980,
+      "name": "Cold Inflation Pressure"
+    },
+    {
+      "spn": 6981,
+      "name": "Under Pressure Percentage Threshold"
+    },
+    {
+      "spn": 6982,
+      "name": "Extreme Under Pressure Percentage Threshold"
+    },
+    {
+      "spn": 6983,
+      "name": "Over Pressure Percentage Threshold"
+    },
+    {
+      "spn": 6984,
+      "name": "Over Temperature"
+    }
+  ]
+}

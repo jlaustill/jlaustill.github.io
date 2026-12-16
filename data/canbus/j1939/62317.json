@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62317,
+  "name": "Electrified Accessory Power Electronics Coolant Pump Status 2",
+  "acronym": "EAPECPS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22665,
+      "name": "Power Electronics Coolant Pump Voltage"
+    },
+    {
+      "spn": 22666,
+      "name": "Power Electronics Coolant Pump Current"
+    },
+    {
+      "spn": 22667,
+      "name": "Power Electronics Coolant Pump HVIL Status"
+    },
+    {
+      "spn": 23482,
+      "name": "Power Electronics Coolant Pump Percent Speed Status"
+    },
+    {
+      "spn": 23483,
+      "name": "Power Electronics Coolant Pump Percent Speed"
+    }
+  ]
+}

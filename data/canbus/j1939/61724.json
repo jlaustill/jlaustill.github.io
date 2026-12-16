@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61724,
+  "name": "DC/DC Converter 2 Status 2",
+  "acronym": "DCDC2S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8918,
+      "name": "DC/DC 2 Low Side Power"
+    },
+    {
+      "spn": 8919,
+      "name": "DC/DC 2 High Side Power"
+    },
+    {
+      "spn": 9588,
+      "name": "DC/DC 2 High Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

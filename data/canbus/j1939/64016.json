@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64016,
+  "name": "On Board Programming Event Time/Date",
+  "acronym": "OBPETD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22935,
+      "name": "OBP Event Seconds"
+    },
+    {
+      "spn": 22936,
+      "name": "OBP Event Minutes"
+    },
+    {
+      "spn": 22937,
+      "name": "OBP Event Hours"
+    },
+    {
+      "spn": 22938,
+      "name": "OBP Event Month"
+    },
+    {
+      "spn": 22939,
+      "name": "OBP Event Day"
+    },
+    {
+      "spn": 22940,
+      "name": "OBP Event Year"
+    },
+    {
+      "spn": 22941,
+      "name": "OBP Event Local minute offset"
+    },
+    {
+      "spn": 22942,
+      "name": "OBP Event Local hour offset"
+    }
+  ]
+}

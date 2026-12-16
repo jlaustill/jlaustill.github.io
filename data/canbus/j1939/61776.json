@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61776,
+  "name": "Engine Cylinder 12 Combustion Pressures",
+  "acronym": "ECCP12",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9897,
+      "name": "Engine Cylinder 12 Timing 1 Pressure"
+    },
+    {
+      "spn": 9898,
+      "name": "Engine Cylinder 12 Timing 2 Pressure"
+    },
+    {
+      "spn": 9899,
+      "name": "Engine Cylinder 12 Timing 3 Pressure"
+    },
+    {
+      "spn": 9900,
+      "name": "Engine Cylinder 12 Timing 4 Pressure"
+    }
+  ]
+}

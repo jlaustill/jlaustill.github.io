@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_VOLUME_CONTROL",
+  "kind": "states",
+  "values": {
+    "0": "Up",
+    "1": "Down"
+  }
+}

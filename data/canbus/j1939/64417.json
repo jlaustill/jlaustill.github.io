@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64417,
+  "name": "DC/AC Accessory Inverter 2 Configuration 1",
+  "acronym": "DCAC_AI2_CFG1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9255,
+      "name": "DC/AC Accessory Inverter 2 DC Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 9256,
+      "name": "DC/AC Accessory Inverter 2 DC Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9257,
+      "name": "DC/AC Accessory Inverter 2 AC Side RMS Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9258,
+      "name": "DC/AC Accessory Inverter 2 AC Side RMS Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9537,
+      "name": "DC/AC Accessory Inverter 2 DC Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9538,
+      "name": "DC/AC Accessory Inverter 2 DC Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 9539,
+      "name": "DC/AC Accessory Inverter 2 AC Side Default Frequency Command Setting"
+    }
+  ]
+}

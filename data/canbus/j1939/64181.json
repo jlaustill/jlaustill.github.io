@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64181,
+  "name": "EVSE DC Charging Limits 1",
+  "acronym": "EVSEDCLIM1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13159,
+      "name": "EVSE DC Charging Voltage Maximum"
+    },
+    {
+      "spn": 13160,
+      "name": "EVSE DC Charging Current Maximum"
+    },
+    {
+      "spn": 13161,
+      "name": "EVSE DC Charging Power Maximum"
+    },
+    {
+      "spn": 13162,
+      "name": "EVSE Supported Energy Transfer Types"
+    }
+  ]
+}

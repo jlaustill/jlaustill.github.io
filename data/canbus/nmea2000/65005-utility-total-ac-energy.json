@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65005,
+  "id": "utilityTotalAcEnergy",
+  "name": "Utility Total AC Energy",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Total Energy Export",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "kWh",
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    },
+    {
+      "name": "Total Energy Import",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "kWh",
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    }
+  ]
+}

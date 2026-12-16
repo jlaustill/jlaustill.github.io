@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64066,
+  "name": "Automated Driving System Network Configuration 1",
+  "acronym": "ADSNC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21231,
+      "name": "ADS Controller 1 Identification 1"
+    },
+    {
+      "spn": 21232,
+      "name": "ADS Controller 1 Identification 2"
+    },
+    {
+      "spn": 21233,
+      "name": "ADS Controller 2 Identification 1"
+    },
+    {
+      "spn": 21234,
+      "name": "ADS Controller 2 Identification 2"
+    },
+    {
+      "spn": 21235,
+      "name": "ADS Controller 3 Identification 1"
+    },
+    {
+      "spn": 21236,
+      "name": "ADS Controller 3 Identification 2"
+    },
+    {
+      "spn": 21237,
+      "name": "ADS Controller 4 Identification 1"
+    },
+    {
+      "spn": 21238,
+      "name": "ADS Controller 4 Identification 2"
+    }
+  ]
+}

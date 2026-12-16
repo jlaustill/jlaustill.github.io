@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62335,
+  "name": "HVESS Coolant Pump 2 Status 2",
+  "acronym": "HVESSCP2S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23438,
+      "name": "HVESS Coolant Pump 2 Voltage"
+    },
+    {
+      "spn": 23439,
+      "name": "HVESS Coolant Pump 2 Current"
+    },
+    {
+      "spn": 23440,
+      "name": "HVESS Coolant Pump 2 HVIL Status"
+    },
+    {
+      "spn": 23441,
+      "name": "HVESS Coolant Pump 2 Percent Speed Status"
+    },
+    {
+      "spn": 23442,
+      "name": "HVESS Coolant Pump 2 Percent Speed"
+    }
+  ]
+}

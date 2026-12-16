@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64705,
+  "name": "Transmission Fluids 3",
+  "acronym": "TRF3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5937,
+      "name": "Transmission Clutch 2 Pressure"
+    },
+    {
+      "spn": 5938,
+      "name": "Transmission Oil Cooler Outlet Temperature"
+    },
+    {
+      "spn": 21794,
+      "name": "Transmission 1 Lubrication Oil Pressure Status"
+    },
+    {
+      "spn": 23918,
+      "name": "Transmission Oil Level 2 Switch"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64997,
+  "name": "Maximum Vehicle Speed Limit Status",
+  "acronym": "MVS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2588,
+      "name": "Maximum Vehicle Speed Limit 1",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Lowest maximum vehicle speed limit that can be applied. It is similar to SPN 74, but SPN 74 was not defined to convey the applied limit or the limits that could be applied. This lowest limit is applied when the J1939 network no longer supplies input about the Selected Maximum Vehicle Speed Limit. An exception applies when the device that performs the speed limiting selects its thresholds separately from the Selected Maximum Vehicle Speed Limit parameter."
+    },
+    {
+      "spn": 2589,
+      "name": "Maximum Vehicle Speed Limit 2",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "The higher of the two lowest vehicle speed limits."
+    },
+    {
+      "spn": 2590,
+      "name": "Maximum Vehicle Speed Limit 3",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "The highest of the three lowest vehicle speed limits."
+    },
+    {
+      "spn": 2591,
+      "name": "Maximum Vehicle Speed Limit 4",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "The highest of the four lowest vehicle speed limits."
+    },
+    {
+      "spn": 2592,
+      "name": "Maximum Vehicle Speed Limit 5",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "The highest of the five lowest vehicle speed limits."
+    },
+    {
+      "spn": 2593,
+      "name": "Maximum Vehicle Speed Limit 6",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "The highest of the six lowest vehicle speed limits."
+    },
+    {
+      "spn": 2594,
+      "name": "Maximum Vehicle Speed Limit 7",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "The highest of the seven lowest vehicle speed limits."
+    },
+    {
+      "spn": 2595,
+      "name": "Applied Vehicle Speed Limit",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Vehicle speed limit currently in effect. The value 251 (0xFB) means no maximum vehicle speed limit is selected."
+    }
+  ]
+}

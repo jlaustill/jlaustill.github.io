@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64391,
+  "name": "Vehicle To Alcohol Interlock",
+  "acronym": "VTOAI",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "CENELEC EN 50436-4",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

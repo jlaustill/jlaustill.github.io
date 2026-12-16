@@ -1,0 +1,125 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126720,
+  "id": "seatalkPilotAutoTurn",
+  "name": "Seatalk: Pilot Auto Turn",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 9,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 1851,
+      "matchLabel": "Raymarine"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Proprietary ID",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SEATALK_MESSAGE_ID",
+      "match": 108,
+      "matchLabel": "Pilot Configuration"
+    },
+    {
+      "name": "command",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SEATALK_COMMAND",
+      "match": 38,
+      "matchLabel": "Auto Turn"
+    },
+    {
+      "name": "Unknown",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Enabled",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "YES_NO"
+    },
+    {
+      "name": "Unknown 2",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "YES_NO"
+    },
+    {
+      "name": "Unknown 3",
+      "startBit": 56,
+      "bitLength": 16,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

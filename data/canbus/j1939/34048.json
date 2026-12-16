@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 34048,
+  "name": "Cab Message 2",
+  "acronym": "CM2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6730,
+      "name": "Engine Fan 2 Requested Percent Speed"
+    },
+    {
+      "spn": 6874,
+      "name": "Performance Bias Selection"
+    },
+    {
+      "spn": 6881,
+      "name": "SCR Operator Inducement Override Switch"
+    },
+    {
+      "spn": 7033,
+      "name": "Heat Exchanger Debris Purge Inhibit Switch"
+    },
+    {
+      "spn": 7034,
+      "name": "Heat Exchanger Debris Purge Force Switch"
+    },
+    {
+      "spn": 7436,
+      "name": "Predictive Cruise Control Enable Switch"
+    },
+    {
+      "spn": 7437,
+      "name": "Predictive Cruise Control Deactivation Request"
+    },
+    {
+      "spn": 7759,
+      "name": "Engine Stop-Start Disable Command"
+    },
+    {
+      "spn": 7579,
+      "name": "Elevated Engine Speed Allowed Switch"
+    },
+    {
+      "spn": 7580,
+      "name": "Aftertreatment Regeneration Engine Speed Allowed Switch"
+    },
+    {
+      "spn": 7438,
+      "name": "Predictive Cruise Control Maximum Positive Offset"
+    },
+    {
+      "spn": 7439,
+      "name": "Predictive Cruise Control Maximum Negative Offset"
+    },
+    {
+      "spn": 7694,
+      "name": "Transmission Auto-Neutral (Manual Return) Enable Switch"
+    },
+    {
+      "spn": 8148,
+      "name": "Aftertreatment System Enable Command"
+    },
+    {
+      "spn": 8855,
+      "name": "Active Shift Console Request"
+    },
+    {
+      "spn": 9374,
+      "name": "Engine Idle Management Pending Event Override"
+    },
+    {
+      "spn": 5575,
+      "name": "Vehicle Hood Switch"
+    },
+    {
+      "spn": 25396,
+      "name": "Engine Load Readiness Status"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63970,
+  "name": "HVESS Coolant Pump 2 Command",
+  "acronym": "HVESSCP2C",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23443,
+      "name": "HVESS Coolant Pump 2 Enable Command"
+    },
+    {
+      "spn": 23444,
+      "name": "HVESS Coolant Pump 2 Power Hold"
+    },
+    {
+      "spn": 23445,
+      "name": "HVESS Coolant Pump 2 Speed Command"
+    },
+    {
+      "spn": 23446,
+      "name": "HVESS Coolant Pump 2 Percent Speed Command"
+    },
+    {
+      "spn": 23562,
+      "name": "HVESS Coolant Pump 2 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23563,
+      "name": "HVESS Coolant Pump 2 Command Counter"
+    },
+    {
+      "spn": 23564,
+      "name": "HVESS Coolant Pump 2 Command CRC"
+    }
+  ]
+}

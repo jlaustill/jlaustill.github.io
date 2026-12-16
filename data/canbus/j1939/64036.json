@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64036,
+  "name": "High Voltage Energy Storage System Data 12",
+  "acronym": "HVESSD12",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22350,
+      "name": "HVESS Intake Coolant Pressure"
+    },
+    {
+      "spn": 22348,
+      "name": "HVESS Estimated Discharge Time Remaining"
+    },
+    {
+      "spn": 22349,
+      "name": "HVESS Estimated Charge Time Remaining"
+    },
+    {
+      "spn": 22817,
+      "name": "HVESS High Voltage Exposure Indicator"
+    },
+    {
+      "spn": 22818,
+      "name": "HVESS Power Hold Relay Status"
+    },
+    {
+      "spn": 22819,
+      "name": "HVESS High-Voltage Bus Positive Pre-Charge Relay State"
+    },
+    {
+      "spn": 22820,
+      "name": "HVESS High-Voltage Bus Negative Pre-Charge Relay State"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62298,
+  "name": "High Voltage Energy Storage Pack 8 Data 12",
+  "acronym": "HVESP8D12",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22512,
+      "name": "HVESP8 Available Discharge Power (Extended Range)"
+    },
+    {
+      "spn": 22513,
+      "name": "HVESP8 Available Charge Power (Extended Range)"
+    },
+    {
+      "spn": 22514,
+      "name": "HVESP8 Voltage Level (Extended Range)"
+    },
+    {
+      "spn": 22515,
+      "name": "HVESP8 Current (Extended Range)"
+    }
+  ]
+}

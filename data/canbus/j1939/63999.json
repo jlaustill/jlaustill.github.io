@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63999,
+  "name": "Fuel Cell System Configuration",
+  "acronym": "FCSC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23142,
+      "name": "Fuel Cell System Configuration CRC"
+    },
+    {
+      "spn": 23143,
+      "name": "Fuel Cell System Configuration Counter"
+    },
+    {
+      "spn": 23144,
+      "name": "Fuel Cell System Reference Power"
+    },
+    {
+      "spn": 23145,
+      "name": "Fuel Cell System Reference Current"
+    },
+    {
+      "spn": 23146,
+      "name": "Fuel Cell System Reference Voltage"
+    }
+  ]
+}

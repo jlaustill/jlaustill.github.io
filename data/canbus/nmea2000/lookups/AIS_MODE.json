@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "AIS_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Autonomous",
+    "1": "Assigned"
+  }
+}

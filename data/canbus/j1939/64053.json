@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64053,
+  "name": "Refuse Truck Body Information",
+  "acronym": "RTBI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22313,
+      "name": "Refuse Transit Status"
+    },
+    {
+      "spn": 22314,
+      "name": "Refuse Front Loader Arm Position"
+    },
+    {
+      "spn": 22315,
+      "name": "Refuse Front Loader Fork Position"
+    },
+    {
+      "spn": 22316,
+      "name": "Refuse Tailgate Position"
+    },
+    {
+      "spn": 22317,
+      "name": "Refuse Overheight/Overwidth Status"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61573,
+  "name": "Power Converter 2 Status 1",
+  "acronym": "PC2IS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20670,
+      "name": "Power Converter 2 Status 1 CRC"
+    },
+    {
+      "spn": 20671,
+      "name": "Power Converter 2 Status 1 Counter"
+    },
+    {
+      "spn": 20672,
+      "name": "Power Converter 2 Current"
+    },
+    {
+      "spn": 20673,
+      "name": "Power Converter 2 Frequency"
+    },
+    {
+      "spn": 20674,
+      "name": "Power Converter 2 DC Energy Source 1 Current"
+    },
+    {
+      "spn": 20675,
+      "name": "Power Converter 2 DC Energy Source 1 Voltage"
+    }
+  ]
+}

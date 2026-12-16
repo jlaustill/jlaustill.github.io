@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62328,
+  "name": "Fuel Cell System Operations Request",
+  "acronym": "FCSOR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23198,
+      "name": "Fuel Cell System Operations Request CRC"
+    },
+    {
+      "spn": 23199,
+      "name": "Fuel Cell System Operations Request Counter"
+    },
+    {
+      "spn": 23200,
+      "name": "Fuel Cell System High Voltage Power Supply Interlock Command"
+    }
+  ]
+}

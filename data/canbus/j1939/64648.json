@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64648,
+  "name": "Fuel Cell Coolant Pump 2 Command",
+  "acronym": "FCCP2C",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21325,
+      "name": "Fuel Cell Coolant Pump 2 Speed Command"
+    },
+    {
+      "spn": 21326,
+      "name": "Fuel Cell Coolant Pump 2 Percent Speed Command"
+    },
+    {
+      "spn": 21327,
+      "name": "Fuel Cell Coolant Pump 2 Enable Command"
+    }
+  ]
+}

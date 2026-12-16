@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64485,
+  "name": "High Voltage Energy Storage System Fan Status 1",
+  "acronym": "HVESSFS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8403,
+      "name": "HVESS Fan Speed Status"
+    },
+    {
+      "spn": 8404,
+      "name": "HVESS Fan Status Reason Code"
+    },
+    {
+      "spn": 8405,
+      "name": "HVESS Fan Command Status"
+    },
+    {
+      "spn": 8406,
+      "name": "HVESS Fan Speed"
+    },
+    {
+      "spn": 8407,
+      "name": "HVESS Fan Medium Temperature"
+    },
+    {
+      "spn": 8408,
+      "name": "HVESS Fan Power"
+    },
+    {
+      "spn": 8409,
+      "name": "HVESS Fan Service Indicator"
+    },
+    {
+      "spn": 8410,
+      "name": "HVESS Fan Operating Status"
+    },
+    {
+      "spn": 8411,
+      "name": "HVESS Fan Status 1 Instance"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 5888,
+  "name": "High Voltage Energy Storage Pack 19 Control 1",
+  "acronym": "HVESP19C1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16405,
+      "name": "HVESP19 High-Voltage Bus Connect Command"
+    },
+    {
+      "spn": 16406,
+      "name": "HVESP19 Power-Down Command"
+    },
+    {
+      "spn": 16407,
+      "name": "HVESP19 High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 16408,
+      "name": "HVESP19 High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 16409,
+      "name": "HVESP19 Cell Balancing Command"
+    },
+    {
+      "spn": 16410,
+      "name": "HVESP19 Enable Internal Charger Command"
+    },
+    {
+      "spn": 16411,
+      "name": "HVESP19 Operation Consent"
+    },
+    {
+      "spn": 16412,
+      "name": "HVESP19 High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 16413,
+      "name": "HVESP19 High-Voltage Bus Low Side Resistor Connect Request"
+    },
+    {
+      "spn": 20897,
+      "name": "HVESP19 Thermal Management Maintenance Request"
+    },
+    {
+      "spn": 16414,
+      "name": "HVESP19 Control 1 Counter"
+    },
+    {
+      "spn": 16415,
+      "name": "HVESP19 Control 1 CRC"
+    }
+  ]
+}

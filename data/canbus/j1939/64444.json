@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64444,
+  "name": "DC/DC Converter 4 Low Side Limits",
+  "acronym": "DCDC4LL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9053,
+      "name": "DC/DC 4 Low Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 23790,
+      "name": "DC/DC 4 Low Side Current Minimum Limit Request"
+    },
+    {
+      "spn": 9051,
+      "name": "DC/DC 4 Low Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 9052,
+      "name": "DC/DC 4 Low Side Voltage Maximum Limit Request"
+    }
+  ]
+}

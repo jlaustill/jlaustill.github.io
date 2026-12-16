@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61920,
+  "name": "High Voltage Energy Storage Pack 6 Data 5",
+  "acronym": "HVESP6D5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11645,
+      "name": "HVESP6 Maximum Instantaneous Discharge Current Limit"
+    },
+    {
+      "spn": 11646,
+      "name": "HVESP6 Maximum Instantaneous Charge Current Limit"
+    },
+    {
+      "spn": 11647,
+      "name": "HVESP6 Lowest Cell State of Charge"
+    },
+    {
+      "spn": 11648,
+      "name": "HVESP6 Highest Cell State of Charge"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130816,
+  "id": "bepMarineCzoneZcfBusDistribution",
+  "name": "BEP Marine: CZone .zcf Bus Distribution",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 223,
+  "complete": false,
+  "missing": [
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 295,
+      "matchLabel": "BEP Marine 2"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Chunk Index",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Index of this chunk within the transfer, starting at 0."
+    },
+    {
+      "name": "Flag",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Observed value is 0x01. Meaning unknown, possibly transfer mode or direction."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 40,
+      "bitLength": 144,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Data",
+      "startBit": 184,
+      "bitLength": 1600,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "Up to 200 bytes of .zcf data. The terminator chunk has 0 bytes."
+    }
+  ],
+  "explanation": "Channel the plotter uses to send a .zcf configuration file over the bus. Each fast-packet sequence carries one chunk. Concatenating the Data portions of all chunks in Chunk Index order rebuilds the full .zcf. Every non-terminal chunk holds exactly 200 bytes of .zcf data. The terminal chunk is the first one whose Data length is below 200, and a final chunk with Data length 0 follows it and marks the end of the transfer. Receivers should track state per source address, since consecutive transfers have been observed from one source."
+}

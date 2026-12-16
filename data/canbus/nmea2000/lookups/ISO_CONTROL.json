@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ISO_CONTROL",
+  "kind": "states",
+  "values": {
+    "0": "ACK",
+    "1": "NAK",
+    "2": "Access Denied",
+    "3": "Address Busy"
+  }
+}

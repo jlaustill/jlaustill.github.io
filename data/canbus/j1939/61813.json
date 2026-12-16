@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61813,
+  "name": "Engine Cylinder 9 Combustion Metrics",
+  "acronym": "EECM9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10041,
+      "name": "Engine Cylinder 9 Instantaneous Peak Combustion Pressure Timing"
+    },
+    {
+      "spn": 10042,
+      "name": "Engine Cylinder 9 Instantaneous Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 10043,
+      "name": "Engine Cylinder 9 Indicated Mean Effective Pressure Coefficient of Variance"
+    },
+    {
+      "spn": 1331,
+      "name": "Engine Cylinder 9 Misfire Rate"
+    },
+    {
+      "spn": 10747,
+      "name": "Engine Cylinder 9 Temperature"
+    }
+  ]
+}

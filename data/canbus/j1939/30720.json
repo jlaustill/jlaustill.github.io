@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 30720,
+  "name": "Electrified Accessory Power Electronics Coolant Fan 1 Command",
+  "acronym": "EAPECF1C",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8003,
+      "name": "Power Electronics Coolant Fan 1 Enable Command"
+    },
+    {
+      "spn": 8004,
+      "name": "Power Electronics Coolant Fan 1 Power Hold"
+    },
+    {
+      "spn": 8005,
+      "name": "Power Electronics Coolant Fan 1 Speed Command"
+    },
+    {
+      "spn": 8006,
+      "name": "Power Electronics Coolant Fan 1 Percent Speed Command"
+    },
+    {
+      "spn": 23526,
+      "name": "Electrified Accessory Power Electronics Coolant Fan 1 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23527,
+      "name": "Electrified Accessory Power Electronics Coolant Fan 1 Command Counter"
+    },
+    {
+      "spn": 23528,
+      "name": "Electrified Accessory Power Electronics Coolant Fan 1 Command CRC"
+    }
+  ]
+}

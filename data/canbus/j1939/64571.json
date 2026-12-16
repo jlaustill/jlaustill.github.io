@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64571,
+  "name": "Engine End Bearing Temperature 3",
+  "acronym": "EEBT3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7059,
+      "name": "Engine End Bearing 17 Temperature"
+    },
+    {
+      "spn": 7060,
+      "name": "Engine End Bearing 18 Temperature"
+    },
+    {
+      "spn": 7061,
+      "name": "Engine End Bearing 19 Temperature"
+    },
+    {
+      "spn": 7062,
+      "name": "Engine End Bearing 20 Temperature"
+    }
+  ]
+}

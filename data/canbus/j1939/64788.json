@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64788,
+  "name": "Battery Charger 2",
+  "acronym": "BCH2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1 sec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4994,
+      "name": "Battery Charger 2 State",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Operating state of the charger attached to the auxiliary battery (an offline battery charger). Values: idling (0; the charger is cut off from the power line or the battery), charging the battery (1), stand-by or maintaining the battery charge (2), reserved (3 to 12), battery failure (13; an error condition due to the battery state, such as high temperature), charger failure (14; an error condition due to the charger state), not available (15).",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 4995,
+      "name": "Battery Charger 2 Power Line State",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of the charger's connection to the power line, for the charger on the auxiliary battery. Values: disconnected (0; the power line is not connected to the charger), connected (1; the power line is connected to the charger), error (2), not available (3).",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 4996,
+      "name": "Battery Charger 2 Output Voltage",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Output voltage measured at the battery terminals of the offline charger connected to the auxiliary battery."
+    },
+    {
+      "spn": 4997,
+      "name": "Battery Charger 2 Output Current",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": -1600,
+      "unit": "A",
+      "min": -1600,
+      "max": 1612.75,
+      "description": "Output current of the charger connected to the main battery. A positive value is the charging current. Otherwise, if the charger hardware allows it, the value is the current the charger ECU draws from the main battery."
+    }
+  ]
+}

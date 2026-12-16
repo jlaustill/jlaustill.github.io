@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62330,
+  "name": "Fuel Cell System Coolant Fan 1 Status 2",
+  "acronym": "FCSCF1S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23240,
+      "name": "Fuel Cell System Coolant Fan 1 Voltage"
+    },
+    {
+      "spn": 23241,
+      "name": "Fuel Cell System Coolant Fan 1 Current"
+    },
+    {
+      "spn": 23242,
+      "name": "Fuel Cell System Coolant Fan 1 HVIL Status"
+    },
+    {
+      "spn": 23243,
+      "name": "Fuel Cell System Coolant Fan 1 Percent Speed Status"
+    },
+    {
+      "spn": 23244,
+      "name": "Fuel Cell System Coolant Fan 1 Percent Speed"
+    }
+  ]
+}

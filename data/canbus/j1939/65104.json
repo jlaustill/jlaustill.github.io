@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65104,
+  "name": "Battery Temperature",
+  "acronym": "BT1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1800,
+      "name": "Battery 1 Temperature",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of battery 1. The equipment manufacturer determines how it relates to physical location."
+    },
+    {
+      "spn": 1801,
+      "name": "Battery 2 Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of battery 2. The equipment manufacturer determines how it relates to physical location."
+    }
+  ]
+}

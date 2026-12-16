@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64518,
+  "name": "Vehicle Electrical Power 11",
+  "acronym": "VEP11",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7916,
+      "name": "SLI Battery Pack 1 Battery 3 Net Current"
+    },
+    {
+      "spn": 7917,
+      "name": "SLI Battery Pack 1 Battery 3 Temperature"
+    },
+    {
+      "spn": 7918,
+      "name": "SLI Battery Pack 1 Battery 3 Voltage"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61449,
+  "name": "Vehicle Dynamic Stability Control 2",
+  "acronym": "VDC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "10 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1807,
+      "name": "Steering Wheel Angle",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0009765625,
+      "offset": -31.374,
+      "unit": "rad",
+      "description": "Steering wheel angle of the main operator, measured on the steering column and not at the road wheels. Steering the vehicle to the left (counterclockwise) gives a positive angle. It is the yaw angle of the steering wheel about the z-axis along the centerline of the steering column. The value uses a Z-Up axis system with signs following the right-hand rule, as specified in SAE J670. In that system, positive X points forward, positive Y to the left, and positive Z up."
+    },
+    {
+      "spn": 1811,
+      "name": "Steering Wheel Turn Counter",
+      "startBit": 16,
+      "bitLength": 6,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -32,
+      "unit": "turn",
+      "min": -32,
+      "max": 29,
+      "description": "Number of steering wheel turns, either as an absolute position or as a position relative to ignition on. Positive values are left turns."
+    },
+    {
+      "spn": 1812,
+      "name": "Steering Wheel Angle Sensor Type",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Relative measuring principle",
+        "1": "Absolute measuring principle",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether the steering wheel angle sensor measures the number of steering wheel turns absolutely, or relative to the position at ignition on."
+    },
+    {
+      "spn": 1808,
+      "name": "Yaw Rate",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001220703125,
+      "offset": -3.92,
+      "unit": "rad/s",
+      "description": "Rate of rotation about the vertical (z) axis. The signal is positive when the vehicle turns counterclockwise. The value uses a Z-Up axis system with signs following the right-hand rule, as specified in SAE J670. In that system, positive X points forward, positive Y to the left, and positive Z up. SPN 4985 gives an alternate range and resolution using a Z-Down axis system."
+    },
+    {
+      "spn": 1809,
+      "name": "Lateral Acceleration",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00048828125,
+      "offset": -15.687,
+      "unit": "m/s²",
+      "description": "Lateral acceleration of the vehicle, the component of the acceleration vector along the Y-axis. The signal is positive when the vehicle accelerates to the left. The value uses a Z-Up axis system with signs following the right-hand rule, as specified in SAE J670. In that system, positive X points forward, positive Y to the left, and positive Z up. SPN 5347 gives an alternate range and resolution."
+    },
+    {
+      "spn": 1810,
+      "name": "Longitudinal Acceleration",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -12.5,
+      "unit": "m/s²",
+      "description": "Longitudinal acceleration of the vehicle. The signal is positive when vehicle speed increases, whether the vehicle drives forward or backward. This suits vehicle speed measurement systems, such as passive wheel speed sensors, that cannot determine the direction of motion. SPN 5348 gives an alternate longitudinal acceleration."
+    }
+  ]
+}

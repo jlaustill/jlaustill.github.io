@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63929,
+  "name": "Hydrogen System Status",
+  "acronym": "H2SS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23855,
+      "name": "Hydrogen Red Lamp Data"
+    },
+    {
+      "spn": 23856,
+      "name": "Hydrogen Yellow Lamp Data"
+    }
+  ]
+}

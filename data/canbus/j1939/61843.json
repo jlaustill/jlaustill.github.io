@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61843,
+  "name": "High Voltage Energy Storage Pack 1 Data 3",
+  "acronym": "HVESP1D3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11058,
+      "name": "HVESP1 Highest Cell Temperature"
+    },
+    {
+      "spn": 11059,
+      "name": "HVESP1 Lowest Cell Temperature"
+    },
+    {
+      "spn": 11060,
+      "name": "HVESP1 Average Cell Temperature"
+    },
+    {
+      "spn": 11061,
+      "name": "HVESP1 Cell Temperature Differential Status"
+    }
+  ]
+}

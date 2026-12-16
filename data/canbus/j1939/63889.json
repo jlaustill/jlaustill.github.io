@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63889,
+  "name": "ER DC/DC Converter 1 References",
+  "acronym": "ERDCDC1RF",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24079,
+      "name": "ER DC/DC 1 Reference CRC"
+    },
+    {
+      "spn": 24080,
+      "name": "ER DC/DC 1 Reference Counter"
+    },
+    {
+      "spn": 24081,
+      "name": "ER DC/DC 1 Reference Current"
+    },
+    {
+      "spn": 24082,
+      "name": "ER DC/DC 1 Reference Voltage"
+    },
+    {
+      "spn": 24083,
+      "name": "ER DC/DC 1 Reference Power"
+    }
+  ]
+}

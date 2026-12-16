@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "lookup.schema.json",
+  "title": "NMEA 2000 lookup table",
+  "description": "A value table shared by several NMEA 2000 fields. Fields name it with \"lookup\".",
+  "type": "object",
+  "required": ["name", "kind", "values"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "pattern": "^[A-Z0-9_]+$" },
+    "kind": { "enum": ["states", "flags", "indirect"], "description": "states: value to meaning. flags: bit number to meaning. indirect: other field's value, then this field's value, to meaning." },
+    "values": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[0-9]+$" },
+      "additionalProperties": {
+        "oneOf": [
+          { "type": "string" },
+          { "type": "object", "propertyNames": { "pattern": "^[0-9]+$" }, "additionalProperties": { "type": "string" } }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 0,
+  "name": "Torque/Speed Control 1",
+  "acronym": "TSC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "To engine: Control Purpose dependent or 10 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 695,
+      "name": "Engine Override Control Mode",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Override control mode, selecting the type of command in use. In speed/torque limit control, the speed limit governor is a droop governor, and the speed limit value sets the speed that applies at the maximum available torque during the operation. A device can find out whether it has access to the engine by comparing its command with the engine's actual broadcasts, by examining command modes from other devices, or by examining the engine and retarder torque mode. Remarks: (a) A torque limit (minimum selection) results from giving the speed limit a high value (0xFAFF). (b) A speed limit (minimum selection) results from giving the torque limit a high value (0xFA). (c) Limiting retarder torque means limiting the magnitude of the torque request. Brake torque is represented by negative values, so the limitation is a maximum selection between the torque requested and the torque signals internal to the retarder. (d) Functions that increase torque benefit from time limits on the commanded torque or speed value and on the direct modes. (e) The override mode priority (SPN 897) decides which device gains control of engine speed or torque, and the highest priority device wins. If two devices have identical priority, the engine gives speed/torque control commands precedence over speed/torque limit commands, and acts on speed or torque commands in order of arrival (first come, first served). Torque limits use a \"lowest wins\" selection: if one device commands a 60% limit and another an 80% limit, the engine limits torque to 60%. Override disabled cancels any control commanded by the source of this command. Speed control governs to the included desired speed value, and torque control governs to the included desired torque value. Limit control restricts speed and torque according to the included limit values.",
+      "states": {
+        "0": "Override disabled",
+        "1": "Speed control",
+        "2": "Torque control",
+        "3": "Speed/torque limit control"
+      },
+      "note": "The source defines only codes 0 to 3, which fills the 2 bit field."
+    },
+    {
+      "spn": 696,
+      "name": "Engine Requested Speed Control Conditions",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Tells the engine control system which governor characteristic is desired during speed control. Transient optimized (00b): the speed governor gain is tuned for rapid transitions between speed setpoints, and rpm overshoot and undershoot may exceed those seen with a stability optimized setting. Stability optimized, driveline disengaged and non-lockup (01b): tuned to minimize rpm overshoot and undershoot for an expected plant made up of the engine and accessory loads. This gain adjustment is not meant to compensate for driveline characteristics, and it fits best when no driveline is connected. Stability optimized, driveline engaged and/or lockup condition 1 (10b), for example the vehicle driveline: tuned to minimize rpm overshoot and undershoot for a more complex plant: engine, accessory loads and the driveline characteristics. Those driveline characteristics might include the effective spring-mass relationships among driveshafts, clutches, tires, pumps and axles, plus multiple gear ratios. It fits best when a driveline is engaged. Stability optimized, driveline engaged and/or lockup condition 2 (11b), for example the PTO driveline: for applications that need compensation for more than one driveline characteristic. Tuned to minimize rpm overshoot and undershoot for a more complex plant of a second variety, again consisting of engine plus accessory loads plus a second driveline characteristic distinct from the one in characteristic 10b.",
+      "states": {
+        "0": "Transient optimized, driveline disengaged and non-lockup conditions",
+        "1": "Stability optimized, driveline disengaged and non-lockup conditions",
+        "2": "Stability optimized, driveline engaged and/or lockup condition 1 (e.g., vehicle driveline)",
+        "3": "Stability optimized, driveline engaged and/or lockup condition 2 (e.g., PTO driveline)"
+      }
+    },
+    {
+      "spn": 897,
+      "name": "Override Control Mode Priority",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Priority input for the engine or retarder, ranking the Override Control Mode carried in the Torque/Speed Control message (PGN 0). The default is 11 (low priority). The priority does not have to stay constant throughout the overall override function. For instance, a transmission can use priority 01 (high) during a shift and drop to 11 (low) at the end of the shift, letting traction control also interact with the engine torque limit. Highest priority (00b): situations needing immediate action by the receiving device for safe vehicle operation (e.g., braking systems), only for safety critical conditions. High priority (01b): control situations needing prompt action for safe vehicle operation, for example a transmission shift that needs engine control to manage driveline reengagement. Medium priority (10b): powertrain control operations keeping the vehicle in a stable operating condition, for example traction control commanding the engine to achieve traction stability. Low priority (11b): commands that want powertrain control but serve driver comfort and may be overridden by other devices, for example cruise control or the non-critical portion of shifting a transmission to a new gear.",
+      "states": {
+        "0": "Highest priority",
+        "1": "High priority",
+        "2": "Medium priority",
+        "3": "Low priority"
+      }
+    },
+    {
+      "spn": 898,
+      "name": "Engine Requested Speed/Speed Limit",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Value sent to the engine from external sources in the torque/speed control message. If speed control mode is active, it is the speed the engine should run at. If speed limit mode is active, it is the speed the engine should not exceed."
+    },
+    {
+      "spn": 518,
+      "name": "Engine Requested Torque/Torque Limit",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Torque request carried in the torque/speed control message to the engine or retarder, used to command or cap output torque. Engine: the request is indicated torque in percent of reference engine torque (PGN 65251, the engine configuration message). In torque control mode it is the torque the engine is expected to deliver. In torque limit mode it is the torque the engine is expected not to exceed. A zero torque request implies zero fuel, and the engine is not allowed to stall. Actual engine percent torque (SPN 513) should then read zero while the engine decelerates until the low idle governor takes over. At that point actual engine percent torque is calculated again, with the engine torque mode bits (SPN 899) expected to equal 0000b (Low Idle Governor). Retarder: the request is indicated torque in percent of reference retarder torque (PGN 65249, the retarder configuration message). The override control mode priority bits (SPN 897) drive the retarder enable/disable logic, and a zero torque request disables the retarder. A J1939 node uses it to keep other input combinations outside J1939 commands from activating the retarder. Torque Limit Mode commonly serves this purpose."
+    },
+    {
+      "spn": 3349,
+      "name": "TSC1 Transmission Rate",
+      "startBit": 32,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "1000 ms",
+        "1": "750 ms",
+        "2": "500 ms",
+        "3": "250 ms",
+        "4": "100 ms",
+        "5": "50 ms",
+        "6": "20 ms",
+        "7": "Standard rates"
+      },
+      "description": "Rate at which the sending device transmits the TSC1 message. The engine adjusts its TSC1 timeout to match. Variable TSC1 rates apply only to messages sent to the engine. Messages to retarders use the standard 50 ms rate and carry all ones in this field, because the TSC1 Transmission Rate parameter does not apply to retarders. Devices sending TSC1 to the engine invoke only those alternative rates that the engine reports as supported in SPN 3344 (Support Variable Rate TSC1 Message). Senders do not use variable rate TSC1 messages toward the engine for control purposes it does not support. Code 7 means the standard TSC1 rate of 10 ms to the engine. Variable rates apply only to messages sent to the engine, and all ones is used in messages to retarders, which always use the standard 50 ms rate. Senders should use only the rates the engine reports as supported."
+    },
+    {
+      "spn": 3350,
+      "name": "TSC1 Control Purpose",
+      "startBit": 35,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 31,
+      "states": {
+        "0": "Accelerator pedal or operator",
+        "1": "Cruise control",
+        "2": "PTO governor",
+        "3": "Road speed governor",
+        "4": "Engine protection",
+        "5-30": "Reserved",
+        "31": "Temporary power train control"
+      },
+      "description": "State signal naming the control mode the sending device uses to generate the TSC1 command. The modes are not listed in priority order, and a given device may not need every mode or may not implement every function. The TSC1 control purpose applies only to messages sent to the engine. Messages to retarders carry all ones in this field, because the TSC1 Control Purpose parameter does not apply to retarders. Senders do not use variable rate TSC1 messages toward the engine for control purposes it does not support. The modes are not in priority order and a device may implement only some of them. Control purpose applies only to messages sent to the engine, and all ones is used in messages to retarders. Code 31 is the original use of the TSC1 command."
+    },
+    {
+      "spn": 4191,
+      "name": "Engine Requested Torque - High Resolution",
+      "startBit": 40,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 0.875,
+      "description": "Additional engine torque as a percent of reference engine torque, in 0.125% steps. If the most significant bit is 1, the parameter is not available. If that bit is 0, bits 1 to 3 give the torque, from 0 to 0.875% of reference torque. It is used together with SPN 518 Engine Requested Torque/Torque Limit, and the resulting torque or torque limit is the sum of the two. SPN 518 stays valid regardless of whether Engine Requested Torque High Res is valid. Examples: SPN 518 = 150 (25%) with this parameter 0100 gives 25.5%. SPN 518 = 175 (50%) with 0001 gives 50.125%. SPN 518 = 175 (50%) with 1111 stays at 50% (no high resolution available).",
+      "states": {
+        "0": "+0.000%",
+        "1": "+0.125%",
+        "2": "+0.250%",
+        "3": "+0.375%",
+        "4": "+0.500%",
+        "5": "+0.625%",
+        "6": "+0.750%",
+        "7": "+0.875%",
+        "8": "Not available",
+        "9": "Not available",
+        "10": "Not available",
+        "11": "Not available",
+        "12": "Not available",
+        "13": "Not available",
+        "14": "Not available",
+        "15": "Not available"
+      }
+    },
+    {
+      "spn": 4206,
+      "name": "Message Counter",
+      "startBit": 56,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 15,
+      "description": "Message counter that lets a receiver detect a transmitting ECU that malfunctions and repeats the same frame. The transmitter increases the counter every cycle, counting from 0 to 7 and then wrapping. Values 0x8 through 0xE are reserved by SAE and the receiver ignores them. Value 0xF (all bits 1) means the counter is not available. For compatibility, TSC1 should still be honored when the transmitter does not provide the counter."
+    },
+    {
+      "spn": 4207,
+      "name": "Message Checksum",
+      "startBit": 60,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 15,
+      "description": "Message checksum for verifying the signal path between transmitter and receiver. First compute Checksum as the sum of the seven bytes Byte1, Byte2, Byte3, Byte4, Byte5, Byte6 and Byte7 (the first 7 data bytes), the message counter masked with 0x0F (message counter & 0x0F), and the four message ID bytes (low, mid low, mid high, high). The Message Checksum is then ((Checksum >> 6) & 0x03) + (Checksum >> 3) + Checksum, keeping only the low three bits (& 0x07). A value of 0xF (all bits 1) means the checksum is not available. For compatibility, a TSC1 message should still be honored when the transmitter supplies no checksum."
+    }
+  ]
+}

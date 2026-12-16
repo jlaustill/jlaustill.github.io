@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61464,
+  "name": "Engine Knock Level #2",
+  "acronym": "KL2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "Engine speed dependent when knock present, once every 5 seconds otherwise",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1360,
+      "name": "Engine Cylinder 9 Knock Level",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 9 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1361,
+      "name": "Engine Cylinder 10 Knock Level",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 10 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1362,
+      "name": "Engine Cylinder 11 Knock Level",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 11 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1363,
+      "name": "Engine Cylinder 12 Knock Level",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 12 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1364,
+      "name": "Engine Cylinder 13 Knock Level",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 13 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1365,
+      "name": "Engine Cylinder 14 Knock Level",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 14 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1366,
+      "name": "Engine Cylinder 15 Knock Level",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 15 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1367,
+      "name": "Engine Cylinder 16 Knock Level",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 16 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    }
+  ]
+}

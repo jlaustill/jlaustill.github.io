@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61958,
+  "name": "Blind Spot Detection 1",
+  "acronym": "BSD1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12286,
+      "name": "Blind Spot Detection State"
+    },
+    {
+      "spn": 12287,
+      "name": "Blind Spot Collision Warning Level"
+    },
+    {
+      "spn": 12288,
+      "name": "Blind Spot Warning Relevant Object Detected"
+    },
+    {
+      "spn": 12289,
+      "name": "Bend-Off Probability of Most Important Object"
+    },
+    {
+      "spn": 12290,
+      "name": "Blind Spot Detection Left Side Monitored"
+    },
+    {
+      "spn": 12291,
+      "name": "Blind Spot Detection Right Side Monitored"
+    },
+    {
+      "spn": 12292,
+      "name": "Blind Spot Detection Front Monitored"
+    },
+    {
+      "spn": 12293,
+      "name": "Blind Spot Detection Rear Monitored"
+    }
+  ]
+}

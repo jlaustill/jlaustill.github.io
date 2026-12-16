@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 35584,
+  "name": "CCP Data Transmission Object",
+  "acronym": "CCP_DTO",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "CAN Calibration Protocol",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

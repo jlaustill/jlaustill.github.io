@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 51712,
+  "name": "Transfer",
+  "acronym": "XFER",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-21 & J1939-22",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2552,
+      "name": "Parameter Group Number of Requested Information (XFER)"
+    },
+    {
+      "spn": 2553,
+      "name": "Length of data for the reported PGN (XFER)"
+    },
+    {
+      "spn": 2554,
+      "name": "Controller Application Identity (CAI)"
+    },
+    {
+      "spn": 2555,
+      "name": "Transfer Data"
+    }
+  ]
+}

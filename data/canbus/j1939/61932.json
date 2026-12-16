@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61932,
+  "name": "Motor/Generator 3 Inverter Limits Active Mechanical",
+  "acronym": "MG3ILAM",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11845,
+      "name": "Motor/Generator 3 Inverter Limits Active Mechanical CRC"
+    },
+    {
+      "spn": 11846,
+      "name": "Motor/Generator 3 Inverter Limits Active Mechanical Counter"
+    },
+    {
+      "spn": 11847,
+      "name": "Motor/Generator 3 Inverter Limits Active Torque Maximum"
+    },
+    {
+      "spn": 11848,
+      "name": "Motor/Generator 3 Inverter Limits Active Torque Minimum"
+    },
+    {
+      "spn": 11849,
+      "name": "Motor/Generator 3 Inverter Limits Active Speed Maximum"
+    },
+    {
+      "spn": 11850,
+      "name": "Motor/Generator 3 Inverter Limits Active Speed Minimum"
+    }
+  ]
+}

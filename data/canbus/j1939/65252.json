@@ -1,0 +1,395 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65252,
+  "name": "Shutdown",
+  "acronym": "SHUTDN",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 593,
+      "name": "Engine Idle Shutdown has Shutdown Engine",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No",
+        "1": "Yes",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the idle shutdown timer system has shut down the engine."
+    },
+    {
+      "spn": 594,
+      "name": "Engine Idle Shutdown Driver Alert Mode",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Driver alert mode status of the idle shutdown timer system. The idle shutdown timer can be overridden for as long as this mode is active."
+    },
+    {
+      "spn": 592,
+      "name": "Engine Idle Shutdown Timer Override",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the override feature of the idle shutdown timer system."
+    },
+    {
+      "spn": 590,
+      "name": "Engine Idle Shutdown Timer State",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current operating mode of the idle shutdown timer system."
+    },
+    {
+      "spn": 591,
+      "name": "Engine Idle Shutdown Timer Function",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disabled in calibration",
+        "1": "Enabled in calibration",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Configuration of the idle shutdown timer system."
+    },
+    {
+      "spn": 985,
+      "name": "A/C High Pressure Fan Switch",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Pressure normal",
+        "1": "Pressure high, fan may be engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Air conditioning system switch signal: the coolant circuit pressure is high, so the fan may be engaged."
+    },
+    {
+      "spn": 875,
+      "name": "Refrigerant Low Pressure Switch",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Pressure normal",
+        "1": "Pressure too low, compressor clutch may be disengaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State of the air conditioning system's low pressure switch in its coolant circuit. An enabled switch means the circuit pressure is too low, and the compressor clutch may disengage."
+    },
+    {
+      "spn": 605,
+      "name": "Refrigerant High Pressure Switch",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Pressure normal",
+        "1": "Pressure too high, compressor clutch may be disengaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State of the air conditioning system's high pressure switch in its coolant circuit. An enabled switch means the circuit pressure is too high, and the compressor clutch may disengage."
+    },
+    {
+      "spn": 1081,
+      "name": "Engine Wait to Start Lamp",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lamp signal that the engine is too cold to start. The operator waits until the signal becomes inactive (lamp off). SPN 5416 gives the lamp operating condition."
+    },
+    {
+      "spn": 1110,
+      "name": "Engine Protection System has Shutdown Engine",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No",
+        "1": "Yes",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of whether the engine protection system has shut down the engine."
+    },
+    {
+      "spn": 1109,
+      "name": "Engine Protection System Approaching Shutdown",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not approaching",
+        "1": "Approaching",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status that engine shutdown is imminent. Different failing systems can cause this engine protection signal, for example engine overheating."
+    },
+    {
+      "spn": 1108,
+      "name": "Engine Protection System Timer Override",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the override feature of the engine protection system timer."
+    },
+    {
+      "spn": 1107,
+      "name": "Engine Protection System Timer State",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current mode of the engine protection system timer."
+    },
+    {
+      "spn": 1111,
+      "name": "Engine Protection System Configuration",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disabled in calibration",
+        "1": "Enabled in calibration",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Configuration of the engine shutdown system."
+    },
+    {
+      "spn": 2815,
+      "name": "Engine Alarm Acknowledge",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Engine Alarm Acknowledge Not Active",
+        "1": "Engine Alarm Acknowledge Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Engine Alarm Acknowledge input signal as measured by the reporting ECM. It is a mechanism for external acknowledgement of SPN 2814, Engine Alarm Output Command."
+    },
+    {
+      "spn": 2814,
+      "name": "Engine Alarm Output Command Status",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Engine Alarm Output Command Not Active",
+        "1": "Engine Alarm Output Command Active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "State of the Alarm driver output: shows when the output is energized. A value of Not active means the Controller detects no alarm level conditions."
+    },
+    {
+      "spn": 2813,
+      "name": "Engine Air Shutoff Command Status",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disabled",
+        "1": "Enabled",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "State signal showing when the Air Shutoff driver output is being driven. It reports the airflow shutoff status commanded by the ECU. Disabled means the controller wants air to flow to the engine. Disabled means the ECU is not trying to shut off the engine air supply. Enabled means it is trying to shut it off."
+    },
+    {
+      "spn": 2812,
+      "name": "Engine Overspeed Test",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Engine Overspeed Test Not Active",
+        "1": "Engine Overspeed Test Active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Engine overspeed test signal as measured by the reporting ECM. The engine overspeed test simulates engine overspeed situations while the engine stays within its safe operating range. This state signal shows when the overspeed test input to the ECM is being driven."
+    },
+    {
+      "spn": 3667,
+      "name": "Engine Air Shutoff Status",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Air flow allowed to engine",
+        "1": "Air flow restricted",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State signal for the measured position of the Air Shutoff. Together with SPN 2813, \"Engine Air Shutoff Command Status\", it lets an external system announce or alarm on two faults: an accidental air shutoff, where a shutoff is detected without a command, and a failed air shutoff, where a command was given without a detected shutoff."
+    },
+    {
+      "spn": 5404,
+      "name": "PTO Shutdown has Shutdown Engine",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No",
+        "1": "Yes",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of whether the PTO shutdown system has shut down the engine."
+    },
+    {
+      "spn": 5566,
+      "name": "Coolant Level Engine Protection Shutdown Status",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disabled",
+        "1": "Enabled",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Configuration of the engine protection shutdown for coolant level. Disabled means the calibration does not allow low coolant engine protection, or the override is currently active. Enabled means the calibration allows it and the override is not active."
+    }
+  ]
+}

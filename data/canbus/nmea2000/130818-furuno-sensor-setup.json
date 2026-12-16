@@ -1,0 +1,199 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130818,
+  "id": "furunoSensorSetup",
+  "name": "Furuno: Sensor setup",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "fast",
+  "lengthBytes": 28,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 1855,
+      "matchLabel": "Furuno"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Rotation smoothing",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Heading offset",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -3276.7,
+      "max": 3276.4
+    },
+    {
+      "name": "Pitch offset",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -3276.7,
+      "max": 3276.4
+    },
+    {
+      "name": "Roll offset",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -3276.7,
+      "max": 3276.4
+    },
+    {
+      "name": "F8",
+      "startBit": 80,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "F9",
+      "startBit": 88,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "SOG and COG smoothing",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2147483.647,
+      "max": 2147483.644
+    },
+    {
+      "name": "3 Axis speed smoothing",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2147483.647,
+      "max": 2147483.644
+    },
+    {
+      "name": "FC",
+      "startBit": 160,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "3 axis offset",
+      "startBit": 176,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00032,
+      "offset": 0,
+      "unit": "%",
+      "signed": true,
+      "min": -12.5,
+      "max": 12.5
+    },
+    {
+      "name": "Air pressure offset",
+      "startBit": 192,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 10,
+      "offset": 0,
+      "unit": "Pa",
+      "signed": true,
+      "min": -99.9,
+      "max": 99.9
+    },
+    {
+      "name": "Air temperature offset",
+      "startBit": 208,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "K",
+      "signed": true,
+      "min": -99.9,
+      "max": 99.9
+    }
+  ]
+}

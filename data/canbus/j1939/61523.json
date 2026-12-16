@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61523,
+  "name": "Engine Cylinder 6 Combustion Average Information",
+  "acronym": "ECCAI6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6503,
+      "name": "Engine Cylinder 6 Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 6504,
+      "name": "Engine Cylinder 6 Average Start of Combustion Timing"
+    },
+    {
+      "spn": 6505,
+      "name": "Engine Cylinder 6 Average Center of Combustion Timing"
+    },
+    {
+      "spn": 6506,
+      "name": "Engine Cylinder 6 Average Combustion Duration"
+    }
+  ]
+}

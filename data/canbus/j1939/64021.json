@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64021,
+  "name": "Genset Supporting Functions",
+  "acronym": "GSF",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22223,
+      "name": "Generator Simulated Utility Frequency Result"
+    },
+    {
+      "spn": 22224,
+      "name": "Generator Simulated Utility Frequency Deactivation Timer"
+    },
+    {
+      "spn": 23905,
+      "name": "Reactive Power Remote Input Compensation Factor"
+    },
+    {
+      "spn": 23906,
+      "name": "Real Power Remote Input Compensation Factor"
+    }
+  ]
+}

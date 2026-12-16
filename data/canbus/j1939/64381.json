@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64381,
+  "name": "Electrified Accessory Generator Coolant Pump Status 1",
+  "acronym": "EAGCPS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9833,
+      "name": "Generator Coolant Pump Motor Speed Status"
+    },
+    {
+      "spn": 9834,
+      "name": "Generator Coolant Pump Controller Status Reason Code"
+    },
+    {
+      "spn": 9835,
+      "name": "Generator Coolant Pump Controller Command Status"
+    },
+    {
+      "spn": 9836,
+      "name": "Generator Coolant Pump Motor Speed"
+    },
+    {
+      "spn": 9837,
+      "name": "Generator Coolant Pump Control Temperature"
+    },
+    {
+      "spn": 9838,
+      "name": "Generator Coolant Pump Power"
+    },
+    {
+      "spn": 9839,
+      "name": "Generator Coolant Pump Service Indicator"
+    },
+    {
+      "spn": 9840,
+      "name": "Generator Coolant Pump Operating Status"
+    }
+  ]
+}

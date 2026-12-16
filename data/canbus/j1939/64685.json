@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64685,
+  "name": "Engine Spark Minimum Voltage 3",
+  "acronym": "ESVMIN3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6230,
+      "name": "Engine Spark Plug 9 Minimum Voltage"
+    },
+    {
+      "spn": 6231,
+      "name": "Engine Spark Plug 10 Minimum Voltage"
+    },
+    {
+      "spn": 6232,
+      "name": "Engine Spark Plug 11 Minimum Voltage"
+    },
+    {
+      "spn": 6233,
+      "name": "Engine Spark Plug 12 Minimum Voltage"
+    }
+  ]
+}

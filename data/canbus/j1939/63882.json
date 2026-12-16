@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63882,
+  "name": "ER DC/DC Converter 2 Current Limits Settings",
+  "acronym": "ERDCDC2CLS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24119,
+      "name": "ER DC/DC 2 Primary Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 24120,
+      "name": "ER DC/DC 2 Primary Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 24121,
+      "name": "ER DC/DC 2 Secondary Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 24122,
+      "name": "ER DC/DC 2 Secondary Side Current Maximum Limit Setting"
+    }
+  ]
+}

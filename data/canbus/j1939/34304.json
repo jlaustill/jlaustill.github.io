@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 34304,
+  "name": "Switched Power Outputs Command",
+  "acronym": "SPOC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5984,
+      "name": "Switched Power Output #4 Command"
+    },
+    {
+      "spn": 5985,
+      "name": "Switched Power Output #3 Command"
+    },
+    {
+      "spn": 5986,
+      "name": "Switched Power Output #2 Command"
+    },
+    {
+      "spn": 5987,
+      "name": "Switched Power Output #1 Command"
+    },
+    {
+      "spn": 5988,
+      "name": "Switched Power Output #8 Command"
+    },
+    {
+      "spn": 5989,
+      "name": "Switched Power Output #7 Command"
+    },
+    {
+      "spn": 5990,
+      "name": "Switched Power Output #6 Command"
+    },
+    {
+      "spn": 5991,
+      "name": "Switched Power Output #5 Command"
+    },
+    {
+      "spn": 5992,
+      "name": "Switched Power Output #12 Command"
+    },
+    {
+      "spn": 5993,
+      "name": "Switched Power Output #11 Command"
+    },
+    {
+      "spn": 5994,
+      "name": "Switched Power Output #10 Command"
+    },
+    {
+      "spn": 5995,
+      "name": "Switched Power Output #9 Command"
+    },
+    {
+      "spn": 5996,
+      "name": "Switched Power Output #16 Command"
+    },
+    {
+      "spn": 5997,
+      "name": "Switched Power Output #15 Command"
+    },
+    {
+      "spn": 5998,
+      "name": "Switched Power Output #14 Command"
+    },
+    {
+      "spn": 5999,
+      "name": "Switched Power Output #13 Command"
+    },
+    {
+      "spn": 6000,
+      "name": "Switched Power Output #20 Command"
+    },
+    {
+      "spn": 6001,
+      "name": "Switched Power Output #19 Command"
+    },
+    {
+      "spn": 6002,
+      "name": "Switched Power Output #18 Command"
+    },
+    {
+      "spn": 6003,
+      "name": "Switched Power Output #17 Command"
+    },
+    {
+      "spn": 6004,
+      "name": "Switched Power Output #24 Command"
+    },
+    {
+      "spn": 6005,
+      "name": "Switched Power Output #23 Command"
+    },
+    {
+      "spn": 6006,
+      "name": "Switched Power Output #22 Command"
+    },
+    {
+      "spn": 6007,
+      "name": "Switched Power Output #21 Command"
+    },
+    {
+      "spn": 6008,
+      "name": "Switched Power Output #28 Command"
+    },
+    {
+      "spn": 6009,
+      "name": "Switched Power Output #27 Command"
+    },
+    {
+      "spn": 6010,
+      "name": "Switched Power Output #26 Command"
+    },
+    {
+      "spn": 6011,
+      "name": "Switched Power Output #25 Command"
+    },
+    {
+      "spn": 6012,
+      "name": "Switched Power Output #32 Command"
+    },
+    {
+      "spn": 6013,
+      "name": "Switched Power Output #31 Command"
+    },
+    {
+      "spn": 6014,
+      "name": "Switched Power Output #30 Command"
+    },
+    {
+      "spn": 6015,
+      "name": "Switched Power Output #29 Command"
+    }
+  ]
+}

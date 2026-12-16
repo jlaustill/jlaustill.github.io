@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64295,
+  "name": "Motor/Generator 3 Inverter Control 2",
+  "acronym": "MG3IC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11912,
+      "name": "Motor/Generator 3 Inverter Rate Limits Request 2 CRC"
+    },
+    {
+      "spn": 11913,
+      "name": "Motor/Generator 3 Inverter Rate Limits Request 2 Counter"
+    },
+    {
+      "spn": 11914,
+      "name": "Motor/Generator 3 Inverter PID Control Applicable Mode"
+    },
+    {
+      "spn": 11915,
+      "name": "Motor/Generator 3 Inverter PID Control Normalized Differential Gain"
+    },
+    {
+      "spn": 11916,
+      "name": "Motor/Generator 3 Inverter PID Control Normalized Integral Gain"
+    },
+    {
+      "spn": 11917,
+      "name": "Motor/Generator 3 Inverter PID Control Normalized Proportional Gain"
+    },
+    {
+      "spn": 11918,
+      "name": "Motor/Generator 3 Inverter PID Control Feed-Forward Torque"
+    }
+  ]
+}

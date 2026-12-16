@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64039,
+  "name": "High Voltage Energy Storage Pack 1 Internal Status 1",
+  "acronym": "HVESP1IS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22364,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 1 State"
+    },
+    {
+      "spn": 22365,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 2 State"
+    },
+    {
+      "spn": 22366,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 3 State"
+    },
+    {
+      "spn": 22367,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 4 State"
+    },
+    {
+      "spn": 22368,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 5 State"
+    },
+    {
+      "spn": 22369,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 6 State"
+    },
+    {
+      "spn": 22370,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 7 State"
+    },
+    {
+      "spn": 22371,
+      "name": "HVESP1 High-Voltage Internal (Negative) Contactor 8 State"
+    },
+    {
+      "spn": 22372,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 1 State"
+    },
+    {
+      "spn": 22373,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 2 State"
+    },
+    {
+      "spn": 22374,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 3 State"
+    },
+    {
+      "spn": 22375,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 4 State"
+    },
+    {
+      "spn": 22376,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 5 State"
+    },
+    {
+      "spn": 22377,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 6 State"
+    },
+    {
+      "spn": 22378,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 7 State"
+    },
+    {
+      "spn": 22379,
+      "name": "HVESP1 High-Voltage Internal (Positive) Contactor 8 State"
+    }
+  ]
+}

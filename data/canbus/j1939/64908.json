@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64908,
+  "name": "Aftertreatment 1 Gas Parameters",
+  "acronym": "AT1GP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3609,
+      "name": "Diesel Particulate Filter Intake Pressure 1",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Diesel particulate filter intake gage pressure 1 (bank 1)."
+    },
+    {
+      "spn": 3610,
+      "name": "Diesel Particulate Filter Outlet Pressure 1",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Diesel particulate filter outlet gage pressure 1 (bank 1)."
+    }
+  ]
+}

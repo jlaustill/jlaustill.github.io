@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129025,
+  "id": "positionRapidUpdate",
+  "name": "Position, Rapid Update",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 100,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Latitude",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -90,
+      "max": 90
+    },
+    {
+      "name": "Longitude",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -180,
+      "max": 180
+    }
+  ]
+}

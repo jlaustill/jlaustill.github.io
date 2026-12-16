@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64400,
+  "name": "DC/DC Converter 4 Voltage",
+  "acronym": "DCDC4V",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9564,
+      "name": "DC/DC 4 Controller Input Ignition Voltage"
+    },
+    {
+      "spn": 9565,
+      "name": "DC/DC 4 Controller Input Unswitched SLI Voltage"
+    }
+  ]
+}

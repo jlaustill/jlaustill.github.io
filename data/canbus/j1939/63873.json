@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63873,
+  "name": "ER DC/DC Converter 3 Voltage and Current",
+  "acronym": "ERDCDC3VC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24170,
+      "name": "ER DC/DC 3 Primary Side Voltage"
+    },
+    {
+      "spn": 24171,
+      "name": "ER DC/DC 3 Secondary Side Voltage"
+    },
+    {
+      "spn": 24172,
+      "name": "ER DC/DC 3 Primary Side Current"
+    },
+    {
+      "spn": 24173,
+      "name": "ER DC/DC 3 Secondary Side Current"
+    }
+  ]
+}

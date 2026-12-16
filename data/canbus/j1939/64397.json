@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64397,
+  "name": "Economy Mode Active Hours",
+  "acronym": "EMAH",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9574,
+      "name": "Economy Mode Total Hours Active"
+    },
+    {
+      "spn": 9575,
+      "name": "Economy Mode Trip Hours Active"
+    }
+  ]
+}

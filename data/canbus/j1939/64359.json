@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64359,
+  "name": "Motor/Generator 2 Inverter Active Power Limits",
+  "acronym": "MG2IAPL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10817,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Undefined Reason"
+    },
+    {
+      "spn": 10818,
+      "name": "Motor/Generator 2 Inverter Power Limited due to DC Side Current Maximum"
+    },
+    {
+      "spn": 10819,
+      "name": "Motor/Generator 2 Inverter Power Limited due to DC Side Current Minimum"
+    },
+    {
+      "spn": 10820,
+      "name": "Motor/Generator 2 Inverter Power Limited due to DC Side Voltage Maximum"
+    },
+    {
+      "spn": 10821,
+      "name": "Motor/Generator 2 Inverter Power Limited due to DC Side Voltage Minimum"
+    },
+    {
+      "spn": 10822,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Mechanical Power Maximum"
+    },
+    {
+      "spn": 10823,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Mechanical Power Minimum"
+    },
+    {
+      "spn": 10824,
+      "name": "Motor/Generator 2 Inverter Power Limited due to DC Side Power Maximum"
+    },
+    {
+      "spn": 10825,
+      "name": "Motor/Generator 2 Inverter Power Limited due to DC Side Power Minimum"
+    },
+    {
+      "spn": 10826,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Torque Maximum"
+    },
+    {
+      "spn": 10827,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Torque Minimum"
+    },
+    {
+      "spn": 10828,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Speed Maximum"
+    },
+    {
+      "spn": 10829,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Speed Minimum"
+    },
+    {
+      "spn": 10830,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Inverter Temperature"
+    },
+    {
+      "spn": 10831,
+      "name": "Motor/Generator 2 Inverter Power Limited due to Motor Temperature"
+    },
+    {
+      "spn": 13045,
+      "name": "Motor/Generator 2 Inverter Power Limited Due to Fault Condition"
+    },
+    {
+      "spn": 13046,
+      "name": "Motor/Generator 2 Inverter Power Limited Due to Active Torque Rate Limit"
+    },
+    {
+      "spn": 13047,
+      "name": "Motor/Generator 2 Inverter Power Limited Due to Active Speed Rate Limit"
+    },
+    {
+      "spn": 13048,
+      "name": "Motor/Generator 2 Inverter Torque Limited Due to Machine Characteristics"
+    }
+  ]
+}

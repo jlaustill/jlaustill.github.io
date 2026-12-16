@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64217,
+  "name": "Object Detection Message #2/2",
+  "acronym": "ODM22",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11992-3",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

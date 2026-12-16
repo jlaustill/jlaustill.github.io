@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63855,
+  "name": "ER DC/DC Converter 4 Power Limit Settings",
+  "acronym": "ERDCDC4PLS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24253,
+      "name": "ER DC/DC 4 Primary Side Power Minimum Limit Setting"
+    },
+    {
+      "spn": 24254,
+      "name": "ER DC/DC 4 Primary Side Power Maximum Limit Setting"
+    },
+    {
+      "spn": 24255,
+      "name": "ER DC/DC 4 Secondary Side Power Minimum Limit Setting"
+    },
+    {
+      "spn": 24256,
+      "name": "ER DC/DC 4 Secondary Side Power Maximum Limit Setting"
+    }
+  ]
+}

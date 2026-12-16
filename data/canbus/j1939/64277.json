@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64277,
+  "name": "NOx Tracking Active 100 Hour Engine Output Energy Bins",
+  "acronym": "NTEEA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12355,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 1 (Total)"
+    },
+    {
+      "spn": 12356,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 2"
+    },
+    {
+      "spn": 12357,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 3"
+    },
+    {
+      "spn": 12358,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 4"
+    },
+    {
+      "spn": 12359,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 5"
+    },
+    {
+      "spn": 12360,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 6"
+    },
+    {
+      "spn": 12361,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 7"
+    },
+    {
+      "spn": 12362,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 8"
+    },
+    {
+      "spn": 12363,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 9"
+    },
+    {
+      "spn": 12364,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 10"
+    },
+    {
+      "spn": 12365,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 11"
+    },
+    {
+      "spn": 12366,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 12"
+    },
+    {
+      "spn": 12367,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 13"
+    },
+    {
+      "spn": 12368,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 14"
+    },
+    {
+      "spn": 12369,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12370,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12371,
+      "name": "NOx Tracking Active 100 Hour Engine Output Energy Bin 17 (MIL On Bin)"
+    }
+  ]
+}

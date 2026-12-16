@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126720,
+  "id": "seatalk1Keystroke",
+  "name": "Seatalk1: Keystroke",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 22,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 1851,
+      "matchLabel": "Raymarine"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Proprietary ID",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SEATALK_MESSAGE_ID",
+      "match": 240,
+      "matchLabel": "Seatalk 1 Encoded"
+    },
+    {
+      "name": "command",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SEATALK_COMMAND",
+      "match": 129,
+      "matchLabel": "Seatalk1"
+    },
+    {
+      "name": "Seatalk1 Command",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SEATALK1_COMMAND",
+      "match": 134,
+      "matchLabel": "Keystroke"
+    },
+    {
+      "name": "device",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "key",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SEATALK_KEYSTROKE"
+    },
+    {
+      "name": "keyInverted",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Bitwise inverse of the key."
+    },
+    {
+      "name": "Unknown data",
+      "startBit": 64,
+      "bitLength": 112,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

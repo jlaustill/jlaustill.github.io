@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62267,
+  "name": "High Voltage Energy Storage Pack 26 Module Status 1",
+  "acronym": "HVESP26MS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17467,
+      "name": "HVESP26 Module 1 Operational Status"
+    },
+    {
+      "spn": 17468,
+      "name": "HVESP26 Module 2 Operational Status"
+    },
+    {
+      "spn": 17469,
+      "name": "HVESP26 Module 3 Operational Status"
+    },
+    {
+      "spn": 17470,
+      "name": "HVESP26 Module 4 Operational Status"
+    },
+    {
+      "spn": 17471,
+      "name": "HVESP26 Module 5 Operational Status"
+    },
+    {
+      "spn": 17472,
+      "name": "HVESP26 Module 6 Operational Status"
+    },
+    {
+      "spn": 17473,
+      "name": "HVESP26 Module 7 Operational Status"
+    },
+    {
+      "spn": 17474,
+      "name": "HVESP26 Module 8 Operational Status"
+    },
+    {
+      "spn": 17475,
+      "name": "HVESP26 Module 9 Operational Status"
+    },
+    {
+      "spn": 17476,
+      "name": "HVESP26 Module 10 Operational Status"
+    },
+    {
+      "spn": 17477,
+      "name": "HVESP26 Module 11 Operational Status"
+    },
+    {
+      "spn": 17478,
+      "name": "HVESP26 Module 12 Operational Status"
+    },
+    {
+      "spn": 17479,
+      "name": "HVESP26 Module 13 Operational Status"
+    },
+    {
+      "spn": 17480,
+      "name": "HVESP26 Module 14 Operational Status"
+    },
+    {
+      "spn": 17481,
+      "name": "HVESP26 Module 15 Operational Status"
+    },
+    {
+      "spn": 17482,
+      "name": "HVESP26 Module 16 Operational Status"
+    },
+    {
+      "spn": 17483,
+      "name": "HVESP26 Module 17 Operational Status"
+    },
+    {
+      "spn": 17484,
+      "name": "HVESP26 Module 18 Operational Status"
+    },
+    {
+      "spn": 17485,
+      "name": "HVESP26 Module 19 Operational Status"
+    },
+    {
+      "spn": 17486,
+      "name": "HVESP26 Module 20 Operational Status"
+    },
+    {
+      "spn": 17487,
+      "name": "HVESP26 Module 21 Operational Status"
+    },
+    {
+      "spn": 17488,
+      "name": "HVESP26 Module 22 Operational Status"
+    },
+    {
+      "spn": 17489,
+      "name": "HVESP26 Module 23 Operational Status"
+    },
+    {
+      "spn": 17490,
+      "name": "HVESP26 Module 24 Operational Status"
+    },
+    {
+      "spn": 17491,
+      "name": "HVESP26 Module 25 Operational Status"
+    },
+    {
+      "spn": 17492,
+      "name": "HVESP26 Module 26 Operational Status"
+    },
+    {
+      "spn": 17493,
+      "name": "HVESP26 Module 27 Operational Status"
+    },
+    {
+      "spn": 17494,
+      "name": "HVESP26 Module 28 Operational Status"
+    },
+    {
+      "spn": 17495,
+      "name": "HVESP26 Module 29 Operational Status"
+    },
+    {
+      "spn": 17496,
+      "name": "HVESP26 Module 30 Operational Status"
+    },
+    {
+      "spn": 17497,
+      "name": "HVESP26 Module 31 Operational Status"
+    },
+    {
+      "spn": 17498,
+      "name": "HVESP26 Module 32 Operational Status"
+    }
+  ]
+}

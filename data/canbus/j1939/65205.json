@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65205,
+  "name": "Trip Shutdown Information",
+  "acronym": "TSI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1020,
+      "name": "Trip Number of Hot Shutdowns",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 64255,
+      "description": "Number of hot shutdowns since the last trip reset. A hot shutdown results from operation at high load or high engine speed, or from long operation without enough engine cooling."
+    },
+    {
+      "spn": 1021,
+      "name": "Trip Number of Idle Shutdowns",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 64255,
+      "description": "Number of engine shutdowns caused by excessive idling (normal idle or fast idle) since the last trip reset."
+    },
+    {
+      "spn": 1022,
+      "name": "Trip Number of Idle Shutdown Overrides",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 64255,
+      "description": "Number of times an operator has disabled idle shutdown to prevent an engine shutdown, since the last trip reset."
+    },
+    {
+      "spn": 1023,
+      "name": "Trip Sudden Decelerations",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 64255,
+      "description": "Number of sudden decelerations since the last trip reset. A deceleration counts when vehicle deceleration exceeds XYZ km/h/sec, where XYZ is a calibratible threshold. A prolonged deceleration counts as one sudden deceleration."
+    }
+  ]
+}

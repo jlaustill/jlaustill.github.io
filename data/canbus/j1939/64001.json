@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64001,
+  "name": "Fuel Cell System Coolant Information 2",
+  "acronym": "FCSCI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23205,
+      "name": "Fuel Cell System Coolant Level"
+    },
+    {
+      "spn": 23206,
+      "name": "Fuel Cell Stack Inlet Coolant Absolute Pressure"
+    },
+    {
+      "spn": 23207,
+      "name": "Fuel Cell System Coolant Flow Rate"
+    },
+    {
+      "spn": 23208,
+      "name": "Fuel Cell Stack Coolant Flow Rate"
+    },
+    {
+      "spn": 23209,
+      "name": "Fuel Cell System Coolant Conductivity"
+    }
+  ]
+}

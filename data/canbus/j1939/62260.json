@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62260,
+  "name": "High Voltage Energy Storage Pack 26 Data 2",
+  "acronym": "HVESP26D2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17426,
+      "name": "HVESP26 Fast Update State of Charge"
+    },
+    {
+      "spn": 17427,
+      "name": "HVESP26 Highest Cell Voltage"
+    },
+    {
+      "spn": 17428,
+      "name": "HVESP26 Lowest Cell Voltage"
+    },
+    {
+      "spn": 17429,
+      "name": "HVESP26 Cell Voltage Differential Status"
+    }
+  ]
+}

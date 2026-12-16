@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64320,
+  "name": "Motor/Generator 4 Inverter Temperature",
+  "acronym": "MG4IT",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11985,
+      "name": "Motor/Generator 4 Inverter Temperature 1"
+    },
+    {
+      "spn": 11986,
+      "name": "Motor/Generator 4 Inverter Temperature 2"
+    },
+    {
+      "spn": 11987,
+      "name": "Motor/Generator 4 Inverter Temperature 3"
+    },
+    {
+      "spn": 11988,
+      "name": "Motor/Generator 4 Inverter Temperature 4"
+    },
+    {
+      "spn": 20917,
+      "name": "Motor/Generator 4 Inverter Temperature 5"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64567,
+  "name": "Engine Oil Mist Detection Information 2",
+  "acronym": "EOMDI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7079,
+      "name": "Engine Oil Mist 9 Concentration"
+    },
+    {
+      "spn": 7080,
+      "name": "Engine Oil Mist 10 Concentration"
+    }
+  ]
+}

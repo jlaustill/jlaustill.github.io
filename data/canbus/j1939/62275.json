@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62275,
+  "name": "Electronic Park Brake Controller 1",
+  "acronym": "EPBC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21169,
+      "name": "Electronic Park Brake Power Unit Control Air Status"
+    },
+    {
+      "spn": 21170,
+      "name": "Electronic Park Brake Towed Unit Control Air Status"
+    },
+    {
+      "spn": 21171,
+      "name": "Electronic Park Brake Occupancy Anti-Roll-Away Status"
+    },
+    {
+      "spn": 21172,
+      "name": "Electronic Park Brake Trailer Brake Release Status"
+    },
+    {
+      "spn": 21173,
+      "name": "Electronic Park Brake Power Unit Vehicle Type"
+    },
+    {
+      "spn": 21174,
+      "name": "Electronic Park Brake Operating Mode"
+    },
+    {
+      "spn": 21175,
+      "name": "Electronic Park Brake Trailer Override Interlock Service Brake Status"
+    },
+    {
+      "spn": 21176,
+      "name": "Electronic Park Brake Trailer Override Interlock Ignition Status"
+    },
+    {
+      "spn": 21177,
+      "name": "Electronic Park Brake Trailer Override Interlock Seat Belt Switch Status"
+    },
+    {
+      "spn": 21178,
+      "name": "Electronic Park Brake Trailer Override Interlock Door 1 Status"
+    },
+    {
+      "spn": 21179,
+      "name": "Electronic Park Brake Trailer Override Interlock Door 2 Status"
+    },
+    {
+      "spn": 21180,
+      "name": "Electronic Park Brake Exhaust-at-Speed Status"
+    },
+    {
+      "spn": 21181,
+      "name": "Electronic Park Brake Power Status"
+    },
+    {
+      "spn": 21182,
+      "name": "Anti-Roll-Away Timer"
+    },
+    {
+      "spn": 21183,
+      "name": "Electronic Park Brake Power Unit Switch Status"
+    },
+    {
+      "spn": 21184,
+      "name": "Electronic Park Brake Towed Unit Switch Status"
+    }
+  ]
+}

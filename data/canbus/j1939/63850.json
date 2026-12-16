@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63850,
+  "name": "ER DC/DC Converter 4 References",
+  "acronym": "ERDCDC4RF",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24274,
+      "name": "ER DC/DC 4 Reference CRC"
+    },
+    {
+      "spn": 24275,
+      "name": "ER DC/DC 4 Reference Counter"
+    },
+    {
+      "spn": 24276,
+      "name": "ER DC/DC 4 Reference Current"
+    },
+    {
+      "spn": 24277,
+      "name": "ER DC/DC 4 Reference Voltage"
+    },
+    {
+      "spn": 24278,
+      "name": "ER DC/DC 4 Reference Power"
+    }
+  ]
+}

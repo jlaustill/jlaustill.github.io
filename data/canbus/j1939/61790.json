@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61790,
+  "name": "Engine Cylinder 6 Combustion Timing",
+  "acronym": "ECCT6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9957,
+      "name": "Engine Cylinder 6 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9958,
+      "name": "Engine Cylinder 6 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9959,
+      "name": "Engine Cylinder 6 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9960,
+      "name": "Engine Cylinder 6 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

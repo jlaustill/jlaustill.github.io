@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61715,
+  "name": "DC/DC Converter 1 Operating Status",
+  "acronym": "DCDC1OS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8569,
+      "name": "DC/DC 1 Operational Status"
+    },
+    {
+      "spn": 8570,
+      "name": "DC/DC 1 HVIL Status"
+    },
+    {
+      "spn": 8571,
+      "name": "DC/DC 1 Loadshed Request"
+    },
+    {
+      "spn": 8572,
+      "name": "DC/DC 1 Power Limit due to High Side Current"
+    },
+    {
+      "spn": 8573,
+      "name": "DC/DC 1 Power Limit due to Low Side Current"
+    },
+    {
+      "spn": 8574,
+      "name": "DC/DC 1 Power Limit due to High Side Voltage Minimum"
+    },
+    {
+      "spn": 8575,
+      "name": "DC/DC 1 Power Limit due to High Side Voltage Maximum"
+    },
+    {
+      "spn": 8576,
+      "name": "DC/DC 1 Power Limit due to Low Side Voltage Minimum"
+    },
+    {
+      "spn": 8577,
+      "name": "DC/DC 1 Power Limit due to Low Side Voltage Maximum"
+    },
+    {
+      "spn": 8578,
+      "name": "DC/DC 1 Power Limit due to Converter Temperature"
+    },
+    {
+      "spn": 8579,
+      "name": "DC/DC 1 Power Limit due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 8580,
+      "name": "DC/DC 1 Power Limit due to Power Electronics Temperature"
+    },
+    {
+      "spn": 8581,
+      "name": "DC/DC 1 Power Limit due to SLI Battery Terminal Voltage"
+    },
+    {
+      "spn": 8583,
+      "name": "DC/DC 1 Power Limit due to SLI Battery Terminal Current"
+    },
+    {
+      "spn": 8582,
+      "name": "DC/DC 1 Power Limit due to SLI Battery Terminal Temperature"
+    },
+    {
+      "spn": 8584,
+      "name": "DC/DC 1 Power Limit due to Undefined Reason"
+    },
+    {
+      "spn": 7957,
+      "name": "DC/DC 1 Operating Status Counter"
+    },
+    {
+      "spn": 7958,
+      "name": "DC/DC 1 Operating Status CRC"
+    }
+  ]
+}

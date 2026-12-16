@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ALERT_TRIGGER_CONDITION",
+  "kind": "states",
+  "values": {
+    "0": "Manual",
+    "1": "Auto",
+    "2": "Test",
+    "3": "Disabled"
+  }
+}

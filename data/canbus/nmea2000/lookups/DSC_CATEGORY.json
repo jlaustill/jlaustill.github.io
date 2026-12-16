@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "DSC_CATEGORY",
+  "kind": "states",
+  "values": {
+    "100": "Routine",
+    "108": "Safety",
+    "110": "Urgency",
+    "112": "Distress"
+  }
+}

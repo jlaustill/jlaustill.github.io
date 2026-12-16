@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65108,
+  "name": "Engine Continuous Torque & Speed Limit",
+  "acronym": "ECT1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "5s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1768,
+      "name": "Engine Low Limit Threshold for Maximum RPM from Engine",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Lowest allowed value for the engine maximum continuous RPM."
+    },
+    {
+      "spn": 1769,
+      "name": "Engine High Limit Threshold for Minimum Continuous Engine RPM",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Highest allowed value for the engine minimum continuous RPM."
+    },
+    {
+      "spn": 1770,
+      "name": "Engine Low Limit Threshold for Maximum Torque from Engine",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Lowest allowed value for the engine maximum continuous torque."
+    },
+    {
+      "spn": 1771,
+      "name": "Engine High Limit Threshold for Minimum Continuous Torque from Engine",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Highest allowed value for the engine minimum continuous torque."
+    },
+    {
+      "spn": 1772,
+      "name": "Engine Maximum Continuous RPM",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Limit currently applied to the maximum continuous engine RPM."
+    },
+    {
+      "spn": 1773,
+      "name": "Engine Minimum Continuous RPM",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Limit currently applied to the minimum continuous engine RPM."
+    },
+    {
+      "spn": 1774,
+      "name": "Engine Maximum Continuous Torque",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Limit currently applied to the maximum continuous engine torque."
+    },
+    {
+      "spn": 1775,
+      "name": "Engine Minimum Continuous Torque",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Limit currently applied to the minimum continuous engine torque."
+    }
+  ]
+}

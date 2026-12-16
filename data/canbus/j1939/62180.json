@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62180,
+  "name": "High Voltage Energy Storage Pack 20 Data 9",
+  "acronym": "HVESP20D9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16660,
+      "name": "HVESP20 Highest Cell Temperature Module Number"
+    },
+    {
+      "spn": 16661,
+      "name": "HVESP20 Highest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 16662,
+      "name": "HVESP20 Lowest Cell Temperature Module Number"
+    },
+    {
+      "spn": 16663,
+      "name": "HVESP20 Lowest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 21307,
+      "name": "HVESS20 Thermal Event Detected"
+    },
+    {
+      "spn": 23031,
+      "name": "HVESP20 Data 9 Embedded Integrity Support"
+    },
+    {
+      "spn": 23032,
+      "name": "HVESP20 Data 9 Counter"
+    },
+    {
+      "spn": 23033,
+      "name": "HVESP20 Data 9 CRC"
+    }
+  ]
+}

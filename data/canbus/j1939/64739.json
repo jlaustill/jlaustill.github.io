@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64739,
+  "name": "Engine Exhaust Brake Control",
+  "acronym": "EEBC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5541,
+      "name": "Engine Turbocharger 1 Turbine Outlet Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Gage pressure of the combustion by-products leaving the turbine side of turbocharger 1."
+    },
+    {
+      "spn": 5542,
+      "name": "Desired Engine Turbocharger 1 Turbine Outlet Pressure",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Desired gage pressure of the combustion by-products leaving the turbine side of turbocharger 1 at the current engine operating conditions."
+    },
+    {
+      "spn": 5543,
+      "name": "Engine Exhaust Brake Actuator Command",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Control command to the engine exhaust brake actuator, where 0% is no braking and 100% is full braking."
+    },
+    {
+      "spn": 5544,
+      "name": "Engine Turbocharger 2 Turbine Outlet Pressure",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Gage pressure of the combustion by-products leaving the turbine side of turbocharger 2."
+    },
+    {
+      "spn": 5545,
+      "name": "Desired Engine Turbocharger 2 Turbine Outlet Pressure",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Desired gage pressure of the combustion by-products leaving the turbine side of turbocharger 5 at the current engine operating conditions."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64524,
+  "name": "Evaporative Systems",
+  "acronym": "EVAP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7833,
+      "name": "Canister Vent Valve"
+    },
+    {
+      "spn": 7834,
+      "name": "Canister Purge Valve Command"
+    },
+    {
+      "spn": 7835,
+      "name": "Gasoline Fuel Tank Pressure"
+    }
+  ]
+}

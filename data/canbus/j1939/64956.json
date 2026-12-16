@@ -1,0 +1,172 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64956,
+  "name": "Farebox Service Detail",
+  "acronym": "TR4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 15,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3178,
+      "name": "Farebox Service Status",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Farebox out of service",
+        "1": "Farebox in service",
+        "2": "Error Condition",
+        "3": "Not available"
+      },
+      "description": "Whether the farebox is in or out of service."
+    },
+    {
+      "spn": 3180,
+      "name": "Trip Status",
+      "startBit": 2,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Undefined",
+        "1": "Trip start",
+        "2": "Trip end",
+        "3": "Undefined",
+        "4": "Undefined",
+        "5": "Layover start",
+        "6": "Layover end",
+        "7": "Undefined"
+      },
+      "description": "Trip status."
+    },
+    {
+      "spn": 3174,
+      "name": "Trip Direction",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "North",
+        "1": "South",
+        "2": "East",
+        "3": "West",
+        "4": "In",
+        "5": "Out",
+        "6-15": "Agency defined"
+      },
+      "description": "General direction of travel for this trip."
+    },
+    {
+      "spn": 3175,
+      "name": "Fare Presets",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "states": {
+        "0-15": "Agency defined",
+        "16-255": "Reserved for assignment"
+      },
+      "description": "Fare presets."
+    },
+    {
+      "spn": 3159,
+      "name": "Trip Number",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 65535,
+      "description": "Identity number assigned to this trip."
+    },
+    {
+      "spn": 3161,
+      "name": "Pattern Number",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 65535,
+      "description": "Agency-defined pattern number for this trip."
+    },
+    {
+      "spn": 3160,
+      "name": "Assigned Route",
+      "startBit": 56,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 65535,
+      "description": "Numerical identity assigned to this route. This is the numeric value for the route, unlike the variable-length ASCII Transit Assigned Route Identity (SPN 3074) and the 12-bit numeric Route number (SPN 3169)."
+    },
+    {
+      "spn": 3162,
+      "name": "Assigned Run",
+      "startBit": 72,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 65535,
+      "description": "Agency-defined run number for this trip."
+    },
+    {
+      "spn": 3163,
+      "name": "Assigned Block",
+      "startBit": 88,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 65535,
+      "description": "Agency-defined block number for this trip."
+    },
+    {
+      "spn": 3164,
+      "name": "Driver's farebox security code",
+      "startBit": 104,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 65535,
+      "description": "Numeric security code for the farebox. 0 means the farebox is in reporting status. 1 to 65535 is the security code."
+    }
+  ]
+}

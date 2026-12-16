@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SERIAL_DETECTION_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Auto bit rate",
+    "1": "Manual bit rate"
+  }
+}

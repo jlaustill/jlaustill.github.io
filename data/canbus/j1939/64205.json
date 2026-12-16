@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64205,
+  "name": "Aftertreatment 1 SCR Exhaust Gas Pressures 2",
+  "acronym": "A1SCREGP2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11773,
+      "name": "Aftertreatment 1 SCR Outlet Absolute Pressure"
+    },
+    {
+      "spn": 11775,
+      "name": "Aftertreatment 1 SCR Outlet Pressure"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64425,
+  "name": "DC/AC Accessory Inverter 4 DC Side Limits",
+  "acronym": "DCAC_AI4_DCL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9311,
+      "name": "DC/AC Accessory Inverter 4 DC Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 9312,
+      "name": "DC/AC Accessory Inverter 4 DC Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 9547,
+      "name": "DC/AC Accessory Inverter 4 DC Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9548,
+      "name": "DC/AC Accessory Inverter 4 DC Side Current Minimum Limit Request"
+    }
+  ]
+}

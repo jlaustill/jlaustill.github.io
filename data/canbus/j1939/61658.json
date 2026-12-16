@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61658,
+  "name": "DC/AC Accessory Inverter 2 Command",
+  "acronym": "DCAC_AI2_CMD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8342,
+      "name": "DC/AC Accessory Inverter 2 Device Maximum Frequency"
+    },
+    {
+      "spn": 8343,
+      "name": "DC/AC Accessory Inverter 2 Device Minimum Frequency"
+    },
+    {
+      "spn": 8344,
+      "name": "DC/AC Accessory Inverter 2 Device Rated Frequency"
+    },
+    {
+      "spn": 8345,
+      "name": "DC/AC Accessory Inverter 2 Device Rated RMS Voltage"
+    },
+    {
+      "spn": 8346,
+      "name": "DC/AC Accessory Inverter 2 Device Frequency Rate of Change Limit"
+    },
+    {
+      "spn": 8347,
+      "name": "DC/AC Accessory Inverter 2 Frequency Command"
+    },
+    {
+      "spn": 8348,
+      "name": "DC/AC Accessory Inverter 2 Device 1 Status"
+    },
+    {
+      "spn": 8349,
+      "name": "DC/AC Accessory Inverter 2 Device 2 Status"
+    },
+    {
+      "spn": 8350,
+      "name": "DC/AC Accessory Inverter 2 Operational Command"
+    },
+    {
+      "spn": 9534,
+      "name": "DC/AC Accessory Inverter 2 AC Side Motor Starting RMS Voltage Request"
+    }
+  ]
+}

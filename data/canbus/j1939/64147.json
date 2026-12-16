@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64147,
+  "name": "High Voltage Energy Storage Pack 18 Configuration",
+  "acronym": "HVESP18CFG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16395,
+      "name": "HVESP18 Nominal Voltage"
+    },
+    {
+      "spn": 16396,
+      "name": "HVESP18 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 16397,
+      "name": "HVESP18 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 16398,
+      "name": "HVESP18 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 16399,
+      "name": "HVESP18 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 16400,
+      "name": "HVESP18 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 16401,
+      "name": "HVESP18 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 16402,
+      "name": "HVESP18 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 16403,
+      "name": "HVESP18 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 16404,
+      "name": "HVESP18 Nominal Rated Capacity"
+    }
+  ]
+}

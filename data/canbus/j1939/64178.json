@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64178,
+  "name": "High Voltage Energy Storage Pack 7 History",
+  "acronym": "HVESP7HIST",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14163,
+      "name": "HVESP7 State of Health"
+    },
+    {
+      "spn": 14164,
+      "name": "HVESP7 Contactor Open Under Load Count"
+    },
+    {
+      "spn": 14165,
+      "name": "HVESP7 Total Energy Throughput"
+    },
+    {
+      "spn": 14166,
+      "name": "HVESP7 Total Accumulated Charge"
+    },
+    {
+      "spn": 14167,
+      "name": "HVESP7 Total Lifetime Energy Input"
+    },
+    {
+      "spn": 14168,
+      "name": "HVESP7 Total Lifetime Energy Output"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64770,
+  "name": "All implements stop operations switch state",
+  "acronym": "AISO",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 7443,
+      "name": "Stop All Implement Operations Transition Number",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Count of transitions of the Stop all implement operations parameter from Permit (01) to Stop (00) since power up. After the maximum value is reported, the count resets to zero on the next transition.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5140,
+      "name": "Stop all implement operations",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Stop implement operations",
+        "1": "Permit all implements to operation ON",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "State of a switch or other operator input that immediately stops every function started by an operator control or by a command message from a VT, an auxiliary control input, the TECU, the task controller or the sequence control master. The operator must be able to reach this switch at all times. Once it has stopped all implement operations, a 'permit all implement operations' state does not restart the implement directly. Operations restart only through a start/stop ('Master ON/OFF') switch or similar means. The input is independent of every other type of input and is present at each operator location usable during implement operations. ISO 15077 requirements apply to its location and to how an operator uses it to stop implement operations. The implement must not rely only on this input to stop. It must also offer another way to stop normal operation, such as a dedicated start/stop switch, a soft key or a button on a VT, or an auxiliary input assigned to the stop function. Values: 00 stop implement operations; 01 permit all implement operations; 10 error; 11 not available."
+    }
+  ]
+}

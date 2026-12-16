@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 19712,
+  "name": "FD Transport Protocol - Connection Mgmt",
+  "acronym": "FD.TP.CM",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-22",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11745,
+      "name": "Connection Abort Role"
+    },
+    {
+      "spn": 13182,
+      "name": "Control Type"
+    },
+    {
+      "spn": 13183,
+      "name": "Session Number"
+    },
+    {
+      "spn": 13184,
+      "name": "Total Message size"
+    },
+    {
+      "spn": 13185,
+      "name": "Total Number of Segments"
+    },
+    {
+      "spn": 13186,
+      "name": "Next Segment Number to be sent"
+    },
+    {
+      "spn": 13187,
+      "name": "Maximum Number of Segments"
+    },
+    {
+      "spn": 13188,
+      "name": "Number of Segments to be sent"
+    },
+    {
+      "spn": 13189,
+      "name": "AD Type"
+    },
+    {
+      "spn": 13190,
+      "name": "AD Size"
+    },
+    {
+      "spn": 13191,
+      "name": "Request Code"
+    },
+    {
+      "spn": 13192,
+      "name": "Connection Abort Reason"
+    },
+    {
+      "spn": 13193,
+      "name": "Parameter Group Number of segmented message"
+    },
+    {
+      "spn": 13194,
+      "name": "Assurance Data"
+    }
+  ]
+}

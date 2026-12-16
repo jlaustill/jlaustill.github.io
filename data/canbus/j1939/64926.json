@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64926,
+  "name": "Aftertreatment 2 Air Control 1",
+  "acronym": "AT2AC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3499,
+      "name": "Aftertreatment 2 Supply Air Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Supply air pressure for aftertreatment 2. Supply air comes from a pneumatic line and feeds an air-assisted or pneumatic actuator. An air assisted fuel injector is one example, where the supply air helps atomize the fuel."
+    },
+    {
+      "spn": 3500,
+      "name": "Aftertreatment 2 Purge Air Pressure",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Pressure of the purge air supply for aftertreatment 2."
+    },
+    {
+      "spn": 3501,
+      "name": "Aftertreatment 2 Air Pressure Control",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Position that the controller commands the aftertreatment 2 air pressure control to hold. 0% is fully closed and 100% is fully open."
+    },
+    {
+      "spn": 3502,
+      "name": "Aftertreatment 2 Air Pressure Actuator Position",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the aftertreatment 2 air pressure actuator, measured by a position feedback sensor."
+    },
+    {
+      "spn": 3506,
+      "name": "Aftertreatment 2 Air System Relay",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether the aftertreatment 2 air system relay is on or off."
+    },
+    {
+      "spn": 3505,
+      "name": "Aftertreatment 2 Atomization Air Actuator",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether the aftertreatment 2 atomization air actuator is on or off."
+    },
+    {
+      "spn": 3504,
+      "name": "Aftertreatment 2 Purge Air Actuator",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether the aftertreatment 2 purge air actuator is on or off."
+    },
+    {
+      "spn": 3503,
+      "name": "Aftertreatment 2 Air Enable Actuator",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether the aftertreatment 2 air enable actuator is on or off."
+    }
+  ]
+}

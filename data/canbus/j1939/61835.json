@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61835,
+  "name": "Motor/Generator 1 Inverter Status 2",
+  "acronym": "MG1IS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10764,
+      "name": "Motor/Generator 1 Inverter Status 2 CRC"
+    },
+    {
+      "spn": 10765,
+      "name": "Motor/Generator 1 Inverter Status 2 Counter"
+    },
+    {
+      "spn": 10766,
+      "name": "Motor/Generator 1 Available Maximum Torque"
+    },
+    {
+      "spn": 10767,
+      "name": "Motor/Generator 1 Available Minimum Torque"
+    }
+  ]
+}

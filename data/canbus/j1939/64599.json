@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64599,
+  "name": "SCR Operator Inducement Information 1",
+  "acronym": "SCROII1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6817,
+      "name": "Diesel Exhaust Fluid Tank 1 Empty Time"
+    },
+    {
+      "spn": 6818,
+      "name": "Diesel Exhaust Fluid Quality Malfunction Time"
+    }
+  ]
+}

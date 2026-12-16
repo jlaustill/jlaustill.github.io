@@ -1,0 +1,177 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64769,
+  "name": "Low Voltage Disconnect Status",
+  "acronym": "LVDS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5141,
+      "name": "Low Voltage Disconnect Manual Disconnect State",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Input off",
+        "1": "Input on",
+        "2": "Error",
+        "3": "Not installed"
+      },
+      "description": "State of the Manual Disconnect hardwired input to the LVD. Manual Disconnect overrides the normal LVD behavior and disconnects all LVD outputs. It ranks below the Manual Connect hardwired input and above all LVD Set Operating Mode messages."
+    },
+    {
+      "spn": 5142,
+      "name": "Low Voltage Disconnect Manual Connect State",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Input off",
+        "1": "Input on",
+        "2": "Error",
+        "3": "Not installed"
+      },
+      "description": "State of the Manual Connect hardwired input to the LVD. Manual Connect overrides the normal LVD behavior and connects all LVD outputs. It ranks above the Manual Disconnect hardwired input and all LVD Set Operating Mode messages."
+    },
+    {
+      "spn": 5143,
+      "name": "Low Voltage Disconnect Current Operating Mode",
+      "startBit": 4,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Automatic",
+        "1-3": "Reserved",
+        "4": "Manual Disconnect via J1939 request",
+        "5": "Manual Connect via J1939 request",
+        "6-7": "Reserved",
+        "8": "Manual Disconnect via hardwired input",
+        "9": "Manual Connect via hardwired input",
+        "10-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Current operating mode of the LVD. It depends on the state of the Manual Disconnect and Manual Connect hardwired inputs and on the latest received LVD Set Desired Operating Mode message. Hardwired inputs rank above the Set Operating Mode message, and connects rank above disconnects."
+    },
+    {
+      "spn": 5144,
+      "name": "Low Voltage Disconnect Output #3 State",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Output off or disconnected",
+        "1": "Output on or connected",
+        "2": "Disconnect alarm expired, output off or disconnected",
+        "3": "Disconnect pending, alarm active",
+        "4": "Connect pending, alarm active",
+        "5-13": "Reserved",
+        "14": "Output fault",
+        "15": "Not available or not installed"
+      },
+      "description": "State of output #3 of the LVD. Output #3 drives an external load or relay, which may be independent of the main output and may belong to an application specific circuit or zone. When the LVD supports prioritization, this circuit disconnects ahead of output #2 and reconnects after output #2."
+    },
+    {
+      "spn": 5145,
+      "name": "Low Voltage Disconnect Output #2 State",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Output off or disconnected",
+        "1": "Output on or connected",
+        "2": "Disconnect alarm expired, output off or disconnected",
+        "3": "Disconnect pending, alarm active",
+        "4": "Connect pending, alarm active",
+        "5-13": "Reserved",
+        "14": "Output fault",
+        "15": "Not available or not installed"
+      },
+      "description": "State of output #2 of the LVD. Output #2 drives an external load or relay, which may be independent of the main output and may belong to an application specific circuit or zone. When the LVD supports prioritization, this circuit disconnects ahead of output #1 and reconnects after output #1."
+    },
+    {
+      "spn": 5146,
+      "name": "Low Voltage Disconnect Output #1 State",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Output off or disconnected",
+        "1": "Output on or connected",
+        "2": "Disconnect alarm expired, output off or disconnected",
+        "3": "Disconnect pending, alarm active",
+        "4": "Connect pending, alarm active",
+        "5-13": "Reserved",
+        "14": "Output fault",
+        "15": "Not available or not installed"
+      },
+      "description": "State of output #1 of the LVD. Output #1 drives an external load or relay, which may be independent of the main output and may belong to an application specific circuit or zone. When the LVD supports prioritization, this circuit disconnects ahead of the Vout output and reconnects after it."
+    },
+    {
+      "spn": 5147,
+      "name": "Low Voltage Disconnect Vout Output State",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Output off or disconnected",
+        "1": "Output on or connected",
+        "2": "Disconnect alarm expired, output off or disconnected",
+        "3": "Disconnect pending, alarm active",
+        "4": "Connect pending, alarm active",
+        "5-13": "Reserved",
+        "14": "Output fault",
+        "15": "Not available or not installed"
+      },
+      "description": "State of the Vout output from the LVD. Vout is the main internal, controllable, high-current output of the LVD. If the LVD supports prioritization, this circuit is the last to disconnect and the first to reconnect."
+    },
+    {
+      "spn": 5148,
+      "name": "Low Voltage Disconnect Temperature",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Internal temperature of the LVD."
+    }
+  ]
+}

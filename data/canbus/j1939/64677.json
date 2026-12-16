@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64677,
+  "name": "Engine Spark Maximum Voltage 5",
+  "acronym": "ESVMAX5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6262,
+      "name": "Engine Spark Plug 17 Maximum Voltage"
+    },
+    {
+      "spn": 6263,
+      "name": "Engine Spark Plug 18 Maximum Voltage"
+    },
+    {
+      "spn": 6264,
+      "name": "Engine Spark Plug 19 Maximum Voltage"
+    },
+    {
+      "spn": 6265,
+      "name": "Engine Spark Plug 20 Maximum Voltage"
+    }
+  ]
+}

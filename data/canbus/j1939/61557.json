@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61557,
+  "name": "Power Converter 1 Mode Feedback 1",
+  "acronym": "PC1IMF1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20543,
+      "name": "Power Converter 1 Mode Feedback 1 CRC"
+    },
+    {
+      "spn": 20544,
+      "name": "Power Converter 1 Mode Feedback 1 Counter"
+    },
+    {
+      "spn": 20545,
+      "name": "Power Converter 1 Control Limits Override Mode"
+    },
+    {
+      "spn": 20546,
+      "name": "Power Converter 1 Control Setpoint Mode"
+    },
+    {
+      "spn": 20547,
+      "name": "Power Converter 1 HVIL Status"
+    }
+  ]
+}

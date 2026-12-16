@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61953,
+  "name": "Motor/Generator 6 Inverter Limits Active Mechanical",
+  "acronym": "MG6ILAM",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12199,
+      "name": "Motor/Generator 6 Inverter Limits Active Mechanical CRC"
+    },
+    {
+      "spn": 12200,
+      "name": "Motor/Generator 6 Inverter Limits Active Mechanical Counter"
+    },
+    {
+      "spn": 12201,
+      "name": "Motor/Generator 6 Inverter Limits Active Torque Maximum"
+    },
+    {
+      "spn": 12202,
+      "name": "Motor/Generator 6 Inverter Limits Active Torque Minimum"
+    },
+    {
+      "spn": 12203,
+      "name": "Motor/Generator 6 Inverter Limits Active Speed Maximum"
+    },
+    {
+      "spn": 12204,
+      "name": "Motor/Generator 6 Inverter Limits Active Speed Minimum"
+    }
+  ]
+}

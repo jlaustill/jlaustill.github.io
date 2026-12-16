@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65153,
+  "name": "Fuel Information 2 (Gaseous)",
+  "acronym": "GFI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1440,
+      "name": "Engine Fuel Flow Rate 1",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m^3/h",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Rate of fuel flow through a fuel valve."
+    },
+    {
+      "spn": 1441,
+      "name": "Engine Fuel Flow Rate 2",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m^3/h",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Rate of fuel flow through a fuel valve."
+    },
+    {
+      "spn": 1442,
+      "name": "Engine Fuel Valve 1 Position",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of a gaseous fuel valve that meters fuel flow to the engine. 0% means no fuel flows through the valve. 100% means maximum fuel flow."
+    },
+    {
+      "spn": 1443,
+      "name": "Engine Fuel Valve 2 Position",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of a gaseous fuel valve that meters fuel flow to the engine. 0% means no fuel flows through the valve. 100% means maximum fuel flow."
+    },
+    {
+      "spn": 1765,
+      "name": "Engine Requested Fuel Valve 1 Position",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Requested position of gaseous fuel valve 1, which meters the fuel flow to the engine."
+    },
+    {
+      "spn": 1766,
+      "name": "Engine Requested Fuel Valve 2 Position",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of gaseous fuel valve 2 as requested by the Engine Control Unit; the valve meters fuel flow to the engine."
+    }
+  ]
+}

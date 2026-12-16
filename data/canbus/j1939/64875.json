@@ -1,0 +1,269 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64875,
+  "name": "Available Axle Group Weights",
+  "acronym": "AAGW",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "As needed. Broadcast whenever an axle group with an on-board scale joins or leaves the on-board scale subset",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4059,
+      "name": "Steer Axle Group Weight Available",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Steer axle group not present",
+        "1": "Steer axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the steer axle group for weight measurement."
+    },
+    {
+      "spn": 4060,
+      "name": "Lift Axle Group Weight Available",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lift axle group not present",
+        "1": "Lift axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the lift axle group for weight measurement."
+    },
+    {
+      "spn": 4061,
+      "name": "Drive Axle Group Weight Available",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Drive axle group not present",
+        "1": "Drive axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the drive axle group for weight measurement."
+    },
+    {
+      "spn": 4062,
+      "name": "Tag Axle Group Weight Available",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Tag axle group not present",
+        "1": "Tag axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the tag axle group for weight measurement."
+    },
+    {
+      "spn": 4063,
+      "name": "Additional Tractor Axle Group Weight Available",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Additional tractor axle group not present",
+        "1": "Additional tractor axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the additional tractor axle group for weight measurement."
+    },
+    {
+      "spn": 4064,
+      "name": "Trailer A Axle Group Weight Available",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer A axle group not present",
+        "1": "Trailer A axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer A axle group for weight measurement."
+    },
+    {
+      "spn": 4065,
+      "name": "Trailer B Axle Group Weight Available",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer B axle group not present",
+        "1": "Trailer B axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer B axle group for weight measurement."
+    },
+    {
+      "spn": 4066,
+      "name": "Trailer C Axle Group Weight Available",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer C axle group not present",
+        "1": "Trailer C axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer C axle group for weight measurement."
+    },
+    {
+      "spn": 4067,
+      "name": "Trailer D Axle Group Weight Available",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer D axle group not present",
+        "1": "Trailer D axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer D axle group for weight measurement."
+    },
+    {
+      "spn": 4068,
+      "name": "Trailer E Axle Group Weight Available",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer E axle group not present",
+        "1": "Trailer E axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer E axle group for weight measurement."
+    },
+    {
+      "spn": 4069,
+      "name": "Trailer F Axle Group Weight Available",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer F axle group not present",
+        "1": "Trailer F axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer F axle group for weight measurement."
+    },
+    {
+      "spn": 4070,
+      "name": "Trailer G Axle Group Weight Available",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer G axle group not present",
+        "1": "Trailer G axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer G axle group for weight measurement."
+    },
+    {
+      "spn": 4071,
+      "name": "Trailer H Axle Group Weight Available",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trailer H axle group not present",
+        "1": "Trailer H axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the trailer H axle group for weight measurement."
+    },
+    {
+      "spn": 4072,
+      "name": "Additional Trailer Axle Group Weight Available",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Additional trailer axle group not present",
+        "1": "Additional trailer axle group present",
+        "2": "Reserved",
+        "3": "Not available / not applicable"
+      },
+      "description": "Availability of the additional trailer axle group for weight measurement."
+    }
+  ]
+}

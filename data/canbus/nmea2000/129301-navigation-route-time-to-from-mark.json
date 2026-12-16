@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129301,
+  "id": "navigationRouteTimeToFromMark",
+  "name": "Navigation - Route / Time to+from Mark",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "fast",
+  "lengthBytes": 10,
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Time to mark",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2147483.647,
+      "max": 2147483.644,
+      "description": "Negative: time elapsed since the event. Positive: time to go."
+    },
+    {
+      "name": "Mark Type",
+      "startBit": 40,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "MARK_TYPE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 44,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Mark ID",
+      "startBit": 48,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    }
+  ]
+}

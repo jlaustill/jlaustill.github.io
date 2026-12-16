@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62220,
+  "name": "High Voltage Energy Storage Pack 23 Status 1",
+  "acronym": "HVESP23S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17021,
+      "name": "HVESP23 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 17022,
+      "name": "HVESP23 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 17023,
+      "name": "HVESP23 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 17024,
+      "name": "HVESP23 High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 17025,
+      "name": "HVESP23 Center of Pack Contactor State"
+    },
+    {
+      "spn": 17026,
+      "name": "HVESP23 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 17027,
+      "name": "HVESP23 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 17028,
+      "name": "HVESP23 HVIL Status"
+    },
+    {
+      "spn": 17029,
+      "name": "HVESP23 Inertia Switch Status"
+    },
+    {
+      "spn": 17030,
+      "name": "HVESP23 State of Charge Status"
+    },
+    {
+      "spn": 17031,
+      "name": "HVESP23 Cell Balance Status"
+    },
+    {
+      "spn": 17032,
+      "name": "HVESP23 Cell Balancing Active"
+    },
+    {
+      "spn": 17033,
+      "name": "HVESP23 Internal Charger Status"
+    },
+    {
+      "spn": 17034,
+      "name": "HVESP23 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 17035,
+      "name": "HVESP23 Operational Status"
+    },
+    {
+      "spn": 17036,
+      "name": "HVESP23 Status 1 Counter"
+    },
+    {
+      "spn": 17037,
+      "name": "HVESP23 Status 1 CRC"
+    }
+  ]
+}

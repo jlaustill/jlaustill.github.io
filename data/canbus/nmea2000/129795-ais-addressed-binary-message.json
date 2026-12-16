@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129795,
+  "id": "aisAddressedBinaryMessage",
+  "name": "AIS Addressed Binary Message",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 5,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Message ID",
+      "startBit": 0,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 61,
+      "lookup": "AIS_MESSAGE_ID"
+    },
+    {
+      "name": "Repeat Indicator",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3,
+      "lookup": "REPEAT_INDICATOR"
+    },
+    {
+      "name": "Source ID",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Reserved",
+      "startBit": 40,
+      "bitLength": 1,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "AIS Transceiver information",
+      "startBit": 41,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 29,
+      "lookup": "AIS_TRANSCEIVER"
+    },
+    {
+      "name": "Sequence Number",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3
+    },
+    {
+      "name": "Destination ID",
+      "startBit": 48,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Reserved",
+      "startBit": 80,
+      "bitLength": 6,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Retransmit flag",
+      "startBit": 86,
+      "bitLength": 1,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "lookup": "YES_NO"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 87,
+      "bitLength": 1,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Number of Bits in Binary Data Field",
+      "startBit": 88,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Binary Data",
+      "startBit": 104,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

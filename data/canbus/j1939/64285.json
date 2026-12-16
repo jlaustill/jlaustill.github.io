@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64285,
+  "name": "Motor/Generator 5 Inverter Control 2",
+  "acronym": "MG5IC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12148,
+      "name": "Motor/Generator 5 Inverter Rate Limits Request 2 CRC"
+    },
+    {
+      "spn": 12149,
+      "name": "Motor/Generator 5 Inverter Rate Limits Request 2 Counter"
+    },
+    {
+      "spn": 12150,
+      "name": "Motor/Generator 5 Inverter PID Control Applicable Mode"
+    },
+    {
+      "spn": 12151,
+      "name": "Motor/Generator 5 Inverter PID Control Normalized Differential Gain"
+    },
+    {
+      "spn": 12152,
+      "name": "Motor/Generator 5 Inverter PID Control Normalized Integral Gain"
+    },
+    {
+      "spn": 12153,
+      "name": "Motor/Generator 5 Inverter PID Control Normalized Proportional Gain"
+    },
+    {
+      "spn": 12154,
+      "name": "Motor/Generator 5 Inverter PID Control Feed-Forward Torque"
+    }
+  ]
+}

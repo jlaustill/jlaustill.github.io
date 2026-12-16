@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64703,
+  "name": "Electronic Transmission Controller #10",
+  "acronym": "ETC10",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5944,
+      "name": "Transmission Clutch 1 Actuator Position"
+    },
+    {
+      "spn": 5945,
+      "name": "Transmission Clutch 2 Actuator Position"
+    },
+    {
+      "spn": 5946,
+      "name": "Transmission Hydraulic Pump Actuator 1 Position"
+    },
+    {
+      "spn": 5947,
+      "name": "Transmission 1 Shift Actuator 1 Position"
+    },
+    {
+      "spn": 5948,
+      "name": "Transmission 1 Shift Actuator 2 Position"
+    },
+    {
+      "spn": 5949,
+      "name": "Transmission Clutch 1 Cooling Actuator Status"
+    },
+    {
+      "spn": 5950,
+      "name": "Transmission Clutch 2 Cooling Actuator Status"
+    },
+    {
+      "spn": 5951,
+      "name": "Transmission Shift Rail 1 Actuator Status"
+    },
+    {
+      "spn": 5952,
+      "name": "Transmission Shift Rail 2 Actuator Status"
+    },
+    {
+      "spn": 5953,
+      "name": "Transmission Shift Rail 3 Actuator Status"
+    },
+    {
+      "spn": 5954,
+      "name": "Transmission Shift Rail 4 Actuator Status"
+    },
+    {
+      "spn": 5955,
+      "name": "Transmission Shift Rail 5 Actuator Status"
+    },
+    {
+      "spn": 5956,
+      "name": "Transmission Shift Rail 6 Actuator Status"
+    },
+    {
+      "spn": 6582,
+      "name": "Transmission Hydraulic Pump Actuator 2 Percent"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SONICHUB_TUNING",
+  "kind": "states",
+  "values": {
+    "1": "Seeking up",
+    "2": "Tuned",
+    "3": "Seeking down"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65195,
+  "name": "Electronic Transmission Controller 6",
+  "acronym": "ETC6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1113,
+      "name": "Recommended Gear",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "gear value",
+      "min": -125,
+      "max": 125,
+      "description": "Gear that the transmission calculates continuously. In dangerous situations, this gear may be selected to regain vehicle control."
+    },
+    {
+      "spn": 1115,
+      "name": "Highest Possible Gear",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "gear value",
+      "min": -125,
+      "max": 125,
+      "description": "Gear that the transmission calculates continuously. Together with the lowest possible gear (SPN 1114), it gives a management computer the exact range of available gears."
+    },
+    {
+      "spn": 1114,
+      "name": "Lowest Possible Gear",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "gear value",
+      "min": -125,
+      "max": 125,
+      "description": "Gear that the transmission calculates continuously. Together with the highest possible gear (SPN 1115), it gives a management computer the exact range of available gears."
+    },
+    {
+      "spn": 2983,
+      "name": "Clutch Life Remaining",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Clutch life left, in percent. A brand-new clutch reads one hundred percent, and a worn-out clutch reads zero percent."
+    }
+  ]
+}

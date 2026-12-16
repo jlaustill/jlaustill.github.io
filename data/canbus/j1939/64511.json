@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64511,
+  "name": "Electrified Accessory Power Electronics Coolant Pump Status 1",
+  "acronym": "EAPECPS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7971,
+      "name": "Power Electronics Coolant Pump Motor Speed Status"
+    },
+    {
+      "spn": 7972,
+      "name": "Power Electronics Coolant Pump Controller Status Reason Code"
+    },
+    {
+      "spn": 7973,
+      "name": "Power Electronics Coolant Pump Controller Command Status"
+    },
+    {
+      "spn": 7974,
+      "name": "Power Electronics Coolant Pump Motor Speed"
+    },
+    {
+      "spn": 7975,
+      "name": "Power Electronics Coolant Pump Control Temperature"
+    },
+    {
+      "spn": 7976,
+      "name": "Power Electronics Coolant Pump Power"
+    },
+    {
+      "spn": 7977,
+      "name": "Power Electronics Coolant Pump Service Indicator"
+    },
+    {
+      "spn": 7978,
+      "name": "Power Electronics Coolant Pump Operating Status"
+    }
+  ]
+}

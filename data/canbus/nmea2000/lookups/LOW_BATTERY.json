@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "LOW_BATTERY",
+  "kind": "states",
+  "values": {
+    "0": "Good",
+    "1": "Low"
+  }
+}

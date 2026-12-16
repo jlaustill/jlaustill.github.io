@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 36352,
+  "name": "Sequence Control Master-to-Sequence Control Client",
+  "acronym": "SCMCC",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-14",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

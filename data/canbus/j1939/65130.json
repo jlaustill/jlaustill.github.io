@@ -1,0 +1,193 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65130,
+  "name": "Engine Fuel/lube systems",
+  "acronym": "EFS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "0.5 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1380,
+      "name": "Engine Oil Level Remote Reservoir",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Ratio of the current engine oil volume in a remote reservoir to the maximum required volume. With a single on/off switch, the values are 20% and 100%: 100% means no oil is needed and 20% means oil must be added. With two switches, the values are 20%, 50% and 100%: 20% is critically low oil, 50% is low oil, and 100% means no oil is needed. Continuous sensors report the actual measured percentage."
+    },
+    {
+      "spn": 1381,
+      "name": "Engine Fuel Supply Pump Intake Pressure",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Absolute pressure of the fuel at the intake of the fuel supply pump."
+    },
+    {
+      "spn": 1382,
+      "name": "Engine Fuel Filter (suction side) Differential Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Pressure drop across the fuel filter between the fuel tank and the supply pump."
+    },
+    {
+      "spn": 3548,
+      "name": "Engine Waste Oil Reservoir Level",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Level of crankcase blowby emulsion collected in a container, normalized to percent. 0% is completely empty and 100% is completely full."
+    },
+    {
+      "spn": 3549,
+      "name": "Engine Oil-Filter Outlet Pressure",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Gauge oil pressure measured just after the oil filter. Combined with SPN1208 (pre-filter oil pressure), it indicates oil filter health."
+    },
+    {
+      "spn": 3550,
+      "name": "Engine Oil Priming Pump Switch",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available or not installed"
+      },
+      "description": "Switch input that activates the engine oil priming pump."
+    },
+    {
+      "spn": 3551,
+      "name": "Engine Oil Priming State",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not sufficiently lubricated",
+        "1": "Sufficiently lubricated",
+        "2": "Unable to determine if sufficiently lubricated",
+        "3": "Not available or not installed"
+      },
+      "description": "Whether the engine is, or recently was, lubricated sufficiently for starting."
+    },
+    {
+      "spn": 3552,
+      "name": "Engine Oil Pre-Heated State",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not pre-heated enough",
+        "1": "Pre-heated enough",
+        "2": "Cannot determine",
+        "3": "Not available or not installed"
+      },
+      "description": "Whether the engine oil is pre-heated sufficiently for starting."
+    },
+    {
+      "spn": 3553,
+      "name": "Engine Coolant Pre-heated State",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not sufficiently pre-heated",
+        "1": "Sufficiently pre-heated",
+        "2": "Unable to determine engine coolant pre-heated sufficiently",
+        "3": "Not available or not installed"
+      },
+      "description": "Whether the engine coolant is pre-heated sufficiently for starting."
+    },
+    {
+      "spn": 3554,
+      "name": "Engine Ventilation Status",
+      "startBit": 48,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Sufficiently vented",
+        "1": "Ventilation needed",
+        "2": "Ventilation delay",
+        "3": "Venting now",
+        "4-5": "Reserved",
+        "6": "Cannot determine",
+        "7": "Not available or not installed"
+      },
+      "description": "Engine ventilation control state. Sufficiently vented means all combustible gases are out of the intake and exhaust systems. Ventilation needed means such gases may be present. Ventilation delay is a pause without cranking between ventilation and engine start. Venting now means the engine cranks without gas or ignition to flush the intake and exhaust with air."
+    },
+    {
+      "spn": 4083,
+      "name": "Fuel Pump Primer Status",
+      "startBit": 51,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Actual status of the fuel priming system. The fuel priming system purges air from the fuel lines and can help deliver fuel to a second pump at lower speeds."
+    }
+  ]
+}

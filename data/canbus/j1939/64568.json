@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64568,
+  "name": "Engine Oil Mist Detection Information 1",
+  "acronym": "EOMDI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7071,
+      "name": "Engine Oil Mist 1 Concentration"
+    },
+    {
+      "spn": 7072,
+      "name": "Engine Oil Mist 2 Concentration"
+    },
+    {
+      "spn": 7073,
+      "name": "Engine Oil Mist 3 Concentration"
+    },
+    {
+      "spn": 7074,
+      "name": "Engine Oil Mist 4 Concentration"
+    },
+    {
+      "spn": 7075,
+      "name": "Engine Oil Mist 5 Concentration"
+    },
+    {
+      "spn": 7076,
+      "name": "Engine Oil Mist 6 Concentration"
+    },
+    {
+      "spn": 7077,
+      "name": "Engine Oil Mist 7 Concentration"
+    },
+    {
+      "spn": 7078,
+      "name": "Engine Oil Mist 8 Concentration"
+    }
+  ]
+}

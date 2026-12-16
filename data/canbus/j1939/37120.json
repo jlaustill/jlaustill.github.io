@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 37120,
+  "name": "Vehicle/Chassis Lubrication System 1",
+  "acronym": "VLS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5510,
+      "name": "Lubrication Cycle Mode Lock Command",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not Locked",
+        "1": "Locked",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command to lock or unlock changes to the lubrication cycle mode. Locking the mode prevents it from being changed, for example by an operator."
+    },
+    {
+      "spn": 5511,
+      "name": "Lubrication Cycle Set Command",
+      "startBit": 2,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Cycle mode # 1 (Lowest Lubrication Frequency)",
+        "1": "Cycle mode # 2",
+        "2": "Cycle mode # 3 (Highest Lubrication Frequency)",
+        "3-6": "Reserved",
+        "7": "No action"
+      },
+      "description": "Command to change the lubrication cycle. It lets the operator or technician change the lubrication frequency."
+    },
+    {
+      "spn": 5512,
+      "name": "Lubrication Operation Mode Set Command",
+      "startBit": 5,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Automatic Mode",
+        "1": "Manual Service Mode",
+        "2": "Test Mode # 1",
+        "3": "Test Mode # 2",
+        "4": "Test Mode # 3",
+        "5-6": "Reserved",
+        "7": "Take no action"
+      },
+      "description": "Command to change the operational mode of the lubrication system. It lets the operator and/or technician change the mode when diagnosis or service is needed. Automatic is the normal mode, in which the operator can change the duty cycle mode unless the lubrication mode is locked. In manual service mode, the service tool temporarily takes control of the pump controller for service purposes. Test mode # x commands the system to run predefined greasing cycles to verify that the lubrication system works."
+    },
+    {
+      "spn": 5513,
+      "name": "Lubrication Pump Enable Command",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No action (Normal pump operation)",
+        "1": "Reset pump operation",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command to reset the lubrication pump. It lets the operator and/or technician reset a paused lubrication pump and clear lubrication system faults, so the system can resume normal operation."
+    },
+    {
+      "spn": 5514,
+      "name": "Lubrication Timing Cycle Command",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Pause",
+        "1": "Enable",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command to enable or pause the lubrication activation clock. Some vehicles or machines need lubrication only in certain states (for example with a certain gear engaged or the operator armrest in place). To avoid unwanted greasing, a timing cycle clock ticks only while the vehicle or machine is in the defined state. An external input starts or stops the clock."
+    }
+  ]
+}

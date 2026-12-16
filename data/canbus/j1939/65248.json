@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65248,
+  "name": "Vehicle Distance",
+  "acronym": "VD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 244,
+      "name": "Trip Distance",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Distance traveled during all or part of a journey. SPN 918 gives the same value with a different resolution."
+    },
+    {
+      "spn": 245,
+      "name": "Total Vehicle Distance",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Accumulated distance the vehicle has traveled during its operation. SPN 917 gives the same value with a different resolution."
+    }
+  ]
+}

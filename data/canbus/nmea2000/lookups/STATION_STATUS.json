@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "STATION_STATUS",
+  "kind": "flags",
+  "values": {
+    "0": "Station in use",
+    "1": "Low SNR",
+    "2": "Cycle Error",
+    "3": "Blink"
+  }
+}

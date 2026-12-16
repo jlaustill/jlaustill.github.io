@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64664,
+  "name": "Vehicle Speed Limiter",
+  "acronym": "VSL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6370,
+      "name": "Soft Top Speed Limit Active"
+    },
+    {
+      "spn": 6371,
+      "name": "Soft Top Ratio Limit Exceeded"
+    },
+    {
+      "spn": 6372,
+      "name": "Soft Top Speed Limit Remaining Distance"
+    },
+    {
+      "spn": 6373,
+      "name": "Soft Top Speed Limit Reset Distance"
+    },
+    {
+      "spn": 6914,
+      "name": "Soft Top Speed Limit Remaining Continuous Interval Distance"
+    }
+  ]
+}

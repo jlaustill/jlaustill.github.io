@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65035,
+  "name": "Tractor control mode command",
+  "acronym": "IRC",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5204,
+      "name": "Tractor control mode command number 1",
+      "startBit": 3,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 31,
+      "states": {
+        "0": "Disable remote control",
+        "1": "Enable cruise control",
+        "2": "Enable front hitch slip control",
+        "3": "Enable rear hitch slip control",
+        "4": "Enable front PTO slip control",
+        "5": "Enable rear PTO slip control",
+        "6": "Enable reduce speed slip control",
+        "7": "Enable auxiliary valve slip control",
+        "8": "Enable maximum draft power control",
+        "9": "Enable constant PTO speed control",
+        "10": "Enable combined constant PTO speed, cruise control",
+        "11": "Enable minimum engine speed control",
+        "12": "Enable combined engine economy, cruise control",
+        "13": "Enable front PTO torque control",
+        "14": "Enable rear PTO torque control",
+        "15": "Enable front draft force control",
+        "16": "Enable rear draft force control",
+        "17-30": "Reserved",
+        "31": "Don't care"
+      },
+      "description": "Commands from a connected implement, the task controller, or the operator (through the tractor ECU interface on a virtual terminal) that set the optional function control modes of a tractor ECU. The modes combine optimization goals for power, speed and slip, and control of travel direction."
+    },
+    {
+      "spn": 5204,
+      "name": "Tractor control mode command number 2",
+      "startBit": 11,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 31,
+      "states": {
+        "0": "Disable remote control",
+        "1": "Enable cruise control",
+        "2": "Enable front hitch slip control",
+        "3": "Enable rear hitch slip control",
+        "4": "Enable front PTO slip control",
+        "5": "Enable rear PTO slip control",
+        "6": "Enable reduce speed slip control",
+        "7": "Enable auxiliary valve slip control",
+        "8": "Enable maximum draft power control",
+        "9": "Enable constant PTO speed control",
+        "10": "Enable combined constant PTO speed, cruise control",
+        "11": "Enable minimum engine speed control",
+        "12": "Enable combined engine economy, cruise control",
+        "13": "Enable front PTO torque control",
+        "14": "Enable rear PTO torque control",
+        "15": "Enable front draft force control",
+        "16": "Enable rear draft force control",
+        "17-30": "Reserved",
+        "31": "Don't care"
+      },
+      "description": "Commands from a connected implement, the task controller, or the operator (through the tractor ECU interface on a virtual terminal) that set the optional function control modes of a tractor ECU. The modes combine optimization goals for power, speed and slip, and control of travel direction."
+    }
+  ]
+}

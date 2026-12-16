@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63837,
+  "name": "Air Fuel Ratio 2",
+  "acronym": "AFR2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 25397,
+      "name": "Air Fuel Ratio Correction Factor"
+    },
+    {
+      "spn": 25398,
+      "name": "Air Fuel Ratio Correction Offset"
+    }
+  ]
+}

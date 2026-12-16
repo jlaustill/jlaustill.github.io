@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64275,
+  "name": "NOx Tracking Active 100 Hour Engine Run Time Bins",
+  "acronym": "NTEHA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12389,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 1 (Total)"
+    },
+    {
+      "spn": 12390,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 2"
+    },
+    {
+      "spn": 12391,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 3"
+    },
+    {
+      "spn": 12392,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 4"
+    },
+    {
+      "spn": 12393,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 5"
+    },
+    {
+      "spn": 12394,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 6"
+    },
+    {
+      "spn": 12395,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 7"
+    },
+    {
+      "spn": 12396,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 8"
+    },
+    {
+      "spn": 12397,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 9"
+    },
+    {
+      "spn": 12398,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 10"
+    },
+    {
+      "spn": 12399,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 11"
+    },
+    {
+      "spn": 12400,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 12"
+    },
+    {
+      "spn": 12401,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 13"
+    },
+    {
+      "spn": 12402,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 14"
+    },
+    {
+      "spn": 12403,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12404,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12405,
+      "name": "NOx Tracking Active 100 Hour Engine Run Time Bin 17 (MIL On Bin)"
+    }
+  ]
+}

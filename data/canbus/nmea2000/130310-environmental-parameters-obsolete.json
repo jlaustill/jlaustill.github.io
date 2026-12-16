@@ -1,0 +1,73 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130310,
+  "id": "environmentalParametersObsolete",
+  "name": "Environmental Parameters (obsolete)",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 5,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 500,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Water Temperature",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "K",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Outside Ambient Air Temperature",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "K",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Atmospheric Pressure",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 100,
+      "offset": 0,
+      "unit": "Pa",
+      "signed": false,
+      "min": 0,
+      "max": 6553200
+    },
+    {
+      "name": "Reserved",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "explanation": "Superseded by PGN 130310. It should no longer be generated. Use the separate PGNs in the range 130312 to 130315 instead."
+}

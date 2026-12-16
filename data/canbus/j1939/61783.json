@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61783,
+  "name": "Engine Cylinder 19 Combustion Pressures",
+  "acronym": "ECCP19",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9925,
+      "name": "Engine Cylinder 19 Timing 1 Pressure"
+    },
+    {
+      "spn": 9926,
+      "name": "Engine Cylinder 19 Timing 2 Pressure"
+    },
+    {
+      "spn": 9927,
+      "name": "Engine Cylinder 19 Timing 3 Pressure"
+    },
+    {
+      "spn": 9928,
+      "name": "Engine Cylinder 19 Timing 4 Pressure"
+    }
+  ]
+}

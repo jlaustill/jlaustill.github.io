@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65230,
+  "name": "Diagnostic Readiness 1",
+  "acronym": "DM5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 1218,
+      "name": "Active Diagnostic Trouble Code Count"
+    },
+    {
+      "spn": 1219,
+      "name": "Previously Active Trouble Codes"
+    },
+    {
+      "spn": 1220,
+      "name": "OBD Compliance"
+    },
+    {
+      "spn": 1221,
+      "name": "Continuously Monitored Systems Support/Status"
+    },
+    {
+      "spn": 1222,
+      "name": "Non-continuously Monitored Systems Support"
+    },
+    {
+      "spn": 1223,
+      "name": "Non-continuously Monitored Systems Status"
+    }
+  ]
+}

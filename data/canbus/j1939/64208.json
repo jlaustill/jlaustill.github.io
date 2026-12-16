@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64208,
+  "name": "Cab Door Control 2",
+  "acronym": "CDC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12923,
+      "name": "Mirror 1 Left/Right Selection"
+    },
+    {
+      "spn": 12924,
+      "name": "Mirror 2 Left/Right Selection"
+    },
+    {
+      "spn": 12925,
+      "name": "Mirror Primary/Secondary Selection"
+    }
+  ]
+}

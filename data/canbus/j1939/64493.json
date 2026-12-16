@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64493,
+  "name": "Oil Debris Monitor Counts Ferrous Bins 5 & 6",
+  "acronym": "ODMCF5_6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8173,
+      "name": "Oil Debris Monitor Ferrous Bins 5 and 6 Identification Number"
+    },
+    {
+      "spn": 8174,
+      "name": "Oil Debris Monitor Ferrous Bin 5 Count"
+    },
+    {
+      "spn": 8175,
+      "name": "Oil Debris Monitor Ferrous Bin 6 Count"
+    }
+  ]
+}

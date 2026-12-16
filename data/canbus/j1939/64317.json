@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64317,
+  "name": "Motor/Generator 4 Inverter Reference 1",
+  "acronym": "MG4IR1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11937,
+      "name": "Motor/Generator 4 Inverter Reference 1 CRC"
+    },
+    {
+      "spn": 11938,
+      "name": "Motor/Generator 4 Inverter Reference 1 Counter"
+    },
+    {
+      "spn": 11939,
+      "name": "Motor/Generator 4 Inverter Reference Torque"
+    },
+    {
+      "spn": 11940,
+      "name": "Motor/Generator 4 Inverter Reference Speed"
+    },
+    {
+      "spn": 11941,
+      "name": "Motor/Generator 4 Inverter Reference Power"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65276,
+  "name": "Dash Display",
+  "acronym": "DD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 80,
+      "name": "Washer Fluid Level",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Ratio of liquid volume to total container volume in the windshield washer fluid reservoir."
+    },
+    {
+      "spn": 96,
+      "name": "Fuel Level 1",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Fuel volume divided by the total volume of the fuel storage container. Without Fuel Level 2 (SPN 38) in use, Fuel Level 1 stands for all fuel across every storage container. With Fuel Level 2 in use, Fuel Level 1 stands for the primary (left-side) container."
+    },
+    {
+      "spn": 95,
+      "name": "Engine Fuel Filter Differential Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Pressure drop across the fuel filter caused by solid or semisolid matter collecting on the filter element."
+    },
+    {
+      "spn": 99,
+      "name": "Engine Oil Filter Differential Pressure",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 125,
+      "description": "Pressure drop of the engine oil across the filter, caused by the filter itself and any solid or semisolid material collected on or in it."
+    },
+    {
+      "spn": 169,
+      "name": "Cargo Ambient Temperature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air inside the vehicle's cargo container."
+    },
+    {
+      "spn": 38,
+      "name": "Fuel Level 2",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Fuel level of the second (right-side) storage container, given as the ratio of fuel volume to the container's total volume. If Fuel Level 2 is unused, Fuel Level 1 (SPN 96) stands for all fuel in every storage container."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65233,
+  "name": "Oxygen Sensor Test Results",
+  "acronym": "DM9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

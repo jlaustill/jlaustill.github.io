@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64082,
+  "name": "Engine Radiator 2",
+  "acronym": "ER2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20821,
+      "name": "Engine Radiator 2 Control Temperature"
+    },
+    {
+      "spn": 20822,
+      "name": "Desired Engine Radiator 2 Control Temperature"
+    },
+    {
+      "spn": 20823,
+      "name": "Engine Radiator 2 Fan 1 Status"
+    },
+    {
+      "spn": 20824,
+      "name": "Engine Radiator 2 Fan 2 Status"
+    },
+    {
+      "spn": 20825,
+      "name": "Engine Radiator 2 Fan 3 Status"
+    },
+    {
+      "spn": 20826,
+      "name": "Engine Radiator 2 Fan 4 Status"
+    },
+    {
+      "spn": 20827,
+      "name": "Engine Radiator 2 Fan 5 Status"
+    },
+    {
+      "spn": 20828,
+      "name": "Engine Radiator 2 Fan 6 Status"
+    },
+    {
+      "spn": 20829,
+      "name": "Engine Radiator 2 Fan 7 Status"
+    },
+    {
+      "spn": 20830,
+      "name": "Engine Radiator 2 Fan 8 Status"
+    }
+  ]
+}

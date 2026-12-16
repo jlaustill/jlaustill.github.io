@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_REPEAT_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Off",
+    "1": "One",
+    "2": "All"
+  }
+}

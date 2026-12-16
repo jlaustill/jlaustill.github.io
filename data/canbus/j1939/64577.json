@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64577,
+  "name": "Alternate Fuel 4",
+  "acronym": "AF4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7021,
+      "name": "Engine Fuel 2 Injector Metering Rail 1 Pressure"
+    },
+    {
+      "spn": 7022,
+      "name": "Engine Fuel 2 Injector Metering Rail 2 Pressure"
+    },
+    {
+      "spn": 7023,
+      "name": "Engine Fuel 2 Injector Metering Rail 1 Temperature"
+    },
+    {
+      "spn": 7024,
+      "name": "Engine Fuel 2 Injector Metering Rail 2 Temperature"
+    },
+    {
+      "spn": 7513,
+      "name": "Engine Fuel 2 Injector Metering Rail 1 Pressure 2"
+    }
+  ]
+}

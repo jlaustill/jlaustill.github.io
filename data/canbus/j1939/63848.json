@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63848,
+  "name": "Engine Catalyst Diverter Actuator Information",
+  "acronym": "ECDAI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24300,
+      "name": "Engine Gas Oxidation Catalyst Diverter Actuator 1 Position"
+    },
+    {
+      "spn": 24302,
+      "name": "Engine Gas Oxidation Catalyst Diverter Actuator 2 Position"
+    }
+  ]
+}

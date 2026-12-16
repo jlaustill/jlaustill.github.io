@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61659,
+  "name": "DC/AC Accessory Inverter 2 Feedback",
+  "acronym": "DCAC_AI2_FDBK",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8351,
+      "name": "DC/AC Accessory Inverter 2 Frequency"
+    },
+    {
+      "spn": 8352,
+      "name": "DC/AC Accessory Inverter 2 AC Side RMS Voltage"
+    },
+    {
+      "spn": 8353,
+      "name": "DC/AC Accessory Inverter 2 AC Side Power"
+    },
+    {
+      "spn": 9201,
+      "name": "DC/AC Accessory Inverter 2 AC Side RMS Current"
+    },
+    {
+      "spn": 8354,
+      "name": "DC/AC Accessory Inverter 2 Operational Status"
+    },
+    {
+      "spn": 8355,
+      "name": "DC/AC Accessory Inverter 2 Loadshed Request"
+    },
+    {
+      "spn": 8852,
+      "name": "DC/AC Accessory Inverter 2 HVIL Status"
+    }
+  ]
+}

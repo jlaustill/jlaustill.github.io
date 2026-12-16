@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64449,
+  "name": "DC/DC Converter 3 Temperatures",
+  "acronym": "DCDC3T",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8991,
+      "name": "DC/DC 3 Converter Temperature"
+    },
+    {
+      "spn": 8992,
+      "name": "DC/DC 3 Converter Electronic Filter Temperature"
+    },
+    {
+      "spn": 8993,
+      "name": "DC/DC 3 Power Electronics Temperature"
+    },
+    {
+      "spn": 8994,
+      "name": "DC/DC 3 Coolant  In Temperature"
+    },
+    {
+      "spn": 8995,
+      "name": "DC/DC 3 Coolant Out Temperature"
+    }
+  ]
+}

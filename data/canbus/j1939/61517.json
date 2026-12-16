@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61517,
+  "name": "Engine Cylinder 20 Combustion Information",
+  "acronym": "ECCI20",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6472,
+      "name": "Engine Cylinder 20 Heat Release"
+    },
+    {
+      "spn": 6473,
+      "name": "Engine Cylinder 20 Peak Pressure"
+    },
+    {
+      "spn": 6474,
+      "name": "Engine Cylinder 20 Synchronous Knock Level"
+    },
+    {
+      "spn": 6475,
+      "name": "Engine Cylinder 20 Pressure Sensor Preliminary FMI"
+    },
+    {
+      "spn": 7628,
+      "name": "Engine Cylinder 20 Low Frequency Knock Level"
+    },
+    {
+      "spn": 7648,
+      "name": "Engine Cylinder 20 Maximum Pressure Increase Rate"
+    }
+  ]
+}

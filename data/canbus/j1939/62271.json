@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62271,
+  "name": "High Voltage Energy Storage Pack 26 Data 10",
+  "acronym": "HVESP26D10",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17516,
+      "name": "HVESP26 Highest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 17517,
+      "name": "HVESP26 Highest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 17518,
+      "name": "HVESP26 Lowest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 17519,
+      "name": "HVESP26 Lowest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 17520,
+      "name": "HVESP26 High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 17521,
+      "name": "HVESP26 High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

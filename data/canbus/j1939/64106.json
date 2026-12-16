@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64106,
+  "name": "Power Converter 2 Limits Request Power",
+  "acronym": "PC2IRP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20507,
+      "name": "Power Converter 2 Limits Request Power CRC"
+    },
+    {
+      "spn": 20508,
+      "name": "Power Converter 2 Limits Request Power Counter"
+    },
+    {
+      "spn": 20509,
+      "name": "Power Converter 2 Limits Request Electrical Power Maximum"
+    },
+    {
+      "spn": 20510,
+      "name": "Power Converter 2 Limits Request Electrical Power Minimum"
+    },
+    {
+      "spn": 20511,
+      "name": "Power Converter 2 Limits Request DC Energy Source 1 Power Maximum"
+    },
+    {
+      "spn": 20512,
+      "name": "Power Converter 2 Limits Request DC Energy Source 1 Power Minimum"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64993,
+  "name": "Cab A/C Climate System Information",
+  "acronym": "CACI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2609,
+      "name": "Cab A/C Refrigerant Compressor Outlet Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 16,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 4000,
+      "description": "Gauge pressure at the compressor outlet of the cab air conditioning system."
+    }
+  ]
+}

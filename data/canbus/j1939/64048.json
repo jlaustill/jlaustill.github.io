@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64048,
+  "name": "High Voltage Energy Storage Pack 10 Internal Status 1",
+  "acronym": "HVESP10IS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22562,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 1 State"
+    },
+    {
+      "spn": 22563,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 2 State"
+    },
+    {
+      "spn": 22564,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 3 State"
+    },
+    {
+      "spn": 22565,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 4 State"
+    },
+    {
+      "spn": 22566,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 5 State"
+    },
+    {
+      "spn": 22567,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 6 State"
+    },
+    {
+      "spn": 22568,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 7 State"
+    },
+    {
+      "spn": 22569,
+      "name": "HVESP10 High-Voltage Internal (Negative) Contactor 8 State"
+    },
+    {
+      "spn": 22570,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 1 State"
+    },
+    {
+      "spn": 22571,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 2 State"
+    },
+    {
+      "spn": 22572,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 3 State"
+    },
+    {
+      "spn": 22573,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 4 State"
+    },
+    {
+      "spn": 22574,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 5 State"
+    },
+    {
+      "spn": 22575,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 6 State"
+    },
+    {
+      "spn": 22576,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 7 State"
+    },
+    {
+      "spn": 22577,
+      "name": "HVESP10 High-Voltage Internal (Positive) Contactor 8 State"
+    }
+  ]
+}

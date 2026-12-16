@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64669,
+  "name": "Engine Timing Actuator Position Command",
+  "acronym": "ETAPC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6336,
+      "name": "Engine Timing Actuator 1 Position Command"
+    },
+    {
+      "spn": 6337,
+      "name": "Engine Timing Actuator 2 Position Command"
+    }
+  ]
+}

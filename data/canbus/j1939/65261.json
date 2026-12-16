@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65261,
+  "name": "Cruise Control/Vehicle Speed Setup",
+  "acronym": "CCSS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 74,
+      "name": "Maximum Vehicle Speed Limit",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Maximum permitted vehicle speed."
+    },
+    {
+      "spn": 87,
+      "name": "Cruise Control High Set Limit Speed",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Highest vehicle speed at which cruise control can be set."
+    },
+    {
+      "spn": 88,
+      "name": "Cruise Control Low Set Limit Speed",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Lowest vehicle speed at which cruise control can be set, or the lowest speed for cruise operation before the system exits cruise control."
+    }
+  ]
+}

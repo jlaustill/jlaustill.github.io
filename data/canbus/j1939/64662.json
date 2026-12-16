@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64662,
+  "name": "Engine Information 2",
+  "acronym": "EI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6384,
+      "name": "Engine Exhaust Bank 1 Pressure 1 (Extended Range)"
+    },
+    {
+      "spn": 7470,
+      "name": "Engine Oil Filter Intake Pressure (High Resolution/Extended Range)"
+    },
+    {
+      "spn": 7720,
+      "name": "Engine Common Rail Oil Pressure"
+    },
+    {
+      "spn": 7721,
+      "name": "Engine Common Rail Oil Absolute Pressure"
+    },
+    {
+      "spn": 5749,
+      "name": "Engine Exhaust Bank 2 Pressure 1"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64583,
+  "name": "Monitored Tire Information",
+  "acronym": "MTI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6949,
+      "name": "Number of Axles on the Vehicle"
+    },
+    {
+      "spn": 6950,
+      "name": "Number of Tires on the Vehicle"
+    },
+    {
+      "spn": 6951,
+      "name": "Axle 1 Monitored Tire Count"
+    },
+    {
+      "spn": 6952,
+      "name": "Axle 2 Monitored Tire Count"
+    },
+    {
+      "spn": 6953,
+      "name": "Axle 3 Monitored Tire Count"
+    },
+    {
+      "spn": 6954,
+      "name": "Axle 4 Monitored Tire Count"
+    },
+    {
+      "spn": 6955,
+      "name": "Axle 5 Monitored Tire Count"
+    },
+    {
+      "spn": 6956,
+      "name": "Axle 6 Monitored Tire Count"
+    },
+    {
+      "spn": 6957,
+      "name": "Axle 7 Monitored Tire Count"
+    },
+    {
+      "spn": 6958,
+      "name": "Axle 8 Monitored Tire Count"
+    },
+    {
+      "spn": 6959,
+      "name": "Axle 9 Monitored Tire Count"
+    },
+    {
+      "spn": 6960,
+      "name": "Axle 10 Monitored Tire Count"
+    },
+    {
+      "spn": 6961,
+      "name": "Axle 11 Monitored Tire Count"
+    },
+    {
+      "spn": 6962,
+      "name": "Axle 12 Monitored Tire Count"
+    }
+  ]
+}

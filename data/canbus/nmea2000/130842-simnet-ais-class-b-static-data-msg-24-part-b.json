@@ -1,0 +1,216 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130842,
+  "id": "simnetAisClassBStaticDataMsg24PartB",
+  "name": "Simnet: AIS Class B static data (msg 24 Part B)",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 37,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 1857,
+      "matchLabel": "Simrad"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Message ID",
+      "startBit": 16,
+      "bitLength": 6,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 61,
+      "match": 1,
+      "matchLabel": "Msg 24 Part B"
+    },
+    {
+      "name": "Repeat Indicator",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3,
+      "lookup": "REPEAT_INDICATOR"
+    },
+    {
+      "name": "D",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "E",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "User ID",
+      "startBit": 40,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Type of ship",
+      "startBit": 72,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SHIP_TYPE"
+    },
+    {
+      "name": "Vendor ID",
+      "startBit": 80,
+      "bitLength": 56,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Callsign",
+      "startBit": 136,
+      "bitLength": 56,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Length",
+      "startBit": 192,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Beam",
+      "startBit": 208,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Position reference from Starboard",
+      "startBit": 224,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Position reference from Bow",
+      "startBit": 240,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Mothership User ID",
+      "startBit": 256,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Spare",
+      "startBit": 288,
+      "bitLength": 6,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Reserved",
+      "startBit": 294,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

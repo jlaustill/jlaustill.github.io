@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126720,
+  "id": "maretronProprietaryConfiguration",
+  "name": "Maretron: Proprietary Configuration",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 230,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 137,
+      "matchLabel": "Maretron"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Product code",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "lookup": "MARETRON_PRODUCT_CODE"
+    },
+    {
+      "name": "Software code",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Opcode",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "MARETRON_OPCODE"
+    },
+    {
+      "name": "Payload",
+      "startBit": 56,
+      "bitLength": 1784,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

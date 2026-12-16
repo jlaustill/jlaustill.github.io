@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62270,
+  "name": "High Voltage Energy Storage Pack 26 Data 9",
+  "acronym": "HVESP26D9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17512,
+      "name": "HVESP26 Highest Cell Temperature Module Number"
+    },
+    {
+      "spn": 17513,
+      "name": "HVESP26 Highest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 17514,
+      "name": "HVESP26 Lowest Cell Temperature Module Number"
+    },
+    {
+      "spn": 17515,
+      "name": "HVESP26 Lowest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 21313,
+      "name": "HVESS26 Thermal Event Detected"
+    },
+    {
+      "spn": 23049,
+      "name": "HVESP26 Data 9 Embedded Integrity Support"
+    },
+    {
+      "spn": 23050,
+      "name": "HVESP26 Data 9 Counter"
+    },
+    {
+      "spn": 23051,
+      "name": "HVESP26 Data 9 CRC"
+    }
+  ]
+}

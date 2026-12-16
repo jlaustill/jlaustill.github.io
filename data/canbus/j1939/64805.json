@@ -1,0 +1,272 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64805,
+  "name": "Extended Joystick Message 9",
+  "acronym": "EJM9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "Every 100 ms and on change of state, at most every 20 ms. Legacy definition for systems implemented before July 2010: every 100 ms or on change of state, at most every 20 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4698,
+      "name": "Joystick 9 Grip X-Axis Neutral Position Status",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in Neutral Position",
+        "1": "In Neutral Position",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is in the neutral position for that axis. The neutral determination must come from a mechanism other than the axis position measurement device."
+    },
+    {
+      "spn": 4699,
+      "name": "Joystick 9 Grip X-Axis Lever Left Negative Position Status",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not on negative side of Neutral",
+        "1": "On negative side of Neutral",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is on the negative travel side of neutral for that axis (back, left, counterclockwise, or down)."
+    },
+    {
+      "spn": 4700,
+      "name": "Joystick 9 Grip X-Axis Lever Right Positive Position Status",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not on Positive side of Neutral",
+        "1": "On positive side of Neutral",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is on the positive travel side of neutral for that axis (forward, right, clockwise, or up)."
+    },
+    {
+      "spn": 4701,
+      "name": "Joystick 9 Grip X-Axis Position",
+      "startBit": 6,
+      "bitLength": 10,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 102,
+      "description": "Joystick grip position as relative travel from the neutral position. 0 is neutral and 1000 (100%) is the end of the linear zone. The value 1022 indicates an error."
+    },
+    {
+      "spn": 4702,
+      "name": "Joystick 9 Grip Y-Axis Neutral Position Status",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in Neutral Position",
+        "1": "In Neutral Position",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is in the neutral position for that axis. The neutral determination must come from a mechanism other than the axis position measurement device."
+    },
+    {
+      "spn": 4703,
+      "name": "Joystick 9 Grip Y-Axis Lever Back Negative Position Status",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not on negative side of Neutral",
+        "1": "On negative side of Neutral",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is on the negative travel side of neutral for that axis (back, left, counterclockwise, or down)."
+    },
+    {
+      "spn": 4704,
+      "name": "Joystick 9 Grip Y-Axis Lever Forward Positive Position Status",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not on Positive side of Neutral",
+        "1": "On positive side of Neutral",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is on the positive travel side of neutral for that axis (forward, right, clockwise, or up)."
+    },
+    {
+      "spn": 4705,
+      "name": "Joystick 9 Grip Y-Axis Position",
+      "startBit": 22,
+      "bitLength": 10,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 102,
+      "description": "Joystick grip position as relative travel from the neutral position. 0 is neutral and 1000 (100%) is the end of the linear zone. The value 1022 indicates an error."
+    },
+    {
+      "spn": 4706,
+      "name": "Joystick 9 Theta-Axis Neutral Position Status",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in Neutral Position",
+        "1": "In Neutral Position",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick is in the neutral position for that axis. The neutral determination must come from a mechanism other than the axis position measurement device."
+    },
+    {
+      "spn": 4707,
+      "name": "Joystick 9 Theta-Axis Counter Clockwise Negative Position Status",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not on negative side of Neutral",
+        "1": "On negative side of Neutral",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick is on the negative travel side of neutral for that axis (back, left, counterclockwise, or down)."
+    },
+    {
+      "spn": 4708,
+      "name": "Joystick 9 Theta-Axis Clockwise Positive Position Status",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not on Positive side of Neutral",
+        "1": "On positive side of Neutral",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick is on the positive travel side of neutral for that axis (forward, right, clockwise, or up)."
+    },
+    {
+      "spn": 4709,
+      "name": "Joystick 9 Theta-Axis Position",
+      "startBit": 38,
+      "bitLength": 10,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 102,
+      "description": "Joystick position as relative travel from the neutral position. 0 is neutral and 1000 (100%) is the end of the linear zone. The value 1022 indicates an error."
+    },
+    {
+      "spn": 4710,
+      "name": "Joystick 9 Theta-Axis Detent Position Status",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in the Detent Position",
+        "1": "In the Detent Position",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick is in the detent position for that axis."
+    },
+    {
+      "spn": 4711,
+      "name": "Joystick 9 Grip Y-Axis Detent Position Status",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in the Detent Position",
+        "1": "In the Detent Position",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is in the detent position for that axis."
+    },
+    {
+      "spn": 4712,
+      "name": "Joystick 9 Grip X-Axis Detent Position Status",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in the Detent Position",
+        "1": "In the Detent Position",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Reports when the joystick grip is in the detent position for that axis."
+    }
+  ]
+}

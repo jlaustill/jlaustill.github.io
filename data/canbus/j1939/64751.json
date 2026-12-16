@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64751,
+  "name": "Engine Fluid Level/Pressure 11",
+  "acronym": "EFL/P11",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 5,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5430,
+      "name": "Engine Exhaust Gas Recirculation 1 Intake Absolute Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "EGR intake absolute pressure, measured before EGR valve 1."
+    },
+    {
+      "spn": 5431,
+      "name": "Engine Exhaust Gas Recirculation 1 Outlet Absolute Pressure (High Resolution)",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "EGR outlet absolute pressure, measured after EGR valve 1. SPN 5019 gives a 1 byte resolution."
+    }
+  ]
+}

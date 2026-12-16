@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65166,
+  "name": "Service 2",
+  "acronym": "S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1379,
+      "name": "Service Component Identification",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "ID",
+      "min": 0,
+      "max": 250,
+      "description": "Identification of the component that needs service."
+    },
+    {
+      "spn": 1350,
+      "name": "Time Since Last Service",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -32127,
+      "unit": "hr",
+      "min": -32127,
+      "max": 32128,
+      "description": "Vehicle operation time since the last service. The service component identification number identifies the type of service information."
+    }
+  ]
+}

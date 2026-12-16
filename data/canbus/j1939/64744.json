@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64744,
+  "name": "Intake Valve Actuation Control",
+  "acronym": "IVAC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5499,
+      "name": "Intake Valve Actuation System Oil Pressure 1 Solenoid Control",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "off",
+        "1": "on",
+        "2": "Reserved",
+        "3": "don't care/take no action"
+      },
+      "description": "Current command for the solenoid of oil pressure valve 1 in the intake valve actuation system. The valve opens or closes the link between the intake valve actuation oil rail and tank."
+    },
+    {
+      "spn": 5500,
+      "name": "Intake Valve Actuation System Oil Pressure 2 Solenoid Control",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "off",
+        "1": "on",
+        "2": "Reserved",
+        "3": "don't care/take no action"
+      },
+      "description": "Current command for the solenoid of oil pressure valve 2 in the intake valve actuation system. The valve opens or closes the link between the intake valve actuation oil rail and tank."
+    }
+  ]
+}

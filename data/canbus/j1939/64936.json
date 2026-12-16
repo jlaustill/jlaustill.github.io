@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64936,
+  "name": "Wireless Communications Message 2",
+  "acronym": "WCM2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3442,
+      "name": "Network Transceiver Status 2",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Condition of the transceiver, for the type of wireless communications network in use. Coded values: 0 is Off, 1 is On, 2 means the transceiver has no authorization to operate on the network, 3 to 250 are reserved for future assignment, 251 to 253 are reserved, 254 is Error, and 255 is Not Available.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 3443,
+      "name": "Network Service Status 2",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Condition of the service, for the type of wireless communications network in use. Coded values: 0 is Local Service, 1 is Roaming Service, 2 means service is not available, 3 means no authorization to operate on the service, 4 to 250 are reserved for future assignment, 251 to 253 are reserved, 254 is Error, and 255 is Not Available.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 3444,
+      "name": "Network Antenna Status 2",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Condition of the antenna, for the type of wireless communications network in use. Coded values: 0 is Off, 1 is On, 2 to 250 are reserved for future assignment, 251 to 253 are reserved, 254 is Error, and 255 is Not Available.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 3445,
+      "name": "Network Signal Strength 2",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Signal strength for the wireless communications network type."
+    },
+    {
+      "spn": 3446,
+      "name": "Wireless Communication Network Type 2",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Kind of wireless communication network. Coded values: 0 is cellular network 1, 1 is cellular network 2, 2 is wireless LAN 1, 3 is wireless LAN 2, 4 is a satellite network, 5 to 250 are reserved for future assignment, 251 to 253 are reserved, 254 is Error, and 255 is Not Available.",
+      "verify": "a value table is expected but was not found"
+    }
+  ]
+}

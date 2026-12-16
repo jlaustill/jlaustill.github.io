@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64264,
+  "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bins",
+  "acronym": "NTVMV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12576,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 1 (Total)"
+    },
+    {
+      "spn": 12577,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 2"
+    },
+    {
+      "spn": 12578,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 3"
+    },
+    {
+      "spn": 12579,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 4"
+    },
+    {
+      "spn": 12580,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 5"
+    },
+    {
+      "spn": 12581,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 6"
+    },
+    {
+      "spn": 12582,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 7"
+    },
+    {
+      "spn": 12583,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 8"
+    },
+    {
+      "spn": 12584,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 9"
+    },
+    {
+      "spn": 12585,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 10"
+    },
+    {
+      "spn": 12586,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 11"
+    },
+    {
+      "spn": 12587,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 12"
+    },
+    {
+      "spn": 12588,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 13"
+    },
+    {
+      "spn": 12589,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 14"
+    },
+    {
+      "spn": 12590,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12591,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12592,
+      "name": "NOx Tracking Valid NOx Lifetime Vehicle Distance Bin 17 (MIL On Bin)"
+    }
+  ]
+}

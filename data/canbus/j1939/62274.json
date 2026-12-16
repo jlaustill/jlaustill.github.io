@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62274,
+  "name": "Active Steering System Controller 2",
+  "acronym": "ASSC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21096,
+      "name": "Active Steering Actual Mode"
+    },
+    {
+      "spn": 21097,
+      "name": "Active Steering System State"
+    },
+    {
+      "spn": 21098,
+      "name": "Active Steering Error Type"
+    },
+    {
+      "spn": 21099,
+      "name": "Active Steering Requested Mode"
+    },
+    {
+      "spn": 21100,
+      "name": "Active Steering Ignition Power"
+    },
+    {
+      "spn": 21101,
+      "name": "Absolute Steering Position Quality Factor"
+    },
+    {
+      "spn": 21102,
+      "name": "Active Steering System Steering Wheel Position"
+    },
+    {
+      "spn": 21103,
+      "name": "Active Steering System Steering Wheel Torque"
+    },
+    {
+      "spn": 21104,
+      "name": "ASSC2 Message Counter"
+    },
+    {
+      "spn": 21105,
+      "name": "ASSC2 Message Checksum"
+    }
+  ]
+}

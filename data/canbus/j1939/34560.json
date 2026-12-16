@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 34560,
+  "name": "Engine State Requests",
+  "acronym": "ESR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5793,
+      "name": "Desired Engine Fueling State"
+    },
+    {
+      "spn": 6833,
+      "name": "Engine Gaseous Fuel Usage Inhibited"
+    },
+    {
+      "spn": 9173,
+      "name": "Engine Protection Derate Override Command"
+    },
+    {
+      "spn": 6317,
+      "name": "Requested Fuel Type"
+    },
+    {
+      "spn": 6715,
+      "name": "Engine Gaseous Fuel Supply Desired Pressure"
+    },
+    {
+      "spn": 7789,
+      "name": "Engine Fueling Desired Reason"
+    },
+    {
+      "spn": 7829,
+      "name": "Transmission Idle Governor Fueling Inhibit"
+    },
+    {
+      "spn": 8614,
+      "name": "Engine Shutdown Command"
+    },
+    {
+      "spn": 7855,
+      "name": "Engine Fueling Not Desired Reason"
+    }
+  ]
+}

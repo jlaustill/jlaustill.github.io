@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64672,
+  "name": "Multi-fuel Engine Hours",
+  "acronym": "MFEH",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6319,
+      "name": "Engine Total Hours of Gaseous Fuel Operation"
+    },
+    {
+      "spn": 6320,
+      "name": "Engine Total Hours of Diesel Fuel Operation"
+    }
+  ]
+}

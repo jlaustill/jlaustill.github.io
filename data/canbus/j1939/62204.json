@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62204,
+  "name": "High Voltage Energy Storage Pack 22 Data 6",
+  "acronym": "HVESP22D6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16873,
+      "name": "HVESP22 Bus Voltage"
+    },
+    {
+      "spn": 16874,
+      "name": "HVESP22 Ignition Voltage"
+    },
+    {
+      "spn": 16875,
+      "name": "HVESP22 Intake Coolant Temperature"
+    },
+    {
+      "spn": 16876,
+      "name": "HVESP22 Outlet Coolant Temperature"
+    },
+    {
+      "spn": 16877,
+      "name": "HVESP22 Electronics Temperature"
+    },
+    {
+      "spn": 16878,
+      "name": "HVESP22 Temperature"
+    }
+  ]
+}

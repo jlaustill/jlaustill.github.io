@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64316,
+  "name": "Motor/Generator 5 Inverter Active Power Limits",
+  "acronym": "MG5IAPL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12125,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Undefined Reason"
+    },
+    {
+      "spn": 12126,
+      "name": "Motor/Generator 5 Inverter Power Limited due to DC Side Current Maximum"
+    },
+    {
+      "spn": 12127,
+      "name": "Motor/Generator 5 Inverter Power Limited due to DC Side Current Minimum"
+    },
+    {
+      "spn": 12128,
+      "name": "Motor/Generator 5 Inverter Power Limited due to DC Side Voltage Maximum"
+    },
+    {
+      "spn": 12129,
+      "name": "Motor/Generator 5 Inverter Power Limited due to DC Side Voltage Minimum"
+    },
+    {
+      "spn": 12130,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Mechanical Power Maximum"
+    },
+    {
+      "spn": 12131,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Mechanical Power Minimum"
+    },
+    {
+      "spn": 12132,
+      "name": "Motor/Generator 5 Inverter Power Limited due to DC Side Power Maximum"
+    },
+    {
+      "spn": 12133,
+      "name": "Motor/Generator 5 Inverter Power Limited due to DC Side Power Minimum"
+    },
+    {
+      "spn": 12134,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Torque Maximum"
+    },
+    {
+      "spn": 12135,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Torque Minimum"
+    },
+    {
+      "spn": 12136,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Speed Maximum"
+    },
+    {
+      "spn": 12137,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Speed Minimum"
+    },
+    {
+      "spn": 12138,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Inverter Temperature"
+    },
+    {
+      "spn": 12139,
+      "name": "Motor/Generator 5 Inverter Power Limited due to Motor Temperature"
+    },
+    {
+      "spn": 13057,
+      "name": "Motor/Generator 5 Inverter Power Limited Due to Fault Condition"
+    },
+    {
+      "spn": 13058,
+      "name": "Motor/Generator 5 Inverter Power Limited Due to Active Torque Rate Limit"
+    },
+    {
+      "spn": 13059,
+      "name": "Motor/Generator 5 Inverter Power Limited Due to Active Speed Rate Limit"
+    },
+    {
+      "spn": 13060,
+      "name": "Motor/Generator 5 Inverter Torque Limited Due to Machine Characteristics"
+    }
+  ]
+}

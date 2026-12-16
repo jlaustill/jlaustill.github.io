@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 25344,
+  "name": "Engine Cylinder Combustion Configuration",
+  "acronym": "ECCC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9933,
+      "name": "Engine Cylinder Mass Fraction Burned Location 1"
+    },
+    {
+      "spn": 9934,
+      "name": "Engine Cylinder Mass Fraction Burned Location 2"
+    }
+  ]
+}

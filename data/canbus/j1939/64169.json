@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64169,
+  "name": "Transmission Shaft Twist Information",
+  "acronym": "TSTI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15218,
+      "name": "Transmission 1 Input Shaft Peak Twist"
+    },
+    {
+      "spn": 15219,
+      "name": "Transmission 1 Output Shaft Peak Twist"
+    },
+    {
+      "spn": 15220,
+      "name": "Transmission 1 Intermediate Shaft Peak Twist"
+    }
+  ]
+}

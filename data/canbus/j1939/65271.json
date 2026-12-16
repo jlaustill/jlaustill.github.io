@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65271,
+  "name": "Vehicle Electrical Power 1",
+  "acronym": "VEP1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 114,
+      "name": "Net Battery Current",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "A",
+      "min": -125,
+      "max": 125,
+      "description": "Net electrical current flowing into or out of the battery or batteries."
+    },
+    {
+      "spn": 115,
+      "name": "Alternator Current",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "A",
+      "min": 0,
+      "max": 250,
+      "description": "Electrical current delivered by the alternator. SPN 1795, Alternator Current (High Range/Resolution), reports the same value with a higher range and resolution."
+    },
+    {
+      "spn": 167,
+      "name": "Charging System Potential (Voltage)",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Voltage at the output of the charging system. The charging system is any device that charges the batteries, including alternators, generators, solid state chargers and other charging devices."
+    },
+    {
+      "spn": 168,
+      "name": "Battery Potential / Power Input 1",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Voltage of the first battery power source, measured at the input of the ECM, actuator or similar device. The source is one or more batteries, regardless of the distance between the component and the battery. The SPN also applies when ECMs are connected in series and power comes directly or indirectly from the same battery or batteries."
+    },
+    {
+      "spn": 158,
+      "name": "Keyswitch Battery Potential",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Battery voltage measured at the input of the electronic control unit when it is supplied through a keyswitch or similar switching device."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64865,
+  "name": "Harmonized Cumulative Continuous Malfunction Indicator – System",
+  "acronym": "DM39",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 4145,
+      "name": "System Cumulative Continuous MI Time"
+    },
+    {
+      "spn": 4146,
+      "name": "System Greatest B1 Counter"
+    }
+  ]
+}

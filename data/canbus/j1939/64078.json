@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64078,
+  "name": "Automated Driving System Status 2",
+  "acronym": "ADSS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20871,
+      "name": "Automated Driving System Operation Status Acknowledgement"
+    },
+    {
+      "spn": 20872,
+      "name": "ADS Manual Mode Support"
+    },
+    {
+      "spn": 20873,
+      "name": "ADS Automated Mode with Operator Override Support"
+    },
+    {
+      "spn": 20874,
+      "name": "ADS Automated Mode Support"
+    },
+    {
+      "spn": 21247,
+      "name": "ADS Controller 1 Communication Status"
+    },
+    {
+      "spn": 21248,
+      "name": "ADS Controller 2 Communication Status"
+    },
+    {
+      "spn": 21249,
+      "name": "ADS Controller 3 Communication Status"
+    },
+    {
+      "spn": 21250,
+      "name": "ADS Controller 4 Communication Status"
+    },
+    {
+      "spn": 22678,
+      "name": "Component Diagnostic and Mitigation Capability"
+    },
+    {
+      "spn": 23062,
+      "name": "ADSS2 Embedded Integrity Support"
+    },
+    {
+      "spn": 23063,
+      "name": "ADSS2 Counter"
+    },
+    {
+      "spn": 23064,
+      "name": "ADSS2 CRC"
+    }
+  ]
+}

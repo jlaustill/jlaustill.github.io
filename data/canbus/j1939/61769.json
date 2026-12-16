@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61769,
+  "name": "Engine Cylinder 5 Combustion Pressures",
+  "acronym": "ECCP5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9869,
+      "name": "Engine Cylinder 5 Timing 1 Pressure"
+    },
+    {
+      "spn": 9870,
+      "name": "Engine Cylinder 5 Timing 2 Pressure"
+    },
+    {
+      "spn": 9871,
+      "name": "Engine Cylinder 5 Timing 3 Pressure"
+    },
+    {
+      "spn": 9872,
+      "name": "Engine Cylinder 5 Timing 4 Pressure"
+    }
+  ]
+}

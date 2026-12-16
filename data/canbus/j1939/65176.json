@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65176,
+  "name": "Turbocharger Information 4",
+  "acronym": "TCI4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1180,
+      "name": "Engine Turbocharger 1 Turbine Intake Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Combustion by-product temperature at the turbocharger turbine inlet."
+    },
+    {
+      "spn": 1181,
+      "name": "Engine Turbocharger 2 Turbine Intake Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Combustion by-product temperature at the turbocharger turbine inlet."
+    },
+    {
+      "spn": 1182,
+      "name": "Engine Turbocharger 3 Turbine Intake Temperature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Combustion by-product temperature at the turbocharger turbine inlet."
+    },
+    {
+      "spn": 1183,
+      "name": "Engine Turbocharger 4 Turbine Intake Temperature",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Combustion by-product temperature at the turbocharger turbine inlet."
+    }
+  ]
+}

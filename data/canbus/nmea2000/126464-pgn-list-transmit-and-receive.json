@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126464,
+  "id": "pgnListTransmitAndReceive",
+  "name": "PGN List (Transmit and Receive)",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Function Code",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "PGN_LIST_FUNCTION"
+    },
+    {
+      "name": "PGN",
+      "startBit": 8,
+      "bitLength": 24,
+      "kind": "pgn",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 262143
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 2,
+      "size": 1
+    }
+  ]
+}

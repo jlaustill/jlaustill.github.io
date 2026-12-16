@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65275,
+  "name": "Retarder fluids",
+  "acronym": "RF",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 119,
+      "name": "Hydraulic Retarder Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 16,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 4000,
+      "description": "Gage pressure of the oil in the hydraulic retarder system."
+    },
+    {
+      "spn": 120,
+      "name": "Hydraulic Retarder Oil Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the oil in a hydraulic retarder."
+    },
+    {
+      "spn": 5346,
+      "name": "Driveline Retarder Overheat Indicator",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Driveline Retarder Overheat Indicator is off",
+        "1": "Driveline Retarder Overheat Indicator is on continuously",
+        "2": "Driveline Retarder Overheat Indicator is flashing",
+        "3": "Not available"
+      },
+      "description": "Warning signal from the driveline retarder that its fluid temperature has risen past normal acceptable limits, so retarder operation may be altered or restricted. Any difference in meaning between continuous and flashing is left to the transmission manufacturer. The indicator is typically a lamp."
+    }
+  ]
+}

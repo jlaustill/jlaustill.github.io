@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 35840,
+  "name": "CCP Command Receive Object",
+  "acronym": "CCP_CRO",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "CAN Calibration Protocol",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

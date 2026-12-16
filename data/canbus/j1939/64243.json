@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64243,
+  "name": "PSA Times Active 100 Hours",
+  "acronym": "PSATA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12791,
+      "name": "Hybrid Active 100 Hour Propulsion System Active Time"
+    },
+    {
+      "spn": 12792,
+      "name": "Hybrid Active 100 Hour Idle Propulsion System Active Time"
+    },
+    {
+      "spn": 12793,
+      "name": "Hybrid Active 100 Hour Urban Propulsion System Active Time"
+    }
+  ]
+}

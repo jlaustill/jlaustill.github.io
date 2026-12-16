@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64741,
+  "name": "Hydraulic Oil Properties",
+  "acronym": "HOP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "30 seconds",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5533,
+      "name": "Hydraulic Oil Dynamic Viscosity",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.015625,
+      "offset": 0,
+      "unit": "Cp",
+      "min": 0,
+      "max": 1003.984375,
+      "description": "Dynamic viscosity of the hydraulic oil. The hydraulic fluid serves the entire hydraulic system of the equipment."
+    },
+    {
+      "spn": 5534,
+      "name": "Hydraulic Oil Density",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 3.052e-05,
+      "offset": 0,
+      "unit": "g/cc",
+      "min": 0,
+      "max": 1.961,
+      "description": "Density of the hydraulic oil. The hydraulic fluid serves the entire hydraulic system of the equipment."
+    },
+    {
+      "spn": 5535,
+      "name": "Hydraulic Oil Relative Dielectricity (high resolution)",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001220703125,
+      "offset": 0,
+      "min": 0,
+      "max": 7.844,
+      "description": "Relative dielectricity of the hydraulic oil, used to describe its quality. The hydraulic fluid serves the entire hydraulic system of the equipment."
+    },
+    {
+      "spn": 5536,
+      "name": "Hydraulic Oil Temperature (High Resolution)",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the hydraulic oil. The hydraulic fluid serves the entire hydraulic system of the equipment."
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 57344,
+  "name": "Cab Message 1",
+  "acronym": "CM1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 986,
+      "name": "Requested Percent Fan Speed",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Commanded fan speed, expressed as the ratio of the current fan drive to the fully engaged drive (maximum fan speed). A two-state fan (off/on) uses 0% and 100%. A three-state fan (off/intermediate/on) uses 0%, 50% and 100%. A variable-speed fan uses 0% to 100%. A system with several fans uses 0% to 100% to give the percentage of cooling capacity being provided. The estimated fan speed (SPN 975) provides the feedback to this request. The intermediate speed of a three-state fan differs between fan drives, so 50% only signals that the fan drive must run at its intermediate speed."
+    },
+    {
+      "spn": 1691,
+      "name": "Cab Interior Temperature Command",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Command for a target cab interior temperature. See also SPN 170. SPN 1662 is an additional diagnostic SPN for cab temperature."
+    },
+    {
+      "spn": 1684,
+      "name": "Auxiliary Heater Coolant Pump Request",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Deactivate water pump",
+        "1": "Activate water pump",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Whether to activate the coolant water pump of the auxiliary heater."
+    },
+    {
+      "spn": 1682,
+      "name": "Battery Main Switch Hold Request",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Release Battery Main Switch",
+        "1": "Hold Battery Main Switch",
+        "2": "undefined",
+        "3": "Don't care/take no action"
+      },
+      "description": "Request to hold the battery main switch."
+    },
+    {
+      "spn": 1714,
+      "name": "Operator Seat Direction Switch",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Operator seat not facing forward",
+        "1": "Operator seat is facing forward",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the operator seat is in the forward driving position."
+    },
+    {
+      "spn": 1856,
+      "name": "Seat Belt Switch",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "NOT Buckled",
+        "1": "OK - Seat Belt is buckled",
+        "2": "Error - Switch state cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the switch that detects whether the seat belt is buckled."
+    },
+    {
+      "spn": 5630,
+      "name": "Park Brake Command",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Park Brake apply not requested",
+        "1": "Park Brake apply requested",
+        "2": "SAE Reserved",
+        "3": "Don't care/Take no action"
+      },
+      "description": "A secondary device issues this request to command the Park Brake. The controller for the Park Brake treats it as a request and applies the Park Brake at its own determination. Feedback of park brake actuation may use SPN 70, SPN 619 or SPN 5275."
+    },
+    {
+      "spn": 1655,
+      "name": "Vehicle Limiting Speed Governor Decrement Switch",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Switch in the off state",
+        "1": "Switch in the on state - decrease",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that lowers the setting of the Vehicle Limiting Speed Governor (VLSG)."
+    },
+    {
+      "spn": 1654,
+      "name": "Vehicle Limiting Speed Governor Increment Switch",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Switch in the off state",
+        "1": "Switch in the on state - increase",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that raises the setting of the Vehicle Limiting Speed Governor (VLSG)."
+    },
+    {
+      "spn": 1653,
+      "name": "Vehicle Limiting Speed Governor Enable Switch",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Switch disabled",
+        "1": "Switched enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that enables the Vehicle Limiting Speed Governor (VLSG), so that vehicle speed can be raised or lowered when the engine is off idle."
+    },
+    {
+      "spn": 3695,
+      "name": "Diesel Particulate Filter Regeneration Inhibit Switch",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of an operator switch that inhibits diesel particulate filter regeneration. The state is \"not active\" when regeneration is allowed to occur normally. The engine controller inhibits regeneration when SPN 3695 is ON. Regeneration is activated by SPN 3696 when it is ON and SPN 3695 is OFF.",
+      "states": {
+        "0": "Not active",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3696,
+      "name": "Diesel Particulate Filter Regeneration Force Switch",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of an operator switch that forces diesel particulate filter regeneration. The state is \"not active\" when regeneration is allowed to occur normally (it is not being forced). The engine controller inhibits regeneration when SPN 3695 is ON. Regeneration is activated by SPN 3696 when it is ON and SPN 3695 is OFF.",
+      "states": {
+        "0": "Not active",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 1666,
+      "name": "Automatic Gear Shifting Enable Switch",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Automated Gear Shifting is disabled",
+        "1": "Automated Gear Shifting is enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether automated gear shifting is enabled by a switch."
+    },
+    {
+      "spn": 1656,
+      "name": "Engine Automatic Start Enable Switch",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Switch in the off state",
+        "1": "Switch in the on state",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that enables the idle management system. With the system enabled, the engine in idle mode and safe operating conditions, the engine may start or stop automatically."
+    },
+    {
+      "spn": 1683,
+      "name": "Auxiliary Heater Mode Request",
+      "startBit": 48,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Deactivate heater",
+        "1": "Off for ADR regulations",
+        "2": "Economy mode",
+        "3": "Normal mode",
+        "4-13": "Not defined",
+        "14": "Reserved",
+        "15": "Don't care, take no action"
+      },
+      "description": "Request to activate the auxiliary heater. Code 1 requests the heater off to comply with ADR, the European regulations for transport of hazardous materials."
+    },
+    {
+      "spn": 1685,
+      "name": "Request Engine Zone Heating",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Do not heat engine zone",
+        "1": "Heat engine zone",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Request to activate engine zone heating."
+    },
+    {
+      "spn": 1686,
+      "name": "Request Cab Zone Heating",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Do not cab engine zone",
+        "1": "Heat cab zone",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Request to activate cab zone heating."
+    },
+    {
+      "spn": 2596,
+      "name": "Selected Maximum Vehicle Speed Limit",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Maximum vehicle speed selected by the user. When a speed is selected, this SPN equals one of maximum vehicle speeds #1 to #7 from PGN 64997, Maximum Vehicle Speed Limit Status. When several devices request different maximum speeds, the lowest requested value applies. Value 0 means no maximum speed is selected, 1 to 7 are valid selections, and 8 to 250 are not allowed."
+    }
+  ]
+}

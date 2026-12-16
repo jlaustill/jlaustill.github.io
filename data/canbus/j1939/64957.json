@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64957,
+  "name": "Signal Preemption",
+  "acronym": "TR3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3081,
+      "name": "Range Code Enable",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Range code not used for interleaved data",
+        "1": "Range code used for interleaved data",
+        "2": "Error condition",
+        "3": "Not available"
+      },
+      "description": "Range code enable."
+    },
+    {
+      "spn": 3080,
+      "name": "Transit Route ID Usage",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not used",
+        "1": "Used",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Usage of the transit route ID. Code 1 applies when the transit route ID is used for interleaved data and the range code is not enabled."
+    },
+    {
+      "spn": 3079,
+      "name": "Intersection Preemption Request/Response",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Message is a request directed to the emitter",
+        "1": "Message is a response from the emitter",
+        "2": "Error condition",
+        "3": "Not available"
+      },
+      "description": "Status of the intersection signal preemption."
+    },
+    {
+      "spn": 3084,
+      "name": "Priority of Response Sent by Emitter",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Reserved",
+        "1": "Low priority",
+        "2": "Probe priority",
+        "3": "High priority",
+        "4-8": "Reserved",
+        "9": "Priority set by hardware to low priority",
+        "10": "Priority set by hardware to probe priority",
+        "11": "Priority set by hardware to high priority",
+        "12-13": "Reserved",
+        "14": "Error condition",
+        "15": "Not available"
+      },
+      "description": "Priority of the response sent by the emitter."
+    },
+    {
+      "spn": 3083,
+      "name": "Transit Door Enable",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Ignore transit door status",
+        "1": "Transit door status will override strobe activation",
+        "2": "Error condition",
+        "3": "Not available"
+      },
+      "description": "Transit door enable."
+    },
+    {
+      "spn": 3082,
+      "name": "Strobe Activation Control Status",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Deactivate strobe",
+        "1": "Activate strobe",
+        "2": "Error condition",
+        "3": "Not available"
+      },
+      "description": "Status of strobe activation control. The strobe flashes if it is not overridden by transit door status, the strobe is working, and the emitter is in normal mode."
+    },
+    {
+      "spn": 3085,
+      "name": "Vehicle ID",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 65535,
+      "description": "Numerical designation of the vehicle. The value 65535 means the vehicle ID is not available."
+    }
+  ]
+}

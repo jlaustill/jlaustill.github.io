@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64592,
+  "name": "Payload System Status",
+  "acronym": "PLSS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6847,
+      "name": "Haul Cycle Count"
+    },
+    {
+      "spn": 6848,
+      "name": "Haul Mode Status"
+    },
+    {
+      "spn": 7702,
+      "name": "Payload Delivery Transaction Status"
+    },
+    {
+      "spn": 6849,
+      "name": "Delivered Payload Weight"
+    },
+    {
+      "spn": 6850,
+      "name": "Delivered Payload Confidence"
+    }
+  ]
+}

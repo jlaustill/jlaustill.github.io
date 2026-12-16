@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 9472,
+  "name": "Multi-PG",
+  "acronym": "MCPG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-22",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13199,
+      "name": "Type of Service"
+    },
+    {
+      "spn": 13200,
+      "name": "Trailer Format"
+    },
+    {
+      "spn": 13201,
+      "name": "Contained Parameter Group Number (CPGN)"
+    },
+    {
+      "spn": 13202,
+      "name": "C-PG Payload Length"
+    },
+    {
+      "spn": 13203,
+      "name": "Parameter Group Data"
+    },
+    {
+      "spn": 13204,
+      "name": "C-PG Assurance Data"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64462,
+  "name": "Configurable Receive SPNs Status",
+  "acronym": "CRSS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8842,
+      "name": "Receive SPNs Port"
+    },
+    {
+      "spn": 8843,
+      "name": "Receive SPNs Port Pending Changes Status"
+    },
+    {
+      "spn": 8844,
+      "name": "Receive SPNs Port Command Status"
+    },
+    {
+      "spn": 8845,
+      "name": "Configurable Receive SPN"
+    },
+    {
+      "spn": 8848,
+      "name": "Configurable Receive SPN Detailed Status"
+    },
+    {
+      "spn": 8846,
+      "name": "Configurable Receive SPN Source Address"
+    },
+    {
+      "spn": 8847,
+      "name": "Configurable Receive SPN Modified Status"
+    }
+  ]
+}

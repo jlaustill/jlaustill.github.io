@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61558,
+  "name": "Power Converter 1 Limits Active Power",
+  "acronym": "PC1ILAP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20548,
+      "name": "Power Converter 1 Limits Active Power CRC"
+    },
+    {
+      "spn": 20549,
+      "name": "Power Converter 1 Limits Active Power Counter"
+    },
+    {
+      "spn": 20550,
+      "name": "Power Converter 1 Limits Active Electrical Power Maximum"
+    },
+    {
+      "spn": 20551,
+      "name": "Power Converter 1 Limits Active Electrical Power Minimum"
+    },
+    {
+      "spn": 20552,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 Power Maximum"
+    },
+    {
+      "spn": 20553,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 Power Minimum"
+    }
+  ]
+}

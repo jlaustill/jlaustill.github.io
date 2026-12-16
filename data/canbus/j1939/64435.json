@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64435,
+  "name": "Well Stimulation Pump Fluid Volume",
+  "acronym": "WSPFV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9191,
+      "name": "Well Stimulation Pump Total Fluid Pumped"
+    },
+    {
+      "spn": 9192,
+      "name": "Well Stimulation Pump Trip Fluid Pumped"
+    }
+  ]
+}

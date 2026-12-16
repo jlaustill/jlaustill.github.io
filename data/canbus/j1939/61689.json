@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61689,
+  "name": "Engine Valve Controller",
+  "acronym": "EVC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7770,
+      "name": "Engine Valve Control Module 1 Preliminary FMI"
+    },
+    {
+      "spn": 7771,
+      "name": "Engine Valve Control Module 2 Preliminary FMI"
+    },
+    {
+      "spn": 7772,
+      "name": "Engine Valve Control Module 3 Preliminary FMI"
+    },
+    {
+      "spn": 7773,
+      "name": "Engine Valve Control Module 4 Preliminary FMI"
+    },
+    {
+      "spn": 7774,
+      "name": "Engine Valve Control Module 5 Preliminary FMI"
+    },
+    {
+      "spn": 7775,
+      "name": "Engine Valve Control Module 6 Preliminary FMI"
+    },
+    {
+      "spn": 7776,
+      "name": "Engine Valve Control Module 7 Preliminary FMI"
+    },
+    {
+      "spn": 7777,
+      "name": "Engine Valve Control Module 8 Preliminary FMI"
+    }
+  ]
+}

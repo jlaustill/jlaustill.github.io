@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 22272,
+  "name": "Motor/Generator 1 Inverter Control 2",
+  "acronym": "MG1IC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11758,
+      "name": "Motor/Generator 1 Inverter Control 2 CRC"
+    },
+    {
+      "spn": 11759,
+      "name": "Motor/Generator 1 Inverter Control 2 Counter"
+    },
+    {
+      "spn": 11760,
+      "name": "Motor/Generator 1 Inverter PID Control Applicable Mode"
+    },
+    {
+      "spn": 11761,
+      "name": "Motor/Generator 1 Inverter PID Control Normalized Differential Gain"
+    },
+    {
+      "spn": 11762,
+      "name": "Motor/Generator 1 Inverter PID Control Normalized Integral Gain"
+    },
+    {
+      "spn": 11763,
+      "name": "Motor/Generator 1 Inverter PID Control Normalized Proportional Gain"
+    },
+    {
+      "spn": 12294,
+      "name": "Motor/Generator 1 Inverter PID Control Feed-Forward Torque"
+    }
+  ]
+}

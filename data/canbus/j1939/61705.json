@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61705,
+  "name": "High Voltage Energy Storage System Thermal Management System Status 1",
+  "acronym": "HVESSTS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8230,
+      "name": "HVESS Thermal Management System SLI Input Power"
+    },
+    {
+      "spn": 8231,
+      "name": "HVESS Thermal Management System High-Voltage Input Power"
+    },
+    {
+      "spn": 8232,
+      "name": "HVESS Thermal Management System Compressor Speed"
+    },
+    {
+      "spn": 8233,
+      "name": "HVESS Thermal Management System Relative Humidity"
+    },
+    {
+      "spn": 8234,
+      "name": "HVESS Thermal Management System Heater Status"
+    },
+    {
+      "spn": 12813,
+      "name": "HVESS Thermal Management System HVIL Status"
+    },
+    {
+      "spn": 8235,
+      "name": "HVESS Thermal Management System Mode"
+    },
+    {
+      "spn": 12897,
+      "name": "HVESS Thermal Management System Coolant Level"
+    },
+    {
+      "spn": 23400,
+      "name": "HVESS Thermal Management System Coolant Level Full"
+    }
+  ]
+}

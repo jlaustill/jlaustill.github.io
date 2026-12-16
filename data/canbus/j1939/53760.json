@@ -1,0 +1,385 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 53760,
+  "name": "Air Suspension Control 2",
+  "acronym": "ASC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2984,
+      "name": "Automatic traction help (load transfer)",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disable automatic traction help",
+        "1": "Enable automatic traction help",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Enables traction help (load transfer) while the ASR function is active."
+    },
+    {
+      "spn": 1749,
+      "name": "Kneeling Request Left Side",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No kneeling request",
+        "1": "Kneeling request",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command to activate the kneeling function on the left side of the vehicle."
+    },
+    {
+      "spn": 1748,
+      "name": "Kneeling Request Right Side",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No kneeling request",
+        "1": "Kneeling request",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command to activate the kneeling function on the right side of the vehicle."
+    },
+    {
+      "spn": 1747,
+      "name": "Kneeling Control Mode Request",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Automatically actuated",
+        "1": "Manually actuated",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command to select the kneeling function."
+    },
+    {
+      "spn": 1751,
+      "name": "Nominal Level Request Front Axle",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No level request",
+        "1": "Normal level 1",
+        "2": "Normal level 2",
+        "3": "Normal level 3",
+        "4": "Preset level",
+        "5": "Customer level",
+        "6": "Upper level",
+        "7": "Lower level",
+        "8": "Stop level change",
+        "9": "Raise request",
+        "10": "Lower request",
+        "11-13": "Not defined",
+        "14": "Reserved",
+        "15": "Don't care, take no action"
+      },
+      "description": "Command to activate a front axle level that is programmed or memorized in the ECU. For the meaning of nominal level, see SPN 1734. Normal level 1 is the level for normal driving, set by design; level 2 is allowed for driving, for example lowering at high speed; level 3 is allowed for driving, for example lifting off road. The preset level is defined externally over CAN, the customer level through parameter setting, and the upper and lower levels are the highest and lowest levels controlled. Stop level change halts a level change in progress immediately, and a raise or lower request moves the front axle continuously for as long as it is active."
+    },
+    {
+      "spn": 1750,
+      "name": "Nominal Level Request Rear Axle",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No level request",
+        "1": "Normal level 1",
+        "2": "Normal level 2",
+        "3": "Normal level 3",
+        "4": "Preset level",
+        "5": "Customer level",
+        "6": "Upper level",
+        "7": "Lower level",
+        "8": "Stop level change",
+        "9": "Raise request",
+        "10": "Lower request",
+        "11-13": "Not defined",
+        "14": "Reserved",
+        "15": "Don't care, take no action"
+      },
+      "description": "Command to activate a rear axle level that is programmed or memorized in the ECU. For the meaning of nominal level, see SPN 1734. Normal level 1 is the level for normal driving, set by design; level 2 is allowed for driving, for example lowering at high speed; level 3 is allowed for driving, for example lifting off road. The preset level is defined externally over CAN, the customer level through parameter setting, and the upper and lower levels are the highest and lowest levels controlled. Stop level change halts a level change in progress immediately, and a raise or lower request moves the axle continuously for as long as it is active.",
+      "note": "The source text for the raise and lower requests names the front axle even though this signal is for the rear axle; the wording was kept generic as the axle."
+    },
+    {
+      "spn": 1753,
+      "name": "Level Control Mode Request",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Normal operation",
+        "1": "Traction help",
+        "2": "Load fixing",
+        "3": "Pressure ratio 1",
+        "4": "Pressure ratio 2",
+        "5": "Optimum traction 1",
+        "6": "Optimum traction 2",
+        "7": "Traction help, load reduce",
+        "8": "Exhaust bellows",
+        "9-13": "Not defined",
+        "14": "Reserved",
+        "15": "Don't care, take no action"
+      },
+      "description": "Command to activate a level control mode. Normal operation is pure control of the vehicle height. Traction help loads the driven axle to a maximum set by legislation or design, load fixing loads it to a value the driver defines, and load reduce brings it back to normal load. The pressure ratio modes hold the driven axle to third axle pressure ratio at fixed value 1 or 2, and optimum traction holds driven axle pressure at fixed value 1 or 2."
+    },
+    {
+      "spn": 1752,
+      "name": "Lift Axle 1 Position Command",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lift axle position down / tag axle laden",
+        "1": "Lift axle position up / tag axle unladen",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command for the position or load condition of lift or tag axle #1. Lift and tag axles are numbered starting at the front axle."
+    },
+    {
+      "spn": 1828,
+      "name": "Lift Axle 2 Position Command",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lift axle position down / tag axle laden",
+        "1": "Lift axle position up / tag axle unladen",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command for the position or load condition of lift or tag axle #2. Lift and tag axles are numbered starting at the front axle."
+    },
+    {
+      "spn": 1718,
+      "name": "Damper Stiffness Request Front Axle",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Demand value for the shock absorber control at the front axle."
+    },
+    {
+      "spn": 1719,
+      "name": "Damper Stiffness Request Rear Axle",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Demand value for the shock absorber control at the rear axle."
+    },
+    {
+      "spn": 1720,
+      "name": "Damper Stiffness Request Lift / Tag Axle",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Shock absorber control demand value applying to the lift or tag axle."
+    },
+    {
+      "spn": 1830,
+      "name": "Kneeling Command - Front Axle",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Deactivate kneeling",
+        "1": "Activate kneeling",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command to activate the kneeling function at the front axle of the vehicle."
+    },
+    {
+      "spn": 1829,
+      "name": "Kneeling Command - Rear Axle",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Deactivate kneeling",
+        "1": "Activate kneeling",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command to activate the kneeling function at the rear axle of the vehicle."
+    },
+    {
+      "spn": 3215,
+      "name": "Prohibit air suspension control",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No request",
+        "1": "Request prohibit air suspension control",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "External request that the air suspension control system stop all air suspension control. After the system accepts the request, it reports back as additional status requested in ASC1. From then on it makes no ride height changes and no axle load distribution changes, and keeps the current pressures in every suspension device."
+    },
+    {
+      "spn": 5293,
+      "name": "Allow Level Control During Braking Command",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disallow level control during braking (normal operation)",
+        "1": "Allow level control during braking",
+        "2": "Reserved",
+        "3": "Don’t' care/take no action"
+      },
+      "description": "Overrides the inhibit of level control during braking."
+    },
+    {
+      "spn": 5295,
+      "name": "Speed Dependent Level Control Request",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Deactivate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t care/take no action"
+      },
+      "description": "Activates speed-dependent level control in the suspension system."
+    },
+    {
+      "spn": 5274,
+      "name": "Prohibit Automatic Air Suspension Control",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No request",
+        "1": "Request prohibit automatic air suspension control",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Internal request telling the air suspension controller to prohibit its automatic control. When the request is accepted (the response is intended to be sent in ASC1 as additional status), no automatic height changes or axle load distribution changes occur, and the existing pressures in every suspension device are held. Example: prohibiting automatic control while a wheelchair lift is in use."
+    },
+    {
+      "spn": 5433,
+      "name": "Memory level request",
+      "startBit": 60,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No memory level request",
+        "1": "Memory level 1 request",
+        "2": "Memory level 2 request",
+        "3": "Memory level 3 request",
+        "4": "Memory level 4 request",
+        "5": "Memory level 5 request",
+        "6": "Reserved",
+        "7": "Reserved",
+        "8": "Reserved",
+        "9": "Store Memory level 1",
+        "10": "Store Memory level 2",
+        "11": "Store Memory level 3",
+        "12": "Store Memory level 4",
+        "13": "Store Memory level 5",
+        "14": "Reserved",
+        "15": "Don't care"
+      },
+      "description": "Indicates that the air suspension control requests a memory level, or that a memory level is to be stored. \"Store memory level x\" requests storing the current memory level, acknowledged by \"memory level x stored\" (ASC1 byte 8.5). \"Memory level x request\" requests a memory level, acknowledged by \"memory level x selected\" (ASC1 byte 8.5)."
+    }
+  ]
+}

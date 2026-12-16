@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64439,
+  "name": "Aftertreatment 1 Intake Gas 4",
+  "acronym": "AT1IG4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9177,
+      "name": "Engine Exhaust 1 Oxygen Pumping Current"
+    },
+    {
+      "spn": 12907,
+      "name": "Aftertreatment 1 Intake NOx Sensor Protection Air Pressure (Absolute)"
+    }
+  ]
+}

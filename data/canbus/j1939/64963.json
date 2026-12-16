@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64963,
+  "name": "Electronic Engine Controller 15",
+  "acronym": "EEC15",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2623,
+      "name": "Accelerator Pedal #1 Channel 2"
+    },
+    {
+      "spn": 2624,
+      "name": "Accelerator Pedal #1 Channel 3"
+    },
+    {
+      "spn": 2625,
+      "name": "Accelerator Pedal #2 Channel 2"
+    },
+    {
+      "spn": 2626,
+      "name": "Accelerator Pedal #2 Channel 3"
+    },
+    {
+      "spn": 8150,
+      "name": "Engine Exhaust Gas Restriction Valve Control"
+    }
+  ]
+}

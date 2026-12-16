@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61535,
+  "name": "Engine Cylinder 18 Combustion Average Information",
+  "acronym": "ECCAI18",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6551,
+      "name": "Engine Cylinder 18 Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 6552,
+      "name": "Engine Cylinder 18 Average Start of Combustion Timing"
+    },
+    {
+      "spn": 6553,
+      "name": "Engine Cylinder 18 Average Center of Combustion Timing"
+    },
+    {
+      "spn": 6554,
+      "name": "Engine Cylinder 18 Average Combustion Duration"
+    }
+  ]
+}

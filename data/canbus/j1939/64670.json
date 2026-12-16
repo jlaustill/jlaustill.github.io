@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64670,
+  "name": "Engine Timing Actuator Position",
+  "acronym": "ETAP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 635,
+      "name": "Engine Timing Actuator 1"
+    },
+    {
+      "spn": 1245,
+      "name": "Engine Timing Actuator 2"
+    },
+    {
+      "spn": 6334,
+      "name": "Engine Timing Actuator 1 Requested Position"
+    },
+    {
+      "spn": 6335,
+      "name": "Engine Timing Actuator 2 Requested Position"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63861,
+  "name": "ER DC/DC Converter 4 Operating Status",
+  "acronym": "ERDCDC4OS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24218,
+      "name": "ER DC/DC 4 Status CRC"
+    },
+    {
+      "spn": 24219,
+      "name": "ER DC/DC 4 Status Counter"
+    },
+    {
+      "spn": 24220,
+      "name": "ER DC/DC 4 Operational Status"
+    },
+    {
+      "spn": 24221,
+      "name": "ER DC/DC 4 HVIL Status"
+    },
+    {
+      "spn": 24222,
+      "name": "ER DC/DC 4 Loadshed Request"
+    },
+    {
+      "spn": 24223,
+      "name": "ER DC/DC 4 Power Limit due to Primary Side Current Minimum"
+    },
+    {
+      "spn": 24224,
+      "name": "ER DC/DC 4 Power Limit due to Primary Side Current Maximum"
+    },
+    {
+      "spn": 24225,
+      "name": "ER DC/DC 4 Power Limit due to Secondary Side Current Minimum"
+    },
+    {
+      "spn": 24226,
+      "name": "ER DC/DC 4 Power Limit due to Secondary Side Current Maximum"
+    },
+    {
+      "spn": 24227,
+      "name": "ER DC/DC 4 Power Limit due to Primary Side Voltage Minimum"
+    },
+    {
+      "spn": 24228,
+      "name": "ER DC/DC 4 Power Limit due to Primary Side Voltage Maximum"
+    },
+    {
+      "spn": 24229,
+      "name": "ER DC/DC 4 Power Limit due to Secondary Side Voltage Minimum"
+    },
+    {
+      "spn": 24230,
+      "name": "ER DC/DC 4 Power Limit due to Secondary Side Voltage Maximum"
+    },
+    {
+      "spn": 24231,
+      "name": "ER DC/DC 4 Power Limit due to Converter Temperature"
+    },
+    {
+      "spn": 24232,
+      "name": "ER DC/DC 4 Power Limit due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 24233,
+      "name": "ER DC/DC 4 Power Limit due to Power Electronics Temperature"
+    },
+    {
+      "spn": 24234,
+      "name": "ER DC/DC 4 Power Limit due to Undefined Reason"
+    }
+  ]
+}

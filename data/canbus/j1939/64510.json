@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64510,
+  "name": "Electrified Accessory Propulsion Motor Coolant Pump Status 1",
+  "acronym": "EAPMCPS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7983,
+      "name": "Propulsion Motor Coolant Pump Motor Speed Status"
+    },
+    {
+      "spn": 7984,
+      "name": "Propulsion Motor Coolant Pump Controller Status Reason Code"
+    },
+    {
+      "spn": 7985,
+      "name": "Propulsion Motor Coolant Pump Controller Command Status"
+    },
+    {
+      "spn": 7986,
+      "name": "Propulsion Motor Coolant Pump Motor Speed"
+    },
+    {
+      "spn": 7987,
+      "name": "Propulsion Motor Coolant Pump Control Temperature"
+    },
+    {
+      "spn": 7988,
+      "name": "Propulsion Motor Coolant Pump Power"
+    },
+    {
+      "spn": 7989,
+      "name": "Propulsion Motor Coolant Pump Service Indicator"
+    },
+    {
+      "spn": 7990,
+      "name": "Propulsion Motor Coolant Pump Operating Status"
+    }
+  ]
+}

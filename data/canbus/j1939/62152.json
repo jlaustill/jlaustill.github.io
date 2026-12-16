@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62152,
+  "name": "High Voltage Energy Storage Pack 18 Data 11",
+  "acronym": "HVESP18D11",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16386,
+      "name": "HVESP18 Bus Voltage Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 16387,
+      "name": "HVESP18 Voltage Level Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 16388,
+      "name": "HVESP18 Actual Charge Rate"
+    }
+  ]
+}

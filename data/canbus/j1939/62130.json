@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62130,
+  "name": "High Voltage Energy Storage Pack 17 Status 1",
+  "acronym": "HVESP17S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16169,
+      "name": "HVESP17 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 16170,
+      "name": "HVESP17 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 16171,
+      "name": "HVESP17 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 16172,
+      "name": "HVESP17 High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 16173,
+      "name": "HVESP17 Center of Pack Contactor State"
+    },
+    {
+      "spn": 16174,
+      "name": "HVESP17 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 16175,
+      "name": "HVESP17 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 16176,
+      "name": "HVESP17 HVIL Status"
+    },
+    {
+      "spn": 16177,
+      "name": "HVESP17 Inertia Switch Status"
+    },
+    {
+      "spn": 16178,
+      "name": "HVESP17 State of Charge Status"
+    },
+    {
+      "spn": 16179,
+      "name": "HVESP17 Cell Balance Status"
+    },
+    {
+      "spn": 16180,
+      "name": "HVESP17 Cell Balancing Active"
+    },
+    {
+      "spn": 16181,
+      "name": "HVESP17 Internal Charger Status"
+    },
+    {
+      "spn": 16182,
+      "name": "HVESP17 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 16183,
+      "name": "HVESP17 Operational Status"
+    },
+    {
+      "spn": 16184,
+      "name": "HVESP17 Status 1 Counter"
+    },
+    {
+      "spn": 16185,
+      "name": "HVESP17 Status 1 CRC"
+    }
+  ]
+}

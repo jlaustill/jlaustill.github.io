@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "BLUETOOTH_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Connected",
+    "1": "Not connected",
+    "2": "Not paired"
+  }
+}

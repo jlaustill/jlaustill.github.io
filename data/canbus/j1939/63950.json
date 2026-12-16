@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63950,
+  "name": "Brake Temperature 6",
+  "acronym": "BKT6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23679,
+      "name": "Brake Temperature, Rear Axle #10, Left Wheel"
+    },
+    {
+      "spn": 23680,
+      "name": "Brake Temperature, Rear Axle #10, Right Wheel"
+    }
+  ]
+}

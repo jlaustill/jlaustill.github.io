@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64122,
+  "name": "Power Converter 1 Phase Current",
+  "acronym": "PC1PC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20703,
+      "name": "Power Converter 1 Phase U Current"
+    },
+    {
+      "spn": 20704,
+      "name": "Power Converter 1 Phase V Current"
+    },
+    {
+      "spn": 20705,
+      "name": "Power Converter 1 Phase W Current"
+    }
+  ]
+}

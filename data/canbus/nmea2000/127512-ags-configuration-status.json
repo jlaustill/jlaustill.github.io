@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 127512,
+  "id": "agsConfigurationStatus",
+  "name": "AGS Configuration Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 3,
+  "complete": false,
+  "missing": [
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Instance",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Generator Instance",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "AGS Mode",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "AGS_MODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

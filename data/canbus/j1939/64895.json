@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64895,
+  "name": "Engine Configuration 2",
+  "acronym": "EC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3670,
+      "name": "Maximum Crank Attempts per Start Attempt",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Number of cranking cycles to perform before ending the start attempt. It is meant to be used with Crank Attempt Count on Present Start Attempt, to give an FMI 0 diagnostic on the latter."
+    }
+  ]
+}

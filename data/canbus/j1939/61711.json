@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61711,
+  "name": "Engine Operating Information 2",
+  "acronym": "EOI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8435,
+      "name": "Engine Self-Induced Derate Load"
+    },
+    {
+      "spn": 8436,
+      "name": "Engine Power Derate Request"
+    },
+    {
+      "spn": 22134,
+      "name": "Aftertreatment Thermal Management Elevated Idle Status"
+    },
+    {
+      "spn": 22135,
+      "name": "Powertrain Protection is Disabled Due to Chassis Not Detected"
+    },
+    {
+      "spn": 22136,
+      "name": "Engine Coolant Flow"
+    }
+  ]
+}

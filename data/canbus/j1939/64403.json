@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64403,
+  "name": "DC/DC Converter 1 Voltage",
+  "acronym": "DCDC1V",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9558,
+      "name": "DC/DC 1 Controller Input Ignition Voltage"
+    },
+    {
+      "spn": 9559,
+      "name": "DC/DC 1 Controller Input Unswitched SLI Voltage"
+    }
+  ]
+}

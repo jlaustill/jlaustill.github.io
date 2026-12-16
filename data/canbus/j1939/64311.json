@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64311,
+  "name": "Motor/Generator 5 Inverter Status 1",
+  "acronym": "MG5IS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12060,
+      "name": "Motor/Generator 5 Inverter Status 1 CRC"
+    },
+    {
+      "spn": 12061,
+      "name": "Motor/Generator 5 Inverter Status 1 Counter"
+    },
+    {
+      "spn": 12039,
+      "name": "Motor/Generator 5 Net Rotor Torque"
+    },
+    {
+      "spn": 12037,
+      "name": "Motor/Generator 5 Speed"
+    },
+    {
+      "spn": 12062,
+      "name": "Motor/Generator 5 Inverter DC Side Current"
+    },
+    {
+      "spn": 12040,
+      "name": "Motor/Generator 5 Inverter DC Side Voltage"
+    }
+  ]
+}

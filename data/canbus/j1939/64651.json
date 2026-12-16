@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64651,
+  "name": "Aftertreatment 1 Particulate Sensor Information 2",
+  "acronym": "AFT1PSI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6777,
+      "name": "Aftertreatment 1 Particulate Sensor Detection Status"
+    },
+    {
+      "spn": 6778,
+      "name": "Aftertreatment 1 Particulate Sensor Power Supply"
+    },
+    {
+      "spn": 6779,
+      "name": "Aftertreatment 1 Particulate Sensor Regeneration Failed Count"
+    },
+    {
+      "spn": 6780,
+      "name": "Aftertreatment 1 Particulate Sensor Temperature"
+    },
+    {
+      "spn": 6781,
+      "name": "Aftertreatment 1 Particulate Sensor Maximum Resistance"
+    },
+    {
+      "spn": 7070,
+      "name": "Aftertreatment 1 Particulate Sensor Heater Resistance"
+    }
+  ]
+}

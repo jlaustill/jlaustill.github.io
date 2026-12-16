@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62112,
+  "name": "High Voltage Energy Storage Pack 16 Data 4",
+  "acronym": "HVESP16D4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16014,
+      "name": "HVESP16 Discharge Capacity"
+    },
+    {
+      "spn": 16015,
+      "name": "HVESP16 Charge Capacity"
+    },
+    {
+      "spn": 16016,
+      "name": "HVESP16 Cell Balancing Count"
+    }
+  ]
+}

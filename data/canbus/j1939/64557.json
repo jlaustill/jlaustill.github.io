@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64557,
+  "name": "Alternate Fuel 5",
+  "acronym": "AF5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6787,
+      "name": "LNG Tank 1 Vapor Pressure"
+    },
+    {
+      "spn": 6788,
+      "name": "LNG Tank 2 Vapor Pressure"
+    },
+    {
+      "spn": 7514,
+      "name": "Engine Fuel 2 Injector Metering Rail 1 Temperature 2"
+    },
+    {
+      "spn": 25428,
+      "name": "Engine Fuel 2 Return Pressure"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64017,
+  "name": "Aftertreatment 1 Light Off SCR Service Information 1",
+  "acronym": "A1LOSCRSI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22268,
+      "name": "Aftertreatment 1 Total Light Off SCR Diesel Exhaust Fluid Used"
+    },
+    {
+      "spn": 22269,
+      "name": "Aftertreatment 1 Trip Light Off SCR Diesel Exhaust Fluid"
+    }
+  ]
+}

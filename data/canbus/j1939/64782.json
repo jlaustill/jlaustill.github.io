@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64782,
+  "name": "Aftertreatment 1 Outlet Gas NOx Sensor correction data 2",
+  "acronym": "AT1OGC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5034,
+      "name": "Aftertreatment 1 Outlet Gas NOx Sensor Correction of Pressure Lambda",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%/bar",
+      "min": 0,
+      "max": 125,
+      "description": "Pressure correction of the lambda signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    },
+    {
+      "spn": 5035,
+      "name": "Aftertreatment 1 Outlet Gas NOx Sensor Correction of Pressure NOx",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%/bar",
+      "min": 0,
+      "max": 125,
+      "description": "Pressure correction of the NOx signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    },
+    {
+      "spn": 5036,
+      "name": "Aftertreatment 1 Outlet Gas NOx Sensor NO2 Correction",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 125,
+      "description": "Correction for NO2 in the NOx signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    },
+    {
+      "spn": 5037,
+      "name": "Aftertreatment 1 Outlet Gas NOx Sensor NH3 Correction",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 125,
+      "description": "Correction for NH3 in the NOx signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    }
+  ]
+}

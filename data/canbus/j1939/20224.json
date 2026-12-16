@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 20224,
+  "name": "Data Transfer Support",
+  "acronym": "DTS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12993,
+      "name": "Data Transfer Manufacturer ID"
+    },
+    {
+      "spn": 12997,
+      "name": "Total Weekly Message Instances"
+    },
+    {
+      "spn": 12998,
+      "name": "Longest Weekly Message Instance"
+    },
+    {
+      "spn": 12999,
+      "name": "Total Weekly Message Bytes"
+    },
+    {
+      "spn": 13000,
+      "name": "Total Monthly Message Instances"
+    },
+    {
+      "spn": 13001,
+      "name": "Longest Monthly Message Instance"
+    },
+    {
+      "spn": 13002,
+      "name": "Total Monthly Message Bytes"
+    },
+    {
+      "spn": 12994,
+      "name": "Total Daily Message Instances"
+    },
+    {
+      "spn": 12995,
+      "name": "Longest Daily Message Instance"
+    },
+    {
+      "spn": 12996,
+      "name": "Total Daily Message Bytes"
+    }
+  ]
+}

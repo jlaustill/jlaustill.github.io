@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61560,
+  "name": "Power Converter 1 Limits Active DC Energy Source 1",
+  "acronym": "PC1ILADC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20560,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 CRC"
+    },
+    {
+      "spn": 20561,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 Counter"
+    },
+    {
+      "spn": 20562,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 Voltage Maximum"
+    },
+    {
+      "spn": 20563,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 Voltage Minimum"
+    },
+    {
+      "spn": 20564,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 Current Maximum"
+    },
+    {
+      "spn": 20565,
+      "name": "Power Converter 1 Limits Active DC Energy Source 1 Current Minimum"
+    }
+  ]
+}

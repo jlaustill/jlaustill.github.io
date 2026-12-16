@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64297,
+  "name": "Motor/Generator 3 Inverter Limits Request Mechanical",
+  "acronym": "MG3ILRM",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11839,
+      "name": "Motor/Generator 3 Inverter Limits Request Mechanical CRC"
+    },
+    {
+      "spn": 11840,
+      "name": "Motor/Generator 3 Inverter Limits Request Mechanical Counter"
+    },
+    {
+      "spn": 11841,
+      "name": "Motor/Generator 3 Inverter Limits Request Torque Maximum"
+    },
+    {
+      "spn": 11842,
+      "name": "Motor/Generator 3 Inverter Limits Request Torque Minimum"
+    },
+    {
+      "spn": 11843,
+      "name": "Motor/Generator 3 Inverter Limits Request Speed Maximum"
+    },
+    {
+      "spn": 11844,
+      "name": "Motor/Generator 3 Inverter Limits Request Speed Minimum"
+    }
+  ]
+}

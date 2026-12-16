@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61818,
+  "name": "Engine Cylinder 14 Combustion Metrics",
+  "acronym": "EECM14",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10056,
+      "name": "Engine Cylinder 14 Instantaneous Peak Combustion Pressure Timing"
+    },
+    {
+      "spn": 10057,
+      "name": "Engine Cylinder 14 Instantaneous Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 10058,
+      "name": "Engine Cylinder 14 Indicated Mean Effective Pressure Coefficient of Variance"
+    },
+    {
+      "spn": 1336,
+      "name": "Engine Cylinder 14 Misfire Rate"
+    },
+    {
+      "spn": 10752,
+      "name": "Engine Cylinder 14 Temperature"
+    }
+  ]
+}

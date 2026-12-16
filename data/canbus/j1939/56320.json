@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 56320,
+  "name": "Anti-theft Status",
+  "acronym": "ATS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "Sent in response to an Anti-Theft Request, and also sent without a request when the component loses power unexpectedly",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1194,
+      "name": "Anti-theft Encryption Seed Present Indicator",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Random number is not present",
+        "1": "Random number is present",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates that the encryption seed random number is present."
+    },
+    {
+      "spn": 1195,
+      "name": "Anti-theft Password Valid Indicator",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Password is not a validated password",
+        "1": "Password is a validated password",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates that a validated password is present."
+    },
+    {
+      "spn": 1196,
+      "name": "Anti-theft Component Status States",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Whether the component can be started. Unlocked: the component can start without the end user entering a password. Locked: the component cannot start (become unlocked) unless the end user enters a password. Blocked: a Lock or Unlock command cannot run because another algorithm or command of higher priority commands differently.",
+      "states": {
+        "0": "Unlocked",
+        "1": "Locked",
+        "2": "Blocked",
+        "3": "Not defined"
+      }
+    },
+    {
+      "spn": 1197,
+      "name": "Anti-theft Modify Password States",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Result of a password request: performed successfully, not performed because of system constraints, or not a valid request. Full_of_Passwords: the component cannot store more passwords. Empty_of_Passwords: deleting the password the end user is logged in with would leave the component with no passwords, so the delete command does not execute. A Delete_Password command sent to a component that has no password also returns Empty_of_Passwords. Not_valid: the request is not valid.",
+      "states": {
+        "0": "Ok",
+        "1": "Full_of_Passwords",
+        "2": "Empty_of_Passwords",
+        "3": "Not_valid"
+      }
+    },
+    {
+      "spn": 1198,
+      "name": "Anti-theft Random Number",
+      "startBit": 8,
+      "bitLength": 56,
+      "kind": "ascii",
+      "min": 0,
+      "max": 255,
+      "description": "Seven-byte random numeric code that the component returns in response to an anti-theft request. It is sent as a number over the full range 0 to 0xFFFFFFFFFFFFFF, most significant byte first, which departs from the standard byte order."
+    }
+  ]
+}

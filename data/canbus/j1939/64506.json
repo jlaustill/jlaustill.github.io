@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64506,
+  "name": "Electrified Accessory Power Electronics Coolant Fan 3 Status 1",
+  "acronym": "EAPECF3S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8031,
+      "name": "Power Electronics Coolant Fan 3 Motor Speed Status"
+    },
+    {
+      "spn": 8032,
+      "name": "Power Electronics Coolant Fan 3 Controller Status Reason Code"
+    },
+    {
+      "spn": 8033,
+      "name": "Power Electronics Coolant Fan 3 Controller Command Status"
+    },
+    {
+      "spn": 8034,
+      "name": "Power Electronics Coolant Fan 3 Motor Speed"
+    },
+    {
+      "spn": 8035,
+      "name": "Power Electronics Coolant Fan 3 Control Temperature"
+    },
+    {
+      "spn": 8036,
+      "name": "Power Electronics Coolant Fan 3 Power"
+    },
+    {
+      "spn": 8037,
+      "name": "Power Electronics Coolant Fan 3 Service Indicator"
+    },
+    {
+      "spn": 8038,
+      "name": "Power Electronics Coolant Fan 3 Operating Status"
+    }
+  ]
+}

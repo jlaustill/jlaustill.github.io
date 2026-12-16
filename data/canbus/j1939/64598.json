@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64598,
+  "name": "SCR Operator Inducement Information 2",
+  "acronym": "SCROII2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6819,
+      "name": "Aftertreatment SCR Malfunction Time"
+    },
+    {
+      "spn": 7095,
+      "name": "SCR Operator Inducement Total Time"
+    }
+  ]
+}

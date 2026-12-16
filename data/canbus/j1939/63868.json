@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63868,
+  "name": "ER DC/DC Converter 3 Power Limit Settings",
+  "acronym": "ERDCDC3PLS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24188,
+      "name": "ER DC/DC 3 Primary Side Power Minimum Limit Setting"
+    },
+    {
+      "spn": 24189,
+      "name": "ER DC/DC 3 Primary Side Power Maximum Limit Setting"
+    },
+    {
+      "spn": 24190,
+      "name": "ER DC/DC 3 Secondary Side Power Minimum Limit Setting"
+    },
+    {
+      "spn": 24191,
+      "name": "ER DC/DC 3 Secondary Side Power Maximum Limit Setting"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63890,
+  "name": "ER DC/DC Converter 1 Power Limits Request",
+  "acronym": "ERDCDC1PLR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24075,
+      "name": "ER DC/DC 1 Primary Side Power Minimum Limit Request"
+    },
+    {
+      "spn": 24076,
+      "name": "ER DC/DC 1 Primary Side Power Maximum Limit Request"
+    },
+    {
+      "spn": 24077,
+      "name": "ER DC/DC 1 Secondary Side Power Minimum Limit Request"
+    },
+    {
+      "spn": 24078,
+      "name": "ER DC/DC 1 Secondary Side Power Maximum Limit Request"
+    }
+  ]
+}

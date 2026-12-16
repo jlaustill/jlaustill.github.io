@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64012,
+  "name": "Motor/Generator 3 Thermal Performance Status",
+  "acronym": "MG3TPS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22951,
+      "name": "Motor/Generator 3 Thermal Capability Used"
+    },
+    {
+      "spn": 22952,
+      "name": "Motor/Generator 3 Thermal Capability Limit"
+    }
+  ]
+}

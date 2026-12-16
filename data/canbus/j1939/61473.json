@@ -1,0 +1,110 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61473,
+  "name": "Engine Speed Sensor Information",
+  "acronym": "ESSI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Only after a request. Once requested, the broadcast rate depends on engine speed. Updates stop after a key switch cycle",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4201,
+      "name": "Engine Speed 1",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Engine speed from engine speed sensor 1 (the first sensor). It can differ from SPN 190 in setups with several engine speed sensors, because SPN 190 can be derived from any of them. With a single speed sensor, SPN 190 serves as both the speed and the sensor for diagnostics, and SPN 4201 is not used."
+    },
+    {
+      "spn": 723,
+      "name": "Engine Speed 2",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Engine speed measured by speed sensor 2, the second engine speed sensor. It can differ from SPN 190 in configurations with several engine speed sensors, where SPN 190 can be derived from any of the sensors."
+    },
+    {
+      "spn": 4202,
+      "name": "Engine Speed 3",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Engine speed from engine speed sensor 3 (the third sensor). It can differ from SPN 190 in configurations with several speed sensors, since SPN 190 can come from any of them."
+    },
+    {
+      "spn": 4205,
+      "name": "Engine Speed Sensor 3 Timing Pattern Status",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not OK",
+        "1": "OK",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Timing pattern status of the engine speed sensor 3 signal. A sensor can deliver a speed signal while its pattern is not valid. Because the speed itself is still considered valid, the error indicator is not used in the engine speed parameter (SPN 4202). In that case the sensor reports a speed but the pattern does not match, the crank position is undetermined, and injection is not enabled. The engine speed signal gives the engine control both engine speed and crankshaft location. A \"Not OK\" status may result from extra or missing teeth, gear runout and the like. Intended for service tool use when troubleshooting a no-start condition."
+    },
+    {
+      "spn": 4204,
+      "name": "Engine Speed Sensor 2 Timing Pattern Status",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not OK",
+        "1": "OK",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Timing pattern status of the engine speed sensor 2 signal. A sensor can deliver a speed signal while its pattern is not valid. Because the speed itself is still considered valid, the error indicator is not used in the engine speed parameter (SPN 723). In that case the sensor reports a speed but the pattern does not match, the crank position is undetermined, and injection is not enabled. The engine speed signal gives the engine control both engine speed and crankshaft location. A \"Not OK\" status may result from extra or missing teeth, gear runout and the like. Intended for service tool use when troubleshooting a no-start condition."
+    },
+    {
+      "spn": 4203,
+      "name": "Engine Speed Sensor 1 Timing Pattern Status",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not OK",
+        "1": "OK",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Timing pattern status of the engine speed sensor 1 signal. A sensor can deliver a speed signal while its pattern is not valid. Because the speed itself is still considered valid, the error indicator is not used in the engine speed parameter (SPN 4201). In that case the sensor reports a speed but the pattern does not match, the crank position is undetermined, and injection is not enabled. The engine speed signal gives the engine control both engine speed and crankshaft location. A \"Not OK\" status may result from extra or missing teeth, gear runout and the like. Intended for service tool use when troubleshooting a no-start condition."
+    }
+  ]
+}

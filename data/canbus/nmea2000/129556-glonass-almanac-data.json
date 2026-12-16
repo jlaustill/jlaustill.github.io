@@ -1,0 +1,182 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129556,
+  "id": "glonassAlmanacData",
+  "name": "GLONASS Almanac Data",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 26,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "PRN",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Satellite ID number."
+    },
+    {
+      "name": "NA",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Calendar day number within the four-year period that starts with the previous leap year."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "CnA",
+      "startBit": 26,
+      "bitLength": 1,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "description": "Generalized health of the satellite."
+    },
+    {
+      "name": "HnA",
+      "startBit": 27,
+      "bitLength": 5,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 29,
+      "description": "Carrier frequency number."
+    },
+    {
+      "name": "(epsilon)nA",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Eccentricity."
+    },
+    {
+      "name": "(deltaTnA)DOT",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Rate of change of the draconitic circling time."
+    },
+    {
+      "name": "(omega)nA",
+      "startBit": 56,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Rate of change of the draconitic circling time."
+    },
+    {
+      "name": "(delta)TnA",
+      "startBit": 72,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 16777212,
+      "description": "Correction to the average value of the draconitic circling time."
+    },
+    {
+      "name": "tnA",
+      "startBit": 96,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 16777212,
+      "description": "Time of the ascension node."
+    },
+    {
+      "name": "(lambda)nA",
+      "startBit": 120,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 16777212,
+      "description": "Greenwich longitude of the ascension node."
+    },
+    {
+      "name": "(delta)inA",
+      "startBit": 144,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 16777212,
+      "description": "Correction to the average value of the inclination angle."
+    },
+    {
+      "name": "(tau)cA",
+      "startBit": 168,
+      "bitLength": 28,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 268435452,
+      "description": "System time scale correction."
+    },
+    {
+      "name": "(tau)nA",
+      "startBit": 196,
+      "bitLength": 12,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4092,
+      "description": "Coarse value of the time scale shift.",
+      "note": "Source says 'Course value', read here as a typo for 'coarse'."
+    }
+  ],
+  "explanation": "Almanac data for GLONASS products. The almanac holds coarse orbital parameters of the satellite vehicle, as described in the GLONASS ICS."
+}

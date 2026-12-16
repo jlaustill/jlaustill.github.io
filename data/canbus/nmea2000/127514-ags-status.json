@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 127514,
+  "id": "agsStatus",
+  "name": "AGS Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 5,
+  "rateMs": 1500,
+  "complete": false,
+  "missing": [
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Instance",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Generator Instance",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "AGS Operating State",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "AGS_OPERATING_STATE"
+    },
+    {
+      "name": "Generator State",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "AGS_GENERATING_STATE"
+    },
+    {
+      "name": "Generator On Reason",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "AGS_ON_REASON"
+    },
+    {
+      "name": "Generator Off Reason",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "AGS_OFF_REASON"
+    }
+  ]
+}

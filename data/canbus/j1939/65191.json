@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65191,
+  "name": "Alternator Temperature",
+  "acronym": "AT",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1122,
+      "name": "Engine Alternator Bearing 1 Temperature",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of bearing 1 inside the alternator. Bearing 1 is the left or rear bearing."
+    },
+    {
+      "spn": 1123,
+      "name": "Engine Alternator Bearing 2 Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of bearing 2 inside the alternator. Bearing 2 is the right or front bearing."
+    },
+    {
+      "spn": 1124,
+      "name": "Engine Alternator Winding 1 Temperature",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the windings inside the alternator."
+    },
+    {
+      "spn": 1125,
+      "name": "Engine Alternator Winding 2 Temperature",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the windings inside the alternator."
+    },
+    {
+      "spn": 1126,
+      "name": "Engine Alternator Winding 3 Temperature",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the windings inside the alternator."
+    }
+  ]
+}

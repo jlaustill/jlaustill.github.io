@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64766,
+  "name": "Electronic Engine Controller 10",
+  "acronym": "EEC10",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5258,
+      "name": "Engine Exhaust Gas Recirculation 2 (EGR2) Cooler Intake Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Exhaust Gas Recirculation 2 (EGR2) temperature measured at the EGR2 cooler intake. SPN 5255 gives the engine EGR2 temperature."
+    },
+    {
+      "spn": 5259,
+      "name": "Engine Exhaust Gas Recirculation 2 (EGR2) Cooler Intake Gas Absolute Pressure",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Exhaust Gas Recirculation 2 gas absolute pressure measured at the EGR2 cooler intake. SPN 5253 gives the EGR2 pressure measured at the EGR2 cooler outlet, before the valve."
+    },
+    {
+      "spn": 5260,
+      "name": "Engine Exhaust Gas Recirculation 2 (EGR2) Cooler Efficiency",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Exhaust Gas Recirculation 2 cooler efficiency: how well the cooler lowers the temperature of the exhaust gas recirculated to the intake. 0% means no temperature reduction, 100% means maximum cooling. Calculated as (EGR2 cooler intake temperature minus EGR2 gas temperature) divided by (EGR2 cooler intake temperature minus engine coolant temperature)."
+    },
+    {
+      "spn": 5261,
+      "name": "EGR 2 Cooler Bypass Actuator Position",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the EGR2 cooler bypass actuator. 0% is fully closed (no gas flows through the bypass), 100% is fully open."
+    }
+  ]
+}

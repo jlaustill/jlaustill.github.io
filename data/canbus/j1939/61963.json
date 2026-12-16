@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61963,
+  "name": "Motor/Generator 4 Inverter Rate Limits Request 1",
+  "acronym": "MG4IRLR1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12022,
+      "name": "Motor/Generator 4 Inverter Rate Limits Request 1 CRC"
+    },
+    {
+      "spn": 12023,
+      "name": "Motor/Generator 4 Inverter Rate Limits Request 1 Counter"
+    },
+    {
+      "spn": 12024,
+      "name": "Motor/Generator 4 Inverter Rate Limits Request Absolute Speed Rate Limit"
+    },
+    {
+      "spn": 12025,
+      "name": "Motor/Generator 4 Inverter Rate Limits Request Absolute Torque Rate Limit"
+    }
+  ]
+}

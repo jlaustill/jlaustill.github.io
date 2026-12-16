@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61779,
+  "name": "Engine Cylinder 15 Combustion Pressures",
+  "acronym": "ECCP15",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9909,
+      "name": "Engine Cylinder 15 Timing 1 Pressure"
+    },
+    {
+      "spn": 9910,
+      "name": "Engine Cylinder 15 Timing 2 Pressure"
+    },
+    {
+      "spn": 9911,
+      "name": "Engine Cylinder 15 Timing 3 Pressure"
+    },
+    {
+      "spn": 9912,
+      "name": "Engine Cylinder 15 Timing 4 Pressure"
+    }
+  ]
+}

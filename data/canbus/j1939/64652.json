@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64652,
+  "name": "Aftertreatment 1 Particulate Sensor Information 1",
+  "acronym": "AFT1PSI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6771,
+      "name": "Aftertreatment 1 Particulate Sensor Resistance"
+    },
+    {
+      "spn": 6772,
+      "name": "Aftertreatment 1 Particulate Sensor Heater State"
+    },
+    {
+      "spn": 6773,
+      "name": "Aftertreatment 1 Particulate Sensor Regeneration Status"
+    },
+    {
+      "spn": 6774,
+      "name": "Aftertreatment 1 Particulate Sensor Regeneration State"
+    },
+    {
+      "spn": 6775,
+      "name": "Aftertreatment 1 Particulate Sensor Active Accumulation Time"
+    },
+    {
+      "spn": 6776,
+      "name": "Aftertreatment 1 Particulate Sensor Time Between Regenerations"
+    }
+  ]
+}

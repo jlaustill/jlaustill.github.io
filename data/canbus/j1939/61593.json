@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61593,
+  "name": "Motor/Generator 3 Inverter Thermal Performance Status",
+  "acronym": "MG3ITPS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22953,
+      "name": "Motor/Generator 3 Inverter Thermal Capability Used"
+    },
+    {
+      "spn": 22954,
+      "name": "Motor/Generator 3 Inverter Thermal Capability Limit"
+    }
+  ]
+}

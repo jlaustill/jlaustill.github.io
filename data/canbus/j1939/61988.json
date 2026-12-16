@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61988,
+  "name": "High Voltage Energy Storage Pack 8 Data 1",
+  "acronym": "HVESP8D1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14203,
+      "name": "HVESP8 Available Discharge Power"
+    },
+    {
+      "spn": 14204,
+      "name": "HVESP8 Available Charge Power"
+    },
+    {
+      "spn": 14205,
+      "name": "HVESP8 Voltage Level"
+    },
+    {
+      "spn": 14206,
+      "name": "HVESP8 Current"
+    }
+  ]
+}

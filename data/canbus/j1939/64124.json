@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64124,
+  "name": "Power Converter 1 Phase Voltage",
+  "acronym": "PC1PV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20709,
+      "name": "Power Converter 1 Phase U Voltage"
+    },
+    {
+      "spn": 20710,
+      "name": "Power Converter 1 Phase V Voltage"
+    },
+    {
+      "spn": 20711,
+      "name": "Power Converter 1 Phase W Voltage"
+    }
+  ]
+}

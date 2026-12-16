@@ -1,0 +1,635 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63839,
+  "name": "OBFCM Vehicle Distance Static Data",
+  "acronym": "OBFCMD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 25020,
+      "name": "OBFCM Vehicle Distance Bin 1"
+    },
+    {
+      "spn": 25021,
+      "name": "OBFCM Vehicle Distance Bin 2"
+    },
+    {
+      "spn": 25022,
+      "name": "OBFCM Vehicle Distance Bin 3"
+    },
+    {
+      "spn": 25023,
+      "name": "OBFCM Vehicle Distance Bin 4"
+    },
+    {
+      "spn": 25024,
+      "name": "OBFCM Vehicle Distance Bin 5"
+    },
+    {
+      "spn": 25025,
+      "name": "OBFCM Vehicle Distance Bin 6"
+    },
+    {
+      "spn": 25026,
+      "name": "OBFCM Vehicle Distance Bin 7"
+    },
+    {
+      "spn": 25027,
+      "name": "OBFCM Vehicle Distance Bin 8"
+    },
+    {
+      "spn": 25028,
+      "name": "OBFCM Vehicle Distance Bin 9"
+    },
+    {
+      "spn": 25029,
+      "name": "OBFCM Vehicle Distance Bin 10"
+    },
+    {
+      "spn": 25030,
+      "name": "OBFCM Vehicle Distance Bin 11"
+    },
+    {
+      "spn": 25031,
+      "name": "OBFCM Vehicle Distance Bin 12"
+    },
+    {
+      "spn": 25032,
+      "name": "OBFCM Vehicle Distance Bin 13"
+    },
+    {
+      "spn": 25033,
+      "name": "OBFCM Vehicle Distance Bin 14"
+    },
+    {
+      "spn": 25034,
+      "name": "OBFCM Vehicle Distance Bin 15"
+    },
+    {
+      "spn": 25035,
+      "name": "OBFCM Vehicle Distance Bin 16"
+    },
+    {
+      "spn": 25036,
+      "name": "OBFCM Vehicle Distance Bin 17"
+    },
+    {
+      "spn": 25037,
+      "name": "OBFCM Vehicle Distance Bin 18"
+    },
+    {
+      "spn": 25038,
+      "name": "OBFCM Vehicle Distance Bin 19"
+    },
+    {
+      "spn": 25039,
+      "name": "OBFCM Vehicle Distance Bin 20"
+    },
+    {
+      "spn": 25040,
+      "name": "OBFCM Vehicle Distance Bin 21"
+    },
+    {
+      "spn": 25041,
+      "name": "OBFCM Vehicle Distance Bin 22"
+    },
+    {
+      "spn": 25042,
+      "name": "OBFCM Vehicle Distance Bin 23"
+    },
+    {
+      "spn": 25043,
+      "name": "OBFCM Vehicle Distance Bin 24"
+    },
+    {
+      "spn": 25044,
+      "name": "OBFCM Vehicle Distance Bin 25"
+    },
+    {
+      "spn": 25045,
+      "name": "OBFCM Vehicle Distance Bin 26"
+    },
+    {
+      "spn": 25046,
+      "name": "OBFCM Vehicle Distance Bin 27"
+    },
+    {
+      "spn": 25047,
+      "name": "OBFCM Vehicle Distance Bin 28"
+    },
+    {
+      "spn": 25048,
+      "name": "OBFCM Vehicle Distance Bin 29"
+    },
+    {
+      "spn": 25049,
+      "name": "OBFCM Vehicle Distance Bin 30"
+    },
+    {
+      "spn": 25050,
+      "name": "OBFCM Vehicle Distance Bin 31"
+    },
+    {
+      "spn": 25051,
+      "name": "OBFCM Vehicle Distance Bin 32"
+    },
+    {
+      "spn": 25052,
+      "name": "OBFCM Vehicle Distance Bin 33"
+    },
+    {
+      "spn": 25053,
+      "name": "OBFCM Vehicle Distance Bin 34"
+    },
+    {
+      "spn": 25054,
+      "name": "OBFCM Vehicle Distance Bin 35"
+    },
+    {
+      "spn": 25055,
+      "name": "OBFCM Vehicle Distance Bin 36"
+    },
+    {
+      "spn": 25056,
+      "name": "OBFCM Vehicle Distance Bin 37"
+    },
+    {
+      "spn": 25057,
+      "name": "OBFCM Vehicle Distance Bin 38"
+    },
+    {
+      "spn": 25058,
+      "name": "OBFCM Vehicle Distance Bin 39"
+    },
+    {
+      "spn": 25059,
+      "name": "OBFCM Vehicle Distance Bin 40"
+    },
+    {
+      "spn": 25060,
+      "name": "OBFCM Vehicle Distance Bin 41"
+    },
+    {
+      "spn": 25061,
+      "name": "OBFCM Vehicle Distance Bin 42"
+    },
+    {
+      "spn": 25062,
+      "name": "OBFCM Vehicle Distance Bin 43"
+    },
+    {
+      "spn": 25063,
+      "name": "OBFCM Vehicle Distance Bin 44"
+    },
+    {
+      "spn": 25064,
+      "name": "OBFCM Vehicle Distance Bin 45"
+    },
+    {
+      "spn": 25065,
+      "name": "OBFCM Vehicle Distance Bin 46"
+    },
+    {
+      "spn": 25066,
+      "name": "OBFCM Vehicle Distance Bin 47"
+    },
+    {
+      "spn": 25067,
+      "name": "OBFCM Vehicle Distance Bin 48"
+    },
+    {
+      "spn": 25068,
+      "name": "OBFCM Vehicle Distance Bin 49"
+    },
+    {
+      "spn": 25069,
+      "name": "OBFCM Vehicle Distance Bin 50"
+    },
+    {
+      "spn": 25070,
+      "name": "OBFCM Vehicle Distance Bin 51"
+    },
+    {
+      "spn": 25071,
+      "name": "OBFCM Vehicle Distance Bin 52"
+    },
+    {
+      "spn": 25072,
+      "name": "OBFCM Vehicle Distance Bin 53"
+    },
+    {
+      "spn": 25073,
+      "name": "OBFCM Vehicle Distance Bin 54"
+    },
+    {
+      "spn": 25074,
+      "name": "OBFCM Vehicle Distance Bin 55"
+    },
+    {
+      "spn": 25075,
+      "name": "OBFCM Vehicle Distance Bin 56"
+    },
+    {
+      "spn": 25076,
+      "name": "OBFCM Vehicle Distance Bin 57"
+    },
+    {
+      "spn": 25077,
+      "name": "OBFCM Vehicle Distance Bin 58"
+    },
+    {
+      "spn": 25078,
+      "name": "OBFCM Vehicle Distance Bin 59"
+    },
+    {
+      "spn": 25079,
+      "name": "OBFCM Vehicle Distance Bin 60"
+    },
+    {
+      "spn": 25080,
+      "name": "OBFCM Vehicle Distance Bin 61"
+    },
+    {
+      "spn": 25081,
+      "name": "OBFCM Vehicle Distance Bin 62"
+    },
+    {
+      "spn": 25082,
+      "name": "OBFCM Vehicle Distance Bin 63"
+    },
+    {
+      "spn": 25083,
+      "name": "OBFCM Vehicle Distance Bin 64"
+    },
+    {
+      "spn": 25084,
+      "name": "OBFCM Vehicle Distance Bin 65"
+    },
+    {
+      "spn": 25085,
+      "name": "OBFCM Vehicle Distance Bin 66"
+    },
+    {
+      "spn": 25086,
+      "name": "OBFCM Vehicle Distance Bin 67"
+    },
+    {
+      "spn": 25087,
+      "name": "OBFCM Vehicle Distance Bin 68"
+    },
+    {
+      "spn": 25088,
+      "name": "OBFCM Vehicle Distance Bin 69"
+    },
+    {
+      "spn": 25089,
+      "name": "OBFCM Vehicle Distance Bin 70"
+    },
+    {
+      "spn": 25090,
+      "name": "OBFCM Vehicle Distance Bin 71"
+    },
+    {
+      "spn": 25091,
+      "name": "OBFCM Vehicle Distance Bin 72"
+    },
+    {
+      "spn": 25092,
+      "name": "OBFCM Vehicle Distance Bin 73"
+    },
+    {
+      "spn": 25093,
+      "name": "OBFCM Vehicle Distance Bin 74"
+    },
+    {
+      "spn": 25094,
+      "name": "OBFCM Vehicle Distance Bin 75"
+    },
+    {
+      "spn": 25095,
+      "name": "OBFCM Vehicle Distance Bin 76"
+    },
+    {
+      "spn": 25096,
+      "name": "OBFCM Vehicle Distance Bin 77"
+    },
+    {
+      "spn": 25097,
+      "name": "OBFCM Vehicle Distance Bin 78"
+    },
+    {
+      "spn": 25098,
+      "name": "OBFCM Vehicle Distance Bin 79"
+    },
+    {
+      "spn": 25099,
+      "name": "OBFCM Vehicle Distance Bin 80"
+    },
+    {
+      "spn": 25100,
+      "name": "OBFCM Vehicle Distance Bin 81"
+    },
+    {
+      "spn": 25101,
+      "name": "OBFCM Vehicle Distance Bin 82"
+    },
+    {
+      "spn": 25102,
+      "name": "OBFCM Vehicle Distance Bin 83"
+    },
+    {
+      "spn": 25103,
+      "name": "OBFCM Vehicle Distance Bin 84"
+    },
+    {
+      "spn": 25104,
+      "name": "OBFCM Vehicle Distance Bin 85"
+    },
+    {
+      "spn": 25105,
+      "name": "OBFCM Vehicle Distance Bin 86"
+    },
+    {
+      "spn": 25106,
+      "name": "OBFCM Vehicle Distance Bin 87"
+    },
+    {
+      "spn": 25107,
+      "name": "OBFCM Vehicle Distance Bin 88"
+    },
+    {
+      "spn": 25108,
+      "name": "OBFCM Vehicle Distance Bin 89"
+    },
+    {
+      "spn": 25109,
+      "name": "OBFCM Vehicle Distance Bin 90"
+    },
+    {
+      "spn": 25110,
+      "name": "OBFCM Vehicle Distance Bin 91"
+    },
+    {
+      "spn": 25111,
+      "name": "OBFCM Vehicle Distance Bin 92"
+    },
+    {
+      "spn": 25112,
+      "name": "OBFCM Vehicle Distance Bin 93"
+    },
+    {
+      "spn": 25113,
+      "name": "OBFCM Vehicle Distance Bin 94"
+    },
+    {
+      "spn": 25114,
+      "name": "OBFCM Vehicle Distance Bin 95"
+    },
+    {
+      "spn": 25115,
+      "name": "OBFCM Vehicle Distance Bin 96"
+    },
+    {
+      "spn": 25116,
+      "name": "OBFCM Vehicle Distance Bin 97"
+    },
+    {
+      "spn": 25117,
+      "name": "OBFCM Vehicle Distance Bin 98"
+    },
+    {
+      "spn": 25118,
+      "name": "OBFCM Vehicle Distance Bin 99"
+    },
+    {
+      "spn": 25119,
+      "name": "OBFCM Vehicle Distance Bin 100"
+    },
+    {
+      "spn": 25120,
+      "name": "OBFCM Vehicle Distance Bin 101"
+    },
+    {
+      "spn": 25121,
+      "name": "OBFCM Vehicle Distance Bin 102"
+    },
+    {
+      "spn": 25122,
+      "name": "OBFCM Vehicle Distance Bin 103"
+    },
+    {
+      "spn": 25123,
+      "name": "OBFCM Vehicle Distance Bin 104"
+    },
+    {
+      "spn": 25124,
+      "name": "OBFCM Vehicle Distance Bin 105"
+    },
+    {
+      "spn": 25125,
+      "name": "OBFCM Vehicle Distance Bin 106"
+    },
+    {
+      "spn": 25126,
+      "name": "OBFCM Vehicle Distance Bin 107"
+    },
+    {
+      "spn": 25127,
+      "name": "OBFCM Vehicle Distance Bin 108"
+    },
+    {
+      "spn": 25128,
+      "name": "OBFCM Vehicle Distance Bin 109"
+    },
+    {
+      "spn": 25129,
+      "name": "OBFCM Vehicle Distance Bin 110"
+    },
+    {
+      "spn": 25130,
+      "name": "OBFCM Vehicle Distance Bin 111"
+    },
+    {
+      "spn": 25131,
+      "name": "OBFCM Vehicle Distance Bin 112"
+    },
+    {
+      "spn": 25132,
+      "name": "OBFCM Vehicle Distance Bin 113"
+    },
+    {
+      "spn": 25133,
+      "name": "OBFCM Vehicle Distance Bin 114"
+    },
+    {
+      "spn": 25134,
+      "name": "OBFCM Vehicle Distance Bin 115"
+    },
+    {
+      "spn": 25135,
+      "name": "OBFCM Vehicle Distance Bin 116"
+    },
+    {
+      "spn": 25136,
+      "name": "OBFCM Vehicle Distance Bin 117"
+    },
+    {
+      "spn": 25137,
+      "name": "OBFCM Vehicle Distance Bin 118"
+    },
+    {
+      "spn": 25138,
+      "name": "OBFCM Vehicle Distance Bin 119"
+    },
+    {
+      "spn": 25139,
+      "name": "OBFCM Vehicle Distance Bin 120"
+    },
+    {
+      "spn": 25140,
+      "name": "OBFCM Vehicle Distance Bin 121"
+    },
+    {
+      "spn": 25141,
+      "name": "OBFCM Vehicle Distance Bin 122"
+    },
+    {
+      "spn": 25142,
+      "name": "OBFCM Vehicle Distance Bin 123"
+    },
+    {
+      "spn": 25143,
+      "name": "OBFCM Vehicle Distance Bin 124"
+    },
+    {
+      "spn": 25144,
+      "name": "OBFCM Vehicle Distance Bin 125"
+    },
+    {
+      "spn": 25145,
+      "name": "OBFCM Vehicle Distance Bin 126"
+    },
+    {
+      "spn": 25146,
+      "name": "OBFCM Vehicle Distance Bin 127"
+    },
+    {
+      "spn": 25147,
+      "name": "OBFCM Vehicle Distance Bin 128"
+    },
+    {
+      "spn": 25148,
+      "name": "OBFCM Vehicle Distance Bin 129"
+    },
+    {
+      "spn": 25149,
+      "name": "OBFCM Vehicle Distance Bin 130"
+    },
+    {
+      "spn": 25150,
+      "name": "OBFCM Vehicle Distance Bin 131"
+    },
+    {
+      "spn": 25151,
+      "name": "OBFCM Vehicle Distance Bin 132"
+    },
+    {
+      "spn": 25152,
+      "name": "OBFCM Vehicle Distance Bin 133"
+    },
+    {
+      "spn": 25153,
+      "name": "OBFCM Vehicle Distance Bin 134"
+    },
+    {
+      "spn": 25154,
+      "name": "OBFCM Vehicle Distance Bin 135"
+    },
+    {
+      "spn": 25155,
+      "name": "OBFCM Vehicle Distance Bin 136"
+    },
+    {
+      "spn": 25156,
+      "name": "OBFCM Vehicle Distance Bin 137"
+    },
+    {
+      "spn": 25157,
+      "name": "OBFCM Vehicle Distance Bin 138"
+    },
+    {
+      "spn": 25158,
+      "name": "OBFCM Vehicle Distance Bin 139"
+    },
+    {
+      "spn": 25159,
+      "name": "OBFCM Vehicle Distance Bin 140"
+    },
+    {
+      "spn": 25160,
+      "name": "OBFCM Vehicle Distance Bin 141"
+    },
+    {
+      "spn": 25161,
+      "name": "OBFCM Vehicle Distance Bin 142"
+    },
+    {
+      "spn": 25162,
+      "name": "OBFCM Vehicle Distance Bin 143"
+    },
+    {
+      "spn": 25163,
+      "name": "OBFCM Vehicle Distance Bin 144"
+    },
+    {
+      "spn": 25164,
+      "name": "OBFCM Vehicle Distance Bin 145"
+    },
+    {
+      "spn": 25165,
+      "name": "OBFCM Vehicle Distance Bin 146"
+    },
+    {
+      "spn": 25166,
+      "name": "OBFCM Vehicle Distance Bin 147"
+    },
+    {
+      "spn": 25167,
+      "name": "OBFCM Vehicle Distance Bin 148"
+    },
+    {
+      "spn": 25168,
+      "name": "OBFCM Vehicle Distance Bin 149"
+    },
+    {
+      "spn": 25169,
+      "name": "OBFCM Vehicle Distance Bin 150"
+    },
+    {
+      "spn": 25170,
+      "name": "OBFCM Vehicle Distance Bin 151"
+    },
+    {
+      "spn": 25171,
+      "name": "OBFCM Vehicle Distance Bin 152"
+    },
+    {
+      "spn": 25172,
+      "name": "OBFCM Vehicle Distance Bin 153"
+    },
+    {
+      "spn": 25173,
+      "name": "OBFCM Vehicle Distance Bin 154"
+    },
+    {
+      "spn": 25174,
+      "name": "OBFCM Vehicle Distance Bin 155"
+    }
+  ]
+}

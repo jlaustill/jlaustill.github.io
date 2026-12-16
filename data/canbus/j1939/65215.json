@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65215,
+  "name": "Wheel Speed Information",
+  "acronym": "EBC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 904,
+      "name": "Front Axle Speed",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "Average speed of the two front wheels."
+    },
+    {
+      "spn": 905,
+      "name": "Relative Speed; Front Axle, Left Wheel",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.0625,
+      "offset": -7.8125,
+      "unit": "km/h",
+      "min": -7.8125,
+      "max": 7.8125,
+      "description": "Speed of the left wheel on the front axle, relative to the front axle speed (SPN 904)."
+    },
+    {
+      "spn": 906,
+      "name": "Relative Speed; Front Axle, Right Wheel",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.0625,
+      "offset": -7.8125,
+      "unit": "km/h",
+      "min": -7.8125,
+      "max": 7.8125,
+      "description": "Speed of the right wheel on the front axle, relative to the front axle speed (SPN 904)."
+    },
+    {
+      "spn": 907,
+      "name": "Relative Speed; Rear Axle #1, Left Wheel",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.0625,
+      "offset": -7.8125,
+      "unit": "km/h",
+      "min": -7.8125,
+      "max": 7.8125,
+      "description": "Speed of the left wheel on rear axle #1, relative to the front axle speed (SPN 904)."
+    },
+    {
+      "spn": 908,
+      "name": "Relative Speed; Rear Axle #1, Right Wheel",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.0625,
+      "offset": -7.8125,
+      "unit": "km/h",
+      "min": -7.8125,
+      "max": 7.8125,
+      "description": "Speed of the right wheel on rear axle #1, relative to the front axle speed (SPN 904)."
+    },
+    {
+      "spn": 909,
+      "name": "Relative Speed; Rear Axle #2, Left Wheel",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.0625,
+      "offset": -7.8125,
+      "unit": "km/h",
+      "min": -7.8125,
+      "max": 7.8125,
+      "description": "Speed of the left wheel on rear axle #2, relative to the front axle speed (SPN 904)."
+    },
+    {
+      "spn": 910,
+      "name": "Relative Speed; Rear Axle #2, Right Wheel",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.0625,
+      "offset": -7.8125,
+      "unit": "km/h",
+      "min": -7.8125,
+      "max": 7.8125,
+      "description": "Speed of the right wheel on rear axle #2, relative to the front axle speed (SPN 904)."
+    }
+  ]
+}

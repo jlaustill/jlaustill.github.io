@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64287,
+  "name": "Motor/Generator 5 Inverter Limits Request Mechanical",
+  "acronym": "MG5ILRM",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12075,
+      "name": "Motor/Generator 5 Inverter Limits Request Mechanical CRC"
+    },
+    {
+      "spn": 12076,
+      "name": "Motor/Generator 5 Inverter Limits Request Mechanical Counter"
+    },
+    {
+      "spn": 12077,
+      "name": "Motor/Generator 5 Inverter Limits Request Torque Maximum"
+    },
+    {
+      "spn": 12078,
+      "name": "Motor/Generator 5 Inverter Limits Request Torque Minimum"
+    },
+    {
+      "spn": 12079,
+      "name": "Motor/Generator 5 Inverter Limits Request Speed Maximum"
+    },
+    {
+      "spn": 12080,
+      "name": "Motor/Generator 5 Inverter Limits Request Speed Minimum"
+    }
+  ]
+}

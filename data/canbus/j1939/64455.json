@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64455,
+  "name": "DC/DC Converter 2 Temperatures",
+  "acronym": "DCDC2T",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8936,
+      "name": "DC/DC 2 Converter Temperature"
+    },
+    {
+      "spn": 8937,
+      "name": "DC/DC 2 Converter Electronic Filter Temperature"
+    },
+    {
+      "spn": 8938,
+      "name": "DC/DC 2 Power Electronics Temperature"
+    },
+    {
+      "spn": 8939,
+      "name": "DC/DC 2 Coolant  In Temperature"
+    },
+    {
+      "spn": 8940,
+      "name": "DC/DC 2 Coolant Out Temperature"
+    }
+  ]
+}

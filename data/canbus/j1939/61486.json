@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61486,
+  "name": "Engine Turbocharger Control 1",
+  "acronym": "ETCC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Engine speed dependent",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5386,
+      "name": "Engine Turbocharger Wastegate Actuator 1 Command",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Command to turbocharger wastegate actuator 1, normalized to percent, where 0% nominally is fully closed (no flow) and 100% is fully open (maximum flow)."
+    },
+    {
+      "spn": 5387,
+      "name": "Engine Turbocharger Wastegate Actuator 2 Command",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Command to turbocharger wastegate actuator 2, normalized to percent, where 0% nominally is fully closed (no flow) and 100% is fully open (maximum flow)."
+    },
+    {
+      "spn": 649,
+      "name": "Engine Exhaust Back Pressure Regulator Control Command",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Control command to the engine exhaust back pressure regulator, in percent. 100% means the regulator is fully closed and gives the maximum restriction to exhaust gas flow from the engine. 0% means it is fully open and gives the minimum available restriction."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65101,
+  "name": "Total Averaged Information",
+  "acronym": "TAVG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1834,
+      "name": "Engine Total Average Fuel Rate",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "L/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Average fuel rate over the life of the engine: total fuel used divided by total engine hours."
+    },
+    {
+      "spn": 1835,
+      "name": "Engine Total Average Fuel Economy",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001953125,
+      "offset": 0,
+      "unit": "km/L",
+      "min": 0,
+      "max": 125.5,
+      "description": "Average fuel economy over the life of the engine: total vehicle distance divided by total fuel used."
+    }
+  ]
+}

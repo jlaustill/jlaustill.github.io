@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62162,
+  "name": "High Voltage Energy Storage Pack 19 Module Status 1",
+  "acronym": "HVESP19MS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16473,
+      "name": "HVESP19 Module 1 Operational Status"
+    },
+    {
+      "spn": 16474,
+      "name": "HVESP19 Module 2 Operational Status"
+    },
+    {
+      "spn": 16475,
+      "name": "HVESP19 Module 3 Operational Status"
+    },
+    {
+      "spn": 16476,
+      "name": "HVESP19 Module 4 Operational Status"
+    },
+    {
+      "spn": 16477,
+      "name": "HVESP19 Module 5 Operational Status"
+    },
+    {
+      "spn": 16478,
+      "name": "HVESP19 Module 6 Operational Status"
+    },
+    {
+      "spn": 16479,
+      "name": "HVESP19 Module 7 Operational Status"
+    },
+    {
+      "spn": 16480,
+      "name": "HVESP19 Module 8 Operational Status"
+    },
+    {
+      "spn": 16481,
+      "name": "HVESP19 Module 9 Operational Status"
+    },
+    {
+      "spn": 16482,
+      "name": "HVESP19 Module 10 Operational Status"
+    },
+    {
+      "spn": 16483,
+      "name": "HVESP19 Module 11 Operational Status"
+    },
+    {
+      "spn": 16484,
+      "name": "HVESP19 Module 12 Operational Status"
+    },
+    {
+      "spn": 16485,
+      "name": "HVESP19 Module 13 Operational Status"
+    },
+    {
+      "spn": 16486,
+      "name": "HVESP19 Module 14 Operational Status"
+    },
+    {
+      "spn": 16487,
+      "name": "HVESP19 Module 15 Operational Status"
+    },
+    {
+      "spn": 16488,
+      "name": "HVESP19 Module 16 Operational Status"
+    },
+    {
+      "spn": 16489,
+      "name": "HVESP19 Module 17 Operational Status"
+    },
+    {
+      "spn": 16490,
+      "name": "HVESP19 Module 18 Operational Status"
+    },
+    {
+      "spn": 16491,
+      "name": "HVESP19 Module 19 Operational Status"
+    },
+    {
+      "spn": 16492,
+      "name": "HVESP19 Module 20 Operational Status"
+    },
+    {
+      "spn": 16493,
+      "name": "HVESP19 Module 21 Operational Status"
+    },
+    {
+      "spn": 16494,
+      "name": "HVESP19 Module 22 Operational Status"
+    },
+    {
+      "spn": 16495,
+      "name": "HVESP19 Module 23 Operational Status"
+    },
+    {
+      "spn": 16496,
+      "name": "HVESP19 Module 24 Operational Status"
+    },
+    {
+      "spn": 16497,
+      "name": "HVESP19 Module 25 Operational Status"
+    },
+    {
+      "spn": 16498,
+      "name": "HVESP19 Module 26 Operational Status"
+    },
+    {
+      "spn": 16499,
+      "name": "HVESP19 Module 27 Operational Status"
+    },
+    {
+      "spn": 16500,
+      "name": "HVESP19 Module 28 Operational Status"
+    },
+    {
+      "spn": 16501,
+      "name": "HVESP19 Module 29 Operational Status"
+    },
+    {
+      "spn": 16502,
+      "name": "HVESP19 Module 30 Operational Status"
+    },
+    {
+      "spn": 16503,
+      "name": "HVESP19 Module 31 Operational Status"
+    },
+    {
+      "spn": 16504,
+      "name": "HVESP19 Module 32 Operational Status"
+    }
+  ]
+}

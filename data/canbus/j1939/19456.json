@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 19456,
+  "name": "Electrified Accessory Engine Coolant Pump Command",
+  "acronym": "EAECPC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20171,
+      "name": "Engine Coolant Electric Pump Enable Command"
+    },
+    {
+      "spn": 20172,
+      "name": "Engine Coolant Electric Pump Power Hold"
+    },
+    {
+      "spn": 20173,
+      "name": "Engine Coolant Electric Pump Drive Source"
+    },
+    {
+      "spn": 20174,
+      "name": "Engine Coolant Electric Pump Speed Command"
+    },
+    {
+      "spn": 20175,
+      "name": "Engine Coolant Electric Pump Percent Speed"
+    }
+  ]
+}

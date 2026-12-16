@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64117,
+  "name": "Power Converter 2 Reference 2",
+  "acronym": "PC2IR2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20676,
+      "name": "Power Converter 2 Reference 2 CRC"
+    },
+    {
+      "spn": 20677,
+      "name": "Power Converter 2 Reference 2 Counter"
+    },
+    {
+      "spn": 20678,
+      "name": "Power Converter 2 Reference Current"
+    },
+    {
+      "spn": 20679,
+      "name": "Power Converter 2 Reference Voltage"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64447,
+  "name": "DC/DC Converter 3 Configuration 1",
+  "acronym": "DCDC3CFG1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8979,
+      "name": "DC/DC 3 High Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 8980,
+      "name": "DC/DC 3 High Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8981,
+      "name": "DC/DC 3 High Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8982,
+      "name": "DC/DC 3 Low Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 8983,
+      "name": "DC/DC 3 Low Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8984,
+      "name": "DC/DC 3 Low Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8985,
+      "name": "DC/DC 3 SLI Battery Terminal Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8986,
+      "name": "DC/DC 3 SLI Battery Terminal Charge Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8987,
+      "name": "DC/DC 3 SLI Battery Temperature Maximum Limit Setting"
+    },
+    {
+      "spn": 9521,
+      "name": "DC/DC 3 Low Side Voltage Buck Default Setting"
+    },
+    {
+      "spn": 23788,
+      "name": "DC/DC 3 Low Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 23789,
+      "name": "DC/DC 3 High Side Current Minimum Limit Setting"
+    }
+  ]
+}

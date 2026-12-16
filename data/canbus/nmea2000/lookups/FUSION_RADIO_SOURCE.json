@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_RADIO_SOURCE",
+  "kind": "states",
+  "values": {
+    "0": "AM",
+    "1": "FM"
+  }
+}

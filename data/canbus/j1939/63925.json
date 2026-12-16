@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63925,
+  "name": "Alternator Information 2",
+  "acronym": "AS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23893,
+      "name": "Alternator Setpoint Voltage Feedback"
+    },
+    {
+      "spn": 23894,
+      "name": "Alternator Output Voltage"
+    },
+    {
+      "spn": 23895,
+      "name": "Alternator Voltage Regulator Temperature"
+    },
+    {
+      "spn": 23896,
+      "name": "Alternator Excitation Current"
+    },
+    {
+      "spn": 23897,
+      "name": "Alternator Excitation Duty Cycle"
+    }
+  ]
+}

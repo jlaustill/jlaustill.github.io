@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62277,
+  "name": "Genset Frequency Limitation",
+  "acronym": "GFL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21264,
+      "name": "Limited Frequency Sensitive Mode Real Power Setpoint"
+    },
+    {
+      "spn": 21266,
+      "name": "Frequency Sensitive Mode Real Power Setpoint"
+    },
+    {
+      "spn": 21267,
+      "name": "Generator Frequency Offset Setpoint"
+    },
+    {
+      "spn": 21263,
+      "name": "Limited Frequency Sensitive Mode Status"
+    },
+    {
+      "spn": 21265,
+      "name": "Frequency Sensitive Mode Status"
+    },
+    {
+      "spn": 22274,
+      "name": "Limited Frequency Sensitive Mode Overfrequency Enable Status"
+    },
+    {
+      "spn": 22275,
+      "name": "Limited Frequency Sensitive Mode Underfrequency Enable Status"
+    },
+    {
+      "spn": 22276,
+      "name": "Limited Frequency Sensitive Mode Overfrequency Enable Status Deactivation Threshold Reset Status"
+    },
+    {
+      "spn": 22277,
+      "name": "Frequency Sensitive Mode Enable Status"
+    }
+  ]
+}

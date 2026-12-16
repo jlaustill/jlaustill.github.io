@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 20992,
+  "name": "Daily Data Transfer",
+  "acronym": "DDT",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12973,
+      "name": "Daily Message Instance"
+    },
+    {
+      "spn": 12974,
+      "name": "Daily Message Instances Remaining"
+    },
+    {
+      "spn": 12975,
+      "name": "Daily Data Manufacturer ID"
+    },
+    {
+      "spn": 12976,
+      "name": "Daily Data Set ID"
+    },
+    {
+      "spn": 12977,
+      "name": "Daily Data"
+    }
+  ]
+}

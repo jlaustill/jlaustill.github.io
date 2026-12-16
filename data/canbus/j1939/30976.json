@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 30976,
+  "name": "Electrified Accessory Propulsion Motor Oil Pump Command",
+  "acronym": "EAPMOPC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7991,
+      "name": "Propulsion Motor Oil Pump Enable Command"
+    },
+    {
+      "spn": 7992,
+      "name": "Propulsion Motor Oil Pump Power Hold"
+    },
+    {
+      "spn": 7993,
+      "name": "Propulsion Motor Oil Pump Speed Command"
+    },
+    {
+      "spn": 7994,
+      "name": "Propulsion Motor Oil Pump Percent Speed Command"
+    },
+    {
+      "spn": 23529,
+      "name": "Electrified Accessory Propulsion Motor Oil Pump Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23530,
+      "name": "Electrified Accessory Propulsion Motor Oil Pump Command Counter"
+    },
+    {
+      "spn": 23531,
+      "name": "Electrified Accessory Propulsion Motor Oil Pump Command CRC"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64353,
+  "name": "Vehicle Fire Suppression System Module 3 Auxiliary Data",
+  "acronym": "VFSSM3AUX",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10957,
+      "name": "VFSS Module 3 Heat Zone 1 Data"
+    },
+    {
+      "spn": 10958,
+      "name": "VFSS Module 3 Heat Zone 2 Data"
+    },
+    {
+      "spn": 10959,
+      "name": "VFSS Module 3 Release Zone 1 Data"
+    },
+    {
+      "spn": 10960,
+      "name": "VFSS Module 3 Release Zone 2 Data"
+    },
+    {
+      "spn": 10961,
+      "name": "VFSS Module 3 Pressure Switch 1 Data"
+    },
+    {
+      "spn": 10962,
+      "name": "VFSS Module 3 Pressure Switch 2 Data"
+    },
+    {
+      "spn": 10963,
+      "name": "VFSS Module 3 Primary Power Voltage"
+    },
+    {
+      "spn": 10964,
+      "name": "VFSS Module 3 Secondary Power Voltage"
+    }
+  ]
+}

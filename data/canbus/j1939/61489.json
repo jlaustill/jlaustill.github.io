@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61489,
+  "name": "Wand Sensor",
+  "acronym": "WAND",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5821,
+      "name": "Wand Angle"
+    },
+    {
+      "spn": 5822,
+      "name": "Wand Sensor Figure of Merit"
+    }
+  ]
+}

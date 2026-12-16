@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61885,
+  "name": "High Voltage Energy Storage Pack 4 Status 2",
+  "acronym": "HVESP4S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11386,
+      "name": "HVESP4 Discharge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 11387,
+      "name": "HVESP4 Discharge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 11388,
+      "name": "HVESP4 Discharge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 11389,
+      "name": "HVESP4 Discharge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 11390,
+      "name": "HVESP4 Discharge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 11391,
+      "name": "HVESP4 Discharge Power Limit Due to an Undefined Cause"
+    },
+    {
+      "spn": 11392,
+      "name": "HVESP4 Charge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 11393,
+      "name": "HVESP4 Charge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 11394,
+      "name": "HVESP4 Charge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 11395,
+      "name": "HVESP4 Charge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 11396,
+      "name": "HVESP4 Charge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 11397,
+      "name": "HVESP4 Charge Power Limit Due to an Undefined Cause"
+    }
+  ]
+}

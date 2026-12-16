@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64030,
+  "name": "High Voltage Bus Contactor Status 1",
+  "acronym": "HVBCS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21531,
+      "name": "High-Voltage Bus Interface 1 Positive Contactor State"
+    },
+    {
+      "spn": 21532,
+      "name": "High-Voltage Bus Interface 1 Negative Contactor State"
+    },
+    {
+      "spn": 21538,
+      "name": "High-Voltage Bus Interface 2 Positive Contactor State"
+    },
+    {
+      "spn": 21539,
+      "name": "High-Voltage Bus Interface 2 Negative Contactor State"
+    },
+    {
+      "spn": 21545,
+      "name": "High-Voltage Bus Interface 3 Positive Contactor State"
+    },
+    {
+      "spn": 21546,
+      "name": "High-Voltage Bus Interface 3 Negative Contactor State"
+    },
+    {
+      "spn": 21552,
+      "name": "High-Voltage Bus Interface 4 Positive Contactor State"
+    },
+    {
+      "spn": 21553,
+      "name": "High-Voltage Bus Interface 4 Negative Contactor State"
+    },
+    {
+      "spn": 21559,
+      "name": "High-Voltage Bus Interface 5 Positive Contactor State"
+    },
+    {
+      "spn": 21560,
+      "name": "High-Voltage Bus Interface 5 Negative Contactor State"
+    },
+    {
+      "spn": 21566,
+      "name": "High-Voltage Bus Interface 6 Positive Contactor State"
+    },
+    {
+      "spn": 21567,
+      "name": "High-Voltage Bus Interface 6 Negative Contactor State"
+    },
+    {
+      "spn": 21573,
+      "name": "High-Voltage Bus Interface 7 Positive Contactor State"
+    },
+    {
+      "spn": 21574,
+      "name": "High-Voltage Bus Interface 7 Negative Contactor State"
+    },
+    {
+      "spn": 21580,
+      "name": "High-Voltage Bus Interface 8 Positive Contactor State"
+    },
+    {
+      "spn": 21581,
+      "name": "High-Voltage Bus Interface 8 Negative Contactor State"
+    },
+    {
+      "spn": 21587,
+      "name": "High-Voltage Bus Interface 9 Positive Contactor State"
+    },
+    {
+      "spn": 21588,
+      "name": "High-Voltage Bus Interface 9 Negative Contactor State"
+    },
+    {
+      "spn": 21594,
+      "name": "High-Voltage Bus Interface 10 Positive Contactor State"
+    },
+    {
+      "spn": 21595,
+      "name": "High-Voltage Bus Interface 10 Negative Contactor State"
+    },
+    {
+      "spn": 21601,
+      "name": "High-Voltage Bus Interface 11 Positive Contactor State"
+    },
+    {
+      "spn": 21602,
+      "name": "High-Voltage Bus Interface 11 Negative Contactor State"
+    },
+    {
+      "spn": 21608,
+      "name": "High-Voltage Bus Interface 12 Positive Contactor State"
+    },
+    {
+      "spn": 21609,
+      "name": "High-Voltage Bus Interface 12 Negative Contactor State"
+    },
+    {
+      "spn": 22786,
+      "name": "HVBCS1 Embedded Integrity Support"
+    },
+    {
+      "spn": 22787,
+      "name": "HVBCS1 Counter"
+    },
+    {
+      "spn": 22788,
+      "name": "HVBCS1 CRC"
+    }
+  ]
+}

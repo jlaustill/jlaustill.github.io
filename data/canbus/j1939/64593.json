@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64593,
+  "name": "Air Suspension Control 7",
+  "acronym": "ASC7",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6843,
+      "name": "Lift Axle 1 Status"
+    },
+    {
+      "spn": 6844,
+      "name": "Lift Axle 2 Status"
+    },
+    {
+      "spn": 12298,
+      "name": "Lift Axle 3 Status"
+    },
+    {
+      "spn": 12299,
+      "name": "Lift Axle 4 Status"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_AP_MODE",
+  "kind": "states",
+  "values": {
+    "2": "Heading",
+    "3": "Wind",
+    "10": "Nav",
+    "11": "No Drift"
+  }
+}

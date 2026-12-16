@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64994,
+  "name": "Supply Pressure Demand",
+  "acronym": "SPR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1 s, when active",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2603,
+      "name": "Pneumatic Supply Pressure Request",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 8,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 2000,
+      "description": "Command signal to influence the pneumatic pressure in the main reservoir. It is the setpoint for SPN 46."
+    },
+    {
+      "spn": 2604,
+      "name": "Parking and/or Trailer Air Pressure Request",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 8,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 2000,
+      "description": "Command signal influencing the pneumatic pressure of the parking brake circuit or reservoir and/or of the trailer supply. It is the setpoint for SPN 1086."
+    },
+    {
+      "spn": 2605,
+      "name": "Service Brake Air Pressure Request, Circuit #1",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 8,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 2000,
+      "description": "Command signal to influence the pneumatic pressure in service brake circuit or reservoir #1. It is the setpoint for SPN 1087."
+    },
+    {
+      "spn": 2606,
+      "name": "Service Brake Air Pressure Request, Circuit #2",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 8,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 2000,
+      "description": "Command signal to influence the pneumatic pressure in service brake circuit or reservoir #2. It is the setpoint for SPN 1088."
+    },
+    {
+      "spn": 2607,
+      "name": "Auxiliary Equipment Supply Pressure Request",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 8,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 2000,
+      "description": "Command signal to influence the pneumatic pressure in the auxiliary circuit. It is the setpoint for SPN 1089."
+    },
+    {
+      "spn": 2608,
+      "name": "Air Suspension Supply Pressure Request",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 8,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 2000,
+      "description": "Command signal to influence the pneumatic pressure in the circuit of the electronically controlled air suspension system. It is the setpoint for SPN 1090."
+    }
+  ]
+}

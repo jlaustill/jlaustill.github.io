@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63845,
+  "name": "Engine VVT System Data",
+  "acronym": "EVVT",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24685,
+      "name": "Engine VVT Intake Valve Camshaft Commanded Timing Offset"
+    },
+    {
+      "spn": 24686,
+      "name": "Engine VVT Intake Valve Camshaft Timing Offset Position"
+    },
+    {
+      "spn": 24687,
+      "name": "Engine VVT Exhaust Valve Camshaft Commanded Timing Offset"
+    },
+    {
+      "spn": 24688,
+      "name": "Engine VVT Exhaust Valve Camshaft Timing Offset Position"
+    }
+  ]
+}

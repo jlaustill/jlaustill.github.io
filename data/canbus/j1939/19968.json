@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 19968,
+  "name": "FD Transport Protocol - Data Transfer",
+  "acronym": "FD.TP.DT",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-22",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13195,
+      "name": "Session Number"
+    },
+    {
+      "spn": 13196,
+      "name": "DT Format Indicator"
+    },
+    {
+      "spn": 13197,
+      "name": "Segment Number"
+    },
+    {
+      "spn": 13198,
+      "name": "Segmented Data"
+    }
+  ]
+}

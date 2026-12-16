@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65240,
+  "id": "isoCommandedAddress",
+  "name": "ISO Commanded Address",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "iso",
+  "lengthBytes": 9,
+  "complete": false,
+  "missing": [
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Unique Number",
+      "startBit": 0,
+      "bitLength": 21,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "ISO Identity Number."
+    },
+    {
+      "name": "Manufacturer Code",
+      "startBit": 21,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE"
+    },
+    {
+      "name": "Device Instance Lower",
+      "startBit": 32,
+      "bitLength": 3,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 7,
+      "description": "ISO ECU Instance."
+    },
+    {
+      "name": "Device Instance Upper",
+      "startBit": 35,
+      "bitLength": 5,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 31,
+      "description": "ISO Function Instance."
+    },
+    {
+      "name": "Device Function",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "DEVICE_FUNCTION",
+      "lookupDependsOn": "Device Class",
+      "description": "ISO Function."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 48,
+      "bitLength": 1,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Device Class",
+      "startBit": 49,
+      "bitLength": 7,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 125,
+      "lookup": "DEVICE_CLASS"
+    },
+    {
+      "name": "System Instance",
+      "startBit": 56,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "ISO Device Class Instance."
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 60,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 63,
+      "bitLength": 1,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "New Source Address",
+      "startBit": 64,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    }
+  ],
+  "explanation": "ISO 11783 message that assigns a network address to a node. The NAME in the data portion must match the NAME of the node whose address is to be set. ISO 11783-5 requires sending it with the BAM Transport Protocol method. The correct response to this message is defined in ISO 11783-5."
+}

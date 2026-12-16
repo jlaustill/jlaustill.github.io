@@ -1,0 +1,593 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 42752,
+  "name": "Auxiliary Input/Output Status 2",
+  "acronym": "AUXIO2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Manufacturer defined, not faster than 100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3843,
+      "name": "Auxiliary I/O #20",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3842,
+      "name": "Auxiliary I/O #19",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3841,
+      "name": "Auxiliary I/O #18",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3840,
+      "name": "Auxiliary I/O #17",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3847,
+      "name": "Auxiliary I/O #24",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3846,
+      "name": "Auxiliary I/O #23",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3845,
+      "name": "Auxiliary I/O #22",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3844,
+      "name": "Auxiliary I/O #21",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3851,
+      "name": "Auxiliary I/O #28",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3850,
+      "name": "Auxiliary I/O #27",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3849,
+      "name": "Auxiliary I/O #26",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3848,
+      "name": "Auxiliary I/O #25",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3855,
+      "name": "Auxiliary I/O #32",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3854,
+      "name": "Auxiliary I/O #31",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3853,
+      "name": "Auxiliary I/O #30",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3852,
+      "name": "Auxiliary I/O #29",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3859,
+      "name": "Auxiliary I/O #36",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3858,
+      "name": "Auxiliary I/O #35",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3857,
+      "name": "Auxiliary I/O #34",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3856,
+      "name": "Auxiliary I/O #33",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3863,
+      "name": "Auxiliary I/O #40",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3862,
+      "name": "Auxiliary I/O #39",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3861,
+      "name": "Auxiliary I/O #38",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3860,
+      "name": "Auxiliary I/O #37",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3867,
+      "name": "Auxiliary I/O #44",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3866,
+      "name": "Auxiliary I/O #43",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3865,
+      "name": "Auxiliary I/O #42",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3864,
+      "name": "Auxiliary I/O #41",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3871,
+      "name": "Auxiliary I/O #48",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3870,
+      "name": "Auxiliary I/O #47",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3869,
+      "name": "Auxiliary I/O #46",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    },
+    {
+      "spn": 3868,
+      "name": "Auxiliary I/O #45",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error or not used",
+        "3": "Not available or take no action"
+      },
+      "description": "Current status of auxiliary input/output functions that are configured uniquely for each application. The meaning of codes 2 and 3 depends on the application."
+    }
+  ]
+}

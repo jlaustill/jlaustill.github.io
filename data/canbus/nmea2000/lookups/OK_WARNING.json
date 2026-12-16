@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "OK_WARNING",
+  "kind": "states",
+  "values": {
+    "0": "OK",
+    "1": "Warning"
+  }
+}

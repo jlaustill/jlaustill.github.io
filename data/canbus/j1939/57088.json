@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 57088,
+  "name": "Stop Start Broadcast",
+  "acronym": "DM13",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 608,
+      "name": "J1587"
+    },
+    {
+      "spn": 622,
+      "name": "J1922"
+    },
+    {
+      "spn": 625,
+      "name": "Proprietary Network #1"
+    },
+    {
+      "spn": 639,
+      "name": "J1939 Network #1, Primary Vehicle Network"
+    },
+    {
+      "spn": 1230,
+      "name": "Current Data Link"
+    },
+    {
+      "spn": 1231,
+      "name": "J1939 Network #2"
+    },
+    {
+      "spn": 1232,
+      "name": "ISO 9141"
+    },
+    {
+      "spn": 1233,
+      "name": "J1850"
+    },
+    {
+      "spn": 1234,
+      "name": "Other, Manufacturer Specified Port"
+    },
+    {
+      "spn": 1235,
+      "name": "J1939 Network #3"
+    },
+    {
+      "spn": 1236,
+      "name": "Hold Signal"
+    },
+    {
+      "spn": 1668,
+      "name": "J1939 Network #4"
+    },
+    {
+      "spn": 2618,
+      "name": "Suspend Signal"
+    },
+    {
+      "spn": 2619,
+      "name": "Suspend Duration"
+    },
+    {
+      "spn": 5588,
+      "name": "Proprietary Network #2"
+    }
+  ]
+}

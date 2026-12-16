@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130581,
+  "id": "zoneConfigurationDeprecated",
+  "name": "Zone Configuration (deprecated)",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": false,
+  "missing": [
+    "FieldLengths",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "First zone ID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "First zone in this PGN."
+    },
+    {
+      "name": "Zone count",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Number of zones in this PGN."
+    },
+    {
+      "name": "Total zone count",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Total zones the device supports."
+    },
+    {
+      "name": "Zone ID",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_ZONE"
+    },
+    {
+      "name": "Zone name",
+      "startBit": 32,
+      "kind": "text",
+      "offset": 0
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 4,
+      "size": 2,
+      "countField": 2
+    }
+  ]
+}

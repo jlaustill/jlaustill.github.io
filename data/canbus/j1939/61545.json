@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61545,
+  "name": "Engine Gaseous Fuel Valve Start of Actuation Command 1",
+  "acronym": "EGFVSOAC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6678,
+      "name": "Engine Gaseous Fuel Valve 1 Start of Actuation Command"
+    },
+    {
+      "spn": 6679,
+      "name": "Engine Gaseous Fuel Valve 2 Start of Actuation Command"
+    },
+    {
+      "spn": 6680,
+      "name": "Engine Gaseous Fuel Valve 3 Start of Actuation Command"
+    },
+    {
+      "spn": 6681,
+      "name": "Engine Gaseous Fuel Valve 4 Start of Actuation Command"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64562,
+  "name": "Aftertreatment 1 Particulate Sensor Information 3",
+  "acronym": "AFT1PSI3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7321,
+      "name": "Aftertreatment 1 Particulate Sensor Heater High Side Driver Preliminary FMI"
+    },
+    {
+      "spn": 7322,
+      "name": "Aftertreatment 1 Particulate Sensor Heater High Side Driver Diagnostic Status"
+    },
+    {
+      "spn": 7323,
+      "name": "Aftertreatment 1 Particulate Sensor Heater Low Side Driver Preliminary FMI"
+    },
+    {
+      "spn": 7324,
+      "name": "Aftertreatment 1 Particulate Sensor Heater Low Side Driver Diagnostic Status"
+    },
+    {
+      "spn": 7325,
+      "name": "Aftertreatment 1 Particulate Sensor Input Preliminary FMI"
+    },
+    {
+      "spn": 7326,
+      "name": "Aftertreatment 1 Particulate Sensor Input Diagnostic Status"
+    },
+    {
+      "spn": 7327,
+      "name": "Aftertreatment 1 Particulate Sensor Power Supply Preliminary FMI"
+    },
+    {
+      "spn": 7328,
+      "name": "Aftertreatment 1 Particulate Sensor Power Supply Diagnostic Status"
+    },
+    {
+      "spn": 7329,
+      "name": "Aftertreatment 1 Particulate Sensor Heater Power Supply Preliminary FMI"
+    },
+    {
+      "spn": 7330,
+      "name": "Aftertreatment 1 Particulate Sensor Heater Power Supply Diagnostic Status"
+    }
+  ]
+}

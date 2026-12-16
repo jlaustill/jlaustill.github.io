@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63883,
+  "name": "ER DC/DC Converter 2 Voltage Limit Settings",
+  "acronym": "ERDCDC2VLS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24115,
+      "name": "ER DC/DC 2 Primary Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 24116,
+      "name": "ER DC/DC 2 Primary Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 24117,
+      "name": "ER DC/DC 2 Secondary Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 24118,
+      "name": "ER DC/DC 2 Secondary Side Voltage Maximum Limit Setting"
+    }
+  ]
+}

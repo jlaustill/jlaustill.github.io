@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64102,
+  "name": "Aftertreatment System Information 3",
+  "acronym": "ASI3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20792,
+      "name": "Diesel Exhaust Fluid Tank 1 Empty Count"
+    },
+    {
+      "spn": 20793,
+      "name": "Diesel Exhaust Fluid Quality Malfunction Count"
+    }
+  ]
+}

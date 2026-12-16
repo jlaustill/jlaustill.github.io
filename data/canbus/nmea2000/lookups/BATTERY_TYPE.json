@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "BATTERY_TYPE",
+  "kind": "states",
+  "values": {
+    "0": "Flooded",
+    "1": "Gel",
+    "2": "AGM"
+  }
+}

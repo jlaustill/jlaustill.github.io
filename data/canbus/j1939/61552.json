@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61552,
+  "name": "Power Converter 2 Control 1",
+  "acronym": "PC2IC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20472,
+      "name": "Power Converter 2 Control CRC"
+    },
+    {
+      "spn": 20473,
+      "name": "Power Converter 2 Control Counter"
+    },
+    {
+      "spn": 20474,
+      "name": "Power Converter 2 Control Limits Request Override Mode"
+    },
+    {
+      "spn": 20475,
+      "name": "Power Converter 2 Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 20476,
+      "name": "Power Converter 2 Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 20477,
+      "name": "Power Converter 2 Control Setpoint Mode Request"
+    },
+    {
+      "spn": 20478,
+      "name": "Power Converter 2 Control Setpoint Request"
+    }
+  ]
+}

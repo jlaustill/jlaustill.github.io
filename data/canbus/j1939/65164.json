@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65164,
+  "name": "Auxiliary Analog Information",
+  "acronym": "AAI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 441,
+      "name": "Auxiliary Temperature 1",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature measured by auxiliary temperature sensor 1. It does not replace existing SPNs."
+    },
+    {
+      "spn": 442,
+      "name": "Auxiliary Temperature 2",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature measured by auxiliary temperature sensor 2. It does not replace existing SPNs."
+    },
+    {
+      "spn": 1387,
+      "name": "Auxiliary Pressure #1",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 16,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 4000,
+      "description": "Pressure from auxiliary pressure sensor 1. Not a replacement for existing SPNs."
+    },
+    {
+      "spn": 1388,
+      "name": "Auxiliary Pressure #2",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 16,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 4000,
+      "description": "Pressure from auxiliary pressure sensor 2. Not a replacement for existing SPNs."
+    },
+    {
+      "spn": 3087,
+      "name": "Auxiliary Level",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Level measured by a sensor."
+    },
+    {
+      "spn": 354,
+      "name": "Relative Humidity",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Humidity of the combustion air before it enters the turbocharger."
+    }
+  ]
+}

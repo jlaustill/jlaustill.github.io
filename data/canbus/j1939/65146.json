@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65146,
+  "name": "Tire Pressure Control Unit Current Pressures",
+  "acronym": "TP3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 144,
+      "name": "Trailer, Tag Or Push Channel Tire Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Latest gage pressure reading for the trailer, tag or push group of tires as a group, not for each individual tire."
+    },
+    {
+      "spn": 145,
+      "name": "Drive Channel Tire Pressure",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Latest gage pressure reading for the drive group of tires as a group, not for each individual tire."
+    },
+    {
+      "spn": 146,
+      "name": "Steer Channel Tire Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Latest gage pressure reading for the steer group of tires as a group, not for each individual tire."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64250,
+  "name": "Aftertreatment 1 SCR 1 NOx Mass and NH3 Storage",
+  "acronym": "ATNXMS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12750,
+      "name": "Aftertreatment 1 SCR 1 Engine Exhaust NOx Mass Flow"
+    },
+    {
+      "spn": 12751,
+      "name": "Aftertreatment 1 SCR 1 Tailpipe NOx Mass Flow"
+    },
+    {
+      "spn": 12752,
+      "name": "Aftertreatment 1 SCR 1 Modeled/Actual Storage Level"
+    },
+    {
+      "spn": 12753,
+      "name": "Aftertreatment 1 SCR 1 Target NH3 Storage Level"
+    }
+  ]
+}

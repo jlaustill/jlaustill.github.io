@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64279,
+  "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bins",
+  "acronym": "NTSNA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12321,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 1 (Total)"
+    },
+    {
+      "spn": 12322,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 2"
+    },
+    {
+      "spn": 12323,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 3"
+    },
+    {
+      "spn": 12324,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 4"
+    },
+    {
+      "spn": 12325,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 5"
+    },
+    {
+      "spn": 12326,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 6"
+    },
+    {
+      "spn": 12327,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 7"
+    },
+    {
+      "spn": 12328,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 8"
+    },
+    {
+      "spn": 12329,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 9"
+    },
+    {
+      "spn": 12330,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 10"
+    },
+    {
+      "spn": 12331,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 11"
+    },
+    {
+      "spn": 12332,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 12"
+    },
+    {
+      "spn": 12333,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 13"
+    },
+    {
+      "spn": 12334,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 14"
+    },
+    {
+      "spn": 12335,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12336,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12337,
+      "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bin 17 (MIL On Bin)"
+    }
+  ]
+}

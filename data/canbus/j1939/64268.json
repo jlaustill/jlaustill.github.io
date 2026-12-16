@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64268,
+  "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bins",
+  "acronym": "NTFCS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12508,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 1 (Total)"
+    },
+    {
+      "spn": 12509,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 2"
+    },
+    {
+      "spn": 12510,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 3"
+    },
+    {
+      "spn": 12511,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 4"
+    },
+    {
+      "spn": 12512,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 5"
+    },
+    {
+      "spn": 12513,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 6"
+    },
+    {
+      "spn": 12514,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 7"
+    },
+    {
+      "spn": 12515,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 8"
+    },
+    {
+      "spn": 12516,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 9"
+    },
+    {
+      "spn": 12517,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 10"
+    },
+    {
+      "spn": 12518,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 11"
+    },
+    {
+      "spn": 12519,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 12"
+    },
+    {
+      "spn": 12520,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 13"
+    },
+    {
+      "spn": 12521,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 14"
+    },
+    {
+      "spn": 12522,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12523,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12524,
+      "name": "NOx Tracking Stored 100 Hour Fuel Consumption Bin 17 (MIL On Bin)"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64244,
+  "name": "Hybrid Charge Depleting or Increasing Operation Lifetime Hours",
+  "acronym": "HCDIOL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12783,
+      "name": "Hybrid Lifetime Distance Traveled in Charge Depleting Operation with Engine off"
+    },
+    {
+      "spn": 12784,
+      "name": "Hybrid Lifetime Distance Traveled in Charge Depleting Operation with Engine Running"
+    },
+    {
+      "spn": 12785,
+      "name": "Hybrid Lifetime Distance Traveled in Driver-Selectable Charge Increasing Operation"
+    },
+    {
+      "spn": 12786,
+      "name": "Hybrid Lifetime Fuel Consumed in Charge Depleting Operation"
+    },
+    {
+      "spn": 12787,
+      "name": "Hybrid Lifetime Fuel Consumed in Driver-Selectable Charge Increasing Operation"
+    },
+    {
+      "spn": 12788,
+      "name": "Hybrid Lifetime Grid Energy Consumed in Charge Depleting Operation with Engine off"
+    },
+    {
+      "spn": 12789,
+      "name": "Hybrid Lifetime Grid Energy Consumed in Charge Depleting Operation with Engine Running"
+    },
+    {
+      "spn": 12790,
+      "name": "Hybrid Lifetime Grid Energy into the Battery"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64406,
+  "name": "Engine Information 3",
+  "acronym": "EI3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9375,
+      "name": "Instantaneous Estimated Engine Power Rate Limit"
+    },
+    {
+      "spn": 11798,
+      "name": "Engine Exhaust Bank 1 Pressure 2"
+    },
+    {
+      "spn": 23975,
+      "name": "Engine Differential Pressure"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64103,
+  "name": "Fluid Resistance 1",
+  "acronym": "FR1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20785,
+      "name": "Engine Oil Resistance"
+    },
+    {
+      "spn": 20786,
+      "name": "Hydraulic Oil Resistance"
+    }
+  ]
+}

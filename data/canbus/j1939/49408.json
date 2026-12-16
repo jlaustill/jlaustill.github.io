@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 49408,
+  "name": "Diagnostic Readiness 2",
+  "acronym": "DM21",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3069,
+      "name": "Distance Travelled While MIL is Activated"
+    },
+    {
+      "spn": 3294,
+      "name": "Distance Since Diagnostic Trouble Codes Cleared"
+    },
+    {
+      "spn": 3295,
+      "name": "Minutes Run by Engine While MIL is Activated"
+    },
+    {
+      "spn": 3296,
+      "name": "Time Since Diagnostic Trouble Codes Cleared"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64661,
+  "name": "Engine Cylinder Pressure Monitor Status Information",
+  "acronym": "ECPMSI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6390,
+      "name": "Engine Cylinder Pressure Monitor 1 Preliminary FMI"
+    },
+    {
+      "spn": 6391,
+      "name": "Engine Cylinder Pressure Monitor 2 Preliminary FMI"
+    }
+  ]
+}

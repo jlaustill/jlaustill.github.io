@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65196,
+  "name": "Wheel Brake Lining Remaining Information",
+  "acronym": "EBC4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1099,
+      "name": "Brake Lining Remaining, Front Axle, Left Wheel",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the left wheel of the front axle. 100% means new brake linings and 0% means fully worn linings."
+    },
+    {
+      "spn": 1100,
+      "name": "Brake Lining Remaining, Front Axle, Right Wheel",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the right wheel of the front axle. 100% means new brake linings and 0% means fully worn linings."
+    },
+    {
+      "spn": 1101,
+      "name": "Brake Lining Remaining, Rear Axle #1, Left Wheel",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the left wheel of rear axle #1. 100% means new brake linings and 0% means fully worn linings."
+    },
+    {
+      "spn": 1102,
+      "name": "Brake Lining Remaining, Rear Axle #1, Right Wheel",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the right wheel of rear axle #1. 100% means new brake linings and 0% means fully worn linings."
+    },
+    {
+      "spn": 1103,
+      "name": "Brake Lining Remaining, Rear Axle #2, Left Wheel",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the left wheel of rear axle #2. 100% means new brake linings and 0% means fully worn linings."
+    },
+    {
+      "spn": 1104,
+      "name": "Brake Lining Remaining, Rear Axle #2, Right Wheel",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the right wheel of rear axle #2. 100% means new brake linings and 0% means fully worn linings."
+    },
+    {
+      "spn": 1105,
+      "name": "Brake Lining Remaining, Rear Axle #3, Left Wheel",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the left wheel of rear axle #3. 100% means new brake linings and 0% means fully worn linings."
+    },
+    {
+      "spn": 1106,
+      "name": "Brake Lining Remaining, Rear Axle #3, Right Wheel",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Share of brake lining that can still be measured at the right wheel of rear axle #3. 100% means new brake linings and 0% means fully worn linings."
+    }
+  ]
+}

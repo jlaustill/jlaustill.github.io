@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "GARMIN_COLOR_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Day",
+    "1": "Night",
+    "13": "Color"
+  }
+}

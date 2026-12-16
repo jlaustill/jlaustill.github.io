@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64266,
+  "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bins",
+  "acronym": "NTENV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12542,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 1 (Total)"
+    },
+    {
+      "spn": 12543,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 2"
+    },
+    {
+      "spn": 12544,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 3"
+    },
+    {
+      "spn": 12545,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 4"
+    },
+    {
+      "spn": 12546,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 5"
+    },
+    {
+      "spn": 12547,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 6"
+    },
+    {
+      "spn": 12548,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 7"
+    },
+    {
+      "spn": 12549,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 8"
+    },
+    {
+      "spn": 12550,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 9"
+    },
+    {
+      "spn": 12551,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 10"
+    },
+    {
+      "spn": 12552,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 11"
+    },
+    {
+      "spn": 12553,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 12"
+    },
+    {
+      "spn": 12554,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 13"
+    },
+    {
+      "spn": 12555,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 14"
+    },
+    {
+      "spn": 12556,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12557,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12558,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Out NOx Mass Bin 17 (MIL On Bin)"
+    }
+  ]
+}

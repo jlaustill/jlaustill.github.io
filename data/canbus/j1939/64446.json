@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64446,
+  "name": "DC/DC Converter 3 Lifetime Data",
+  "acronym": "DCDC3LD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8975,
+      "name": "DC/DC 3 Total High Side Energy"
+    },
+    {
+      "spn": 8976,
+      "name": "DC/DC 3 Total Low Side Energy"
+    },
+    {
+      "spn": 8977,
+      "name": "DC/DC 3 Total High Side Charge"
+    },
+    {
+      "spn": 8978,
+      "name": "DC/DC 3 Total Low Side Charge"
+    }
+  ]
+}

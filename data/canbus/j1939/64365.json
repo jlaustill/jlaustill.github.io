@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64365,
+  "name": "Motor/Generator 2 Inverter Status 1",
+  "acronym": "MG2IS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10239,
+      "name": "Motor/Generator 2 Inverter Status 1 CRC"
+    },
+    {
+      "spn": 10240,
+      "name": "Motor/Generator 2 Inverter Status 1 Counter"
+    },
+    {
+      "spn": 9062,
+      "name": "Motor/Generator 2 Net Rotor Torque"
+    },
+    {
+      "spn": 9058,
+      "name": "Motor/Generator 2 Speed"
+    },
+    {
+      "spn": 10241,
+      "name": "Motor/Generator 2 Inverter DC Side Current"
+    },
+    {
+      "spn": 9102,
+      "name": "Motor/Generator 2 Inverter DC Side Voltage"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64476,
+  "name": "Door Control 4",
+  "acronym": "DC4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8525,
+      "name": "Lock Status of Door 21"
+    },
+    {
+      "spn": 8526,
+      "name": "Open Status of Door 21"
+    },
+    {
+      "spn": 8527,
+      "name": "Enable Status of Door 21"
+    },
+    {
+      "spn": 8528,
+      "name": "Lock Status of Door 22"
+    },
+    {
+      "spn": 8529,
+      "name": "Open Status of Door 22"
+    },
+    {
+      "spn": 8530,
+      "name": "Enable Status of Door 22"
+    },
+    {
+      "spn": 8531,
+      "name": "Lock Status of Door 23"
+    },
+    {
+      "spn": 8532,
+      "name": "Open Status of Door 23"
+    },
+    {
+      "spn": 8533,
+      "name": "Enable Status of Door 23"
+    },
+    {
+      "spn": 8534,
+      "name": "Lock Status of Door 24"
+    },
+    {
+      "spn": 8535,
+      "name": "Open Status of Door 24"
+    },
+    {
+      "spn": 8536,
+      "name": "Enable Status of Door 24"
+    },
+    {
+      "spn": 8537,
+      "name": "Lock Status of Door 25"
+    },
+    {
+      "spn": 8538,
+      "name": "Open Status of Door 25"
+    },
+    {
+      "spn": 8539,
+      "name": "Enable Status of Door 25"
+    },
+    {
+      "spn": 8540,
+      "name": "Lock Status of Door 26"
+    },
+    {
+      "spn": 8541,
+      "name": "Open Status of Door 26"
+    },
+    {
+      "spn": 8542,
+      "name": "Enable Status of Door 26"
+    },
+    {
+      "spn": 8543,
+      "name": "Lock Status of Door 27"
+    },
+    {
+      "spn": 8544,
+      "name": "Open Status of Door 27"
+    },
+    {
+      "spn": 8545,
+      "name": "Enable Status of Door 27"
+    },
+    {
+      "spn": 8546,
+      "name": "Lock Status of Door 28"
+    },
+    {
+      "spn": 8547,
+      "name": "Open Status of Door 28"
+    },
+    {
+      "spn": 8548,
+      "name": "Enable Status of Door 28"
+    },
+    {
+      "spn": 8549,
+      "name": "Lock Status of Door 29"
+    },
+    {
+      "spn": 8550,
+      "name": "Open Status of Door 29"
+    },
+    {
+      "spn": 8551,
+      "name": "Enable Status of Door 29"
+    },
+    {
+      "spn": 8552,
+      "name": "Lock Status of Door 30"
+    },
+    {
+      "spn": 8553,
+      "name": "Open Status of Door 30"
+    },
+    {
+      "spn": 8554,
+      "name": "Enable Status of Door 30"
+    }
+  ]
+}

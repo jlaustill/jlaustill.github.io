@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "GOOD_WARNING_ERROR",
+  "kind": "states",
+  "values": {
+    "0": "Good",
+    "1": "Warning",
+    "2": "Error"
+  }
+}

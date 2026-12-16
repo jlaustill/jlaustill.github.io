@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64281,
+  "name": "Motor/Generator 6 Inverter Limits Request Power",
+  "acronym": "MG6IRP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12181,
+      "name": "Motor/Generator 6 Inverter Limits Request Power CRC"
+    },
+    {
+      "spn": 12182,
+      "name": "Motor/Generator 6 Inverter Limits Request Power Counter"
+    },
+    {
+      "spn": 12183,
+      "name": "Motor/Generator 6 Inverter Limits Request Mechanical Power Maximum"
+    },
+    {
+      "spn": 12184,
+      "name": "Motor/Generator 6 Inverter Limits Request Mechanical Power Minimum"
+    },
+    {
+      "spn": 12185,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side Power Maximum"
+    },
+    {
+      "spn": 12186,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side Power Minimum"
+    }
+  ]
+}

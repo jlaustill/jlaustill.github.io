@@ -1,0 +1,184 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130912,
+  "id": "xantrexChargerConfigurationStatus",
+  "name": "Xantrex: Charger Configuration Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 24,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 168,
+      "matchLabel": "Xantrex Technology Inc."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Charge Instance",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Battery Instance",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Bulk Voltage",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Bulk Time",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Absorption Voltage",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Absorption Time",
+      "startBit": 80,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Float Voltage",
+      "startBit": 96,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Float Time",
+      "startBit": 112,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Equalization Voltage",
+      "startBit": 128,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Generic Charge Voltage",
+      "startBit": 144,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Generic Charge Current",
+      "startBit": 160,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64480,
+  "name": "Aftercooler and Oil Cooler Fluids 1",
+  "acronym": "ACOCF1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8466,
+      "name": "Alternator Oil Cooler Oil Intake Temperature"
+    },
+    {
+      "spn": 8467,
+      "name": "Alternator Oil Cooler Oil Outlet Temperature"
+    },
+    {
+      "spn": 8468,
+      "name": "Alternator Oil Cooler Coolant Intake Temperature"
+    },
+    {
+      "spn": 8469,
+      "name": "Alternator Oil Cooler Coolant Outlet Temperature"
+    },
+    {
+      "spn": 728,
+      "name": "Engine Oil Cooler Coolant Outlet Temperature"
+    },
+    {
+      "spn": 8470,
+      "name": "Alternator Aftercooler Coolant Pump Outlet Temperature"
+    },
+    {
+      "spn": 8471,
+      "name": "Alternator Aftercooler Coolant Outlet Temperature"
+    },
+    {
+      "spn": 8472,
+      "name": "Alternator Aftercooler Coolant Pump Outlet Pressure"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65223,
+  "name": "Electronic Transmission Controller 3",
+  "acronym": "ETC3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 59,
+      "name": "Transmission Shift Finger Gear Position",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Current position of the shift finger along the gear direction."
+    },
+    {
+      "spn": 60,
+      "name": "Transmission Shift Finger Rail Position",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Current position of the shift finger along the rail direction."
+    },
+    {
+      "spn": 780,
+      "name": "Transmission Shift Finger Neutral Indicator",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the shift finger in the neutral position."
+    },
+    {
+      "spn": 781,
+      "name": "Transmission Shift Finger Engagement Indicator",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the shift finger in the engagement position."
+    },
+    {
+      "spn": 782,
+      "name": "Transmission Shift Finger Center Rail Indicator",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the shift finger in the center rail position."
+    },
+    {
+      "spn": 772,
+      "name": "Transmission Shift Finger Rail Actuator 1",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that moves the shift finger, called rail actuator #1."
+    },
+    {
+      "spn": 773,
+      "name": "Transmission Shift Finger Gear Actuator 1",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that moves the shift finger, called gear actuator #1."
+    },
+    {
+      "spn": 783,
+      "name": "Transmission Shift Finger Rail Actuator 2",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that moves the shift finger, called rail actuator #2."
+    },
+    {
+      "spn": 784,
+      "name": "Transmission Shift Finger Gear Actuator 2",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that moves the shift finger, called gear actuator #2."
+    },
+    {
+      "spn": 768,
+      "name": "Transmission Range High Actuator",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the range high actuator in the auxiliary unit."
+    },
+    {
+      "spn": 769,
+      "name": "Transmission Range Low Actuator",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the range low actuator in the auxiliary unit."
+    },
+    {
+      "spn": 770,
+      "name": "Transmission Splitter Direct Actuator",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the splitter direct actuator in the auxiliary unit."
+    },
+    {
+      "spn": 771,
+      "name": "Transmission Splitter Indirect Actuator",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the splitter indirect actuator in the auxiliary unit."
+    },
+    {
+      "spn": 788,
+      "name": "Transmission Clutch Actuator",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that controls the clutch."
+    },
+    {
+      "spn": 740,
+      "name": "Transmission Lockup Clutch Actuator",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that controls the lockup clutch."
+    },
+    {
+      "spn": 786,
+      "name": "Transmission Defuel Actuator",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that controls the engine defuel mechanism."
+    },
+    {
+      "spn": 787,
+      "name": "Transmission Inertia Brake Actuator",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the actuator that controls the inertia brake."
+    }
+  ]
+}

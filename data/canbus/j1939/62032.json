@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62032,
+  "name": "Electronic Auxiliary Transmission Controller 1",
+  "acronym": "EATC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15204,
+      "name": "Auxiliary Transmission Output Speed"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64076,
+  "name": "Aftertreatment 1 SCR Dosing System Information 5",
+  "acronym": "A1SCRDSI5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20907,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser 2 Pressure (Extended Range)"
+    },
+    {
+      "spn": 20908,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser 3 Pressure (Extended Range)"
+    }
+  ]
+}

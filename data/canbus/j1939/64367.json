@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64367,
+  "name": "Motor/Generator 2 Inverter Temperature",
+  "acronym": "MG2IT",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10282,
+      "name": "Motor/Generator 2 Inverter Temperature 1"
+    },
+    {
+      "spn": 10283,
+      "name": "Motor/Generator 2 Inverter Temperature 2"
+    },
+    {
+      "spn": 10284,
+      "name": "Motor/Generator 2 Inverter Temperature 3"
+    },
+    {
+      "spn": 10285,
+      "name": "Motor/Generator 2 Inverter Temperature 4"
+    },
+    {
+      "spn": 20915,
+      "name": "Motor/Generator 2 Inverter Temperature 5"
+    }
+  ]
+}

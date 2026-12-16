@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64938,
+  "name": "Engine Fluid Level/Pressure 4",
+  "acronym": "EFL/P4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3340,
+      "name": "Engine Charge Air Cooler 1 Intake Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Air pressure at the inlet of the 1st (or only) charge air cooler, in an arrangement where several first stage turbochargers are cooled and feed several second stage turbochargers."
+    },
+    {
+      "spn": 3341,
+      "name": "Engine Charge Air Cooler 2 Intake Pressure",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Air pressure at the inlet of the 2nd charge air cooler, in an arrangement where several first stage turbochargers are cooled and feed several second stage turbochargers."
+    },
+    {
+      "spn": 3342,
+      "name": "Engine Coolant Pump Differential Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1.64,
+      "offset": -7,
+      "unit": "kPa",
+      "min": -7,
+      "max": 403,
+      "description": "Differential pressure between the input and output of the engine coolant pump."
+    },
+    {
+      "spn": 3343,
+      "name": "Engine Centrifugal Oil Filter speed",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 257020,
+      "description": "Speed of a rotating (centrifugal) engine oil filter."
+    },
+    {
+      "spn": 3668,
+      "name": "Engine Intercooler Coolant Level",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Ratio of the volume of liquid in the engine intercooler cooling system to the total volume of that system."
+    },
+    {
+      "spn": 3676,
+      "name": "Engine Aftercooler Coolant Level",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Ratio of the aftercooler coolant volume to the total volume of that cooling system. The aftercooler coolant belongs to the low temperature (LT) circuit that cools the compressor outlet air (charge air). SPN 111 \"Coolant Level\" is taken to describe the high temperature (HT) circuit that cools the engine and its components."
+    },
+    {
+      "spn": 2631,
+      "name": "Engine Charge Air Cooler Outlet Pressure",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Air pressure at the outlet of the charge air cooler."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62320,
+  "name": "Electrified Accessory Motor Status 2",
+  "acronym": "EAMS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22674,
+      "name": "Electrified Accessory Motor Voltage"
+    },
+    {
+      "spn": 22675,
+      "name": "Electrified Accessory Motor Current"
+    },
+    {
+      "spn": 22676,
+      "name": "Electrified Accessory Motor HVIL Status"
+    },
+    {
+      "spn": 22677,
+      "name": "Electrified Accessory Motor Instance of Status Data Set 2"
+    },
+    {
+      "spn": 23488,
+      "name": "Electrified Accessory Motor Percent Speed Status"
+    },
+    {
+      "spn": 23489,
+      "name": "Electrified Accessory Motor Percent Speed"
+    }
+  ]
+}

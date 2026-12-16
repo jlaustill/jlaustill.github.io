@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65105,
+  "name": "Adaptive Cruise Control, Operator Input",
+  "acronym": "ACC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "250 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5023,
+      "name": "ACC usage demand",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not using ACC",
+        "1": "Using ACC",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Driver demand to activate or deactivate ACC distance keeping control. Code 0 is a driver demand not to use ACC distance keeping control, and code 1 is a demand to use it."
+    },
+    {
+      "spn": 1799,
+      "name": "Requested ACC Distance Mode",
+      "startBit": 5,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Requested ACC Distance Mode #1 (largest distance)",
+        "1": "Requested ACC Distance Mode #2",
+        "2": "Requested ACC Distance Mode #3",
+        "3": "Requested ACC Distance Mode #4",
+        "4": "Requested ACC Distance Mode #5 (shortest distance)",
+        "5": "Not defined",
+        "6": "error condition",
+        "7": "Not available"
+      },
+      "description": "Distance Control Mode that the driver requests for the ACC system through the operator interface. ACC Set Distance Mode (SPN 1589) indicates the Distance Control Mode that the ACC system has selected."
+    }
+  ]
+}

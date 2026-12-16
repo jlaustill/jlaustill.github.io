@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "AVAILABLE",
+  "kind": "states",
+  "values": {
+    "0": "Available",
+    "1": "Not available"
+  }
+}

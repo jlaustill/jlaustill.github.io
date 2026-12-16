@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 21504,
+  "name": "Winch Information 3",
+  "acronym": "WINCH3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12312,
+      "name": "Winch Position Reset"
+    }
+  ]
+}

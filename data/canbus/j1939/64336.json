@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64336,
+  "name": "High Voltage Energy Storage Pack 6 Configuration",
+  "acronym": "HVESP6CFG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11712,
+      "name": "HVESP6 Nominal Voltage"
+    },
+    {
+      "spn": 11713,
+      "name": "HVESP6 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 11714,
+      "name": "HVESP6 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 11715,
+      "name": "HVESP6 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 11716,
+      "name": "HVESP6 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 11717,
+      "name": "HVESP6 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 11718,
+      "name": "HVESP6 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 11719,
+      "name": "HVESP6 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 11720,
+      "name": "HVESP6 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15256,
+      "name": "HVESP6 Nominal Rated Capacity"
+    }
+  ]
+}

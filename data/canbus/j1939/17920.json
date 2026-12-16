@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 17920,
+  "name": "API Select",
+  "acronym": "APISEL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23223,
+      "name": "Selected EV API ID"
+    },
+    {
+      "spn": 23224,
+      "name": "Selected EV API Manufacturer ID"
+    },
+    {
+      "spn": 23225,
+      "name": "Selected EV API Device Role"
+    },
+    {
+      "spn": 23226,
+      "name": "Selected EV API Major Version"
+    },
+    {
+      "spn": 23227,
+      "name": "Selected EV API Minor Version"
+    }
+  ]
+}

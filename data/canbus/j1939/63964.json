@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63964,
+  "name": "High Voltage Energy Storage System Thermal Management System Chiller 1",
+  "acronym": "HVESSTCH1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23401,
+      "name": "HVESS Thermal Management System Chiller 1 Compressor Discharge Absolute Pressure"
+    },
+    {
+      "spn": 23402,
+      "name": "HVESS Thermal Management System Chiller 1 Compressor Suction Absolute Pressure"
+    },
+    {
+      "spn": 23403,
+      "name": "HVESS Thermal Management System Chiller 1 Outlet Coolant Temperature"
+    },
+    {
+      "spn": 23404,
+      "name": "HVESS Thermal Management System Chiller 1 Cooling Valve Position"
+    }
+  ]
+}

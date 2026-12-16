@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61709,
+  "name": "Fuel Information 6 (Gaseous)",
+  "acronym": "GFI6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6885,
+      "name": "Engine Fuel Valve 2 Differential Pressure"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64451,
+  "name": "DC/DC Converter 3 High Side Limits",
+  "acronym": "DCDC3HL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8999,
+      "name": "DC/DC 3 High Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 9000,
+      "name": "DC/DC 3 High Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9001,
+      "name": "DC/DC 3 High Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 23787,
+      "name": "DC/DC 3 High Side Current Minimum Limit Request"
+    }
+  ]
+}

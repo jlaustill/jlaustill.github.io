@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64582,
+  "name": "Tire Sensor Identification Status",
+  "acronym": "TSIS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6963,
+      "name": "Number of Tire Sensors"
+    },
+    {
+      "spn": 6964,
+      "name": "Tire Number"
+    },
+    {
+      "spn": 6965,
+      "name": "Tire Location"
+    },
+    {
+      "spn": 6966,
+      "name": "Tire Sensor Identification Number"
+    }
+  ]
+}

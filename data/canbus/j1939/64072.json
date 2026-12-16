@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64072,
+  "name": "Steering Wheel Controls",
+  "acronym": "STWCTRL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21131,
+      "name": "Steering Wheel Control Next Switch"
+    },
+    {
+      "spn": 21132,
+      "name": "Steering Wheel Control Previous Switch"
+    },
+    {
+      "spn": 21133,
+      "name": "Steering Wheel Control Volume Up Switch"
+    },
+    {
+      "spn": 21134,
+      "name": "Steering Wheel Control Volume Down Switch"
+    },
+    {
+      "spn": 21135,
+      "name": "Steering Wheel Control Call End Switch"
+    },
+    {
+      "spn": 21136,
+      "name": "Steering Wheel Control Voice Communication Switch"
+    },
+    {
+      "spn": 21137,
+      "name": "Steering Wheel Control Push To Talk Switch"
+    }
+  ]
+}

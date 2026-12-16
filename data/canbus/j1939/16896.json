@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 16896,
+  "name": "Transmission Control 4",
+  "acronym": "TC4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23369,
+      "name": "Transmission Override Control Mode"
+    },
+    {
+      "spn": 23370,
+      "name": "Transmission Override Control Mode Priority"
+    },
+    {
+      "spn": 23371,
+      "name": "Transmission Requested Output Shaft Speed"
+    },
+    {
+      "spn": 23372,
+      "name": "Transmission Requested Torque / Torque Limit"
+    },
+    {
+      "spn": 23373,
+      "name": "Transmission Auto-Neutral (Auto-Return) Enable Switch"
+    },
+    {
+      "spn": 23374,
+      "name": "Transmission Auto-Neutral (Auto-Return) Request"
+    },
+    {
+      "spn": 23375,
+      "name": "Transmission Control 4 Counter"
+    },
+    {
+      "spn": 23376,
+      "name": "Transmission Control 4 CRC"
+    }
+  ]
+}

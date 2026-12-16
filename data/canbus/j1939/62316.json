@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62316,
+  "name": "Electrified Accessory Propulsion Motor Coolant Pump Status 2",
+  "acronym": "EAPMCPS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22662,
+      "name": "Propulsion Motor Coolant Pump Voltage"
+    },
+    {
+      "spn": 22663,
+      "name": "Propulsion Motor Coolant Pump Current"
+    },
+    {
+      "spn": 22664,
+      "name": "Propulsion Motor Coolant Pump HVIL Status"
+    },
+    {
+      "spn": 23480,
+      "name": "Propulsion Motor Coolant Pump Percent Speed Status"
+    },
+    {
+      "spn": 23481,
+      "name": "Propulsion Motor Coolant Pump Percent Speed"
+    }
+  ]
+}

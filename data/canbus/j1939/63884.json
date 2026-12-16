@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63884,
+  "name": "ER DC/DC Converter 2 Low Voltage",
+  "acronym": "ERDCDC2LV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24113,
+      "name": "ER DC/DC 2 Controller Input Ignition Voltage"
+    },
+    {
+      "spn": 24114,
+      "name": "ER DC/DC 2 Controller Input Unswitched SLI Voltage"
+    }
+  ]
+}

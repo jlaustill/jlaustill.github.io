@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64166,
+  "name": "Dual Fuel Mode 2",
+  "acronym": "DFM2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15229,
+      "name": "Blended Dual Fuel Mode Total Diesel Fuel Displaced by Gaseous Fuel"
+    },
+    {
+      "spn": 15230,
+      "name": "Blended Dual Fuel Mode Total Diesel Fuel Demand"
+    }
+  ]
+}

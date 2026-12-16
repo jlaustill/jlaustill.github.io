@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65260,
+  "name": "Vehicle Identification",
+  "acronym": "VI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": "variable",
+  "rate": "On request",
+  "layout": "unknown"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64629,
+  "name": "Body Application Unit 6",
+  "acronym": "BAU6",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "DIN 4630",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

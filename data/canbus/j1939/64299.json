@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64299,
+  "name": "Motor/Generator 3 Inverter Isolation Integrity Request",
+  "acronym": "MG3IIR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11878,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 11879,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 11880,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 11881,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus Low Side Resistor Connect Request"
+    }
+  ]
+}

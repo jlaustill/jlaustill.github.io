@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64064,
+  "name": "Electronic Transmission Controller 15",
+  "acronym": "ETC15",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21255,
+      "name": "Electronic Transmission Control 15 CRC"
+    },
+    {
+      "spn": 21256,
+      "name": "Electronic Transmission Control 15 Counter"
+    },
+    {
+      "spn": 21253,
+      "name": "Transmission Auto-Neutral (Auto-Return) Request Feedback"
+    },
+    {
+      "spn": 24295,
+      "name": "Launch Process Status"
+    },
+    {
+      "spn": 21254,
+      "name": "Transmission Auto-Neutral (Auto-Return) Function State"
+    }
+  ]
+}

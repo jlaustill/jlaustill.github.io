@@ -1,0 +1,190 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130052,
+  "id": "loranCTdData",
+  "name": "Loran-C TD Data",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "fast",
+  "lengthBytes": 32,
+  "rateMs": 1000,
+  "complete": false,
+  "missing": [
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Group Repetition Interval (GRI)",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "Master Range",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "V Secondary TD",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "W Secondary TD",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "X Secondary TD",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "Y Secondary TD",
+      "startBit": 160,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "Z Secondary TD",
+      "startBit": 192,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "Station status: Master",
+      "startBit": 224,
+      "bitLength": 4,
+      "kind": "flags",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "lookup": "STATION_STATUS"
+    },
+    {
+      "name": "Station status: V",
+      "startBit": 228,
+      "bitLength": 4,
+      "kind": "flags",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "lookup": "STATION_STATUS"
+    },
+    {
+      "name": "Station status: W",
+      "startBit": 232,
+      "bitLength": 4,
+      "kind": "flags",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "lookup": "STATION_STATUS"
+    },
+    {
+      "name": "Station status: X",
+      "startBit": 236,
+      "bitLength": 4,
+      "kind": "flags",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "lookup": "STATION_STATUS"
+    },
+    {
+      "name": "Station status: Y",
+      "startBit": 240,
+      "bitLength": 4,
+      "kind": "flags",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "lookup": "STATION_STATUS"
+    },
+    {
+      "name": "Station status: Z",
+      "startBit": 244,
+      "bitLength": 4,
+      "kind": "flags",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "lookup": "STATION_STATUS"
+    },
+    {
+      "name": "Mode",
+      "startBit": 248,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "RESIDUAL_MODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 252,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

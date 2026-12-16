@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61934,
+  "name": "Motor/Generator 3 Inverter Low Voltage",
+  "acronym": "MG3ILV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11806,
+      "name": "Motor/Generator 3 Inverter Switched Ignition Voltage"
+    },
+    {
+      "spn": 11807,
+      "name": "Motor/Generator 3 Inverter Unswitched SLI Voltage"
+    }
+  ]
+}

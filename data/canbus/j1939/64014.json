@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64014,
+  "name": "Motor/Generator 5 Thermal Performance Status",
+  "acronym": "MG5TPS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22959,
+      "name": "Motor/Generator 5 Thermal Capability Used"
+    },
+    {
+      "spn": 22960,
+      "name": "Motor/Generator 5 Thermal Capability Limit"
+    }
+  ]
+}

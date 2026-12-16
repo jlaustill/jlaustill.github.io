@@ -1,0 +1,112 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126720,
+  "id": "airmarSpeedFilterIir",
+  "name": "Airmar: Speed Filter IIR",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 135,
+      "matchLabel": "Airmar"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Proprietary ID",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "AIRMAR_COMMAND",
+      "match": 43,
+      "matchLabel": "Speed Filter"
+    },
+    {
+      "name": "Filter type",
+      "startBit": 24,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "match": 1,
+      "matchLabel": "IIR filter"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 28,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Sample interval",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 655.32,
+      "description": "Time between successive samples of the paddlewheel pulse accumulator."
+    },
+    {
+      "name": "Filter duration",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 655.32,
+      "description": "Duration of the filter. It must be longer than the sample interval."
+    }
+  ]
+}

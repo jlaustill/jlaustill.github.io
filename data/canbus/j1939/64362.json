@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64362,
+  "name": "Motor/Generator 1 Inverter Isolation Integrity",
+  "acronym": "MG1II",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10772,
+      "name": "Motor/Generator 1 Inverter Isolation Integrity CRC"
+    },
+    {
+      "spn": 10773,
+      "name": "Motor/Generator 1 Inverter Isolation Integrity Counter"
+    },
+    {
+      "spn": 10774,
+      "name": "Motor/Generator 1 Inverter DC Side Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 10775,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 10776,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 10777,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 10778,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

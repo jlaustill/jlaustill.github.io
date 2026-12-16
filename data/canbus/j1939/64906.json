@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64906,
+  "name": "SAE J2012 DTC Display",
+  "acronym": "J2012",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": "variable",
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3619,
+      "name": "Number of J2012 DTCs",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Count of J2012 DTCs carried in PGN 64906. A value of zero means the device broadcasting PGN 64906 has no J2012 DTCs, active or previously active."
+    },
+    {
+      "spn": 3620,
+      "name": "J2012 DTC",
+      "startBit": 8,
+      "bitLength": 40,
+      "kind": "ascii",
+      "min": 0,
+      "max": 255,
+      "description": "SAE J2012 DTC as five ASCII characters, sent most significant byte first."
+    },
+    {
+      "spn": 3621,
+      "name": "J2012 DTC Status",
+      "startBit": 48,
+      "bitLength": 1,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 1,
+      "description": "Whether the respective SAE J2012 DTC is active or previously active. 0: previously active. 1: active.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 3622,
+      "name": "J2012 DTC Occurrence Count",
+      "startBit": 49,
+      "bitLength": 7,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 127,
+      "description": "Number of occurrences of the respective SAE J2012 DTC. The value is capped at 126 for more than 126 occurrences, and is 127 when the occurrence count is not available."
+    }
+  ]
+}

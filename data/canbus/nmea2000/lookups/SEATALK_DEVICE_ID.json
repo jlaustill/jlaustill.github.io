@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SEATALK_DEVICE_ID",
+  "kind": "states",
+  "values": {
+    "3": "S100",
+    "5": "Course Computer"
+  }
+}

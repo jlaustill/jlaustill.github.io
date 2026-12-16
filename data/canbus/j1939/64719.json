@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64719,
+  "name": "NOx Sensor Self-Diagnosis Request",
+  "acronym": "NSSR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5709,
+      "name": "Aftertreatment 1 Outlet NOx Sensor Self-diagnosis Trigger"
+    },
+    {
+      "spn": 5710,
+      "name": "Engine Exhaust 1 NOx Sensor Self-diagnosis Trigger"
+    },
+    {
+      "spn": 5711,
+      "name": "Aftertreatment 2 Outlet NOx Sensor Self-diagnosis Trigger"
+    },
+    {
+      "spn": 5712,
+      "name": "Engine Exhaust 2 NOx Sensor Self-diagnosis Trigger"
+    }
+  ]
+}

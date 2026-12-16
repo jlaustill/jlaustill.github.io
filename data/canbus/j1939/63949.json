@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63949,
+  "name": "Aftertreatment System Information 8",
+  "acronym": "ASI8",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23681,
+      "name": "Aftertreatment Diesel Exhaust Fluid Economy"
+    },
+    {
+      "spn": 23682,
+      "name": "Aftertreatment Diesel Exhaust Fluid Lifetime Economy"
+    }
+  ]
+}

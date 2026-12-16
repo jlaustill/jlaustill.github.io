@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64399,
+  "name": "Economy Mode Estimated Fuel Savings",
+  "acronym": "EMEFS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9570,
+      "name": "Economy Mode Total Estimated Fuel Saved"
+    },
+    {
+      "spn": 9571,
+      "name": "Economy Mode Trip Estimated Fuel Saved"
+    }
+  ]
+}

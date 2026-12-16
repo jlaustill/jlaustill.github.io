@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64133,
+  "name": "High Voltage Energy Storage Pack 11 Configuration",
+  "acronym": "HVESP11CFG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15401,
+      "name": "HVESP11 Nominal Voltage"
+    },
+    {
+      "spn": 15402,
+      "name": "HVESP11 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 15403,
+      "name": "HVESP11 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 15404,
+      "name": "HVESP11 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 15405,
+      "name": "HVESP11 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 15406,
+      "name": "HVESP11 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 15407,
+      "name": "HVESP11 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 15408,
+      "name": "HVESP11 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 15409,
+      "name": "HVESP11 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15410,
+      "name": "HVESP11 Nominal Rated Capacity"
+    }
+  ]
+}

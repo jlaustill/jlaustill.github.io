@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61495,
+  "name": "Engine Turbocharger Blowoff Actuator 1",
+  "acronym": "ETBA1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6311,
+      "name": "Engine Turbocharger Compressor Blowoff Actuator 1 Preliminary FMI"
+    },
+    {
+      "spn": 6312,
+      "name": "Engine Turbocharger Compressor Blowoff Actuator 1 Temperature Status"
+    },
+    {
+      "spn": 6313,
+      "name": "Engine Turbocharger Compressor Blowoff Actuator 1 Temperature"
+    },
+    {
+      "spn": 6314,
+      "name": "Engine Turbocharger Compressor Blowoff Actuator 1 Desired Position"
+    },
+    {
+      "spn": 6315,
+      "name": "Engine Turbocharger Compressor Blowoff Actuator 1 Position"
+    },
+    {
+      "spn": 6316,
+      "name": "Engine Turbocharger Compressor Blowoff Actuator 1 Operation Status"
+    }
+  ]
+}

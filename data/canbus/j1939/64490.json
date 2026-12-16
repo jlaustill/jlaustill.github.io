@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64490,
+  "name": "Ethernet 1 Connection Information 1",
+  "acronym": "E1NET1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8268,
+      "name": "DHCP Status"
+    },
+    {
+      "spn": 8269,
+      "name": "Ethernet Link Status"
+    },
+    {
+      "spn": 8270,
+      "name": "IPv4 Address Octet 1"
+    },
+    {
+      "spn": 8271,
+      "name": "IPv4 Address Octet 2"
+    },
+    {
+      "spn": 8272,
+      "name": "IPv4 Address Octet 3"
+    },
+    {
+      "spn": 8273,
+      "name": "IPv4 Address Octet 4"
+    },
+    {
+      "spn": 8274,
+      "name": "Subnet Mask Octet 1"
+    },
+    {
+      "spn": 8275,
+      "name": "Subnet Mask Octet 2"
+    },
+    {
+      "spn": 8276,
+      "name": "Subnet Mask Octet 3"
+    },
+    {
+      "spn": 8277,
+      "name": "Subnet Mask Octet 4"
+    },
+    {
+      "spn": 8278,
+      "name": "Default Gateway Octet 1"
+    },
+    {
+      "spn": 8279,
+      "name": "Default Gateway Octet 2"
+    },
+    {
+      "spn": 8280,
+      "name": "Default Gateway Octet 3"
+    },
+    {
+      "spn": 8281,
+      "name": "Default Gateway Octet 4"
+    },
+    {
+      "spn": 8282,
+      "name": "MAC Address Octet 1"
+    },
+    {
+      "spn": 8283,
+      "name": "MAC Address Octet 2"
+    },
+    {
+      "spn": 8284,
+      "name": "MAC Address Octet 3"
+    },
+    {
+      "spn": 8285,
+      "name": "MAC Address Octet 4"
+    },
+    {
+      "spn": 8286,
+      "name": "MAC Address Octet 5"
+    },
+    {
+      "spn": 8287,
+      "name": "MAC Address Octet 6"
+    }
+  ]
+}

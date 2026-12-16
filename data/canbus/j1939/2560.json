@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 2560,
+  "name": "Cruise Control / Vehicle Speed 2",
+  "acronym": "CCVS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "Every 100 ms and on change but no faster than 20 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5603,
+      "name": "Cruise Control Disable Command",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise Control is allowed",
+        "1": "Cruise Control is not allowed",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command that disables cruise control from a source other than the driver-controlled switch while cruise control is active. It also prevents cruise control from becoming active when it is not active. After this command disables cruise control, cruise control must be re-initialized and the previous set speed is not kept. It has priority over Cruise Control Resume Command (SPN 5604). It works in addition to Cruise Control Enable Switch (SPN 596), and the enable switch set to OFF has priority over this command set to allowed. This parameter is not the physical enable switch; see SPN 596 for that switch."
+    },
+    {
+      "spn": 5604,
+      "name": "Cruise Control Resume Command",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise Control Resume not Requested",
+        "1": "Cruise Control Resume Requested",
+        "2": "Reserved",
+        "3": "Don't Care/take no action"
+      },
+      "description": "Request, from any source except the driver controlled switch, to resume cruise control. Implementers may limit when it is honored, for example only within a certain time after cruise control was disabled, or depending on whether a vehicle speed differential was exceeded since cruise control was cancelled. It is honored only when it comes from the device that issued the Cruise Control Pause Command (SPN 5605). SPN 5603 (Cruise Control Disable Command) and SPN 5605 (Cruise Control Pause Command) both outrank this parameter. This parameter is not the physical switch for resuming cruise control; for that switch see SPN 601."
+    },
+    {
+      "spn": 5605,
+      "name": "Cruise Control Pause Command",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise Control is allowed",
+        "1": "Cruise Control is not allowed",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Command, from any source except the driver controlled switch, that temporarily disables cruise control while it is active. Disabling cruise control this way requires no re-initialization, and the previous set speed is retained. To return to that set speed, a valid command must be received: (1) SPN 601 (Cruise Control Resume Switch), (2) SPN 599 (Cruise Control Set Switch), or (3) SPN 5604 (Cruise Control Resume Command). It outranks Cruise Control Resume Command (SPN 5604). Receiving it affects cruise control the same way as tapping the brake pedal. It is not the physical switch used to pause cruise control; for that switch see SPN 1633."
+    }
+  ]
+}

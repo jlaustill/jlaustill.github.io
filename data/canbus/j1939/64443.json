@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64443,
+  "name": "DC/DC Converter 4 Temperatures",
+  "acronym": "DCDC4T",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9046,
+      "name": "DC/DC 4 Converter Temperature"
+    },
+    {
+      "spn": 9047,
+      "name": "DC/DC 4 Converter Electronic Filter Temperature"
+    },
+    {
+      "spn": 9048,
+      "name": "DC/DC 4 Power Electronics Temperature"
+    },
+    {
+      "spn": 9049,
+      "name": "DC/DC 4 Coolant  In Temperature"
+    },
+    {
+      "spn": 9050,
+      "name": "DC/DC 4 Coolant Out Temperature"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64034,
+  "name": "Sensor Supply Voltage",
+  "acronym": "SSV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22634,
+      "name": "Engine Crankcase Pressure Sensor Module Supply Voltage"
+    },
+    {
+      "spn": 22635,
+      "name": "Engine Fuel Delivery Pressure Sensor Module Supply Voltage"
+    },
+    {
+      "spn": 22636,
+      "name": "Engine Exhaust Gas Recirculation Intake Pressure Sensor Module Supply Voltage"
+    },
+    {
+      "spn": 22637,
+      "name": "Engine Filtered Fuel Sensor Module Supply Voltage"
+    },
+    {
+      "spn": 22638,
+      "name": "Engine Oil Sensor Module Supply Voltage"
+    },
+    {
+      "spn": 22639,
+      "name": "Diesel Particulate Filter Pressure Sensor Module Supply Voltage"
+    },
+    {
+      "spn": 22640,
+      "name": "Engine Intake Air Sensor Module Supply Voltage"
+    }
+  ]
+}

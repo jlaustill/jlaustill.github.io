@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "LINE",
+  "kind": "states",
+  "values": {
+    "0": "Line 1",
+    "1": "Line 2",
+    "2": "Line 3"
+  }
+}

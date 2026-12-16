@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64969,
+  "name": "Electronic Control Module Information",
+  "acronym": "CMI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "As required",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2887,
+      "name": "Total Count of Configuration Changes Made",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 64255,
+      "description": "Total number of times any of the configurable parameters has been changed."
+    }
+  ]
+}

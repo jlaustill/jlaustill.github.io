@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63903,
+  "name": "Cab Air Quality System Information 1",
+  "acronym": "CAQSI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23989,
+      "name": "Cab CO2 Concentration"
+    },
+    {
+      "spn": 23990,
+      "name": "Cab Pressure (Extended Range)"
+    },
+    {
+      "spn": 23991,
+      "name": "Cab Dust Concentration"
+    },
+    {
+      "spn": 23992,
+      "name": "Cab Pressure Sensor Status"
+    },
+    {
+      "spn": 23993,
+      "name": "Cab CO2 Concentration Sensor Status"
+    },
+    {
+      "spn": 23994,
+      "name": "Cab Dust Concentration Sensor Status"
+    }
+  ]
+}

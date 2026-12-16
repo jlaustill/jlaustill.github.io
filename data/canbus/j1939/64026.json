@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64026,
+  "name": "Electronic Engine Controller 23",
+  "acronym": "EEC23",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22789,
+      "name": "Engine Crankcase Pressure Control Actuator 1 Command"
+    },
+    {
+      "spn": 22790,
+      "name": "Engine Crankcase Pressure Control Actuator 2 Command"
+    }
+  ]
+}

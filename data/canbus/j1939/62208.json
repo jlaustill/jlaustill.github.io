@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62208,
+  "name": "High Voltage Energy Storage Pack 22 Thermal Management System Status 1",
+  "acronym": "HVESP22TS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16931,
+      "name": "HVESP22 Thermal Management System SLI Input Power"
+    },
+    {
+      "spn": 16932,
+      "name": "HVESP22 Thermal Management System High-Voltage Input Power"
+    },
+    {
+      "spn": 16933,
+      "name": "HVESP22 Thermal Management System Compressor Speed"
+    },
+    {
+      "spn": 16934,
+      "name": "HVESP22 Thermal Management System Relative Humidty"
+    },
+    {
+      "spn": 16935,
+      "name": "HVESP22 Thermal Management System Heater Status"
+    },
+    {
+      "spn": 16936,
+      "name": "HVESP22 Thermal Management System HVIL Status"
+    },
+    {
+      "spn": 16937,
+      "name": "HVESP22 Thermal Management System Mode"
+    },
+    {
+      "spn": 16938,
+      "name": "HVESP22 Thermal Management System Coolant Level"
+    }
+  ]
+}

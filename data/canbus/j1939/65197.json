@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65197,
+  "name": "Wheel Application Pressure High Range Information",
+  "acronym": "EBC3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1091,
+      "name": "Brake Application Pressure High Range, Front Axle, Left Wheel",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the left wheel of the front axle."
+    },
+    {
+      "spn": 1092,
+      "name": "Brake Application Pressure High Range, Front Axle, Right Wheel",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the right wheel of the front axle."
+    },
+    {
+      "spn": 1093,
+      "name": "Brake Application Pressure High Range, Rear Axle #1, Left Wheel",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the left wheel of rear axle #1."
+    },
+    {
+      "spn": 1094,
+      "name": "Brake Application Pressure High Range, Rear Axle #1, Right Wheel",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the right wheel of rear axle #1."
+    },
+    {
+      "spn": 1095,
+      "name": "Brake Application Pressure High Range, Rear Axle #2, Left Wheel",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the left wheel of rear axle #2."
+    },
+    {
+      "spn": 1096,
+      "name": "Brake Application Pressure High Range, Rear Axle #2, Right Wheel",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the right wheel of rear axle #2."
+    },
+    {
+      "spn": 1097,
+      "name": "Brake Application Pressure High Range, Rear Axle #3, Left Wheel",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the left wheel of rear axle #3."
+    },
+    {
+      "spn": 1098,
+      "name": "Brake Application Pressure High Range, Rear Axle #3, Right Wheel",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1250,
+      "description": "Brake application pressure at the right wheel of rear axle #3."
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61440,
+  "name": "Electronic Retarder Controller 1",
+  "acronym": "ERC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 900,
+      "name": "Retarder Torque Mode",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Retarder torque mode that is currently generating, limiting, or controlling the torque. The modes are not in priority order, not every mode is relevant to every device, and some devices do not implement all functions. The data type is measured. Mode 0000b means no request: retarder torque is 0 (no braking). Modes 0001b to 1110b mean a torque request exists or the named function is controlling the retarder: torque can range from 0 (no braking) to the upper limit.",
+      "states": {
+        "0": "No request",
+        "1-14": "Torque request or active function"
+      },
+      "note": "The source text does not list the individual meanings of modes 0001b to 1110b. The source defines code 0 and the range 1 to 14 only as a group, with no individual modes, and does not define code 15."
+    },
+    {
+      "spn": 571,
+      "name": "Retarder Enable - Brake Assist Switch",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Retarder - brake assist disabled",
+        "1": "Retarder - brake assist enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the operator wants the retarder enabled for vehicle braking assist. The retarder does not check this switch, and enabling it does not engage the retarder. When the switch is enabled, the devices that build TSC1 messages with the retarder as destination may command retarder torque for braking. For example, cruise control must not request retarder torque when the switch is not enabled. The switch prevents TSC1 from asking the engine retarder to engage in a noise-sensitive area. See also SPN 572."
+    },
+    {
+      "spn": 572,
+      "name": "Retarder Enable - Shift Assist Switch",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Retarder - shift assist disabled",
+        "1": "Retarder - shift assist enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal showing whether the operator wants the retarder available to assist transmission shifts. The retarder never looks at this switch, and turning the switch on does not engage the retarder. With the switch \"enabled,\" the transmission is allowed to activate the retarder through the TSC1 message to speed up engine deceleration and assist shift control. The switch exists so that the engine retarder is not asked to engage through TSC1 in noise sensitive areas. Refer also to SPN 571."
+    },
+    {
+      "spn": 520,
+      "name": "Actual Retarder - Percent Torque",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Actual braking torque of the retarder as a percent of the retarder configuration reference torque, SPN 556."
+    },
+    {
+      "spn": 1085,
+      "name": "Intended Retarder Percent Torque",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Braking torque that the retarder is currently trying to reach. It accounts for all static limitations but not for limitations from the dynamic behavior of the retarder. If this value stays unchanged for some time, the actual retarder percent torque (SPN 520) reaches it."
+    },
+    {
+      "spn": 1082,
+      "name": "Engine Coolant Load Increase",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No coolant load increase",
+        "1": "Coolant load increase possible",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of an event outside the engine that can raise the nominal temperature of the engine coolant liquid."
+    },
+    {
+      "spn": 1667,
+      "name": "Retarder Requesting Brake Light",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not requesting brake lights",
+        "1": "Requesting brake lights",
+        "2": "Reserved",
+        "3": "Not available, take no action"
+      },
+      "description": "Whether the retarder requests that the brake lights be on."
+    },
+    {
+      "spn": 4233,
+      "name": "Retarder Road Speed Limit Switch",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Limiting disabled",
+        "1": "Limiting enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State of the retarder road speed limit switch. The road speed the retarder limits to is fixed at the moment the switch changes from disabled to enabled."
+    },
+    {
+      "spn": 4234,
+      "name": "Retarder Road Speed Exceeded Status",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Speed below threshold",
+        "1": "Above threshold, retarder allowed",
+        "2": "Reserved",
+        "3": "Don't care, take no action"
+      },
+      "description": "Whether the retarder road speed limit is exceeded."
+    },
+    {
+      "spn": 1480,
+      "name": "Source Address of Controlling Device for Retarder Control",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "source address",
+      "min": 0,
+      "max": 255,
+      "description": "Source address of whichever SAE J1939 device is currently controlling the retarder. It expands the torque mode parameter (SPN 899) when control responds to an ECU that parameter does not list. The value may be the transmitting ECU's own source address (meaning no external SAE J1939 message supplies the active command), or that of the SAE J1939 ECU currently supplying the active command in a TSC1 (PGN 0) or similar message. If the value equals the source address of the transmitting device, control may originate in a message carried on a non-SAE J1939 data link, for example SAE J1922, or on a proprietary link."
+    },
+    {
+      "spn": 1715,
+      "name": "Drivers Demand Retarder - Percent Torque",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Driver's demand for retarder torque, as a percentage. It is the maximum torque the driver selects when one or more modes are selected, such as hand lever, switch, constant torque or constant velocity."
+    },
+    {
+      "spn": 1716,
+      "name": "Retarder Selection, non-engine",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Retarder Selection, non-engine: position of the driver's selector for retarders outside the engine system, given as a percentage (current position over maximum possible position). The device itself may take the form of a lever, a rotary dial, a combination of switches or some other device the driver uses to choose the type or amount of retardation needed."
+    },
+    {
+      "spn": 1717,
+      "name": "Actual Maximum Available Retarder - Percent Torque",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Maximum torque the retarder can deliver immediately. It equals the maximum torque in the retarder's Configuration message, but can change much faster than reissuing that message allows. A \"master\" retarder controller uses it to allocate the vehicle's retarder requirements among several retarders more accurately. Its value should match the Configuration message value when that message is assembled for broadcast, but may vary between broadcasts."
+    }
+  ]
+}

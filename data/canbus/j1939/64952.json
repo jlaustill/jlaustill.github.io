@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64952,
+  "name": "Diagnostic Readiness 3",
+  "acronym": "DM26",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3301,
+      "name": "Time Since Engine Start"
+    },
+    {
+      "spn": 3302,
+      "name": "Number of Warm-Ups Since Diagnostic Trouble Codes Cleared"
+    },
+    {
+      "spn": 3303,
+      "name": "Continuously Monitored Systems Enabled/Completed Status"
+    },
+    {
+      "spn": 3304,
+      "name": "Non-Continuously Monitored Systems Enabled Status"
+    },
+    {
+      "spn": 3305,
+      "name": "Non-Continuously Monitored Systems Completed Status"
+    }
+  ]
+}

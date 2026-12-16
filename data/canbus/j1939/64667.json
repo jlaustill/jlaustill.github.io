@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64667,
+  "name": "Joystick 2 Lamp Status",
+  "acronym": "JS2LS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6348,
+      "name": "Joystick 2 Lamp 1 Status"
+    },
+    {
+      "spn": 6349,
+      "name": "Joystick 2 Lamp 2 Status"
+    },
+    {
+      "spn": 6350,
+      "name": "Joystick 2 Lamp 3 Status"
+    },
+    {
+      "spn": 6351,
+      "name": "Joystick 2 Lamp 4 Status"
+    },
+    {
+      "spn": 6352,
+      "name": "Joystick 2 Lamp 5 Status"
+    },
+    {
+      "spn": 6353,
+      "name": "Joystick 2 Lamp 6 Status"
+    },
+    {
+      "spn": 6354,
+      "name": "Joystick 2 Lamp 7 Status"
+    },
+    {
+      "spn": 6355,
+      "name": "Joystick 2 Lamp 8 Status"
+    },
+    {
+      "spn": 6356,
+      "name": "Joystick 2 Lamp 9 Status"
+    },
+    {
+      "spn": 6357,
+      "name": "Joystick 2 Lamp 10 Status"
+    }
+  ]
+}

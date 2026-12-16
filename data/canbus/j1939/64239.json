@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64239,
+  "name": "Aftertreatment 2 SCR Service Information 3",
+  "acronym": "A2SCRSI3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12860,
+      "name": "Aftertreatment 2 SCR Normalized Conversion Efficiency"
+    }
+  ]
+}

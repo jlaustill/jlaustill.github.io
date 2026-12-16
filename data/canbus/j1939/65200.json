@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65200,
+  "name": "Trip Time Information 2",
+  "acronym": "TTI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 20,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1034,
+      "name": "Trip Cruise Time",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time since the last trip reset that the engine has been in the cruise hold state, excluding accelerator override time."
+    },
+    {
+      "spn": 1035,
+      "name": "Trip PTO Governor Time",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time since the last trip reset that the engine has been in the PTO or remote PTO governor hold state."
+    },
+    {
+      "spn": 1036,
+      "name": "Trip Engine Running Time",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time since the last trip reset with engine speed above zero. Time with the ignition switch on and engine speed at zero is not included."
+    },
+    {
+      "spn": 1037,
+      "name": "Trip Idle Time",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time since the last trip reset with engine speed above zero, both the PTO and remote PTO governors inactive, and vehicle speed below 2 km/h. In marine applications, it is the total time since the last trip reset with engine speed above zero and no more than 50 RPM above low idle."
+    },
+    {
+      "spn": 1038,
+      "name": "Trip Air Compressor On Time",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time since the last trip reset that the air compressor has been on and compressing air."
+    }
+  ]
+}

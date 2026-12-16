@@ -1,0 +1,501 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64892,
+  "name": "Diesel Particulate Filter Control 1",
+  "acronym": "DPFC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 1 s and on change of state, at most every 100 ms. Legacy definition for systems implemented before July 2010: every 1 s and on change",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3697,
+      "name": "Diesel Particulate Filter Lamp Command",
+      "startBit": 0,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "description": "Command for the diesel particulate filter lamp. Off means the lamp is unlit. On (solid) signals the lowest level of urgency: active regeneration is needed and operator intervention is required. Fast blink signals a more severe condition that requires regeneration. The signal does not carry operator switch feedback from SPNs 3695 and 3696. ISO 2575 symbol F21 is recommended for this lamp.",
+      "states": {
+        "0": "Off",
+        "1": "On (solid)",
+        "2": "Reserved",
+        "3": "Reserved",
+        "4": "On (fast blink, 1 Hz)",
+        "5": "Reserved",
+        "6": "Reserved",
+        "7": "Not available"
+      }
+    },
+    {
+      "spn": 3699,
+      "name": "Diesel Particulate Filter Passive Regeneration Status",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "State of diesel particulate filter passive regeneration."
+    },
+    {
+      "spn": 3700,
+      "name": "Diesel Particulate Filter Active Regeneration Status",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "regeneration needed - automatically initiated active regeneration imminent",
+        "3": "Not available"
+      },
+      "description": "State of diesel particulate filter active regeneration."
+    },
+    {
+      "spn": 3701,
+      "name": "Diesel Particulate Filter Status",
+      "startBit": 12,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Regeneration not needed",
+        "1": "Regeneration needed - lowest level",
+        "2": "Regeneration needed - moderate level",
+        "3": "Regeneration needed - highest level",
+        "4": "reserved for SAE assignment",
+        "5": "reserved for SAE assignment",
+        "6": "reserved for SAE assignment",
+        "7": "Not available"
+      },
+      "description": "State of the need for diesel particulate filter regeneration and its urgency."
+    },
+    {
+      "spn": 3702,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Status",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of inhibition of active diesel particulate filter regeneration. It gives the reason a regeneration is not started, or is ended before completion. While the state is active, the system starts no active regeneration or leaves one in progress. If SPNs 3703 thru 3717 and SPN 5629 do not cover the reason, a request for a new status parameter goes to the SAE Truck and Bus J1939 Request Processing Group so the reason can be added.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved for SAE assignment",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3703,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Inhibit Switch",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by the Diesel Particulate Filter Regeneration Inhibit Switch. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3704,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Clutch Disengaged",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by a disengaged clutch. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3705,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Service Brake Active",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by an active service brake. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3706,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to PTO Active",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by an active PTO. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3707,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Accelerator Pedal Off Idle",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by the accelerator pedal being off idle. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3708,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Out of Neutral",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by the transmission being out of neutral. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3709,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Vehicle Speed Above Allowed",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by vehicle speed above an allowed limit. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3710,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Parking Brake Not Set",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by the parking brake not being set. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3711,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Low Exhaust Gas Temperature",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by exhaust gas temperature that is too low. This implies the diesel particulate filter and/or oxidation catalyst are also too cold for active regeneration. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3712,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to System Fault Active",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by an active system fault. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3713,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to System Timeout",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by a system timeout. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3714,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Temporary System Lockout",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by a temporary system lockout. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3715,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Permanent System Lockout",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by a permanent system lockout. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3716,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Engine Not Warmed Up",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by the engine not being warmed up. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3717,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Vehicle Speed Below Allowed",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by vehicle speed below the allowed vehicle speed. The state reports why an active regeneration did not start or ended before completion. While it is active, the system does not start an active regeneration, or exits one in progress. The state can be shown to the driver or service technician to explain the reason.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3718,
+      "name": "Diesel Particulate Filter Automatic Active Regeneration Initiation Configuration",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not enabled",
+        "1": "enabled",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Configuration of automatic initiation of diesel particulate filter active regeneration."
+    },
+    {
+      "spn": 3698,
+      "name": "Exhaust System High Temperature Lamp Command",
+      "startBit": 50,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "description": "Command for the exhaust system high temperature lamp, which shows that the exhaust system temperature is high. Off means the lamp is unlit. On (solid) means the exhaust gas temperature is high. The signal does not carry operator switch feedback from SPNs 3695 and 3696. The recommended ISO 2575 symbol is still to be assigned: it is the ISO exhaust gas symbol with the temperature symbol added.",
+      "states": {
+        "0": "Off",
+        "1": "On (solid)",
+        "2": "Reserved",
+        "3": "Reserved",
+        "4": "Reserved",
+        "5": "Reserved",
+        "6": "Reserved",
+        "7": "Not available"
+      }
+    },
+    {
+      "spn": 4175,
+      "name": "Diesel Particulate Filter Active Regeneration Forced Status",
+      "startBit": 53,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "description": "Forced execution status of diesel particulate filter regeneration. The state is Not Active when regeneration has not been forced. Active (forced by switch, see SPN 3696) or Active (forced by service tool) applies when regeneration is forced, and shows which entity forced it.",
+      "states": {
+        "0": "Not Active",
+        "1": "Active, forced by switch",
+        "2": "Active, forced by service tool",
+        "3": "Reserved",
+        "4": "Reserved",
+        "5": "Reserved",
+        "6": "Reserved",
+        "7": "Not available"
+      }
+    },
+    {
+      "spn": 5504,
+      "name": "Hydrocarbon Doser Purging Enable",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Purging not enabled",
+        "1": "Purging enabled - less urgent",
+        "2": "Purging enabled - urgent",
+        "3": "Not available"
+      },
+      "description": "Purge enable of the hydrocarbon doser (HCD)."
+    },
+    {
+      "spn": 5629,
+      "name": "Diesel Particulate Filter Active Regeneration Inhibited Due to Low Exhaust Gas Pressure",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "State of diesel particulate filter active regeneration inhibition caused by low exhaust gas pressure. It tells why a regeneration was not initiated or was exited before completion. While this state is active, the system does not start an active regeneration, or exits one that is running. The state can be shown to the driver or service technician to explain why a regeneration did not start or was exited.",
+      "states": {
+        "0": "Not inhibited",
+        "1": "Inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 3750,
+      "name": "Diesel Particulate Filter 1 Conditions Not Met for Active Regeneration",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Indicates that diesel particulate filter 1 (bank 1) cannot start or continue an active regeneration under the present engine operating conditions. These conditions are exclusive to those reported in PGN 64892. Examples are engine speed/load conditions not met and soot load percent not high enough. When SPN 3750 changes to inhibited status, SPN 3702 should also be set to inhibited.",
+      "states": {
+        "0": "Active DPF regeneration not inhibited",
+        "1": "Active DPF regeneration inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    }
+  ]
+}

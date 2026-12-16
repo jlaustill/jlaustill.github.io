@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64161,
+  "name": "High Voltage Energy Storage Pack 25 Configuration",
+  "acronym": "HVESP25CFG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17389,
+      "name": "HVESP25 Nominal Voltage"
+    },
+    {
+      "spn": 17390,
+      "name": "HVESP25 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 17391,
+      "name": "HVESP25 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 17392,
+      "name": "HVESP25 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 17393,
+      "name": "HVESP25 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 17394,
+      "name": "HVESP25 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 17395,
+      "name": "HVESP25 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 17396,
+      "name": "HVESP25 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 17397,
+      "name": "HVESP25 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 17398,
+      "name": "HVESP25 Nominal Rated Capacity"
+    }
+  ]
+}

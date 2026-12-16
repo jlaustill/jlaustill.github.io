@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64608,
+  "name": "Encoder High Resolution Position",
+  "acronym": "EHRPOS",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "CiA 406-J",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

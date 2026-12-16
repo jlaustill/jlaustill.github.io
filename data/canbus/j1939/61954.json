@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61954,
+  "name": "Motor/Generator 6 Inverter Limits Active DC Side",
+  "acronym": "MG6ILADC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12215,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side CRC"
+    },
+    {
+      "spn": 12216,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side Counter"
+    },
+    {
+      "spn": 12217,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side Voltage Maximum"
+    },
+    {
+      "spn": 12218,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side Voltage Minimum"
+    },
+    {
+      "spn": 12219,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side Current Maximum"
+    },
+    {
+      "spn": 12220,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side Current Minimum"
+    }
+  ]
+}

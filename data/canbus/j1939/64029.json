@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64029,
+  "name": "High Voltage Bus Connection Command 1",
+  "acronym": "HVBCC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22775,
+      "name": "High-Voltage Bus Interface 1 Connect Command"
+    },
+    {
+      "spn": 22776,
+      "name": "High-Voltage Bus Interface 2 Connect Command"
+    },
+    {
+      "spn": 22777,
+      "name": "High-Voltage Bus Interface 3 Connect Command"
+    },
+    {
+      "spn": 22778,
+      "name": "High-Voltage Bus Interface 4 Connect Command"
+    },
+    {
+      "spn": 22779,
+      "name": "High-Voltage Bus Interface 5 Connect Command"
+    },
+    {
+      "spn": 22780,
+      "name": "High-Voltage Bus Interface 6 Connect Command"
+    },
+    {
+      "spn": 22781,
+      "name": "High-Voltage Bus Interface 7 Connect Command"
+    },
+    {
+      "spn": 22782,
+      "name": "High-Voltage Bus Interface 8 Connect Command"
+    },
+    {
+      "spn": 23612,
+      "name": "High-Voltage Bus Interface 9 Connect Command"
+    },
+    {
+      "spn": 23613,
+      "name": "High-Voltage Bus Interface 10 Connect Command"
+    },
+    {
+      "spn": 23614,
+      "name": "High-Voltage Bus Interface 11 Connect Command"
+    },
+    {
+      "spn": 23615,
+      "name": "High-Voltage Bus Interface 12 Connect Command"
+    },
+    {
+      "spn": 23616,
+      "name": "High-Voltage Bus Interface 13 Connect Command"
+    },
+    {
+      "spn": 23617,
+      "name": "High-Voltage Bus Interface 14 Connect Command"
+    },
+    {
+      "spn": 23618,
+      "name": "High-Voltage Bus Interface 15 Connect Command"
+    },
+    {
+      "spn": 23619,
+      "name": "High-Voltage Bus Interface 16 Connect Command"
+    },
+    {
+      "spn": 23620,
+      "name": "High-Voltage Bus Interface 17 Connect Command"
+    },
+    {
+      "spn": 23621,
+      "name": "High-Voltage Bus Interface 18 Connect Command"
+    },
+    {
+      "spn": 23622,
+      "name": "High-Voltage Bus Interface 19 Connect Command"
+    },
+    {
+      "spn": 23623,
+      "name": "High-Voltage Bus Interface 20 Connect Command"
+    },
+    {
+      "spn": 23624,
+      "name": "High-Voltage Bus Interface 21 Connect Command"
+    },
+    {
+      "spn": 23625,
+      "name": "High-Voltage Bus Interface 22 Connect Command"
+    },
+    {
+      "spn": 23626,
+      "name": "High-Voltage Bus Interface 23 Connect Command"
+    },
+    {
+      "spn": 23627,
+      "name": "High-Voltage Bus Interface 24 Connect Command"
+    },
+    {
+      "spn": 22783,
+      "name": "HVBCC1 Embedded Integrity Support"
+    },
+    {
+      "spn": 22784,
+      "name": "HVBCC1 Counter"
+    },
+    {
+      "spn": 22785,
+      "name": "HVBCC1 CRC"
+    }
+  ]
+}

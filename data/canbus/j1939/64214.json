@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64214,
+  "name": "EVSE Status 1",
+  "acronym": "EVSES1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12861,
+      "name": "EVSE Connector Release Latch"
+    },
+    {
+      "spn": 12862,
+      "name": "EVSE Manual Override"
+    },
+    {
+      "spn": 12863,
+      "name": "EVSE Connector Lock State"
+    },
+    {
+      "spn": 21086,
+      "name": "EVSE Connector Lock Permission"
+    },
+    {
+      "spn": 22688,
+      "name": "Inlet Contactor State"
+    },
+    {
+      "spn": 22689,
+      "name": "EVSE Inlet State"
+    },
+    {
+      "spn": 22690,
+      "name": "EVSE Connection Type"
+    },
+    {
+      "spn": 22691,
+      "name": "EVSE Communications Physical Layer"
+    }
+  ]
+}

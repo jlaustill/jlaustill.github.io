@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_AP_STATUS",
+  "kind": "states",
+  "values": {
+    "2": "Manual",
+    "16": "Automatic"
+  }
+}

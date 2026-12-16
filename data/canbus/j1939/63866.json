@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63866,
+  "name": "ER DC/DC Converter 3 Voltage Limits Request",
+  "acronym": "ERDCDC3VLR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24197,
+      "name": "ER DC/DC 3 Primary Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 24198,
+      "name": "ER DC/DC 3 Primary Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 24199,
+      "name": "ER DC/DC 3 Secondary Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 24200,
+      "name": "ER DC/DC 3 Secondary Side Voltage Maximum Limit Request"
+    }
+  ]
+}

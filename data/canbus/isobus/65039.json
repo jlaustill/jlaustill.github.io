@@ -1,0 +1,225 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65039,
+  "name": "Language command",
+  "acronym": "LC",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2410,
+      "name": "Language Code",
+      "startBit": 0,
+      "bitLength": 16,
+      "min": 97,
+      "max": 122,
+      "description": "Command to all ECUs giving the language the operator wants for information. ISO 11783 networks use the two-letter language codes of ISO 639. Examples: Dutch nl, French fr, English en, German de."
+    },
+    {
+      "spn": 2413,
+      "name": "Time format",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "24 h",
+        "1": "12 h (am/pm)",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command to all CFs giving the format in which time is displayed."
+    },
+    {
+      "spn": 2411,
+      "name": "Decimal symbol",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Comma is used",
+        "1": "Point is used",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command to all CFs that sets whether a point or a comma is displayed as the decimal symbol."
+    },
+    {
+      "spn": 2412,
+      "name": "Date format",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 255,
+      "description": "Command to all CFs setting the displayed date format. Format codes: ddmmyyyy for 0, ddyyyymm for 1, mmyyyydd for 2, mmddyyyy for 3, yyyymmdd for 4, yyyyddmm for 5, and values 6 to 250 reserved."
+    },
+    {
+      "spn": 2417,
+      "name": "Mass units",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric (tonnes, kilograms, ...)",
+        "1": "Imperial (long tons, pounds, ...)",
+        "2": "US (short tons, pounds, ...)",
+        "3": "No action"
+      },
+      "description": "Command that selects a mass unit."
+    },
+    {
+      "spn": 2416,
+      "name": "Volume units",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric (litre)",
+        "1": "Imperial (gallon)",
+        "2": "US (gallon)",
+        "3": "No action"
+      },
+      "description": "Command that selects a volume unit."
+    },
+    {
+      "spn": 2415,
+      "name": "Area units",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric (hectares or square metres)",
+        "1": "Imperial/US (acres or square feet)",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command that selects an area unit."
+    },
+    {
+      "spn": 2414,
+      "name": "Distance units",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric (kilometres, metres, ...)",
+        "1": "Imperial/US (miles, feet, ...)",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command that selects a distance unit."
+    },
+    {
+      "spn": 5197,
+      "name": "Units system",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric",
+        "1": "Imperial",
+        "2": "US",
+        "3": "No action"
+      },
+      "description": "Command that selects the system used to display any unit, or a unit other than those covered by SPNs 2414 to 2417 and 5194 to 5196."
+    },
+    {
+      "spn": 5196,
+      "name": "Force units",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric (newtons, ...)",
+        "1": "Imperial/US (pounds force, ...)",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command that selects a force unit."
+    },
+    {
+      "spn": 5195,
+      "name": "Pressure units",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric (kilopascals, pascals, ...)",
+        "1": "Imperial/US (pounds per square inch, ...)",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command that selects a pressure unit."
+    },
+    {
+      "spn": 5194,
+      "name": "Temperature units",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Metric (degrees Celsius, degrees Kelvin, ...)",
+        "1": "Imperial/US (degrees Fahrenheit, ...)",
+        "2": "Reserved",
+        "3": "No action"
+      },
+      "description": "Command that selects a temperature unit."
+    },
+    {
+      "spn": 9731,
+      "name": "Country Code",
+      "startBit": 48,
+      "bitLength": 16,
+      "min": 65,
+      "max": 90,
+      "description": "Command to all ECUs giving the language dialect the operator wants. ISO 11783 networks use the alpha-2 country codes of ISO 3166-1. When both characters are all 1s, no country code is specified. Examples: Netherlands NL, France FR, United Kingdom GB, United States US, Germany DE."
+    }
+  ]
+}

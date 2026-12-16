@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64037,
+  "name": "High Voltage Energy Storage System Data 13",
+  "acronym": "HVESSD13",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22353,
+      "name": "HVESS Available Discharge Power (Extended Range)"
+    },
+    {
+      "spn": 22354,
+      "name": "HVESS Available Charge Power (Extended Range)"
+    },
+    {
+      "spn": 22352,
+      "name": "HVESS Voltage Level (Extended Range)"
+    },
+    {
+      "spn": 22351,
+      "name": "HVESS Current (Extended Range)"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64478,
+  "name": "Engine Temperature 6",
+  "acronym": "ET6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8487,
+      "name": "Engine Charge Air Cooler Intake Coolant Temperature"
+    },
+    {
+      "spn": 8488,
+      "name": "Engine Charge Air Cooler Outlet Coolant Temperature"
+    },
+    {
+      "spn": 8489,
+      "name": "Engine Intake Coolant Temperature"
+    },
+    {
+      "spn": 12306,
+      "name": "Engine Intake Manifold Air to Secondary Coolant Circuit Coolant Differential Temperature"
+    }
+  ]
+}

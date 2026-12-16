@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "RAIM_FLAG",
+  "kind": "states",
+  "values": {
+    "0": "not in use",
+    "1": "in use"
+  }
+}

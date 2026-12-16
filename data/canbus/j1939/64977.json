@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64977,
+  "name": "FMS-standard Interface Identity/Capabilities",
+  "acronym": "FMS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "10 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2804,
+      "name": "FMS-standard Diagnostics Supported",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Diagnostics Is Not Supported",
+        "1": "Diagnostics Is Supported",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Status of the FMS Vehicle Interface (FMS Gateway) regarding diagnostic messages: whether it carries them from the vehicle network to the FMS network. The gateway never re-broadcasts diagnostic messages that already appear on the vehicle network. With this feature supported, the gateway takes diagnostics information requests from the FMS device, sends them onto the vehicle network, and relays the replies to the FMS network. The feature works independently of 'FMS-standard Requests Supported'. A gateway may offer either one without the other."
+    },
+    {
+      "spn": 2805,
+      "name": "FMS-standard Requests Supported",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "On request mode is not supported",
+        "1": "On request mode is supported",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Status of the FMS Vehicle Interface (FMS Gateway) regarding request handling: whether it answers requests from the FMS device that target PGNs named in the FMS Interface Specification. The mode serves gateway devices that work only in 'Request' mode, and the FMS PGNs may also be sent periodically while it is active. The gateway does not pass requests for information outside the FMS Interface Specification onto the vehicle network."
+    },
+    {
+      "spn": 2806,
+      "name": "FMS-standard SW-version supported.",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "ascii",
+      "min": 0,
+      "max": 255,
+      "description": "Issue level of the FMS-standard document that the software in the FMS gateway supports. It uses four bytes in xx.yy revision format, as the ASCII equivalent of the numeric revision level, from 00.01 to 99.99. The first released version is 01.00. Bytes 2 and 3 hold the software version supported for trucks, and bytes 4 and 5 hold the version supported for buses and coaches. In the format ab.cd, byte 2 is the ASCII \"a\", byte 3 is \"b\", byte 4 is \"c\", and byte 5 is \"d\".",
+      "note": "The source says the field has four bytes, but it assigns bytes 2 to 5 (four bytes starting at byte 2)."
+    }
+  ]
+}

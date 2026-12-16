@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 39936,
+  "name": "Auxiliary Input/Output Status 7",
+  "acronym": "AUXIO7",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "manufacturer defined, not faster than 100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4167,
+      "name": "Auxiliary I/O Channel #18",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    },
+    {
+      "spn": 4168,
+      "name": "Auxiliary I/O Channel #17",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    },
+    {
+      "spn": 4169,
+      "name": "Auxiliary I/O Channel #16",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    },
+    {
+      "spn": 4170,
+      "name": "Auxiliary I/O Channel #15",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    },
+    {
+      "spn": 4171,
+      "name": "Auxiliary I/O Channel #22",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    },
+    {
+      "spn": 4172,
+      "name": "Auxiliary I/O Channel #21",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    },
+    {
+      "spn": 4173,
+      "name": "Auxiliary I/O Channel #20",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    },
+    {
+      "spn": 4174,
+      "name": "Auxiliary I/O Channel #19",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Current value of auxiliary input/output channels that are configured uniquely for each application."
+    }
+  ]
+}

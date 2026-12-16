@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61761,
+  "name": "Stationary Inverter Total AC Reactive Power",
+  "acronym": "SITACR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9798,
+      "name": "Stationary Inverter Total Reactive Power"
+    },
+    {
+      "spn": 9799,
+      "name": "Stationary Inverter Overall Power Factor"
+    },
+    {
+      "spn": 9800,
+      "name": "Stationary Inverter Overall Power Factor Lagging"
+    }
+  ]
+}

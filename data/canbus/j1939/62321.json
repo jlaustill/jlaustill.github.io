@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62321,
+  "name": "Fuel Cell System Controller Information",
+  "acronym": "FCSCI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23153,
+      "name": "Fuel Cell System Operating Information CRC"
+    },
+    {
+      "spn": 23154,
+      "name": "Fuel Cell System Operating Information Counter"
+    },
+    {
+      "spn": 23155,
+      "name": "Fuel Cell System Net Power"
+    },
+    {
+      "spn": 23156,
+      "name": "Fuel Cell System Net Current"
+    },
+    {
+      "spn": 23157,
+      "name": "Fuel Cell System Voltage"
+    }
+  ]
+}

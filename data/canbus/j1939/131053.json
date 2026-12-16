@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 131053,
+  "name": "Proprietary B - Page 1",
+  "acronym": "PropB1_ED",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-21 & J1939-22",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2551,
+      "name": "Manufacturer Defined Usage (PropB_PDU2)"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64851,
+  "name": "Engine Average Information",
+  "acronym": "EAI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 5,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4151,
+      "name": "Engine Exhaust Gas Temperature Average",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Average of the exhaust port temperatures of all engine cylinders, calculated from the temperature measured at the exhaust port of each cylinder. SPN 173 Engine Exhaust Gas Temperature reports the measured exhaust temperature of the whole engine, downstream of the turbocharger. For engines needing more than one exhaust temperature measurement, the measured manifold temperatures are reported by SPN 2433 for the right manifold and SPN 2434 for the left manifold, both named Engine Exhaust Gas Temperature."
+    },
+    {
+      "spn": 4153,
+      "name": "Engine Exhaust Gas Temperature Average - Bank 1",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Calculated average of the exhaust port temperatures of the cylinders on Bank 1 (left bank), measured before the turbocharger. The measured temperature of the left manifold, as seen from the flywheel end of the engine, is reported in SPN 2434 Engine Exhaust Gas Temperature - Left Manifold."
+    },
+    {
+      "spn": 4152,
+      "name": "Engine Exhaust Gas Temperature Average - Bank 2",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Calculated average of the exhaust port temperatures of the cylinders on Bank 2 (right bank), measured before the turbocharger. The measured temperature of the right manifold, as seen from the flywheel end of the engine, is reported in SPN 2433 Engine Exhaust Gas Temperature - Right Manifold."
+    }
+  ]
+}

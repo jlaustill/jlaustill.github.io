@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61794,
+  "name": "Engine Cylinder 10 Combustion Timing",
+  "acronym": "ECCT10",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9973,
+      "name": "Engine Cylinder 10 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9974,
+      "name": "Engine Cylinder 10 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9975,
+      "name": "Engine Cylinder 10 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9976,
+      "name": "Engine Cylinder 10 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

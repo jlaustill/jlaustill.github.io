@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61850,
+  "name": "High Voltage Energy Storage Pack 1 Thermal Management System Status 1",
+  "acronym": "HVESP1TS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11109,
+      "name": "HVESP1 Thermal Management System SLI Input Power"
+    },
+    {
+      "spn": 11110,
+      "name": "HVESP1 Thermal Management System High-Voltage Input Power"
+    },
+    {
+      "spn": 11111,
+      "name": "HVESP1 Thermal Management System Compressor Speed"
+    },
+    {
+      "spn": 11112,
+      "name": "HVESP1 Thermal Management System Relative Humidty"
+    },
+    {
+      "spn": 11113,
+      "name": "HVESP1 Thermal Management System Heater Status"
+    },
+    {
+      "spn": 12819,
+      "name": "HVESP1 Thermal Management System HVIL Status"
+    },
+    {
+      "spn": 11114,
+      "name": "HVESP1 Thermal Management System Mode"
+    },
+    {
+      "spn": 12898,
+      "name": "HVESP1 Thermal Management System Coolant Level"
+    }
+  ]
+}

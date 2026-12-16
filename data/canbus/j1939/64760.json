@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64760,
+  "name": "Diesel Particulate Filter 2 Soot 2",
+  "acronym": "DPF2S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1 sec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5269,
+      "name": "Diesel Particulate Filter 2 Soot Signal Standard Deviation",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Standard deviation of the soot sensor measurement for diesel particulate filter 2."
+    },
+    {
+      "spn": 5270,
+      "name": "Diesel Particulate Filter 2 Soot Signal Maximum",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Highest output level of the soot sensor of diesel particulate filter 2, taken from the current soot measurement. It is a statistical value and does not represent the sensor's maximum sensing capability."
+    },
+    {
+      "spn": 5271,
+      "name": "Diesel Particulate Filter 2 Soot Signal Minimum",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Lowest output level of the soot sensor of diesel particulate filter 2, taken from the current soot measurement. It is a statistical value and does not represent the sensor's minimum sensing capability."
+    }
+  ]
+}

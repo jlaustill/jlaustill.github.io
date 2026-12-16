@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_EVENT_COMMAND",
+  "kind": "states",
+  "values": {
+    "1": "Alarm",
+    "2": "AP command",
+    "255": "Autopilot"
+  }
+}

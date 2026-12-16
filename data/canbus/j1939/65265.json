@@ -1,0 +1,390 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65265,
+  "name": "Cruise Control/Vehicle Speed 1",
+  "acronym": "CCVS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 69,
+      "name": "Two Speed Axle Switch",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Low speed range",
+        "1": "High speed range",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch state showing the current axle range."
+    },
+    {
+      "spn": 70,
+      "name": "Parking Brake Switch",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Parking brake not set",
+        "1": "Parking brake set",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal for the parking brake being set. Generally the switch is operated by the operator's park brake control, which may be a pedal, a lever or some other mechanism. See also SPN 619 and SPN 5275."
+    },
+    {
+      "spn": 1633,
+      "name": "Cruise Control Pause Switch",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error indicator",
+        "3": "Take no action"
+      },
+      "description": "Position of the Cruise Control Pause Switch used in Remote Cruise Control applications. The switch temporarily disables the Cruise Control function."
+    },
+    {
+      "spn": 3807,
+      "name": "Park Brake Release Inhibit Request",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Request that an applied park brake stay applied and that vehicle movement stay limited. A device sends it to ask the device controlling the park brake to inhibit release. The sender reports 00b once the conditions that called for applying the park brake no longer exist for it.",
+      "states": {
+        "0": "Park Brake Release Inhibit not requested",
+        "1": "Park Brake Release Inhibit requested",
+        "2": "Reserved",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 84,
+      "name": "Wheel-Based Vehicle Speed",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "Vehicle speed calculated from wheel speed or tailshaft speed."
+    },
+    {
+      "spn": 595,
+      "name": "Cruise Control Active",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise control switched off",
+        "1": "Cruise control switched on",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether cruise control is switched on. This does not guarantee that cruise control controls the engine: when the driver's demand is large, the driver controls the engine while cruise control is active (the engine follows the maximum of cruise control and driver demand). The signal is set to 0 when a switch-off condition occurs."
+    },
+    {
+      "spn": 596,
+      "name": "Cruise Control Enable Switch",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise control disabled",
+        "1": "Cruise control enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the cruise control function can be managed."
+    },
+    {
+      "spn": 597,
+      "name": "Brake Switch",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Brake pedal released",
+        "1": "Brake pedal depressed",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the driver is pressing the brake foot pedal, which controls the vehicle's service brake (total vehicle braking, not park brakes). For safe drivetrain behavior, the switch must activate before the physical braking components do, so cruise control disengages before the friction brakes apply."
+    },
+    {
+      "spn": 598,
+      "name": "Clutch Switch",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Clutch pedal released",
+        "1": "Clutch pedal depressed",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the clutch pedal is pressed. For safe drivetrain behavior (cruise control function), the clutch switch must be set before the clutch opens."
+    },
+    {
+      "spn": 599,
+      "name": "Cruise Control Set Switch",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise control activator not in the position “set”",
+        "1": "Cruise control activator in position “set”",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Cruise control activator switch: the activator is in the \"set\" position."
+    },
+    {
+      "spn": 600,
+      "name": "Cruise Control Coast (Decelerate) Switch",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise control activator not in the position “coast”",
+        "1": "Cruise control activator in position “coast”",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Cruise control activator switch: the activator is in the \"coast (decelerate)\" position."
+    },
+    {
+      "spn": 601,
+      "name": "Cruise Control Resume Switch",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise control activator not in the position “resume”",
+        "1": "Cruise control activator in position “resume”",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Cruise control activator switch: the activator is in the \"resume\" position."
+    },
+    {
+      "spn": 602,
+      "name": "Cruise Control Accelerate Switch",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cruise control activator not in the position “accelerate”",
+        "1": "Cruise control activator in position “accelerate”",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Cruise control activator switch: the activator is in the \"accelerate\" position."
+    },
+    {
+      "spn": 86,
+      "name": "Cruise Control Set Speed",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Set (chosen) speed of the vehicle speed control system."
+    },
+    {
+      "spn": 976,
+      "name": "PTO Governor State",
+      "startBit": 48,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 31,
+      "description": "Current state or mode of operation of the power takeoff (PTO) governor. If PTO Drive Engagement parameters are not supported, it can report the status of a PTO drive instead. The broadcasting device must send each state it reaches in at least one message before it moves to another state. Off/Disabled: the PTO governor enable switch is off. Hold: the governor is active and maintaining a captured operating speed. Remote Hold: the remote PTO governor is active and the governor is maintaining a captured operating speed. Standby: the governor device enable switch is on and the governor can be managed. Remote Standby: the remote governor device enable switch is on and the governor can be managed. Set: the governor is establishing the current speed as the operating speed (captured value). Decelerate/Coast: the governor is ramping down, or coasting, from the current operating speed. Resume: the governor is returning the operating speed to a previously captured value. Accelerate: the governor is ramping up the operating speed. Accelerator Override: the governor is active, but a large driver demand currently controls the engine. Preprogrammed set speeds 1 to 8: the PTO device is establishing the first to eighth user-programmable PTO governor set speed as the current operating speed. PTO set speed memory 1 and 2: the set state of PTO set speed memory one or two is active.",
+      "states": {
+        "0": "Off/Disabled",
+        "1": "Hold",
+        "2": "Remote Hold",
+        "3": "Standby",
+        "4": "Remote Standby",
+        "5": "Set",
+        "6": "Decelerate/Coast",
+        "7": "Resume",
+        "8": "Accelerate",
+        "9": "Accelerator Override",
+        "10": "Preprogrammed set speed 1",
+        "11": "Preprogrammed set speed 2",
+        "12": "Preprogrammed set speed 3",
+        "13": "Preprogrammed set speed 4",
+        "14": "Preprogrammed set speed 5",
+        "15": "Preprogrammed set speed 6",
+        "16": "Preprogrammed set speed 7",
+        "17": "Preprogrammed set speed 8",
+        "18": "PTO set speed memory 1",
+        "19": "PTO set speed memory 2",
+        "20-30": "Not defined",
+        "31": "Not available"
+      },
+      "note": "The source describes preprogrammed set speeds 3 to 8 as established by the remote PTO device and speeds 1 and 2 by the PTO device. The description does not distinguish them."
+    },
+    {
+      "spn": 527,
+      "name": "Cruise Control States",
+      "startBit": 53,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Off/Disabled",
+        "1": "Hold",
+        "2": "Accelerate",
+        "3": "Decelerate",
+        "4": "Resume",
+        "5": "Set",
+        "6": "Accelerator Override",
+        "7": "Not available"
+      },
+      "description": "Current state, or mode of operation, of the cruise control device. This is a status parameter."
+    },
+    {
+      "spn": 968,
+      "name": "Engine Idle Increment Switch",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the idle increment switch."
+    },
+    {
+      "spn": 967,
+      "name": "Engine Idle Decrement Switch",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the idle decrement switch."
+    },
+    {
+      "spn": 966,
+      "name": "Engine Test Mode Switch",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the engine test mode switch."
+    },
+    {
+      "spn": 1237,
+      "name": "Engine Shutdown Override Switch",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the engine shutdown override switch. The switch lets the operator override an impending engine shutdown."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 46336,
+  "name": "Proprietarily Configurable Message #5",
+  "acronym": "PCM5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-74",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

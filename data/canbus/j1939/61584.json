@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61584,
+  "name": "High Voltage Energy Storage System Data 1",
+  "acronym": "HVESSD1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5917,
+      "name": "HVESS Available Discharge Power"
+    },
+    {
+      "spn": 5918,
+      "name": "HVESS Available Charge Power"
+    },
+    {
+      "spn": 5919,
+      "name": "HVESS Voltage Level"
+    },
+    {
+      "spn": 5920,
+      "name": "HVESS Current"
+    }
+  ]
+}

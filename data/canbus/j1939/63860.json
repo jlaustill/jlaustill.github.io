@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63860,
+  "name": "ER DC/DC Converter 4 Voltage and Current",
+  "acronym": "ERDCDC4VC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24235,
+      "name": "ER DC/DC 4 Primary Side Voltage"
+    },
+    {
+      "spn": 24236,
+      "name": "ER DC/DC 4 Secondary Side Voltage"
+    },
+    {
+      "spn": 24237,
+      "name": "ER DC/DC 4 Primary Side Current"
+    },
+    {
+      "spn": 24238,
+      "name": "ER DC/DC 4 Secondary Side Current"
+    }
+  ]
+}

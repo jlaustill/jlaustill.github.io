@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 27136,
+  "name": "Marine Control Information 2",
+  "acronym": "MCI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9654,
+      "name": "Operator Station In Control Location"
+    },
+    {
+      "spn": 9655,
+      "name": "Operator Station Lockout"
+    },
+    {
+      "spn": 9656,
+      "name": "Engine Throttle Synchronization Mode Current Setting"
+    },
+    {
+      "spn": 9657,
+      "name": "Trolling Mode (Extended Range)"
+    },
+    {
+      "spn": 9658,
+      "name": "Trolling Mode Current Setting"
+    },
+    {
+      "spn": 9659,
+      "name": "Vessel Engine Set Speed"
+    },
+    {
+      "spn": 9660,
+      "name": "Vessel Speed Control Mode"
+    }
+  ]
+}

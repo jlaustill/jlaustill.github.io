@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 23296,
+  "name": "Motor/Generator 2 Inverter Limits Request Power",
+  "acronym": "MG2IRP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10242,
+      "name": "Motor/Generator 2 Inverter Limits Request Power CRC"
+    },
+    {
+      "spn": 10243,
+      "name": "Motor/Generator 2 Inverter Limits Request Power Counter"
+    },
+    {
+      "spn": 10244,
+      "name": "Motor/Generator 2 Inverter Limits Request Mechanical Power Maximum"
+    },
+    {
+      "spn": 10245,
+      "name": "Motor/Generator 2 Inverter Limits Request Mechanical Power Minimum"
+    },
+    {
+      "spn": 10246,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side Power Maximum"
+    },
+    {
+      "spn": 10247,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side Power Minimum"
+    }
+  ]
+}

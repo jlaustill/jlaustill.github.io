@@ -1,0 +1,187 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64973,
+  "name": "Operator Wiper and Washer Controls Message",
+  "acronym": "OWW",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "200 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2864,
+      "name": "Front Non-operator Wiper Switch",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Off",
+        "1": "Low",
+        "2": "Medium",
+        "3": "High",
+        "4": "Delayed 1",
+        "5": "Delayed 2",
+        "6": "Mist",
+        "7-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Operation state the operator selects with the switch for the front wiper that is not in front of the operator position. If this parameter is Not Available and the associated washer still needs control, use 'Front Operator Washer Switch' for the control information. Delayed 1 and Delayed 2 are the first and second delay choices, used when the switch position sets the delay. Mist is the position where an external sensor sets the wiper rate. Code 15 means leave the current setting unchanged.",
+      "note": "The source names the 'Front Operator Washer Switch' as the fallback for a wiper parameter. This is probably a copy error for the wiper switch, and it is kept as written."
+    },
+    {
+      "spn": 2863,
+      "name": "Front Operator Wiper Switch",
+      "startBit": 4,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Off",
+        "1": "Low",
+        "2": "Medium",
+        "3": "High",
+        "4": "Delayed 1",
+        "5": "Delayed 2",
+        "6": "Mist",
+        "7-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Operation state the operator selects with the switch for the wiper in front of the operator position. If either of the other wiper switch parameters is Not Available and its wiper still needs control, use this parameter, 'Front Operator Wiper Switch', for the control information. Delayed 1 and Delayed 2 are the first and second delay choices, used when the switch position sets the delay. Mist is the position where an external sensor sets the wiper rate. Code 15 means leave the current setting unchanged."
+    },
+    {
+      "spn": 2865,
+      "name": "Rear Wiper Switch",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Off",
+        "1": "Low",
+        "2": "Medium",
+        "3": "High",
+        "4": "Delayed 1",
+        "5": "Delayed 2",
+        "6": "Mist",
+        "7-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Operation state the operator selects with the switch for the rear wiper. If this parameter is Not Available and the associated washer still needs control, use 'Front Operator Washer Switch' for the control information. Delayed 1 and Delayed 2 are the first and second delay choices, used when the switch position sets the delay. Mist is the position where an external sensor sets the wiper rate. Code 15 means leave the current setting unchanged.",
+      "note": "The source names the 'Front Operator Washer Switch' as the fallback for a wiper parameter. This is probably a copy error for the wiper switch, and it is kept as written."
+    },
+    {
+      "spn": 2869,
+      "name": "Front Operator Wiper Delay Control",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Delay between wipe cycles of the front operator side wiper, measured from the end of cycle 'n' to the start of cycle 'n+1' and set with the operator control (switch or similar). Reported as a percentage of control position, where the maximum position equals the longest selectable delay. If one of the two other delay parameters reads 'Not Available' while the function is still needed, 'Front Operator Wiper Delay Control' carries the delay information."
+    },
+    {
+      "spn": 2870,
+      "name": "Front Non-operator Wiper Delay Control",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Time between cycles of the front non-operator-side wiper (from the end of cycle n to the start of cycle n+1), as selected with the operator control (switch or similar). It is a percentage of control position, where the maximum position is the maximum selectable delay. If this parameter is Not Available and the function is needed, use 'Front Operator Wiper Delay Control' for the delay information."
+    },
+    {
+      "spn": 2871,
+      "name": "Rear Wiper Delay Control",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Time between cycles of the rear wiper (from the end of cycle n to the start of cycle n+1), as selected with the operator control (switch or similar). It is a percentage of control position, where the maximum position is the maximum selectable delay. If this parameter is Not Available and the function is needed, use 'Front Operator Wiper Delay Control' for the delay information."
+    },
+    {
+      "spn": 2867,
+      "name": "Front Non-operator Washer Switch",
+      "startBit": 42,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Off",
+        "1": "Low",
+        "2": "Medium",
+        "3": "High",
+        "4-6": "Reserved",
+        "7": "Not available (do not change)"
+      },
+      "description": "Operation state the operator selects with the switch for the front washer that is not in front of the operator position. If this parameter is Not Available and the associated washer still needs control, use 'Front Operator Washer Switch' for the control information."
+    },
+    {
+      "spn": 2866,
+      "name": "Front Operator Washer Switch",
+      "startBit": 45,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Off",
+        "1": "Low",
+        "2": "Medium",
+        "3": "High",
+        "4-6": "Reserved",
+        "7": "Not available (do not change)"
+      },
+      "description": "Operation state the operator selects with the switch for the washer in front of the operator position. If either of the other washer switch parameters is Not Available and its washer still needs control, use this parameter, 'Front Operator Washer Switch', for the control information."
+    },
+    {
+      "spn": 2868,
+      "name": "Rear Washer Function",
+      "startBit": 53,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Off",
+        "1": "Low",
+        "2": "Medium",
+        "3": "High",
+        "4-6": "Reserved",
+        "7": "Not available (do not change)"
+      },
+      "description": "Operation state the operator selects with the switch for the rear washer. If this parameter is Not Available and the associated washer still needs control, use 'Front Operator Washer Switch' for the control information."
+    }
+  ]
+}

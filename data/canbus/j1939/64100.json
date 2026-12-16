@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64100,
+  "name": "Aftertreatment System Information 5",
+  "acronym": "ASI5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20796,
+      "name": "Aftertreatment 1 SCR Intake High Temperature Count"
+    },
+    {
+      "spn": 20797,
+      "name": "Aftertreatment 1 Total Event Count With No DEF Delivery"
+    }
+  ]
+}

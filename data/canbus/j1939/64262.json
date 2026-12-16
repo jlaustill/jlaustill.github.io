@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64262,
+  "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bins",
+  "acronym": "NTFCV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12610,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 1 (Total)"
+    },
+    {
+      "spn": 12611,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 2"
+    },
+    {
+      "spn": 12612,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 3"
+    },
+    {
+      "spn": 12613,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 4"
+    },
+    {
+      "spn": 12614,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 5"
+    },
+    {
+      "spn": 12615,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 6"
+    },
+    {
+      "spn": 12616,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 7"
+    },
+    {
+      "spn": 12617,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 8"
+    },
+    {
+      "spn": 12618,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 9"
+    },
+    {
+      "spn": 12619,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 10"
+    },
+    {
+      "spn": 12620,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 11"
+    },
+    {
+      "spn": 12621,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 12"
+    },
+    {
+      "spn": 12622,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 13"
+    },
+    {
+      "spn": 12623,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 14"
+    },
+    {
+      "spn": 12624,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12625,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12626,
+      "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bin 17 (MIL On Bin)"
+    }
+  ]
+}

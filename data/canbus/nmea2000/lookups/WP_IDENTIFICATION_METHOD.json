@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WP_IDENTIFICATION_METHOD",
+  "kind": "states",
+  "values": {
+    "0": "Waypoints in WP list",
+    "1": "Waypoints embedded in route"
+  }
+}

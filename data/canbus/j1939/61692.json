@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61692,
+  "name": "Aftertreatment 2 SCR Dosing System Requests 3",
+  "acronym": "A2SCRDSR3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7784,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Requested Quantity of Integrator (High Resolution)"
+    },
+    {
+      "spn": 22720,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Doser Valve 1 Command"
+    },
+    {
+      "spn": 22721,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Doser Valve 2 Command"
+    }
+  ]
+}

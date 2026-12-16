@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61566,
+  "name": "Power Converter 2 Low Voltage",
+  "acronym": "PC2ILV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20591,
+      "name": "Power Converter 2 Switched Ignition Voltage"
+    },
+    {
+      "spn": 20592,
+      "name": "Power Converter 2 Unswitched SLI Voltage"
+    }
+  ]
+}

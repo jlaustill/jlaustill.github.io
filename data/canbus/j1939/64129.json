@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64129,
+  "name": "Power Converter Totals 1",
+  "acronym": "SIT1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20727,
+      "name": "Power Converter 1 AC Current Output"
+    },
+    {
+      "spn": 20728,
+      "name": "Power Converter 2 AC Current Output"
+    },
+    {
+      "spn": 20729,
+      "name": "Power Converter 1 Power Module Switch Temperature"
+    },
+    {
+      "spn": 20730,
+      "name": "Power Converter 2 Power Module Switch Temperature"
+    }
+  ]
+}

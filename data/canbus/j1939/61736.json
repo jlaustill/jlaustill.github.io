@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61736,
+  "name": "DC/AC Accessory Inverter 3 Status 2",
+  "acronym": "DCAC_AI3_S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9266,
+      "name": "DC/AC Accessory Inverter 3 DC Side Power"
+    },
+    {
+      "spn": 9267,
+      "name": "DC/AC Accessory Inverter 3 DC Side Voltage"
+    },
+    {
+      "spn": 9268,
+      "name": "DC/AC Accessory Inverter 3 DC Side Current"
+    },
+    {
+      "spn": 9584,
+      "name": "DC/AC Accessory Inverter 3 DC Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

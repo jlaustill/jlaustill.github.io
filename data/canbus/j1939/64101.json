@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64101,
+  "name": "Aftertreatment System Information 4",
+  "acronym": "ASI4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20794,
+      "name": "Aftertreatment SCR Malfunction Count"
+    },
+    {
+      "spn": 20795,
+      "name": "Diesel Exhaust Fluid Frozen Count"
+    }
+  ]
+}

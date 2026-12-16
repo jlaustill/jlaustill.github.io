@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ALERT_STATE",
+  "kind": "states",
+  "values": {
+    "0": "Disabled",
+    "1": "Normal",
+    "2": "Active",
+    "3": "Silenced",
+    "4": "Acknowledged",
+    "5": "Awaiting Acknowledge"
+  }
+}

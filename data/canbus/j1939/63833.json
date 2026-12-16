@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63833,
+  "name": "GNSS Correction Data",
+  "acronym": "GNSSCD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 25437,
+      "name": "GNSS Correction Format"
+    },
+    {
+      "spn": 25438,
+      "name": "GNSS Correction Raw Data"
+    }
+  ]
+}

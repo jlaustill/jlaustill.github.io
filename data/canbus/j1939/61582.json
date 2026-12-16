@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61582,
+  "name": "Motor/Generator 6 Inverter Control Status 3",
+  "acronym": "MG6IS3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23462,
+      "name": "Motor/Generator 6 Inverter Control Status 3 CRC"
+    },
+    {
+      "spn": 23463,
+      "name": "Motor/Generator 6 Inverter Control Status 3 Counter"
+    },
+    {
+      "spn": 23464,
+      "name": "Motor/Generator 6 Motor Angle"
+    }
+  ]
+}

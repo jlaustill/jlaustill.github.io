@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64254,
+  "name": "GHG Tracking Active 100 Hour Array Data",
+  "acronym": "GHGTA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12700,
+      "name": "GHG Tracking Active 100 Hour Engine Run Time"
+    },
+    {
+      "spn": 12701,
+      "name": "GHG Tracking Active 100 Hour Vehicle Distance"
+    },
+    {
+      "spn": 12702,
+      "name": "GHG Tracking Active 100 Hour Vehicle Fuel Consumption"
+    },
+    {
+      "spn": 12703,
+      "name": "GHG Tracking Active 100 Hour Engine Fuel Consumption"
+    },
+    {
+      "spn": 12704,
+      "name": "GHG Tracking Active 100 Hour Engine Output Energy"
+    },
+    {
+      "spn": 12705,
+      "name": "GHG Tracking Active 100 Hour Positive Kinetic Energy Numerator"
+    },
+    {
+      "spn": 12706,
+      "name": "GHG Tracking Active 100 Hour Urban Speed Run Time"
+    },
+    {
+      "spn": 12707,
+      "name": "GHG Tracking Active 100 Hour Idle Run Time"
+    },
+    {
+      "spn": 12708,
+      "name": "GHG Tracking Active 100 Hour Engine Idle Fuel Consumption"
+    },
+    {
+      "spn": 12709,
+      "name": "GHG Tracking Active 100 Hour Engine Power Take Off Run Time"
+    },
+    {
+      "spn": 12710,
+      "name": "GHG Tracking Active 100 Hour Engine Power Take Off Fuel Consumption"
+    },
+    {
+      "spn": 12711,
+      "name": "GHG Tracking Active 100 Hour Automatic Engine Shutdown Technology Activation Count"
+    },
+    {
+      "spn": 12712,
+      "name": "GHG Tracking Active 100 Hour Stop-Start Technology Run Time"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64033,
+  "name": "EV Multi-Connection Charging In Progress",
+  "acronym": "EVMCDCCIP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22701,
+      "name": "EVMCDCCIP Extended ID"
+    },
+    {
+      "spn": 22702,
+      "name": "EV Multi-Connection Bulk Charging Complete"
+    },
+    {
+      "spn": 22703,
+      "name": "EV Multi-Connection Full Charging Complete"
+    },
+    {
+      "spn": 22704,
+      "name": "EV Multi-Connection Bulk Charge Time Remaining"
+    },
+    {
+      "spn": 22705,
+      "name": "EV Multi-Connection Full Charge Time Remaining"
+    },
+    {
+      "spn": 22706,
+      "name": "EV Multi-Connection Departure Time"
+    }
+  ]
+}

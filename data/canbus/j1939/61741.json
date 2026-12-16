@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61741,
+  "name": "DC/AC Accessory Inverter 4 Feedback 2",
+  "acronym": "DCAC_AI4_FDBK2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9301,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to DC Side Current"
+    },
+    {
+      "spn": 9302,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to AC Side RMS Current"
+    },
+    {
+      "spn": 9303,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to DC Side Voltage Minimum"
+    },
+    {
+      "spn": 9304,
+      "name": "DC/AC Accessory Inverter 4 Frequency Command below Minimum"
+    },
+    {
+      "spn": 9305,
+      "name": "DC/AC Accessory Inverter 4 Frequency Command exceeds Maximum"
+    },
+    {
+      "spn": 9306,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to Controller Temperature"
+    },
+    {
+      "spn": 9307,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 9308,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to Power Electronics Temperature"
+    },
+    {
+      "spn": 9309,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to Rate of Change Limit"
+    },
+    {
+      "spn": 9310,
+      "name": "DC/AC Accessory Inverter 4 Power Limited due to Undefined Reason"
+    }
+  ]
+}

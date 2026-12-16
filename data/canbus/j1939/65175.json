@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65175,
+  "name": "Turbocharger Information 5",
+  "acronym": "TCI5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1184,
+      "name": "Engine Turbocharger 1 Turbine Outlet Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion by-products leaving the turbine side of the turbocharger."
+    },
+    {
+      "spn": 1185,
+      "name": "Engine Turbocharger 2 Turbine Outlet Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion by-products leaving the turbine side of the turbocharger."
+    },
+    {
+      "spn": 1186,
+      "name": "Engine Turbocharger 3 Turbine Outlet Temperature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion by-products leaving the turbine side of the turbocharger."
+    },
+    {
+      "spn": 1187,
+      "name": "Engine Turbocharger 4 Turbine Outlet Temperature",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion by-products leaving the turbine side of the turbocharger."
+    }
+  ]
+}

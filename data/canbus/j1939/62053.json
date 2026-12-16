@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62053,
+  "name": "High Voltage Energy Storage Pack 12 Data 5",
+  "acronym": "HVESP12D5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15449,
+      "name": "HVESP12 Maximum Instantaneous Discharge Current Limit"
+    },
+    {
+      "spn": 15450,
+      "name": "HVESP12 Maximum Instantaneous Charge Current Limit"
+    },
+    {
+      "spn": 15451,
+      "name": "HVESP12 Lowest Cell State of Charge"
+    },
+    {
+      "spn": 15452,
+      "name": "HVESP12 Highest Cell State of Charge"
+    }
+  ]
+}

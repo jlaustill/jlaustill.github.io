@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63939,
+  "name": "Auxiliary Input/Output Status 17",
+  "acronym": "AUXIO17",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23719,
+      "name": "Auxiliary I/O Channel #62"
+    },
+    {
+      "spn": 23720,
+      "name": "Auxiliary I/O Channel #61"
+    },
+    {
+      "spn": 23721,
+      "name": "Auxiliary I/O Channel #60"
+    },
+    {
+      "spn": 23722,
+      "name": "Auxiliary I/O Channel #59"
+    }
+  ]
+}

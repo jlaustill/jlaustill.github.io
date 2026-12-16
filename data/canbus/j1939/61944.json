@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61944,
+  "name": "Motor/Generator 5 Inverter Mode Feedback 1",
+  "acronym": "MG5IMF1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12051,
+      "name": "Motor/Generator 5 Inverter Mode Feedback 1 CRC"
+    },
+    {
+      "spn": 12052,
+      "name": "Motor/Generator 5 Inverter Mode Feedback 1 Counter"
+    },
+    {
+      "spn": 12053,
+      "name": "Motor/Generator 5 Inverter Control Limits Override Mode"
+    },
+    {
+      "spn": 12054,
+      "name": "Motor/Generator 5 Inverter Control Setpoint Mode"
+    },
+    {
+      "spn": 12041,
+      "name": "Motor/Generator 5 Inverter HVIL Status"
+    },
+    {
+      "spn": 24345,
+      "name": "Motor/Generator 5 Rotor Position Sensing Status"
+    },
+    {
+      "spn": 25435,
+      "name": "Motor/Generator 5 Inverter Safe Torque Off Request Feedback"
+    }
+  ]
+}

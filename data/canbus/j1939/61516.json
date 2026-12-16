@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61516,
+  "name": "Engine Cylinder 19 Combustion Information",
+  "acronym": "ECCI19",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6468,
+      "name": "Engine Cylinder 19 Heat Release"
+    },
+    {
+      "spn": 6469,
+      "name": "Engine Cylinder 19 Peak Pressure"
+    },
+    {
+      "spn": 6470,
+      "name": "Engine Cylinder 19 Synchronous Knock Level"
+    },
+    {
+      "spn": 6471,
+      "name": "Engine Cylinder 19 Pressure Sensor Preliminary FMI"
+    },
+    {
+      "spn": 7627,
+      "name": "Engine Cylinder 19 Low Frequency Knock Level"
+    },
+    {
+      "spn": 7647,
+      "name": "Engine Cylinder 19 Maximum Pressure Increase Rate"
+    }
+  ]
+}

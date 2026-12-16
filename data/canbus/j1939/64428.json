@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64428,
+  "name": "DC/AC Accessory Inverter 4 Lifetime Data",
+  "acronym": "DCAC_AI4_LD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9319,
+      "name": "DC/AC Accessory Inverter 4 Total DC Input Charge"
+    },
+    {
+      "spn": 9320,
+      "name": "DC/AC Accessory Inverter 4 Total DC Input Energy"
+    }
+  ]
+}

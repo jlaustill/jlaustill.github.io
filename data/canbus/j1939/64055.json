@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64055,
+  "name": "Well Stimulation Transmission Control",
+  "acronym": "WSTC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22193,
+      "name": "Well Stimulation Low Flow Transmission Control Installation"
+    },
+    {
+      "spn": 22194,
+      "name": "Well Stimulation Low Flow Transmission Control Input Configuration"
+    },
+    {
+      "spn": 22195,
+      "name": "Well Stimulation Low Flow Transmission Control Desired Speed Input Configuration"
+    },
+    {
+      "spn": 22196,
+      "name": "Well Stimulation Low Flow Transmission Control Hold Status"
+    },
+    {
+      "spn": 22197,
+      "name": "Well Stimulation Pump Outlet Pressure High Limit"
+    },
+    {
+      "spn": 22198,
+      "name": "Well Stimulation Pump Drive Type"
+    },
+    {
+      "spn": 22216,
+      "name": "Well Stimulation Transmission TSC1 Engine Control Abort Command"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64073,
+  "name": "Park Assist",
+  "acronym": "PA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21129,
+      "name": "Front Park Assist Status"
+    },
+    {
+      "spn": 21130,
+      "name": "Rear Park Assist Status"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 27392,
+  "name": "Well Stimulation Pump Sensor Calibration Command",
+  "acronym": "WSPSCC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9197,
+      "name": "Well Stimulation Pump Suction Pressure Calibration Set Point Command"
+    },
+    {
+      "spn": 9198,
+      "name": "Well Stimulation Pump Discharge Pressure Calibration Set Point Command"
+    }
+  ]
+}

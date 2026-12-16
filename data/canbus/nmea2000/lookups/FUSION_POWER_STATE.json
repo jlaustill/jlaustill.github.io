@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_POWER_STATE",
+  "kind": "states",
+  "values": {
+    "1": "On",
+    "2": "Off"
+  }
+}

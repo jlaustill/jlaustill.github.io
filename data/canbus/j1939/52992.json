@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 52992,
+  "name": "Continuous Torque & Speed Limit Request",
+  "acronym": "CTL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "5s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1784,
+      "name": "Engine Speed Limit Request - Minimum Continuous",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Requested minimum continuous engine speed."
+    },
+    {
+      "spn": 1785,
+      "name": "Engine Speed Limit Request - Maximum Continuous",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Requested maximum continuous engine speed."
+    },
+    {
+      "spn": 1786,
+      "name": "Engine Torque Limit Request - Minimum Continuous",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Requested minimum continuous engine torque. Operating range is 0 to 125 %."
+    },
+    {
+      "spn": 1787,
+      "name": "Engine Torque Limit Request - Maximum Continuous",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Requested maximum continuous engine torque. Operating range is 0 to 125 %."
+    },
+    {
+      "spn": 1788,
+      "name": "Minimum Continuous Retarder Speed Limit Request",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Requested minimum continuous retarder speed."
+    },
+    {
+      "spn": 1789,
+      "name": "Maximum Continuous Retarder Speed Limit Request",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Requested maximum continuous retarder speed."
+    },
+    {
+      "spn": 1790,
+      "name": "Minimum Continuous Retarder Torque Limit Request",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Requested minimum continuous retarder torque. Operating range is -125 to 0 %."
+    },
+    {
+      "spn": 1791,
+      "name": "Maximum Continuous Retarder Torque Limit Request",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Requested maximum continuous retarder torque. Operating range is -125 to 0 %."
+    }
+  ]
+}

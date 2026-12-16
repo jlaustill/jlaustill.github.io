@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130816,
+  "id": "0x1ff000x1ffffManufacturerSpecificFastPacketNonAddressed",
+  "name": "0x1FF00-0x1FFFF: Manufacturer Specific fast-packet non-addressed",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 225,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE"
+    },
+    {
+      "name": "Data",
+      "startBit": 16,
+      "bitLength": 1784,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "fallback": true,
+  "explanation": "Definition for manufacturer-specific fast-packet PGNs in the non-addressed (PDU2) range 0x1FF00 to 0x1FFFF (130816 to 131071). When it appears during analysis, the PGN is not yet reverse engineered."
+}

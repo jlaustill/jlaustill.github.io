@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64988,
+  "name": "Marine Control Information",
+  "acronym": "MCI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2615,
+      "name": "Engine Throttle Synchronization Mode Status",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Not Synchronized",
+        "1": "Synchronized Center",
+        "2": "Synchronized Port",
+        "3": "Synchronized Starboard",
+        "4": "Synchronized Master",
+        "5-14": "Reserved",
+        "15": "Take no action"
+      },
+      "description": "Status of Throttle Synchronization Mode, which shows which throttle, if any, currently drives the synchronized throttle."
+    },
+    {
+      "spn": 2616,
+      "name": "Trolling Mode Status",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Trolling mode is OFF",
+        "1": "Trolling mode is ACTIVE",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Status of Trolling Mode. Trolling mode limits top speed: the full travel of the throttle lever spans low idle engine speed up to maximum trolling speed."
+    },
+    {
+      "spn": 2617,
+      "name": "Slow Vessel Mode Status",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Slow vessel mode is OFF",
+        "1": "Slow vessel mode is ACTIVE",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Status of Slow Vessel Mode. In this mode the engine runs at a low idle speed below the normal one, for docking or other slow vessel operations."
+    }
+  ]
+}

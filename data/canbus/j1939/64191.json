@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64191,
+  "name": "Motor/Generator 3 Lifetime Data",
+  "acronym": "MG3LD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13089,
+      "name": "Motor/Generator 3 Total Energy Consumed"
+    },
+    {
+      "spn": 13090,
+      "name": "Motor/Generator 3 Total Energy Generated"
+    },
+    {
+      "spn": 13091,
+      "name": "Motor/Generator 3 Total Charge Consumed"
+    },
+    {
+      "spn": 13092,
+      "name": "Motor/Generator 3 Total Charge Generated"
+    }
+  ]
+}

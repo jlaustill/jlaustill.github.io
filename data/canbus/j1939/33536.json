@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 33536,
+  "name": "Payload Calibration Information Command",
+  "acronym": "PCIC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6871,
+      "name": "Payload Calibration Set Point Command"
+    },
+    {
+      "spn": 6872,
+      "name": "Payload Calibration Commanded Weight"
+    },
+    {
+      "spn": 6873,
+      "name": "Payload Correction Factor Command"
+    }
+  ]
+}

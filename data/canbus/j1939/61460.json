@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61460,
+  "name": "Blade Information",
+  "acronym": "BI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3365,
+      "name": "Relative Blade Height",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Relative height: the vertical distance between a fixed point on the machine blade and a ground-based reference. Example ground references are a curb, a stringline, or the ground itself. The value can be positive or negative, depending on the reference first used."
+    },
+    {
+      "spn": 3331,
+      "name": "Blade Rotation Angle",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -200,
+      "unit": "deg",
+      "min": -200,
+      "max": 301.99,
+      "description": "Blade rotation angle about the yaw axis (z-axis), measured from the null position on the machine. The null position lies along the x-axis, orthogonal to the z-axis. Clockwise rotation from the null position gives a positive angle. The parameter uses a Z-Down axis system, and the sign follows the right-hand rule as specified in SAE J670. In a Z-Down system, positive X points forward, positive Y to the right, and positive Z down."
+    },
+    {
+      "spn": 3366,
+      "name": "Relative Blade Height and Blade Rotation Angle Measurement Latency",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "ms",
+      "min": 0,
+      "max": 125,
+      "description": "Estimated latency of the measurement. It covers only the sensor and excludes any further latency from the CAN bus or the overall system implementation. For example, with a sonic pulse and echo system, half the round trip time is a reasonably accurate estimate of the latency when processing time is small compared with propagation time."
+    },
+    {
+      "spn": 3367,
+      "name": "Relative Blade Height Figure of Merit",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fully functional",
+        "1": "Degraded",
+        "2": "Failed",
+        "3": "Not available"
+      },
+      "description": "Figure of merit for the blade height measurement. Fully functional means the data is within sensor specification. Degraded means the data is suspect because of environmental conditions.",
+      "note": "The source text ends after the word Bits, so the value definitions are missing."
+    },
+    {
+      "spn": 3332,
+      "name": "Blade Rotation Angle Figure of Merit",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fully functional",
+        "1": "Degraded",
+        "2": "Failed",
+        "3": "Not available"
+      },
+      "description": "Figure of merit for the blade rotation measurement. Fully functional means the data is within sensor specification. Degraded means the data is suspect because of environmental conditions. Failed means the roll sensor did not operate correctly.",
+      "note": "The source text ends after the word Bits, so the value definitions are missing."
+    }
+  ]
+}

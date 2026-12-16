@@ -1,0 +1,137 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 60928,
+  "id": "isoAddressClaim",
+  "name": "ISO Address Claim",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Unique Number",
+      "startBit": 0,
+      "bitLength": 21,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2097148,
+      "description": "ISO Identity Number."
+    },
+    {
+      "name": "Manufacturer Code",
+      "startBit": 21,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE"
+    },
+    {
+      "name": "Device Instance Lower",
+      "startBit": 32,
+      "bitLength": 3,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 7,
+      "description": "ISO ECU Instance."
+    },
+    {
+      "name": "Device Instance Upper",
+      "startBit": 35,
+      "bitLength": 5,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 31,
+      "description": "ISO Function Instance."
+    },
+    {
+      "name": "Device Function",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "DEVICE_FUNCTION",
+      "lookupDependsOn": "Device Class",
+      "description": "ISO Function."
+    },
+    {
+      "name": "Spare",
+      "startBit": 48,
+      "bitLength": 1,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Device Class",
+      "startBit": 49,
+      "bitLength": 7,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 125,
+      "lookup": "DEVICE_CLASS"
+    },
+    {
+      "name": "System Instance",
+      "startBit": 56,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "ISO Device Class Instance."
+    },
+    {
+      "name": "Industry Group",
+      "startBit": 60,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE"
+    },
+    {
+      "name": "Arbitrary address capable",
+      "startBit": 63,
+      "bitLength": 1,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "lookup": "YES_NO",
+      "description": "Shows whether the device can claim an arbitrary source address. The value is 1 for NMEA200 devices and can be 0 for J1939 device claims.",
+      "note": "Source writes \"NMEA200\", probably meaning NMEA 2000; it is kept as written."
+    }
+  ],
+  "explanation": "Network management message that claims a network address, replies to devices that request the claimed address, and returns device information (NAME) requested through the ISO Request or Complex Request Group Function. Its fields can be requested independently or in any combination. The same 64-bit data also appears in several other places, where it is named ISO_NAME and can be explained recursively."
+}

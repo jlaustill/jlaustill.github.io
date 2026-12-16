@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64389,
+  "name": "Engine Idle Management Information",
+  "acronym": "EIMI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9677,
+      "name": "Engine Idle Management Status"
+    },
+    {
+      "spn": 9678,
+      "name": "Engine Idle Management Engine Restart Reason"
+    },
+    {
+      "spn": 9679,
+      "name": "Engine Idle Management Engine Shutdown Reason"
+    },
+    {
+      "spn": 10149,
+      "name": "Idle Management Pending Event Time Remaining"
+    }
+  ]
+}

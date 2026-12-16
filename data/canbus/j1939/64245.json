@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64245,
+  "name": "Hybrid Charge Depleting or Increasing Operation Stored 100 Hours",
+  "acronym": "HCDIOS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12775,
+      "name": "Hybrid Stored 100 Hour Distance Traveled in Charge Depleting Operation with Engine off"
+    },
+    {
+      "spn": 12776,
+      "name": "Hybrid Stored 100 Hour Distance Traveled in Charge Depleting Operation with Engine Running"
+    },
+    {
+      "spn": 12777,
+      "name": "Hybrid Stored 100 Hour Distance Traveled in Driver-Selectable Charge Increasing Operation"
+    },
+    {
+      "spn": 12778,
+      "name": "Hybrid Stored 100 Hour Fuel Consumed in Charge Depleting Operation"
+    },
+    {
+      "spn": 12779,
+      "name": "Hybrid Stored 100 Hour Fuel Consumed in Driver-Selectable Charge Increasing Operation"
+    },
+    {
+      "spn": 12780,
+      "name": "Hybrid Stored 100 Hour Grid Energy Consumed in Charge Depleting Operation with Engine off"
+    },
+    {
+      "spn": 12781,
+      "name": "Hybrid Stored 100 Hour Grid Energy Consumed in Charge Depleting Operation with Engine Running"
+    },
+    {
+      "spn": 12782,
+      "name": "Hybrid Stored 100 Hour Grid Energy into the Battery"
+    }
+  ]
+}

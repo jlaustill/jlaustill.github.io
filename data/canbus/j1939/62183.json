@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62183,
+  "name": "High Voltage Energy Storage Pack 21 Status 2",
+  "acronym": "HVESP21S2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16700,
+      "name": "HVESP21 Discharge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 16701,
+      "name": "HVESP21 Discharge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 16702,
+      "name": "HVESP21 Discharge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 16703,
+      "name": "HVESP21 Discharge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 16704,
+      "name": "HVESP21 Discharge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 16705,
+      "name": "HVESP21 Discharge Power Limit Due to an Undefined Cause"
+    },
+    {
+      "spn": 16706,
+      "name": "HVESP21 Charge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 16707,
+      "name": "HVESP21 Charge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 16708,
+      "name": "HVESP21 Charge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 16709,
+      "name": "HVESP21 Charge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 16710,
+      "name": "HVESP21 Charge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 16711,
+      "name": "HVESP21 Charge Power Limit Due to an Undefined Cause"
+    }
+  ]
+}

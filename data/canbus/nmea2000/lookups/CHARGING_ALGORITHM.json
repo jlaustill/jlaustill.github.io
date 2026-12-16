@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "CHARGING_ALGORITHM",
+  "kind": "states",
+  "values": {
+    "0": "Trickle",
+    "1": "Constant voltage / Constant current",
+    "2": "2 stage (no float)",
+    "3": "3 stage"
+  }
+}

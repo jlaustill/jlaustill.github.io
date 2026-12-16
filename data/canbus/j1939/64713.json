@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64713,
+  "name": "Engine Fuel/Throttle Valve Information 2",
+  "acronym": "EF/TVI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5783,
+      "name": "Engine Throttle Valve 1 Temperature"
+    },
+    {
+      "spn": 5784,
+      "name": "Engine Throttle Valve 2 Temperature"
+    },
+    {
+      "spn": 5785,
+      "name": "Engine Fuel Valve 1 Temperature"
+    },
+    {
+      "spn": 5786,
+      "name": "Engine Fuel Valve 2 Temperature"
+    },
+    {
+      "spn": 5787,
+      "name": "Engine Turbocharger Wastegate Actuator 2 Temperature"
+    },
+    {
+      "spn": 7314,
+      "name": "Engine Fuel Rack Fuel Supply Temperature"
+    },
+    {
+      "spn": 6650,
+      "name": "Engine Throttle Valve 1 Position 2"
+    }
+  ]
+}

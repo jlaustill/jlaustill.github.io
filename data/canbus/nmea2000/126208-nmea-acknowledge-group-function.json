@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126208,
+  "id": "nmeaAcknowledgeGroupFunction",
+  "name": "NMEA - Acknowledge group function",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Function Code",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "GROUP_FUNCTION",
+      "match": 2,
+      "matchLabel": "Acknowledge"
+    },
+    {
+      "name": "PGN",
+      "startBit": 8,
+      "bitLength": 24,
+      "kind": "pgn",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 262143,
+      "description": "PGN that is being commanded."
+    },
+    {
+      "name": "PGN error code",
+      "startBit": 32,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "PGN_ERROR_CODE"
+    },
+    {
+      "name": "Transmission interval/Priority error code",
+      "startBit": 36,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "TRANSMISSION_INTERVAL"
+    },
+    {
+      "name": "Number of Parameters",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Parameter",
+      "startBit": 48,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "PARAMETER_FIELD"
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 6,
+      "size": 1,
+      "countField": 5
+    }
+  ],
+  "explanation": "Acknowledge variation of this group function PGN. A device that receives a Command tries to carry it out (changing its parameters) and replies with a positive or negative acknowledgement."
+}

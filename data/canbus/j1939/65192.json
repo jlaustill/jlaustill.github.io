@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65192,
+  "name": "Articulation Control",
+  "acronym": "ACTL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1120,
+      "name": "Articulation Angle",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "deg",
+      "min": -125,
+      "max": 125,
+      "description": "Deflection angle of an articulated transit vehicle (rotation about the vehicle z-axis). A right (clockwise) turn is a positive angle and a left turn is a negative angle. The parameter uses a Z-Down axis system as specified in SAE J670, with positive X forward, positive Y to the right and positive Z down. The sign of the value follows the right-hand rule of SAE J670."
+    }
+  ]
+}

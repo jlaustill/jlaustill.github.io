@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64432,
+  "name": "DC/AC Accessory Inverter 5 Configuration 1",
+  "acronym": "DCAC_AI5_CFG1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9361,
+      "name": "DC/AC Accessory Inverter 5 DC Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 9362,
+      "name": "DC/AC Accessory Inverter 5 DC Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9363,
+      "name": "DC/AC Accessory Inverter 5 AC Side RMS Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9364,
+      "name": "DC/AC Accessory Inverter 5 AC Side RMS Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9555,
+      "name": "DC/AC Accessory Inverter 5 DC Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9556,
+      "name": "DC/AC Accessory Inverter 5 DC Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 9557,
+      "name": "DC/AC Accessory Inverter 5 AC Side Default Frequency Command Setting"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63876,
+  "name": "ER DC/DC Converter 2 References",
+  "acronym": "ERDCDC2RF",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24144,
+      "name": "ER DC/DC 2 Reference CRC"
+    },
+    {
+      "spn": 24145,
+      "name": "ER DC/DC 2 Reference Counter"
+    },
+    {
+      "spn": 24146,
+      "name": "ER DC/DC 2 Reference Current"
+    },
+    {
+      "spn": 24147,
+      "name": "ER DC/DC 2 Reference Voltage"
+    },
+    {
+      "spn": 24148,
+      "name": "ER DC/DC 2 Reference Power"
+    }
+  ]
+}

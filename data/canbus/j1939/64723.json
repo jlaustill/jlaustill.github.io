@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64723,
+  "name": "Diagnostic Data Clear/Reset for All Service Only DTCs",
+  "acronym": "DM55",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

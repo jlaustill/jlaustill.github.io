@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63911,
+  "name": "Aftertreatment System Information 20",
+  "acronym": "ASI20",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23951,
+      "name": "Aftertreatment 2 Total Engine Runtime With No Diesel Exhaust Fluid Delivery"
+    },
+    {
+      "spn": 23952,
+      "name": "Aftertreatment 2 Total Event Count With No Diesel Exhaust Fluid Delivery"
+    }
+  ]
+}

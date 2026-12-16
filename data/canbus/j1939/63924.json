@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63924,
+  "name": "Genset Supporting Functions 2",
+  "acronym": "GSF2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23909,
+      "name": "Simulated Mains Frequency Offset (Extended Range)"
+    }
+  ]
+}

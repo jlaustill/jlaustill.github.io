@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62282,
+  "name": "Genset Real Power Setpoint Demand",
+  "acronym": "GRPSD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22286,
+      "name": "Generator Real Load Control Base Load Setpoint"
+    },
+    {
+      "spn": 22287,
+      "name": "Third Party Operator Real Power Setpoint"
+    },
+    {
+      "spn": 22288,
+      "name": "Utility Operator Real Power Percentage Setpoint"
+    },
+    {
+      "spn": 22289,
+      "name": "Third Party Operator Real Power Status"
+    },
+    {
+      "spn": 22290,
+      "name": "Utility Operator Real Power Status"
+    },
+    {
+      "spn": 22291,
+      "name": "Third Party Operator Real Power Enable Status"
+    },
+    {
+      "spn": 22292,
+      "name": "Utility Operator Real Power Enable Status"
+    }
+  ]
+}

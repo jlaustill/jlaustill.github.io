@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WINDLASS_MOTION",
+  "kind": "states",
+  "values": {
+    "0": "Windlass stopped",
+    "1": "Deployment occurring",
+    "2": "Retrieval occurring"
+  }
+}

@@ -1,0 +1,593 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65089,
+  "name": "Lighting Command",
+  "acronym": "LCMD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "Every 1 s and on change of state, at most every 100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2403,
+      "name": "Running Light Command",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the running lights of the tractor or powered vehicle on or off. Normally used only on road vehicles."
+    },
+    {
+      "spn": 2351,
+      "name": "Alternate Beam Head Light Command",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor alternate headlights on or off. Alternate headlights have low beam only. They are intended for use with loaders and snow plows that tend to block the primary headlights."
+    },
+    {
+      "spn": 2349,
+      "name": "Low Beam Head Light Command",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor low beam headlights on or off."
+    },
+    {
+      "spn": 2347,
+      "name": "High Beam Head Light Command",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor high beam headlights on or off."
+    },
+    {
+      "spn": 2387,
+      "name": "Tractor Front Fog Lights Command",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the tractor front fog lights on or off."
+    },
+    {
+      "spn": 2385,
+      "name": "Rotating Beacon Light Command",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the slow moving vehicle indicator lights on or off, on the tractor, the implements, or both. Activating this command means the receiving controller operates the lighting as needed to provide the slow moving vehicle lighting function."
+    },
+    {
+      "spn": 2369,
+      "name": "Right Turn Signal Lights Command",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the right turn signal lights on or off, on the tractor and all connected implements."
+    },
+    {
+      "spn": 2367,
+      "name": "Left Turn Signal Lights Command",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the left turn signal lights on or off, on the tractor and all connected implements."
+    },
+    {
+      "spn": 2391,
+      "name": "Back Up Light and Alarm Horn Command",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the back up lights on or off, and the associated alarm where one is fitted."
+    },
+    {
+      "spn": 2375,
+      "name": "Center Stop Light Command",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the center stop light of the tractor and implement on or off."
+    },
+    {
+      "spn": 2373,
+      "name": "Right Stop Light Command",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the right stop light of the tractor and implement on or off."
+    },
+    {
+      "spn": 2371,
+      "name": "Left Stop Light Command",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the left stop lights of the tractor and implement on or off."
+    },
+    {
+      "spn": 2383,
+      "name": "Implement Clearance Light Command",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the implement high-mounted clearance lights on or off."
+    },
+    {
+      "spn": 2381,
+      "name": "Tractor Clearance Light Command",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor high-mounted clearance and center ID lights on or off."
+    },
+    {
+      "spn": 2379,
+      "name": "Implement Marker Light Command",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the marker lights of the implement on or off: instrument and switch backlights, license plate lights, side amber running lights, rear red tail lights and front position lights."
+    },
+    {
+      "spn": 2377,
+      "name": "Tractor Marker Light Command",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the marker lights of the tractor and implement on or off: instrument and switch backlights, license plate lights, side amber running lights, rear red tail lights and front position lights."
+    },
+    {
+      "spn": 2389,
+      "name": "Rear Fog Light Command",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the rear fog lights of the tractor or implement on or off."
+    },
+    {
+      "spn": 2357,
+      "name": "Tractor Underside Mounted Work Lights Command",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor underside-mounted work lights on or off."
+    },
+    {
+      "spn": 2359,
+      "name": "Tractor Rear Low Mounted Work Lights Command",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor rear low-mounted work lights on or off."
+    },
+    {
+      "spn": 2361,
+      "name": "Tractor Rear High Mounted Work Lights Command",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor rear high-mounted work lights on or off."
+    },
+    {
+      "spn": 2363,
+      "name": "Tractor Side Low Mounted Work Lights Command",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor side low-mounted work lights on or off."
+    },
+    {
+      "spn": 2365,
+      "name": "Tractor Side High Mounted Work Lights Command",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor side high-mounted work lights on or off."
+    },
+    {
+      "spn": 2353,
+      "name": "Tractor Front Low Mounted Work Lights Command",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor front low-mounted work lights on or off."
+    },
+    {
+      "spn": 2355,
+      "name": "Tractor Front High Mounted Work Lights Command",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to turn the tractor front high-mounted work lights on or off."
+    },
+    {
+      "spn": 2397,
+      "name": "Implement OEM Option 2 Light Command",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch implement OEM option light 2 on or off. These lights serve special implement needs, such as tank inspection or tank filling lights."
+    },
+    {
+      "spn": 2395,
+      "name": "Implement OEM Option 1 Light Command",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch implement OEM option light 1 on or off. These lights serve special implement needs, such as tank inspection or tank filling lights."
+    },
+    {
+      "spn": 2406,
+      "name": "Implement Right Facing Work Light Command",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch on or off the implement-mounted work lights that illuminate the area beyond the right end of the implement."
+    },
+    {
+      "spn": 2597,
+      "name": "Implement Left Forward Work Light Command",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch on or off the implement-mounted work lights that illuminate the area beyond the left end of the implement."
+    },
+    {
+      "spn": 2393,
+      "name": "Lighting Data Request Command",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command that requests a response reporting the light state."
+    },
+    {
+      "spn": 2401,
+      "name": "Implement Right Forward Work Light Command",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the forward-facing work lights at the right end of the implement on or off."
+    },
+    {
+      "spn": 2399,
+      "name": "Implement Left Facing Work Light Command",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the left-facing work lights at the left end of the implement on or off."
+    },
+    {
+      "spn": 2405,
+      "name": "Implement Rear Work Light Command",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Don’t Care"
+      },
+      "description": "Command to switch the implement rear work lights on or off. On trucks this is the same function as the reversing lights."
+    }
+  ]
+}

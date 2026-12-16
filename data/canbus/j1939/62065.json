@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62065,
+  "name": "High Voltage Energy Storage Pack 13 Data 2",
+  "acronym": "HVESP13D2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15580,
+      "name": "HVESP13 Fast Update State of Charge"
+    },
+    {
+      "spn": 15581,
+      "name": "HVESP13 Highest Cell Voltage"
+    },
+    {
+      "spn": 15582,
+      "name": "HVESP13 Lowest Cell Voltage"
+    },
+    {
+      "spn": 15583,
+      "name": "HVESP13 Cell Voltage Differential Status"
+    }
+  ]
+}

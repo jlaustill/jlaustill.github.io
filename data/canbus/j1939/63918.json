@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63918,
+  "name": "Aftertreatment System Information 13",
+  "acronym": "ASI13",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23937,
+      "name": "Aftertreatment SCR Intake High Temperature Time"
+    },
+    {
+      "spn": 23938,
+      "name": "Aftertreatment SCR Intake High Temperature Count"
+    }
+  ]
+}

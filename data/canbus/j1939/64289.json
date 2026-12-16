@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64289,
+  "name": "Motor/Generator 5 Inverter Isolation Integrity Request",
+  "acronym": "MG5IIR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12114,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 12115,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 12116,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 12117,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus Low Side Resistor Connect Request"
+    }
+  ]
+}

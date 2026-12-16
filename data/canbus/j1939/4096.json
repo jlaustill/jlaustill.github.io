@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 4096,
+  "name": "High Voltage Energy Storage Pack 12 Control 1",
+  "acronym": "HVESP12C1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15411,
+      "name": "HVESP12 High-Voltage Bus Connect Command"
+    },
+    {
+      "spn": 15412,
+      "name": "HVESP12 Power-Down Command"
+    },
+    {
+      "spn": 15413,
+      "name": "HVESP12 High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 15414,
+      "name": "HVESP12 High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 15415,
+      "name": "HVESP12 Cell Balancing Command"
+    },
+    {
+      "spn": 15416,
+      "name": "HVESP12 Enable Internal Charger Command"
+    },
+    {
+      "spn": 15417,
+      "name": "HVESP12 Operation Consent"
+    },
+    {
+      "spn": 15418,
+      "name": "HVESP12 High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 15419,
+      "name": "HVESP12 High-Voltage Bus Low Side Resistor Connect Request"
+    },
+    {
+      "spn": 20890,
+      "name": "HVESP12 Thermal Management Maintenance Request"
+    },
+    {
+      "spn": 15420,
+      "name": "HVESP12 Control 1 Counter"
+    },
+    {
+      "spn": 15421,
+      "name": "HVESP12 Control 1 CRC"
+    }
+  ]
+}

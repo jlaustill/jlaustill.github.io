@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 22784,
+  "name": "Motor/Generator 2 Inverter Isolation Integrity Request",
+  "acronym": "MG2IIR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10806,
+      "name": "Motor/Generator 2 Inverter High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 10807,
+      "name": "Motor/Generator 2 Inverter High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 10808,
+      "name": "Motor/Generator 2 Inverter High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 10809,
+      "name": "Motor/Generator 2 Inverter High-Voltage Bus Low Side Resistor Connect Request"
+    }
+  ]
+}

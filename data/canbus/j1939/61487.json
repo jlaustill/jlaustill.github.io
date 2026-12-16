@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61487,
+  "name": "Advanced Emergency Braking System 1",
+  "acronym": "AEBS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5676,
+      "name": "Forward Collision Advanced Emergency Braking System State"
+    },
+    {
+      "spn": 5677,
+      "name": "Collision warning level"
+    },
+    {
+      "spn": 5678,
+      "name": "Relevant object detected for advanced emergency braking system"
+    },
+    {
+      "spn": 5679,
+      "name": "Bend off probability of relevant object"
+    },
+    {
+      "spn": 5680,
+      "name": "Time to collision with relevant object"
+    },
+    {
+      "spn": 9748,
+      "name": "Road Departure Advanced Emergency Braking System State"
+    }
+  ]
+}

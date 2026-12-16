@@ -1,0 +1,176 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64786,
+  "name": "Magnet Status Information 1",
+  "acronym": "MSI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5000,
+      "name": "Generator Overheat Status",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not Overheat",
+        "1": "Overheat",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of generator overheating."
+    },
+    {
+      "spn": 5001,
+      "name": "Genset System Output Voltage Range Status",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Out of Range",
+        "1": "In Range",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the generator voltage, whether it is inside or outside the desired operating range."
+    },
+    {
+      "spn": 5003,
+      "name": "Grapple/Magnet Selection Switch",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Grapple Selected",
+        "1": "Magnet Selected",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that selects the grapple or the magnet function of the material handler machine."
+    },
+    {
+      "spn": 5004,
+      "name": "Genset Softstart Active Status",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the genset softstart relay. The relay is activated when the genset system starts, which holds the hydraulic power for a short time. It is switched off once the genset hydraulic power is stable."
+    },
+    {
+      "spn": 5002,
+      "name": "Reverse Current Range Setting",
+      "startBit": 8,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 31,
+      "states": {
+        "0": "Setting 1",
+        "1": "Setting 2",
+        "2": "Setting 3",
+        "3": "Setting 4",
+        "4": "Setting 5",
+        "5": "Setting 6",
+        "6": "Setting 7",
+        "7": "Setting 8",
+        "8": "Setting 9",
+        "9": "Setting 10",
+        "10": "Setting 11",
+        "11": "Setting 12",
+        "12": "Setting 13",
+        "13": "Setting 14",
+        "14": "Setting 15",
+        "15": "Setting 16",
+        "16-29": "Not used",
+        "30": "Error",
+        "31": "Not available"
+      },
+      "description": "Operator setting for the reverse current. It sets the maximum reverse current. The actual current limits depend on the application. Each setting number is one more than its code, so code 0 is setting 1 and code 15 is setting 16."
+    },
+    {
+      "spn": 5005,
+      "name": "Genset Enable Active Status",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not Enabled",
+        "1": "Enabled",
+        "2": "Error",
+        "3": "Not Avaialble"
+      },
+      "description": "Status of the genset enable relay, which enables or disables the genset."
+    },
+    {
+      "spn": 5006,
+      "name": "Voltage Monitor Active Status",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Monitor is Off",
+        "1": "Monitor is On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the voltage monitor relay. When activated, it connects the generator voltage monitor to the generator output line so the output voltage range can be monitored."
+    },
+    {
+      "spn": 5007,
+      "name": "Generator Duty Cycle Exceeded Status",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Duty Cycle Not Exceed",
+        "1": "Duty Cycle Exceed",
+        "2": "Error",
+        "3": "Not Avaiable"
+      },
+      "description": "Status of the generator duty cycle, showing whether the generator has been on too long within a defined time window. The duty cycle is the ratio of generator on time to off time within the window."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64818,
+  "name": "ECU diagnostic protocol",
+  "acronym": "ECUDP",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-12",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 21854,
+      "name": "Diagnostic protocol identification",
+      "startBit": 0,
+      "bitLength": 8,
+      "description": "Diagnostic protocols, in addition to ISO 11783, that a control function supports. Each protocol has its own single-bit value. ISO 14230 is KWP 2000 using the ISO 15765-3 transport protocol over a K line. The field is a set of single-bit flags, and the source lists only the single-bit values.",
+      "states": {
+        "0": "No additional protocols",
+        "1": "J1939-73",
+        "2": "ISO 14230",
+        "4": "UDS on CAN",
+        "8": "Reserved for ISO",
+        "16": "Reserved for ISO",
+        "32": "Reserved for ISO",
+        "64": "Reserved for ISO",
+        "128": "Reserved for ISO"
+      },
+      "note": "Source lists binary flag values, so only the listed values are given as keys (0, 1, 2, 4, 8, 16, 32, 64, 128), not every value up to 128. The source text for the UDS entry is garbled (\"ISO 15765 314229-3\"), probably meaning ISO 14229-3; it is kept as written. The source gives the UDS on CAN entry with a garbled standard number (ISO 15765 314229-3), so only the name is kept as the label."
+    }
+  ]
+}

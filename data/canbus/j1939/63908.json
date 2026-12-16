@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63908,
+  "name": "Ambient Conditions 4",
+  "acronym": "AMB4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23958,
+      "name": "Fuel Specific Humidity"
+    },
+    {
+      "spn": 23959,
+      "name": "Engine Charge Air Specific Humidity"
+    },
+    {
+      "spn": 23960,
+      "name": "Fuel Relative Humidity"
+    },
+    {
+      "spn": 23961,
+      "name": "Engine Charge Air Relative Humidity"
+    }
+  ]
+}

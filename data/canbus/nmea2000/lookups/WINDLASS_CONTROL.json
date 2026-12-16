@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WINDLASS_CONTROL",
+  "kind": "flags",
+  "values": {
+    "0": "Another device controlling windlass"
+  }
+}

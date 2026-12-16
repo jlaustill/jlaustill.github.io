@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61877,
+  "name": "High Voltage Energy Storage Pack 3 Status 1",
+  "acronym": "HVESP3S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11307,
+      "name": "HVESP3 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 11308,
+      "name": "HVESP3 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 11309,
+      "name": "HVESP3 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 11310,
+      "name": "HVESP3 High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 11311,
+      "name": "HVESP3 Center of Pack Contactor State"
+    },
+    {
+      "spn": 11312,
+      "name": "HVESP3 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 11313,
+      "name": "HVESP3 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 11314,
+      "name": "HVESP3 HVIL Status"
+    },
+    {
+      "spn": 11315,
+      "name": "HVESP3 Inertia Switch Status"
+    },
+    {
+      "spn": 11316,
+      "name": "HVESP3 State of Charge Status"
+    },
+    {
+      "spn": 11317,
+      "name": "HVESP3 Cell Balance Status"
+    },
+    {
+      "spn": 11318,
+      "name": "HVESP3 Cell Balancing Active"
+    },
+    {
+      "spn": 11319,
+      "name": "HVESP3 Internal Charger Status"
+    },
+    {
+      "spn": 11320,
+      "name": "HVESP3 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 11321,
+      "name": "HVESP3 Operational Status"
+    },
+    {
+      "spn": 13019,
+      "name": "HVESP3 Status 1 Counter"
+    },
+    {
+      "spn": 13020,
+      "name": "HVESP3 Status 1 CRC"
+    }
+  ]
+}

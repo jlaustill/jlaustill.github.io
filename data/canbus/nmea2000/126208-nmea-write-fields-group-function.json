@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126208,
+  "id": "nmeaWriteFieldsGroupFunction",
+  "name": "NMEA - Write Fields group function",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Function Code",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "GROUP_FUNCTION",
+      "match": 5,
+      "matchLabel": "Write Fields"
+    },
+    {
+      "name": "PGN",
+      "startBit": 8,
+      "bitLength": 24,
+      "kind": "pgn",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 262143,
+      "description": "PGN that is being commanded."
+    },
+    {
+      "name": "Manufacturer Code",
+      "startBit": 32,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "description": "Present only when the Commanded PGN is proprietary."
+    },
+    {
+      "name": "Reserved",
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0,
+      "description": "Present only when the Commanded PGN is proprietary."
+    },
+    {
+      "name": "Industry Code",
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "description": "Present only when the Commanded PGN is proprietary."
+    },
+    {
+      "name": "Unique ID",
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Number of Selection Pairs",
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Number of Parameters",
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Selection Parameter",
+      "bitLength": 8,
+      "kind": "field_index",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Index of the parameter."
+    },
+    {
+      "name": "Selection Value",
+      "kind": "variable",
+      "offset": 0
+    },
+    {
+      "name": "Parameter",
+      "bitLength": 8,
+      "kind": "field_index",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Index of the parameter."
+    },
+    {
+      "name": "Value",
+      "kind": "variable",
+      "offset": 0
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 9,
+      "size": 2,
+      "countField": 7
+    },
+    {
+      "startField": 11,
+      "size": 2,
+      "countField": 8
+    }
+  ],
+  "explanation": "Write Fields variation of this group function PGN. The receiver changes its internal state and replies with a Write Fields Reply message. The PGN has two sets of repeating fields. The fields that give the repetition counts have no fixed offset, because fields 3 to 5 are present only when field 2 is for a proprietary PGN."
+}

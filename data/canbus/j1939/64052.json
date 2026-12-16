@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64052,
+  "name": "Multi-Color Indicator Lamp Status",
+  "acronym": "MCILS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22332,
+      "name": "Multi-Color Indicator Lamp Feedback Sequence Counter"
+    },
+    {
+      "spn": 22333,
+      "name": "Multi-Color Indicator Lamp Color 1 Status"
+    },
+    {
+      "spn": 22334,
+      "name": "Multi-Color Indicator Lamp Color 2 Status"
+    },
+    {
+      "spn": 22335,
+      "name": "Multi-Color Indicator Lamp Color 3 Status"
+    },
+    {
+      "spn": 22336,
+      "name": "Multi-Color Indicator Lamp Color 4 Status"
+    },
+    {
+      "spn": 22337,
+      "name": "Multi-Color Indicator Lamp Color 5 Status"
+    },
+    {
+      "spn": 22338,
+      "name": "Multi-Color Indicator Lamp Color 6 Status"
+    },
+    {
+      "spn": 22339,
+      "name": "Multi-Color Indicator Lamp Color 7 Status"
+    },
+    {
+      "spn": 22340,
+      "name": "Multi-Color Indicator Lamp Color 8 Status"
+    },
+    {
+      "spn": 22341,
+      "name": "Multi-Color Indicator Lamp Color 9 Status"
+    },
+    {
+      "spn": 22342,
+      "name": "Multi-Color Indicator Lamp Color 10 Status"
+    },
+    {
+      "spn": 22343,
+      "name": "Multi-Color Indicator Lamp Color 11 Status"
+    },
+    {
+      "spn": 22344,
+      "name": "Multi-Color Indicator Lamp Color 12 Status"
+    },
+    {
+      "spn": 22345,
+      "name": "Multi-Color Indicator Lamp Color 13 Status"
+    },
+    {
+      "spn": 22346,
+      "name": "Multi-Color Indicator Lamp Color 14 Status"
+    },
+    {
+      "spn": 22347,
+      "name": "Multi-Color Indicator Lamp General Fault"
+    }
+  ]
+}

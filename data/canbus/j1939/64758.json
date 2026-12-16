@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64758,
+  "name": "Charge Air Cooler 1",
+  "acronym": "CAC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1 sec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5283,
+      "name": "Engine Charge Air Cooler 1 Intake Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion air measured at the CAC 1 intake."
+    },
+    {
+      "spn": 5284,
+      "name": "Engine Charge Air Cooler 1 Ambient Air Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air around charge air cooler 1."
+    },
+    {
+      "spn": 5285,
+      "name": "Engine Charge Air Cooler 1 Efficiency",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Efficiency of engine charge air cooler 1 (CAC1): how well the CAC lowers the temperature of the combustion air routed through CAC1. 0% means no temperature reduction and 100% means maximum cooling. Efficiency = (CAC1 intake temperature - CAC1 outlet temperature) / (CAC1 intake temperature - CAC1 ambient air temperature). The cooling fluid temperature is taken to be a measured or estimated ambient air temperature."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64473,
+  "name": "DC/DC Converter 1 Low Side Limits",
+  "acronym": "DCDC1LL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8566,
+      "name": "DC/DC 1 Low Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 8567,
+      "name": "DC/DC 1 Low Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 8568,
+      "name": "DC/DC 1 Low Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 23778,
+      "name": "DC/DC 1 Low Side Current Minimum Limit Request"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61685,
+  "name": "Engine Start Arbitrator",
+  "acronym": "ENGSA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7752,
+      "name": "Engine Start Control Message Rate"
+    },
+    {
+      "spn": 7753,
+      "name": "Engine Starter Command"
+    },
+    {
+      "spn": 7754,
+      "name": "Engine Start Request Latch Status"
+    },
+    {
+      "spn": 7755,
+      "name": "Operator Engine Start Consent Summary"
+    },
+    {
+      "spn": 7756,
+      "name": "Automatic Engine Start Consent Summary"
+    },
+    {
+      "spn": 7757,
+      "name": "Engine Start Arbitrator Message Counter"
+    },
+    {
+      "spn": 7758,
+      "name": "Engine Start Arbitrator Checksum"
+    }
+  ]
+}

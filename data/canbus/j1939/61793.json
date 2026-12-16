@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61793,
+  "name": "Engine Cylinder 9 Combustion Timing",
+  "acronym": "ECCT9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9969,
+      "name": "Engine Cylinder 9 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9970,
+      "name": "Engine Cylinder 9 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9971,
+      "name": "Engine Cylinder 9 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9972,
+      "name": "Engine Cylinder 9 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

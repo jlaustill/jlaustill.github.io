@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61718,
+  "name": "Well Stimulation Pump System 3",
+  "acronym": "WSP3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8648,
+      "name": "Well Stimulation Pump Rod Load"
+    },
+    {
+      "spn": 8649,
+      "name": "Well Stimulation Pump Cavitation Status"
+    },
+    {
+      "spn": 8651,
+      "name": "Well Stimulation Pump Fluid End Valve Leak"
+    },
+    {
+      "spn": 8650,
+      "name": "Well Stimulation Pump Flow Rate"
+    },
+    {
+      "spn": 12811,
+      "name": "Well Stimulation Pump Rated Rod Load Percent"
+    }
+  ]
+}

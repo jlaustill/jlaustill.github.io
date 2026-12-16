@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64206,
+  "name": "PTO Information 2",
+  "acronym": "PTO2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12960,
+      "name": "Transmission PTO Gearbox Output Shaft Speed"
+    },
+    {
+      "spn": 12961,
+      "name": "Transmission PTO Gearbox Status"
+    }
+  ]
+}

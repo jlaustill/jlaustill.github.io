@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64324,
+  "name": "Motor/Generator 3 Inverter Reference 1",
+  "acronym": "MG3IR1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11819,
+      "name": "Motor/Generator 3 Inverter Reference 1 CRC"
+    },
+    {
+      "spn": 11820,
+      "name": "Motor/Generator 3 Inverter Reference 1 Counter"
+    },
+    {
+      "spn": 11821,
+      "name": "Motor/Generator 3 Inverter Reference Torque"
+    },
+    {
+      "spn": 11822,
+      "name": "Motor/Generator 3 Inverter Reference Speed"
+    },
+    {
+      "spn": 11823,
+      "name": "Motor/Generator 3 Inverter Reference Power"
+    }
+  ]
+}

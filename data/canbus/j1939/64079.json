@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64079,
+  "name": "Automated Driving System Control 3",
+  "acronym": "ADSC3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20870,
+      "name": "Automated Driving System Operation Status"
+    },
+    {
+      "spn": 22264,
+      "name": "ADSC3 Embedded Integrity Support"
+    },
+    {
+      "spn": 14455,
+      "name": "ADSC3 Counter"
+    },
+    {
+      "spn": 14456,
+      "name": "ADSC3 CRC"
+    }
+  ]
+}

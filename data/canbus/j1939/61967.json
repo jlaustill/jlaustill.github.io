@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61967,
+  "name": "Motor/Generator 6 Inverter Rate Limits Request 1",
+  "acronym": "MG6IRLR1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12258,
+      "name": "Motor/Generator 6 Inverter Rate Limits Request 1 CRC"
+    },
+    {
+      "spn": 12259,
+      "name": "Motor/Generator 6 Inverter Rate Limits Request 1 Counter"
+    },
+    {
+      "spn": 12260,
+      "name": "Motor/Generator 6 Inverter Rate Limits Request Absolute Speed Rate Limit"
+    },
+    {
+      "spn": 12261,
+      "name": "Motor/Generator 6 Inverter Rate Limits Request Absolute Torque Rate Limit"
+    }
+  ]
+}

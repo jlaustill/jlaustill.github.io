@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_DEFAULT_SETTINGS",
+  "kind": "states",
+  "values": {
+    "0": "Save current settings as user default",
+    "1": "Load user default",
+    "2": "Load manufacturer default"
+  }
+}

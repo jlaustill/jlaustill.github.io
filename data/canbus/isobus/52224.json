@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 52224,
+  "name": "Request for Repetition Rate",
+  "acronym": "REQRR",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 21848,
+      "name": "PGN of the request #1",
+      "startBit": 0,
+      "bitLength": 24,
+      "kind": "binary",
+      "min": 0,
+      "max": 16,
+      "description": "PGN whose repetition rate is requested."
+    },
+    {
+      "spn": 2418,
+      "name": "Repetition rate — Command",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "ms",
+      "min": 0,
+      "max": 64,
+      "description": "Commanded repetition rate for transmitting the message with the associated PGN. A value of 0 requests the default rate, and a value of 65 535 requests no change.",
+      "verify": "stated maximum does not match offset + scale x largest raw value"
+    }
+  ]
+}

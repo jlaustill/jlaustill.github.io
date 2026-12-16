@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64290,
+  "name": "Motor/Generator 4 Inverter Control 2",
+  "acronym": "MG4IC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12030,
+      "name": "Motor/Generator 4 Inverter Rate Limits Request 2 CRC"
+    },
+    {
+      "spn": 12031,
+      "name": "Motor/Generator 4 Inverter Rate Limits Request 2 Counter"
+    },
+    {
+      "spn": 12032,
+      "name": "Motor/Generator 4 Inverter PID Control Applicable Mode"
+    },
+    {
+      "spn": 12033,
+      "name": "Motor/Generator 4 Inverter PID Control Normalized Differential Gain"
+    },
+    {
+      "spn": 12034,
+      "name": "Motor/Generator 4 Inverter PID Control Normalized Integral Gain"
+    },
+    {
+      "spn": 12035,
+      "name": "Motor/Generator 4 Inverter PID Control Normalized Proportional Gain"
+    },
+    {
+      "spn": 12036,
+      "name": "Motor/Generator 4 Inverter PID Control Feed-Forward Torque"
+    }
+  ]
+}

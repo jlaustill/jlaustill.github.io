@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62254,
+  "name": "High Voltage Energy Storage Pack 25 Data 8",
+  "acronym": "HVESP25D8",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17365,
+      "name": "HVESP25 Highest Cell Voltage Module Number"
+    },
+    {
+      "spn": 17366,
+      "name": "HVESP25 Highest Cell Voltage Cell Number"
+    },
+    {
+      "spn": 17367,
+      "name": "HVESP25 Lowest Cell Voltage Module Number"
+    },
+    {
+      "spn": 17368,
+      "name": "HVESP25 Lowest Cell Voltage Cell Number"
+    },
+    {
+      "spn": 17369,
+      "name": "HVESP25 Average Cell Voltage"
+    }
+  ]
+}

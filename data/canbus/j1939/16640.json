@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 16640,
+  "name": "Hydrogen Storage System Control Command",
+  "acronym": "HSSCC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23186,
+      "name": "Hydrogen Storage System Control Command CRC"
+    },
+    {
+      "spn": 23187,
+      "name": "Hydrogen Storage System Control Command Counter"
+    },
+    {
+      "spn": 23188,
+      "name": "Hydrogen Supply Request"
+    }
+  ]
+}

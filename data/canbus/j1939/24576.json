@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 24576,
+  "name": "Motor/Generator 1 Inverter Limits Request Power",
+  "acronym": "MG1IRP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10176,
+      "name": "Motor/Generator 1 Inverter Limits Request Power CRC"
+    },
+    {
+      "spn": 10177,
+      "name": "Motor/Generator 1 Inverter Limits Request Power Counter"
+    },
+    {
+      "spn": 10178,
+      "name": "Motor/Generator 1 Inverter Limits Request Mechanical Power Maximum"
+    },
+    {
+      "spn": 10179,
+      "name": "Motor/Generator 1 Inverter Limits Request Mechanical Power Minimum"
+    },
+    {
+      "spn": 10180,
+      "name": "Motor/Generator 1 Inverter Limits Request DC Side Power Maximum"
+    },
+    {
+      "spn": 10181,
+      "name": "Motor/Generator 1 Inverter Limits Request DC Side Power Minimum"
+    }
+  ]
+}

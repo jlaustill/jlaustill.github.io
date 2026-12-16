@@ -1,0 +1,233 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65283,
+  "id": "bepMarineCzoneChannelState",
+  "name": "BEP Marine: CZone Channel State",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 295,
+      "matchLabel": "BEP Marine 2"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Dipswitch",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Channel 0 Mode",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "description": "Likely circuit type or fault state. The meaning of each bit is unverified."
+    },
+    {
+      "name": "Channel 1 Mode",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "description": "Likely circuit type or fault state. The meaning of each bit is unverified."
+    },
+    {
+      "name": "Channel 2 Mode",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "description": "Likely circuit type or fault state. The meaning of each bit is unverified."
+    },
+    {
+      "name": "Channel 3 Mode",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "description": "Likely circuit type or fault state. The meaning of each bit is unverified."
+    },
+    {
+      "name": "Channel 4 Mode",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "description": "Likely circuit type or fault state. The meaning of each bit is unverified."
+    },
+    {
+      "name": "Channel 5 Mode",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "description": "Likely circuit type or fault state. The meaning of each bit is unverified."
+    },
+    {
+      "name": "Channel 0 Value",
+      "startBit": 36,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "4-bit per-channel value, likely a dim level (0 to 15) or a state code."
+    },
+    {
+      "name": "Channel 1 Value",
+      "startBit": 40,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "4-bit per-channel value, likely a dim level (0 to 15) or a state code."
+    },
+    {
+      "name": "Channel 2 Value",
+      "startBit": 44,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "4-bit per-channel value, likely a dim level (0 to 15) or a state code."
+    },
+    {
+      "name": "Channel 3 Value",
+      "startBit": 48,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "4-bit per-channel value, likely a dim level (0 to 15) or a state code."
+    },
+    {
+      "name": "Channel 4 Value",
+      "startBit": 52,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "4-bit per-channel value, likely a dim level (0 to 15) or a state code."
+    },
+    {
+      "name": "Channel 5 Value",
+      "startBit": 56,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "4-bit per-channel value, likely a dim level (0 to 15) or a state code."
+    },
+    {
+      "name": "Flag",
+      "startBit": 60,
+      "bitLength": 1,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "description": "Single boolean flag. Its purpose is unverified."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 61,
+      "bitLength": 3,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "explanation": "State report for the six output channels of one CZone module, per channel. Each channel has a 2-bit Mode and a 4-bit Value. The reporting module sends it periodically or on a state change, letting other bus devices mirror its outputs. The meanings of Mode and Value are inferred from context (likely circuit type or fault state for Mode, dim level or state code for Value) and have not been checked against captures with known channel states."
+}

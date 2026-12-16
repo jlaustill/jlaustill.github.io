@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65131,
+  "name": "Driver's Identification",
+  "acronym": "DI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": "variable",
+  "rate": "On request",
+  "layout": "unknown"
+}

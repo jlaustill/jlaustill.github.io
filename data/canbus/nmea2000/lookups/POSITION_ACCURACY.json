@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "POSITION_ACCURACY",
+  "kind": "states",
+  "values": {
+    "0": "Low",
+    "1": "High"
+  }
+}

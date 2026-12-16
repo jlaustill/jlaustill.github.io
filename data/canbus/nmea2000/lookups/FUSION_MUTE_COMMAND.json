@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_MUTE_COMMAND",
+  "kind": "states",
+  "values": {
+    "1": "Mute On",
+    "2": "Mute Off"
+  }
+}

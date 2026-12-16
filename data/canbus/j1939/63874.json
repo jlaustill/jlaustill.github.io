@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63874,
+  "name": "ER DC/DC Converter 3 Operating Status",
+  "acronym": "ERDCDC3OS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24153,
+      "name": "ER DC/DC 3 Status CRC"
+    },
+    {
+      "spn": 24154,
+      "name": "ER DC/DC 3 Status Counter"
+    },
+    {
+      "spn": 24155,
+      "name": "ER DC/DC 3 Operational Status"
+    },
+    {
+      "spn": 24156,
+      "name": "ER DC/DC 3 HVIL Status"
+    },
+    {
+      "spn": 24157,
+      "name": "ER DC/DC 3 Loadshed Request"
+    },
+    {
+      "spn": 24158,
+      "name": "ER DC/DC 3 Power Limit due to Primary Side Current Minimum"
+    },
+    {
+      "spn": 24159,
+      "name": "ER DC/DC 3 Power Limit due to Primary Side Current Maximum"
+    },
+    {
+      "spn": 24160,
+      "name": "ER DC/DC 3 Power Limit due to Secondary Side Current Minimum"
+    },
+    {
+      "spn": 24161,
+      "name": "ER DC/DC 3 Power Limit due to Secondary Side Current Maximum"
+    },
+    {
+      "spn": 24162,
+      "name": "ER DC/DC 3 Power Limit due to Primary Side Voltage Minimum"
+    },
+    {
+      "spn": 24163,
+      "name": "ER DC/DC 3 Power Limit due to Primary Side Voltage Maximum"
+    },
+    {
+      "spn": 24164,
+      "name": "ER DC/DC 3 Power Limit due to Secondary Side Voltage Minimum"
+    },
+    {
+      "spn": 24165,
+      "name": "ER DC/DC 3 Power Limit due to Secondary Side Voltage Maximum"
+    },
+    {
+      "spn": 24166,
+      "name": "ER DC/DC 3 Power Limit due to Converter Temperature"
+    },
+    {
+      "spn": 24167,
+      "name": "ER DC/DC 3 Power Limit due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 24168,
+      "name": "ER DC/DC 3 Power Limit due to Power Electronics Temperature"
+    },
+    {
+      "spn": 24169,
+      "name": "ER DC/DC 3 Power Limit due to Undefined Reason"
+    }
+  ]
+}

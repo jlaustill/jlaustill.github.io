@@ -1,0 +1,102 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 56832,
+  "name": "Reset",
+  "acronym": "RESET",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "When needed",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 988,
+      "name": "Trip Group 1",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Take no action",
+        "1": "Reset",
+        "2": "Reserved",
+        "3": "Not applicable"
+      },
+      "description": "Command that resets the group of PGNs and parameters tied to the trip reset function."
+    },
+    {
+      "spn": 989,
+      "name": "Trip Group 2 - Proprietary",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Take no action",
+        "1": "Reset",
+        "2": "Reserved",
+        "3": "Not applicable"
+      },
+      "description": "Command that resets proprietary trip-related parameters that the standard does not define."
+    },
+    {
+      "spn": 1584,
+      "name": "Service Component Identification",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "ID",
+      "min": 0,
+      "max": 250,
+      "description": "Identification of the component that needs service."
+    },
+    {
+      "spn": 1211,
+      "name": "Engine Build Hours Reset",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Do not reset",
+        "1": "Reset",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command that resets the engine rebuild hours."
+    },
+    {
+      "spn": 3600,
+      "name": "Steering Straight Ahead Position Reset",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Take no action - Do not Reset",
+        "1": "Reset",
+        "2": "Reserved, take no action",
+        "3": "Not applicable"
+      },
+      "description": "Command that resets the straight-ahead position of a steering sensor in the steering column, or of a steering controller on any steerable axle."
+    }
+  ]
+}

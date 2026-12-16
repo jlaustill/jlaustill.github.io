@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_HOUR_DISPLAY",
+  "kind": "states",
+  "values": {
+    "0": "24 hour",
+    "1": "12 hour"
+  }
+}

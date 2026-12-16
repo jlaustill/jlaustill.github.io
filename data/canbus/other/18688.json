@@ -1,0 +1,11 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 18688,
+  "name": "Tractor Implement Management (TIM) Client to Server - Initialization & Parameterization",
+  "acronym": "TIM21_IP",
+  "standards": [
+    "ISOBUS"
+  ],
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

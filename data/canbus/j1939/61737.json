@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61737,
+  "name": "DC/AC Accessory Inverter 3 Voltage",
+  "acronym": "DCAC_AI3_V",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9269,
+      "name": "DC/AC Accessory Inverter 3 Ignition Voltage"
+    },
+    {
+      "spn": 9270,
+      "name": "DC/AC Accessory Inverter 3 Unswitched SLI Voltage"
+    }
+  ]
+}

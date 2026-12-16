@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62276,
+  "name": "Electronic Park Brake Controller 2",
+  "acronym": "EPBC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21185,
+      "name": "Electronic Park Brake Power Unit Control Air Pressure"
+    },
+    {
+      "spn": 21186,
+      "name": "Electronic Park Brake Towed Unit Control Air Pressure"
+    },
+    {
+      "spn": 21187,
+      "name": "Electronic Park Brake Power Unit Circuit Air Pressure"
+    },
+    {
+      "spn": 21188,
+      "name": "Electronic Park Brake Towed Unit Circuit Air Pressure"
+    },
+    {
+      "spn": 21189,
+      "name": "Electronic Park Brake External Request System State Power Unit Apply"
+    },
+    {
+      "spn": 21190,
+      "name": "Electronic Park Brake External Request System State Power Unit Release"
+    },
+    {
+      "spn": 21191,
+      "name": "Electronic Park Brake External Request System State Towed Unit Supply"
+    },
+    {
+      "spn": 21192,
+      "name": "Electronic Park Brake External Request System State Towed Unit Evacuate"
+    },
+    {
+      "spn": 21193,
+      "name": "Electronic Park Brake Active External Control Mode Power Unit"
+    },
+    {
+      "spn": 21194,
+      "name": "Electronic Park Brake Active External Control Mode Towed Unit"
+    },
+    {
+      "spn": 21195,
+      "name": "Electronic Park Brake Park-at-Speed External Brake Request Status"
+    },
+    {
+      "spn": 21196,
+      "name": "Electronic Park Brake Transmission Neutral Request Status"
+    },
+    {
+      "spn": 21197,
+      "name": "Electronic Park Brake Anti-Roll-Away Request System State Inhibit"
+    },
+    {
+      "spn": 21198,
+      "name": "Electronic Park Brake Active External Inhibit Anti-Roll-Away"
+    }
+  ]
+}

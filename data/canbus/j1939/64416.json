@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64416,
+  "name": "DC/AC Accessory Inverter 2 AC Side Limits",
+  "acronym": "DCAC_AI2_ACL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9253,
+      "name": "DC/AC Accessory Inverter 2 AC Side RMS Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9254,
+      "name": "DC/AC Accessory Inverter 2 AC Side RMS Current Maximum Limit Request"
+    },
+    {
+      "spn": 9524,
+      "name": "DC/AC Accessory Inverter 2 AC Side Default Frequency Request"
+    }
+  ]
+}

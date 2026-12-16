@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 43520,
+  "name": "Client (ECU) to File Server message",
+  "acronym": "CFS",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-13",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

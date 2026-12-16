@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 31488,
+  "name": "Electrified Accessory Power Electronics Coolant Pump Command",
+  "acronym": "EAPECPC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7967,
+      "name": "Power Electronics Coolant Pump Enable Command"
+    },
+    {
+      "spn": 7968,
+      "name": "Power Electronics Coolant Pump Power Hold"
+    },
+    {
+      "spn": 7969,
+      "name": "Power Electronics Coolant Pump Speed Command"
+    },
+    {
+      "spn": 7970,
+      "name": "Power Electronics Coolant Pump Percent Speed Command"
+    },
+    {
+      "spn": 23535,
+      "name": "Electrified Accessory Power Electronics Coolant Pump Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23536,
+      "name": "Electrified Accessory Power Electronics Coolant Pump Command Counter"
+    },
+    {
+      "spn": 23537,
+      "name": "Electrified Accessory Power Electronics Coolant Pump Command CRC"
+    }
+  ]
+}

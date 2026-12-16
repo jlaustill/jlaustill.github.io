@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61543,
+  "name": "Engine Gaseous Fuel Valve Duration Command 4",
+  "acronym": "EGFVDC4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6670,
+      "name": "Engine Gaseous Fuel Valve 13 Duration Command"
+    },
+    {
+      "spn": 6671,
+      "name": "Engine Gaseous Fuel Valve 14 Duration Command"
+    },
+    {
+      "spn": 6672,
+      "name": "Engine Gaseous Fuel Valve 15 Duration Command"
+    },
+    {
+      "spn": 6673,
+      "name": "Engine Gaseous Fuel Valve 16 Duration Command"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64725,
+  "name": "Aftertreatment 1 Diesel Exhaust Fluid Pump 1 Information",
+  "acronym": "AT1P1I",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5706,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Pump Heater"
+    },
+    {
+      "spn": 7461,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Pump 2 Motor Speed"
+    },
+    {
+      "spn": 5746,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Dosing Unit 1 Heater Relay"
+    },
+    {
+      "spn": 8474,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Pump Power Supply"
+    },
+    {
+      "spn": 13361,
+      "name": "Aftertreatment Diesel Exhaust Fluid Transfer Pump Purge Relay"
+    },
+    {
+      "spn": 21145,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Pump Filter Life Remaining"
+    },
+    {
+      "spn": 23061,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Pump 2 Drive Percentage"
+    }
+  ]
+}

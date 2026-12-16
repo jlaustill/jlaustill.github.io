@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SEATALK_DISPLAY_COLOR",
+  "kind": "states",
+  "values": {
+    "0": "Day 1",
+    "2": "Day 2",
+    "3": "Red/Black",
+    "4": "Inverse"
+  }
+}

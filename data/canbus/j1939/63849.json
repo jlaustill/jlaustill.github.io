@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63849,
+  "name": "Electronic Logging Device Hours of Service",
+  "acronym": "ELDHOS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24296,
+      "name": "ELD HOS Propulsion System Power Status"
+    },
+    {
+      "spn": 24297,
+      "name": "ELD HOS Vehicle Motion Status"
+    },
+    {
+      "spn": 24298,
+      "name": "ELD HOS Vehicle Distance"
+    },
+    {
+      "spn": 24299,
+      "name": "ELD HOS Engine Hours"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64552,
+  "name": "Cruise Control / Vehicle Speed 6",
+  "acronym": "CCVS6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22770,
+      "name": "Current Roadway Vehicle Speed Limit Mode"
+    },
+    {
+      "spn": 22771,
+      "name": "Selected Roadway Vehicle Speed Limit"
+    },
+    {
+      "spn": 22772,
+      "name": "Current Roadway Vehicle Speed Limit"
+    },
+    {
+      "spn": 22773,
+      "name": "Map Based Vehicle Speed Limit"
+    },
+    {
+      "spn": 23728,
+      "name": "Current Roadway Vehicle Speed Limit Degradation Status"
+    }
+  ]
+}

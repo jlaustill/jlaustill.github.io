@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62131,
+  "name": "High Voltage Energy Storage Pack 17 Data 7",
+  "acronym": "HVESP17D7",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16186,
+      "name": "HVESP17 Discharge Energy Capacity"
+    },
+    {
+      "spn": 16187,
+      "name": "HVESP17 Charge Energy Capacity"
+    },
+    {
+      "spn": 16188,
+      "name": "HVESP17 Maximum Charge Voltage Limit"
+    }
+  ]
+}

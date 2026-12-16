@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ALERT_THRESHOLD_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Normal",
+    "1": "Threshold Exceeded",
+    "2": "Extreme Threshold Exceeded",
+    "3": "Low Threshold Exceeded",
+    "4": "Acknowledged",
+    "5": "Awaiting Acknowledge"
+  }
+}

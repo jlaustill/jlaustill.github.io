@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63888,
+  "name": "ER DC/DC Converter 2 Control",
+  "acronym": "ERDCDC2C",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24084,
+      "name": "ER DC/DC 2 Command CRC"
+    },
+    {
+      "spn": 24085,
+      "name": "ER DC/DC 2 Command  Counter"
+    },
+    {
+      "spn": 24086,
+      "name": "ER DC/DC 2 Operational Command"
+    },
+    {
+      "spn": 24087,
+      "name": "ER DC/DC 2 Operational Setpoint"
+    }
+  ]
+}

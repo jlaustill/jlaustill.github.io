@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65209,
+  "name": "Trip Fuel Information (Liquid)",
+  "acronym": "LTFI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 22,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1001,
+      "name": "Trip Drive Fuel Used",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while engine speed is above zero, vehicle speed is at least 2 km/h, and neither the PTO nor the remote PTO controls engine power output. For liquid-fueled engines. SPN 1007 gives an alternate resolution."
+    },
+    {
+      "spn": 1002,
+      "name": "Trip PTO Governor Moving Fuel Used",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while the PTO or remote PTO governor is in the hold state, engine speed is above zero, and vehicle speed is at least 2 km/h. For liquid-fueled engines. SPN 1008 gives an alternate resolution."
+    },
+    {
+      "spn": 1003,
+      "name": "Trip PTO Governor Non-moving Fuel Used",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while the PTO or remote PTO governor is in the hold state, engine speed is above zero, and vehicle speed is below 2 km/h. For liquid-fueled engines. SPN 1009 gives an alternate resolution."
+    },
+    {
+      "spn": 1004,
+      "name": "Trip Vehicle Idle Fuel Used",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while neither the PTO nor the remote PTO governor is in the hold state, engine speed is above zero, and vehicle speed is below 2 km/h. In marine applications, it is the fuel consumed since the last trip reset while engine speed is above zero and no more than 50 RPM above low idle. For liquid-fueled engines. SPN 1010 gives an alternate resolution."
+    },
+    {
+      "spn": 1005,
+      "name": "Trip Cruise Fuel Used",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while the engine is in the cruise hold state. When cruise control and the vehicle speed limiter (VSL) command the same amount of fuel, cruise control counts as the active torque mode and the fuel is added to the trip cruise fuel used parameter. When the accelerator pedal commands more fuel than cruise control (accelerator override torque mode), cruise control is not the active torque mode and the fuel is not added to it. For liquid-fueled engines. SPN 1011 gives an alternate resolution."
+    },
+    {
+      "spn": 1006,
+      "name": "Trip Drive Fuel Economy",
+      "startBit": 160,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001953125,
+      "offset": 0,
+      "unit": "km/L",
+      "min": 0,
+      "max": 125.5,
+      "description": "Trip drive fuel economy since the last trip reset: the distance traveled in the drive state divided by trip drive fuel used (SPN 1001). The drive state means engine speed above zero, vehicle speed at least 2 km/h, and neither the PTO nor the remote PTO governor controlling engine power output. For liquid-fueled engines. SPN 1012 gives an alternate resolution."
+    }
+  ]
+}

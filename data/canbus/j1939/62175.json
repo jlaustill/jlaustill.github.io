@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62175,
+  "name": "High Voltage Energy Storage Pack 20 Status 1",
+  "acronym": "HVESP20S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16599,
+      "name": "HVESP20 Center of Pack Contactor State"
+    },
+    {
+      "spn": 16600,
+      "name": "HVESP20 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 16601,
+      "name": "HVESP20 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 16602,
+      "name": "HVESP20 HVIL Status"
+    },
+    {
+      "spn": 16603,
+      "name": "HVESP20 Inertia Switch Status"
+    },
+    {
+      "spn": 16604,
+      "name": "HVESP20 State of Charge Status"
+    },
+    {
+      "spn": 16605,
+      "name": "HVESP20 Cell Balance Status"
+    },
+    {
+      "spn": 16606,
+      "name": "HVESP20 Cell Balancing Active"
+    },
+    {
+      "spn": 16607,
+      "name": "HVESP20 Internal Charger Status"
+    },
+    {
+      "spn": 16608,
+      "name": "HVESP20 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 16609,
+      "name": "HVESP20 Operational Status"
+    },
+    {
+      "spn": 16610,
+      "name": "HVESP20 Status 1 Counter"
+    },
+    {
+      "spn": 16611,
+      "name": "HVESP20 Status 1 CRC"
+    },
+    {
+      "spn": 16595,
+      "name": "HVESP20 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 16596,
+      "name": "HVESP20 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 16597,
+      "name": "HVESP20 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 16598,
+      "name": "HVESP20 High-Voltage Bus Pre-Charge Relay State"
+    }
+  ]
+}

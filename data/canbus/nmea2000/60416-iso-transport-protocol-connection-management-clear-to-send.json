@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 60416,
+  "id": "isoTransportProtocolConnectionManagementClearToSend",
+  "name": "ISO Transport Protocol, Connection Management - Clear To Send",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Group Function Code",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 255,
+      "lookup": "ISO_COMMAND",
+      "match": 17,
+      "matchLabel": "CTS"
+    },
+    {
+      "name": "Max packets",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Number of frames the sender may transmit before another CTS is required."
+    },
+    {
+      "name": "Next SID",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Number of the next frame to transmit."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "PGN",
+      "startBit": 40,
+      "bitLength": 24,
+      "kind": "pgn",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 262143
+    }
+  ],
+  "explanation": "Group function PGN that ISO 11783 defines as part of the Transport Protocol, the method for sending messages of 9 or more data bytes. It tells the sender that the receiver is ready to receive a number of frames."
+}

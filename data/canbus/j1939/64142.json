@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64142,
+  "name": "High Voltage Energy Storage Pack 16 History",
+  "acronym": "HVESP16HIST",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16105,
+      "name": "HVESP16 State of Health"
+    },
+    {
+      "spn": 16106,
+      "name": "HVESP16 Contactor Open Under Load Count"
+    },
+    {
+      "spn": 16107,
+      "name": "HVESP16 Total Energy Throughput"
+    },
+    {
+      "spn": 16108,
+      "name": "HVESP16 Total Accumulated Charge"
+    },
+    {
+      "spn": 16109,
+      "name": "HVESP16 Total Lifetime Energy Input"
+    },
+    {
+      "spn": 16110,
+      "name": "HVESP16 Total Lifetime Energy Output"
+    }
+  ]
+}

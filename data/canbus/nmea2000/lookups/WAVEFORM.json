@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WAVEFORM",
+  "kind": "states",
+  "values": {
+    "0": "Sine wave",
+    "1": "Modified sine wave"
+  }
+}

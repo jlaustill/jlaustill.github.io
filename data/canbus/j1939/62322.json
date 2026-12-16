@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62322,
+  "name": "Fuel Cell System Minimum Power Information",
+  "acronym": "FCSMNPI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23162,
+      "name": "Fuel Cell System Minimum Power Information CRC"
+    },
+    {
+      "spn": 23163,
+      "name": "Fuel Cell System Minimum Power Information Counter"
+    },
+    {
+      "spn": 23164,
+      "name": "Fuel Cell System Actual Minimum Available Net Power"
+    },
+    {
+      "spn": 23165,
+      "name": "Fuel Cell System Internal Minimum Available Net Power"
+    },
+    {
+      "spn": 23166,
+      "name": "Fuel Cell System Actual Minimum Available Net Power Source Address"
+    }
+  ]
+}

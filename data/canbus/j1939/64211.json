@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64211,
+  "name": "Automated Driving System Control 1",
+  "acronym": "ADSC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12868,
+      "name": "TSC1 Control Purpose P7 Inhibit Command"
+    },
+    {
+      "spn": 15247,
+      "name": "ADS Vehicle Speed Control Consent"
+    },
+    {
+      "spn": 22265,
+      "name": "ADSC1 Embedded Integrity Support"
+    },
+    {
+      "spn": 22266,
+      "name": "ADSC1 Counter"
+    },
+    {
+      "spn": 22267,
+      "name": "ADSC1 CRC"
+    }
+  ]
+}

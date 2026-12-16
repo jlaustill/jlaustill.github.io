@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62278,
+  "name": "Genset Power Limitation",
+  "acronym": "GPL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21270,
+      "name": "Utility Operator Real Power Export Limit Percentage"
+    },
+    {
+      "spn": 21271,
+      "name": "Utility Parallel Voltage-Real Power Curve Setpoint Percentage"
+    },
+    {
+      "spn": 21268,
+      "name": "Utility Operator Real Power Export Limit Status"
+    },
+    {
+      "spn": 21269,
+      "name": "Utility Parallel Voltage-Real Power Curve Status"
+    },
+    {
+      "spn": 22278,
+      "name": "Utility Operator Real Power Export Limit Setpoint 1 Status"
+    },
+    {
+      "spn": 22279,
+      "name": "Utility Operator Real Power Export Limit Setpoint 2 Status"
+    },
+    {
+      "spn": 22280,
+      "name": "Utility Operator Real Power Export Limit Setpoint 3 Status"
+    },
+    {
+      "spn": 22281,
+      "name": "Utility Operator Real Power Export Limit Setpoint 4 Status"
+    },
+    {
+      "spn": 22282,
+      "name": "Real Power Ramp Rate Limit Enable Status"
+    },
+    {
+      "spn": 22283,
+      "name": "Real Power Ramp Rate Limit Status"
+    }
+  ]
+}

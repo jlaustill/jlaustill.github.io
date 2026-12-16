@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64588,
+  "name": "SCR Operator Inducement Information 3",
+  "acronym": "SCROII3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6877,
+      "name": "SCR Operator Inducement Override Enable"
+    },
+    {
+      "spn": 6878,
+      "name": "SCR Operator Inducement Override Time Remaining"
+    },
+    {
+      "spn": 6879,
+      "name": "Number of SCR Operator Inducement Override Events Remaining"
+    },
+    {
+      "spn": 6880,
+      "name": "Total Number of SCR Operator Inducement Override Events"
+    }
+  ]
+}

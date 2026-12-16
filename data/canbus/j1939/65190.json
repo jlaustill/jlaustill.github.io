@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65190,
+  "name": "Intake Manifold Information 1",
+  "acronym": "IMT1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "0.5 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1127,
+      "name": "Engine Turbocharger 1 Boost Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "kPa",
+      "description": "Gage pressure of the air downstream of the compressor discharge side of the turbocharger. SPN 102 offers an alternate range and resolution. When only one boost pressure is reported and the range and resolution of SPN 102 suffice, use SPN 102."
+    },
+    {
+      "spn": 1128,
+      "name": "Engine Turbocharger 2 Boost Pressure",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "kPa",
+      "description": "Gage pressure of the air downstream of the compressor discharge side of the turbocharger. SPN 102 offers an alternate range and resolution. When only one boost pressure is reported and the range and resolution of SPN 102 suffice, use SPN 102."
+    },
+    {
+      "spn": 1129,
+      "name": "Engine Turbocharger 3 Boost Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "kPa",
+      "description": "Gage pressure of the air downstream of the compressor discharge side of the turbocharger. SPN 102 offers an alternate range and resolution. When only one boost pressure is reported and the range and resolution of SPN 102 suffice, use SPN 102."
+    },
+    {
+      "spn": 1130,
+      "name": "Engine Turbocharger 4 Boost Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "kPa",
+      "description": "Gage pressure of the air downstream of the compressor discharge side of the turbocharger. SPN 102 offers an alternate range and resolution. When only one boost pressure is reported and the range and resolution of SPN 102 suffice, use SPN 102."
+    }
+  ]
+}

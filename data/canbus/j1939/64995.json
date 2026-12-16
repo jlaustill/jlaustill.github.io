@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64995,
+  "name": "Equipment Operation and Control",
+  "acronym": "EOAC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "250 mS",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2601,
+      "name": "Travel Velocity Control Position",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Position of the travel velocity control, as a percentage of the control's full displacement in each direction. Positive values mean forward travel, negative values mean reverse travel, and 0 percent means the control is in neutral. A larger percentage in a direction means a higher desired travel speed in that direction."
+    }
+  ]
+}

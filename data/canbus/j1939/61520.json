@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61520,
+  "name": "Engine Cylinder 3 Combustion Average Information",
+  "acronym": "ECCAI3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6491,
+      "name": "Engine Cylinder 3 Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 6492,
+      "name": "Engine Cylinder 3 Average Start of Combustion Timing"
+    },
+    {
+      "spn": 6493,
+      "name": "Engine Cylinder 3 Average Center of Combustion Timing"
+    },
+    {
+      "spn": 6494,
+      "name": "Engine Cylinder 3 Average Combustion Duration"
+    }
+  ]
+}

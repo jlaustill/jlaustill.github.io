@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64653,
+  "name": "Product Identification Information",
+  "acronym": "PII",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-12",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 6699,
+      "name": "Product Identification Code",
+      "kind": "ascii",
+      "min": 0,
+      "max": 255,
+      "description": "Product identification code assigned by the manufacturer. It matches the number on the type plate of the product. For vehicles it can equal the VIN (vehicle identification number). For stand-alone systems such as a VT it can equal the ECU identification number. Together with the product identification brand, it makes the product globally unique.",
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 6700,
+      "name": "Product Identification Brand",
+      "kind": "ascii",
+      "min": 0,
+      "max": 255,
+      "description": "Brand of a product. Together with the product identification code, it makes the product globally unique.",
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 6701,
+      "name": "Product Identification Model",
+      "kind": "ascii",
+      "min": 0,
+      "max": 255,
+      "description": "Model that identifies a unique product within a brand.",
+      "verify": "position or length could not be read from the source"
+    }
+  ]
+}

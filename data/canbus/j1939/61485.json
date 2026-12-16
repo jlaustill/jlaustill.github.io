@@ -1,0 +1,117 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61485,
+  "name": "Acceleration Sensor",
+  "acronym": "ACCS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 2,
+  "lengthBytes": 8,
+  "rate": "10 ms (default) or 20 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5347,
+      "name": "Lateral Acceleration Extended Range",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": -320,
+      "unit": "m/s²",
+      "description": "Lateral acceleration of the vehicle, the component of the acceleration vector along the Y-axis. The value is positive when the vehicle accelerates to the left. It uses a Z-Up axis system, with the sign following the right-hand rule per SAE J670. In SAE J670 a Z-Up axis system has positive X forward, positive Y to the left, and positive Z up. SPN 1809 gives an alternate range and resolution."
+    },
+    {
+      "spn": 5348,
+      "name": "Longitudinal Acceleration Extended Range",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": -320,
+      "unit": "m/s²",
+      "description": "Longitudinal acceleration of the vehicle, the component of the acceleration vector along the X-axis. The value is positive when vehicle speed increases in the forward direction. It is the same in Z-Down and Z-Up axis systems, because both have positive X forward. The sign follows the right-hand rule per SAE J670. SPN 1810 gives an alternate longitudinal acceleration."
+    },
+    {
+      "spn": 5349,
+      "name": "Vertical Acceleration Extended Range",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": -320,
+      "unit": "m/s²",
+      "description": "Vertical acceleration of the vehicle including the effect of gravity, the component of the acceleration vector along the Z-axis. A vehicle stationary on a horizontal surface reads a positive 1 gravity. It uses a Z-Up axis system, with the sign following the right-hand rule per SAE J670. In SAE J670 a Z-Up axis system has positive X forward, positive Y to the left, and positive Z up."
+    },
+    {
+      "spn": 5350,
+      "name": "Lateral Acceleration Extended Range Figure of Merit",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fully functional",
+        "1": "Degraded",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Merit value indicating the quality of the lateral acceleration measurement. Fully functional means the data is within sensor specification. Degraded means the data is suspect because of environmental conditions."
+    },
+    {
+      "spn": 5351,
+      "name": "Longitudinal Acceleration Extended Range Figure of Merit",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fully functional",
+        "1": "Degraded",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Merit value indicating the quality of the longitudinal acceleration measurement. Fully functional means the data is within sensor specification. Degraded means the data is suspect because of environmental conditions."
+    },
+    {
+      "spn": 5352,
+      "name": "Vertical Acceleration Extended Range Figure of Merit",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fully functional",
+        "1": "Degraded",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Merit value indicating the quality of the vertical acceleration measurement. Fully functional means the data is within sensor specification. Degraded means the data is suspect because of environmental conditions."
+    },
+    {
+      "spn": 5353,
+      "name": "Support Variable Transmission Repetition Rate for Acceleration Sensor",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Acceleration transmission rates the ECU supports in addition to the required 10 ms rate. Bit 1 (bit position 7.7 of PGN 61485) is 0 when the 20 ms rate is supported and 1 when it is not. Bit 2 (bit position 7.8 of PGN 61485) is reserved for SAE assignment and set to one. Both bits set to one means the ECU supports only the standard 10 ms transmission rate.",
+      "verify": "a value table is expected but was not found"
+    }
+  ]
+}

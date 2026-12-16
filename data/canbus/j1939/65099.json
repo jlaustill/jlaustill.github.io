@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65099,
+  "name": "Transmission Configuration 2",
+  "acronym": "TCFG2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": "variable",
+  "rate": "On request, or the sender may transmit every 5 s until it receives the engine configuration message (PGN 65251, SPN 1846) as acknowledgment",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1845,
+      "name": "Transmission Torque Limit",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "Nm",
+      "min": 0,
+      "max": 64255,
+      "description": "Torque limit the transmission supplies to the engine, for the engine to apply if J1939 communication with the transmission is lost. It protects transmissions applying a continuous torque limit in torque converter mode or in particular lower gears, where stall or drivetrain torque can exceed gearbox capacity. Unrestricted engine torque after a loss of communication during torque limited operation could harm the transmission. Engines are recommended to treat receipt of ETC#1 as a transmission \"heartbeat\". If no ETC#1 message arrives within 5 times its broadcast period of 10 ms (50 ms), the engine should hold its torque at or below the Transmission Torque Limit value. The engine may drop the limit when the transmission starts communicating with it again. A value of 0xFF00 to 0xFFFF means no transmission torque limit is desired. The engine is expected to record this torque value in non-volatile memory and include it in the engine configuration PGN as the parameter Engine Default Torque Limit (SPN 1846). If the engine sees this value change on power-up, it should record the new value."
+    }
+  ]
+}

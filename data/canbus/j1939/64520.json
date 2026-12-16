@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64520,
+  "name": "Vehicle Electrical Power 9",
+  "acronym": "VEP9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7908,
+      "name": "SLI Battery Pack 1 Battery 2 Net Current"
+    },
+    {
+      "spn": 7909,
+      "name": "SLI Battery Pack 1 Battery 2 Temperature"
+    },
+    {
+      "spn": 7910,
+      "name": "SLI Battery Pack 1 Battery 2 Voltage"
+    }
+  ]
+}

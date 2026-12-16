@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 33280,
+  "name": "Tire Configuration Command Information",
+  "acronym": "TCCI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6973,
+      "name": "Tire Location"
+    },
+    {
+      "spn": 6974,
+      "name": "Cold Inflation Pressure Setting"
+    },
+    {
+      "spn": 6975,
+      "name": "Under Pressure Percentage Threshold Setting"
+    },
+    {
+      "spn": 6976,
+      "name": "Extreme Under Pressure Percentage Threshold Setting"
+    },
+    {
+      "spn": 6977,
+      "name": "Over Pressure Percentage Threshold Setting"
+    },
+    {
+      "spn": 6978,
+      "name": "Over Temperature Setting"
+    },
+    {
+      "spn": 7587,
+      "name": "Tire Sensor Enable Setting"
+    }
+  ]
+}

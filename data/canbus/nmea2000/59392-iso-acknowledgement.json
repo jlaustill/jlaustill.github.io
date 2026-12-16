@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 59392,
+  "id": "isoAcknowledgement",
+  "name": "ISO Acknowledgement",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Control",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ISO_CONTROL"
+    },
+    {
+      "name": "Group Function",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Reserved",
+      "startBit": 16,
+      "bitLength": 24,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "PGN",
+      "startBit": 40,
+      "bitLength": 24,
+      "kind": "pgn",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 262143,
+      "description": "Parameter Group Number of the requested information."
+    }
+  ],
+  "explanation": "ISO 11783 message for a handshake between transmitting and receiving devices. It is a possible response that acknowledges receipt of a normal broadcast message, or that answers a specific command to show compliance or failure."
+}

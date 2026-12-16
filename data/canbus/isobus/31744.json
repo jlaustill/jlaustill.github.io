@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 31744,
+  "name": "Extended Control Function Functionalities",
+  "acronym": "ECFF",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-12",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 25404,
+      "name": "Status of functionality",
+      "description": "Actual state of a functionality. 0 = not available or not supported (the functionality cannot be retrofitted on the Control Function), 1 = active, 2 = inactive (the functionality can be retrofitted, for example by license or additional hardware)."
+    }
+  ]
+}

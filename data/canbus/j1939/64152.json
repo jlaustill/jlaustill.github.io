@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64152,
+  "name": "High Voltage Energy Storage Pack 21 History",
+  "acronym": "HVESP21HIST",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16815,
+      "name": "HVESP21 State of Health"
+    },
+    {
+      "spn": 16816,
+      "name": "HVESP21 Contactor Open Under Load Count"
+    },
+    {
+      "spn": 16817,
+      "name": "HVESP21 Total Energy Throughput"
+    },
+    {
+      "spn": 16818,
+      "name": "HVESP21 Total Accumulated Charge"
+    },
+    {
+      "spn": 16819,
+      "name": "HVESP21 Total Lifetime Energy Input"
+    },
+    {
+      "spn": 16820,
+      "name": "HVESP21 Total Lifetime Energy Output"
+    }
+  ]
+}

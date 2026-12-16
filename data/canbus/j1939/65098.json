@@ -1,0 +1,354 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65098,
+  "name": "Electronic Transmission Controller 7",
+  "acronym": "ETC7",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4176,
+      "name": "Transmission Current Range Display Blank State",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not Blanked",
+        "1": "Blanked",
+        "2": "Error",
+        "3": "Not Supported"
+      },
+      "description": "State signal for a transmission request that the display of the Transmission Current Range parameter (SPN 163) be blanked or not blanked. The shift console, instrument cluster, cab display and other devices can use it. The transmission manufacturer decides the cause of this state. It is a companion of SPN 1850 and lets the current range display be blanked while SPN 163 still carries a valid current range."
+    },
+    {
+      "spn": 4178,
+      "name": "Transmission Service Indicator",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Service Indicator is off",
+        "1": "Transmission Service Indicator is on continuously",
+        "2": "Transmission Service Indicator is flashing",
+        "3": "Not available"
+      },
+      "description": "Signal from the transmission that some part of the gearbox needs service, such as the oil, filter, clutch(es) or another component."
+    },
+    {
+      "spn": 1850,
+      "name": "Transmission Requested Range Display Blank State",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive, not blanked",
+        "1": "Active, blanked",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "State signal for a transmission request that the display of Transmission Requested Range (SPN 162) be blanked or not blanked. Devices such as the shift console, instrument cluster or cab display can use it. The transmission manufacturer decides what causes this state and may blank the display on certain events; typically it points to a shift selector problem. A transmission that supports this parameter and also Transmission Requested Range Display Flash State treats the active states of the two as mutually exclusive, so both are never active together. Values: 00 inactive (display not blanked); 01 active (display blanked); 10 reserved; 11 take no action."
+    },
+    {
+      "spn": 1849,
+      "name": "Transmission Requested Range Display Flash State",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive, not flashing",
+        "1": "Active, flashing",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Transmission request that the display of Transmission Requested Range (SPN 162) flash or not flash. The shift console, instrument cluster, cab display, or other devices can use it. The transmission manufacturer decides the cause, for example a gear that could not be reached or low fluid. The flash period is 700 ms at 50 % duty cycle: on for 350 ms and off for 350 ms. A transmission that supports both this parameter and Transmission Requested Range Display Blank State should treat their active states as mutually exclusive, so both are never active at the same time."
+    },
+    {
+      "spn": 3086,
+      "name": "Transmission Ready for Brake Release",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Not Ready for Brake Release",
+        "1": "Transmission Ready for Brake Release",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates that enough torque or motive force is available at the transmission output shaft to release all brakes without risk of unintentional movement in the opposite direction."
+    },
+    {
+      "spn": 2945,
+      "name": "Active Shift Console Indicator",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Primary shift console is active",
+        "1": "Secondary shift console is active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Shift console (primary or secondary) that the transmission control unit currently treats as the active shift selector input. In some applications, such as refuse trucks, the operator can run the transmission from two positions in the vehicle. The transmission control unit accepts changes in transmission requested gear (SPN 525) only from the active shift console. It selects the active console from an operator-controlled switch input and transmission system state criteria."
+    },
+    {
+      "spn": 2900,
+      "name": "Transmission Engine Crank Enable",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cranking disabled",
+        "1": "Cranking enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State signal from the transmission showing whether its status allows engine cranking (at a minimum, the transmission is in neutral and the driveline is disengaged). The transmission sends this information and must indicate it correctly from the first broadcast of the parameter. As with hard-wired neutral start implementations, designs that use this parameter should consider that the transmission or other controllers may reset because of voltage drops during engine start. They should also consider timing latency in the start sequence. For example, an ignition key can turn from off to start faster than the transmission controller can boot, determine its current state, and begin broadcasting on the J1939 datalink. Disabled means the transmission prohibits engine cranking. Enabled means it allows cranking."
+    },
+    {
+      "spn": 1851,
+      "name": "Transmission Shift Inhibit Indicator",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive; shift is not inhibited",
+        "1": "Active (on continuously); shift is inhibited",
+        "2": "Active (flashing)",
+        "3": "Take no action"
+      },
+      "description": "Transmission request that the Shift Inhibit Indicator be active or inactive. The indicator can be a lamp or text on the shift console, instrument cluster, cab display, or elsewhere. The transmission manufacturer decides the cause of the range inhibit state, for example that a requested shift cannot be made because of vehicle speed or other restrictions. The transmission manufacturer also decides any difference in meaning between continuous and flashing."
+    },
+    {
+      "spn": 2539,
+      "name": "Transmission Mode 4 Indicator",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Mode 4 not active",
+        "1": "Transmission Mode 4 Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State signal from the transmission showing that it is operating in transmission mode 4 (SPN 1855), as commanded by the TC1 message (PGN 256). The transmission manufacturer defines what the mode does."
+    },
+    {
+      "spn": 2538,
+      "name": "Transmission Mode 3 Indicator",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Mode 3 not active",
+        "1": "Transmission Mode 3 Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State signal from the transmission showing that it is operating in transmission mode 3 (SPN 1854), as commanded by the TC1 message (PGN 256). The transmission manufacturer defines what the mode does."
+    },
+    {
+      "spn": 2537,
+      "name": "Transmission Mode 2 Indicator",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Mode 2 not active",
+        "1": "Transmission Mode 2 Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State signal from the transmission showing that it is operating in transmission mode 2 (SPN 1853), as commanded by the TC1 message (PGN 256). The transmission manufacturer defines what the mode does."
+    },
+    {
+      "spn": 2536,
+      "name": "Transmission Mode 1 Indicator",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Mode 1 not active",
+        "1": "Transmission Mode 1 Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State signal from the transmission showing that it is operating in transmission mode 1 (SPN 1852), as commanded by the TC1 message (PGN 256). The transmission manufacturer defines what the mode does."
+    },
+    {
+      "spn": 3289,
+      "name": "Transmission Requested Gear Feedback",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "gear value",
+      "min": -125,
+      "max": 125,
+      "description": "Feedback of the SPN 525 Transmission Requested Gear input, as the transmission received it from the shift selector, ABS or engine through PGN 256, Transmission Control 1 (TC1), or from another transmission selector input. Scaling, values and parameter specific indicators match those of SPN 525 Requested Gear. The feedback lets shift selectors and other TC1 input devices confirm that the transmission properly received their Transmission Requested Gear command. It is not meant for driver display. When mechanical or electrical shift selectors do not support J1939 communication, this parameter lets the transmission ECU report the gear request as it interpreted it from that mechanical or electrical input."
+    },
+    {
+      "spn": 4250,
+      "name": "Transmission Mode 5 Indicator",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disable",
+        "1": "Enable",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Whether transmission mode 5 is enabled. The manufacturer defines the modes, and they need not exclude one another. See also SPN 4246."
+    },
+    {
+      "spn": 4251,
+      "name": "Transmission Mode 6 Indicator",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disable",
+        "1": "Enable",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Whether transmission mode 6 is enabled. The manufacturer defines the modes, and they need not exclude one another. See also SPN 4247."
+    },
+    {
+      "spn": 4252,
+      "name": "Transmission Mode 7 Indicator",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disable",
+        "1": "Enable",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Whether transmission mode 7 is enabled. The manufacturer defines the modes, and they need not exclude one another. See also SPN 4248."
+    },
+    {
+      "spn": 4253,
+      "name": "Transmission Mode 8 Indicator",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Disable",
+        "1": "Enable",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Whether transmission mode 8 is enabled. The manufacturer defines the modes, and they need not exclude one another. See also SPN 4249."
+    },
+    {
+      "spn": 4261,
+      "name": "Transmission Reverse Gear Shift Inhibit Status",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Reverse gear shifts are currently allowed",
+        "1": "Reverse gear shifts are currently inhibited",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the reverse shift inhibit function of the transmission, answering requests made with SPN 4242 (Transmission Reverse Gear Shift Inhibit Request). The transmission controller typically broadcasts it."
+    },
+    {
+      "spn": 5344,
+      "name": "Transmission Warning Indicator",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Warning Indicator is off",
+        "1": "Transmission Warning Indicator is on continuously",
+        "2": "Transmission Warning Indicator is flashing",
+        "3": "Not available"
+      },
+      "description": "Warning signal from the transmission that part of its operation is not functioning properly, so transmission operation may be altered or restricted. Any difference in meaning between continuous and flashing is left to the transmission manufacturer. The indicator is typically a lamp."
+    }
+  ]
+}

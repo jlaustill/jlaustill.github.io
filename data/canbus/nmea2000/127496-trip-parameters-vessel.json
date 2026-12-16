@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 127496,
+  "id": "tripParametersVessel",
+  "name": "Trip Parameters, Vessel",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 5,
+  "transport": "fast",
+  "lengthBytes": 14,
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Time to Empty",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 4294967.292
+    },
+    {
+      "name": "Distance to Empty",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 42949672.92
+    },
+    {
+      "name": "Estimated Fuel Remaining",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "L",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Trip Run Time",
+      "startBit": 80,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 4294967.292
+    }
+  ]
+}

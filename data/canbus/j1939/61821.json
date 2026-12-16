@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61821,
+  "name": "Engine Cylinder 17 Combustion Metrics",
+  "acronym": "EECM17",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10065,
+      "name": "Engine Cylinder 17 Instantaneous Peak Combustion Pressure Timing"
+    },
+    {
+      "spn": 10066,
+      "name": "Engine Cylinder 17 Instantaneous Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 10067,
+      "name": "Engine Cylinder 17 Indicated Mean Effective Pressure Coefficient of Variance"
+    },
+    {
+      "spn": 1339,
+      "name": "Engine Cylinder 17 Misfire Rate"
+    },
+    {
+      "spn": 10755,
+      "name": "Engine Cylinder 17 Temperature"
+    }
+  ]
+}

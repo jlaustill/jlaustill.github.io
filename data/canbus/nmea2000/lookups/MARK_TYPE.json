@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "MARK_TYPE",
+  "kind": "states",
+  "values": {
+    "0": "Collision",
+    "1": "Turning point",
+    "2": "Reference",
+    "3": "Wheelover",
+    "4": "Waypoint"
+  }
+}

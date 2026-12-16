@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64256,
+  "name": "Green House Gas Active 100 Hour Active Technology Tracking",
+  "acronym": "GHGTTA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12694,
+      "name": "GHG Tracking Active 100 Hour Active Technology Index"
+    },
+    {
+      "spn": 12695,
+      "name": "GHG Tracking Active 100 Hour Active Technology Time"
+    },
+    {
+      "spn": 12696,
+      "name": "GHG Tracking Active 100 Hour Active Technology Vehicle Distance"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 26112,
+  "name": "Electrified Accessory Generator Coolant Pump Command",
+  "acronym": "EAGCPC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9829,
+      "name": "Generator Coolant Pump Enable Command"
+    },
+    {
+      "spn": 9830,
+      "name": "Generator Coolant Pump Power Hold"
+    },
+    {
+      "spn": 9831,
+      "name": "Generator Coolant Pump Speed Command"
+    },
+    {
+      "spn": 9832,
+      "name": "Generator Coolant Pump Percent Speed Command"
+    },
+    {
+      "spn": 23538,
+      "name": "Electrified Accessory Generator Coolant Pump Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23539,
+      "name": "Electrified Accessory Generator Coolant Pump Command Counter"
+    },
+    {
+      "spn": 23540,
+      "name": "Electrified Accessory Generator Coolant Pump Command CRC"
+    }
+  ]
+}

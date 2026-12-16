@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64581,
+  "name": "Tire Wireless Signal Strength Indicator",
+  "acronym": "TWSSI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6967,
+      "name": "Total Number of Antennas Used"
+    },
+    {
+      "spn": 6968,
+      "name": "Antenna Number"
+    },
+    {
+      "spn": 6969,
+      "name": "Total Number of Tire Sensors Monitored"
+    },
+    {
+      "spn": 6970,
+      "name": "Tire Sensor Number"
+    },
+    {
+      "spn": 6971,
+      "name": "Tire Location"
+    },
+    {
+      "spn": 6972,
+      "name": "Tire Wireless Signal Strength Indicator"
+    }
+  ]
+}

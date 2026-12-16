@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62159,
+  "name": "High Voltage Energy Storage Pack 19 Data 6",
+  "acronym": "HVESP19D6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16447,
+      "name": "HVESP19 Bus Voltage"
+    },
+    {
+      "spn": 16448,
+      "name": "HVESP19 Ignition Voltage"
+    },
+    {
+      "spn": 16449,
+      "name": "HVESP19 Intake Coolant Temperature"
+    },
+    {
+      "spn": 16450,
+      "name": "HVESP19 Outlet Coolant Temperature"
+    },
+    {
+      "spn": 16451,
+      "name": "HVESP19 Electronics Temperature"
+    },
+    {
+      "spn": 16452,
+      "name": "HVESP19 Temperature"
+    }
+  ]
+}

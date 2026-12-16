@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62336,
+  "name": "High Voltage Energy Storage System Fan Status 2",
+  "acronym": "HVESSFS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23490,
+      "name": "HVESS Fan Voltage"
+    },
+    {
+      "spn": 23491,
+      "name": "HVESS Fan Current"
+    },
+    {
+      "spn": 23492,
+      "name": "HVESS Fan HVIL Status"
+    },
+    {
+      "spn": 23493,
+      "name": "HVESS Fan Status 2 Instance"
+    },
+    {
+      "spn": 23494,
+      "name": "HVESS Fan Percent Speed Status"
+    },
+    {
+      "spn": 23495,
+      "name": "HVESS Fan Percent Speed"
+    }
+  ]
+}

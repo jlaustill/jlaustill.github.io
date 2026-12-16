@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61496,
+  "name": "Engine Torque / Fuel Request",
+  "acronym": "ETFR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6386,
+      "name": "Engine Gas Substitution Fuel Percentage Command"
+    },
+    {
+      "spn": 6387,
+      "name": "Engine Cylinder Gas Mass Flow Rate Command"
+    },
+    {
+      "spn": 6388,
+      "name": "Engine Cylinder Diesel Mass Flow Rate Command"
+    },
+    {
+      "spn": 6389,
+      "name": "Engine Cylinder Torque"
+    },
+    {
+      "spn": 6792,
+      "name": "Engine Dual Fuel Mode Command"
+    }
+  ]
+}

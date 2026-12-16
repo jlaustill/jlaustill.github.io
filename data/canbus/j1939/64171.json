@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64171,
+  "name": "High Voltage Energy Storage Pack 10 Configuration",
+  "acronym": "HVESP10CFG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14600,
+      "name": "HVESP10 Nominal Voltage"
+    },
+    {
+      "spn": 14601,
+      "name": "HVESP10 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 14602,
+      "name": "HVESP10 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 14603,
+      "name": "HVESP10 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 14604,
+      "name": "HVESP10 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 14605,
+      "name": "HVESP10 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 14606,
+      "name": "HVESP10 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 14607,
+      "name": "HVESP10 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 14608,
+      "name": "HVESP10 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15252,
+      "name": "HVESP10 Nominal Rated Capacity"
+    }
+  ]
+}

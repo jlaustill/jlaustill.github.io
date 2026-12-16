@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "CERTIFICATION_LEVEL",
+  "kind": "states",
+  "values": {
+    "0": "Level A",
+    "1": "Level B"
+  }
+}

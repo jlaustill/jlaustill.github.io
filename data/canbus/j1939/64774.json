@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64774,
+  "name": "Direct Lamp Control Command 2",
+  "acronym": "DLCC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 1 s and on change of state, at most every 100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5087,
+      "name": "Vehicle Battery Voltage Low Lamp Command",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Vehicle Battery Voltage Low Lamp."
+    },
+    {
+      "spn": 5088,
+      "name": "Vehicle Fuel Level Low Lamp Command",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Vehicle Fuel Level Low Lamp."
+    },
+    {
+      "spn": 5089,
+      "name": "Vehicle Air Pressure Low Lamp Command",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Vehicle Air Pressure Low Lamp."
+    },
+    {
+      "spn": 5090,
+      "name": "Vehicle HVAC Recirculation Lamp Command",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Vehicle HVAC Recirculation Lamp."
+    },
+    {
+      "spn": 5091,
+      "name": "Vehicle Battery Charging Lamp Command",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Vehicle Battery Charging Lamp."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 40960,
+  "name": "NTE Status",
+  "acronym": "DM34",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 4127,
+      "name": "NOx NTE Control Area Status"
+    },
+    {
+      "spn": 4128,
+      "name": "Manufacturer-specific NOx NTE Limited Testing Region Status"
+    },
+    {
+      "spn": 4129,
+      "name": "NOx NTE Deficiency Area Status"
+    },
+    {
+      "spn": 4130,
+      "name": "PM NTE Control Area Status"
+    },
+    {
+      "spn": 4131,
+      "name": "Manufacturer-specific PM NTE Limited Testing Region Status"
+    },
+    {
+      "spn": 4132,
+      "name": "PM NTE Deficiency Area Status"
+    }
+  ]
+}

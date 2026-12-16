@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64575,
+  "name": "Engine Turbocharger Control 2",
+  "acronym": "ETCC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7025,
+      "name": "Engine Staged Turbocharger Solenoid Status"
+    },
+    {
+      "spn": 15246,
+      "name": "Number of Engine Turbochargers Commanded"
+    }
+  ]
+}

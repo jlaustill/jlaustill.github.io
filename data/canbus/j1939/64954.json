@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64954,
+  "name": "Farebox Status",
+  "acronym": "TR6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3179,
+      "name": "Farebox Emergency Status",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Non-emergency condition",
+        "1": "Emergency condition",
+        "2": "Error Condition",
+        "3": "Not available"
+      },
+      "description": "Whether a farebox emergency condition exists."
+    },
+    {
+      "spn": 3181,
+      "name": "Farebox Alarm Identifier",
+      "startBit": 8,
+      "bitLength": 7,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 127,
+      "states": {
+        "0": "Voltage dropout",
+        "1": "Voltage restored",
+        "2": "Probe started",
+        "3": "Probe completed",
+        "4": "Cashbox removed",
+        "5": "Cashbox restored",
+        "6": "Cashbox door timeout",
+        "7": "Cashbox opened in service, considered an alarm condition",
+        "8": "Insufficient fare accepted",
+        "9": "Coinbox 75% full",
+        "10": "Coinbox full",
+        "11": "Currency box 75% full",
+        "12": "Currency box less than 75% full",
+        "13": "Currency box full",
+        "14": "Card/pass box 75% full",
+        "15": "Card/pass box less than 75% full",
+        "16": "Card/pass box full",
+        "17": "Coin de-jam operated",
+        "18": "Farebox set in manual bypass",
+        "19": "Farebox reset to automatic mode",
+        "20": "Pass/transfer jam",
+        "21": "Pass/transfer jam cleared",
+        "22": "Paper currency jam",
+        "23": "Paper currency jam cleared",
+        "24": "Maintenance access in service, considered an alarm condition",
+        "25": "Maintenance access out of service",
+        "26-96": "Reserved - to be assigned",
+        "97-127": "Agency defined"
+      },
+      "description": "Nature of the farebox alarm condition."
+    }
+  ]
+}

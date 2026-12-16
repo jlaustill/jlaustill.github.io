@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "TURN_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Rudder limit controlled",
+    "1": "Turn rate controlled",
+    "2": "Radius controlled"
+  }
+}

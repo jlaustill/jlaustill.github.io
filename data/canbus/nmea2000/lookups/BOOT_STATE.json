@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "BOOT_STATE",
+  "kind": "states",
+  "values": {
+    "0": "in Startup Monitor",
+    "1": "running Bootloader",
+    "2": "running Application"
+  }
+}

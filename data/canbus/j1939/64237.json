@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64237,
+  "name": "Temperature Sensing Module 1",
+  "acronym": "TSM1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12820,
+      "name": "Temperature Sensing Module 1 Preliminary FMI"
+    },
+    {
+      "spn": 12821,
+      "name": "Temperature Sensing Module 2 Preliminary FMI"
+    },
+    {
+      "spn": 12822,
+      "name": "Temperature Sensing Module 3 Preliminary FMI"
+    },
+    {
+      "spn": 12823,
+      "name": "Temperature Sensing Module 4 Preliminary FMI"
+    },
+    {
+      "spn": 12824,
+      "name": "Temperature Sensing Module 5 Preliminary FMI"
+    },
+    {
+      "spn": 12825,
+      "name": "Temperature Sensing Module 6 Preliminary FMI"
+    },
+    {
+      "spn": 12826,
+      "name": "Temperature Sensing Module 7 Preliminary FMI"
+    },
+    {
+      "spn": 12827,
+      "name": "Temperature Sensing Module 8 Preliminary FMI"
+    }
+  ]
+}

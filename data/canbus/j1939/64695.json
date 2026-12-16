@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64695,
+  "name": "Hybrid or EV System Status 2",
+  "acronym": "HSS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5464,
+      "name": "Hybrid Battery Pack Remaining Charge",
+      "description": "Remaining charge of the hybrid battery pack. 0% is no charge remaining, 100% is full charge remaining."
+    },
+    {
+      "spn": 8558,
+      "name": "Hybrid System Engine Stop-Start Remaining Percentage"
+    },
+    {
+      "spn": 9708,
+      "name": "Hybrid Propulsion Mode Maximum Speed Setting"
+    },
+    {
+      "spn": 9709,
+      "name": "Hybrid Propulsion Mode Remaining Distance"
+    },
+    {
+      "spn": 21222,
+      "name": "Hybrid System Electric Operation Remaining Percentage"
+    },
+    {
+      "spn": 23744,
+      "name": "Hybrid or EV Operator Stopping Mode Configuration"
+    }
+  ]
+}

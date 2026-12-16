@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SONICHUB_PLAYLIST",
+  "kind": "states",
+  "values": {
+    "1": "Report",
+    "4": "Next song",
+    "6": "Previous song"
+  }
+}

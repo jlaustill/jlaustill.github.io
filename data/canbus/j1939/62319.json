@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62319,
+  "name": "Electrified Accessory Generator Coolant Fan Status 2",
+  "acronym": "EAGCFS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22671,
+      "name": "Generator Coolant Fan Voltage"
+    },
+    {
+      "spn": 22672,
+      "name": "Generator Coolant Fan Current"
+    },
+    {
+      "spn": 22673,
+      "name": "Generator Coolant Fan HVIL Status"
+    },
+    {
+      "spn": 23486,
+      "name": "Generator Coolant Fan Percent Speed Status"
+    },
+    {
+      "spn": 23487,
+      "name": "Generator Coolant Fan Percent Speed"
+    }
+  ]
+}

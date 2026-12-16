@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 32000,
+  "name": "Electrified Accessory Motor Command",
+  "acronym": "EAMC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7943,
+      "name": "Electrified Accessory Motor Enable Command"
+    },
+    {
+      "spn": 7944,
+      "name": "Electrified Accessory Motor Power Hold"
+    },
+    {
+      "spn": 7945,
+      "name": "Electrified Accessory Motor Speed Command"
+    },
+    {
+      "spn": 7946,
+      "name": "Electrified Accessory Motor Percent Speed Command"
+    },
+    {
+      "spn": 8292,
+      "name": "Electrified Accessory Motor 1"
+    },
+    {
+      "spn": 8293,
+      "name": "Electrified Accessory Motor 2"
+    },
+    {
+      "spn": 8294,
+      "name": "Electrified Accessory Motor 3"
+    },
+    {
+      "spn": 8295,
+      "name": "Electrified Accessory Motor 4"
+    },
+    {
+      "spn": 8296,
+      "name": "Electrified Accessory Motor 5"
+    },
+    {
+      "spn": 8297,
+      "name": "Electrified Accessory Motor 6"
+    },
+    {
+      "spn": 8298,
+      "name": "Electrified Accessory Motor 7"
+    },
+    {
+      "spn": 8299,
+      "name": "Electrified Accessory Motor 8"
+    },
+    {
+      "spn": 8300,
+      "name": "Electrified Accessory Motor 9"
+    },
+    {
+      "spn": 8301,
+      "name": "Electrified Accessory Motor 10"
+    },
+    {
+      "spn": 8302,
+      "name": "Electrified Accessory Motor 11"
+    },
+    {
+      "spn": 8303,
+      "name": "Electrified Accessory Motor 12"
+    },
+    {
+      "spn": 8304,
+      "name": "Electrified Accessory Motor 13"
+    },
+    {
+      "spn": 8305,
+      "name": "Electrified Accessory Motor 14"
+    },
+    {
+      "spn": 8306,
+      "name": "Electrified Accessory Motor 15"
+    },
+    {
+      "spn": 23508,
+      "name": "Electrified Accessory Motor Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23509,
+      "name": "Electrified Accessory Motor Command Counter"
+    },
+    {
+      "spn": 23510,
+      "name": "Electrified Accessory Motor Command CRC"
+    }
+  ]
+}

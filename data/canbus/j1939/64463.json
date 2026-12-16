@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64463,
+  "name": "DC/DC Converter 1 Lifetime Data",
+  "acronym": "DCDC1LD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8833,
+      "name": "DC/DC 1 Total High Side Energy"
+    },
+    {
+      "spn": 8834,
+      "name": "DC/DC 1 Total Low Side Energy"
+    },
+    {
+      "spn": 8835,
+      "name": "DC/DC 1 Total High Side Charge"
+    },
+    {
+      "spn": 8836,
+      "name": "DC/DC 1 Total Low Side Charge"
+    }
+  ]
+}

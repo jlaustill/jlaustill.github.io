@@ -1,0 +1,144 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65048,
+  "name": "Auxiliary valve 8 estimated flow",
+  "acronym": "AV08EF",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1997,
+      "name": "Auxiliary valve number 08 extend port estimated flow",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Estimated flow reported by the flow controller through the extend port of tractor auxiliary valve 08, possibly derived from the commanded valve position. 0 % is no flow, 100 % is maximum flow, and -100 % is maximum flow returning to the tractor through this port. The value is estimated, not measured, so use it with caution in feedback control systems."
+    },
+    {
+      "spn": 1998,
+      "name": "Auxiliary valve number 08 retract port estimated flow",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Estimated flow reported by the flow controller through the retract port of tractor auxiliary valve 08, possibly derived from the commanded valve position. 0 % is no flow, 100 % is maximum flow, and -100 % is maximum flow returning to the tractor through this port. The value is estimated, not measured, so use it with caution in feedback control systems."
+    },
+    {
+      "spn": 1999,
+      "name": "Auxiliary valve number 08 valve state",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Blocked",
+        "1": "Extend",
+        "2": "Retract",
+        "3": "Floating",
+        "4-13": "Reserved",
+        "14": "Error indication",
+        "15": "Not available"
+      },
+      "description": "Measured state of auxiliary valve number 08. Blocked: the valve is closed, nothing flows into or out of it, and the fluid may be under pressure. Floating: there is no control flow and the valve ports connect directly to the hydraulic fluid tank, so the actuator can drive fluid into or out of the valve. Extend: flow is regulated at the valve's extend port, with fluid coming back through the retract port. Retract: flow is regulated at the retract port, with fluid coming back through the extend port."
+    },
+    {
+      "spn": 2262,
+      "name": "Auxiliary valve 08 fail safe mode",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Block",
+        "1": "Float",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "Measured state of the fail safe mode of auxiliary valve 08."
+    },
+    {
+      "spn": 5177,
+      "name": "Auxiliary valve number 08 estimated flow limit status",
+      "startBit": 29,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Not limited",
+        "1": "Operator limited",
+        "2": "Limited high",
+        "3": "Limited low",
+        "4-5": "Reserved",
+        "6": "Non-recoverable fault",
+        "7": "Not available"
+      },
+      "description": "Present estimated flow limit status of the Tractor ECU for persistent flow commands to valve 08. Operator limited means the request cannot be implemented. Limited high means only lower command values change the result, and limited low means only higher command values do. Code 7 means the parameter is not supported."
+    },
+    {
+      "spn": 5808,
+      "name": "Auxiliary valve 08 exit/reason code",
+      "startBit": 32,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 63,
+      "states": {
+        "0": "No reason/all clear",
+        "1": "Required level of operator presence/awareness not detected",
+        "2": "Implement released control of function",
+        "3": "Operator override of function",
+        "4": "Operator control not in valid position",
+        "5": "Remote command timeout",
+        "6": "Remote command out of range/invalid",
+        "7": "Function not calibrated",
+        "8": "Operator control fault",
+        "9": "Function fault",
+        "10-19": "Reserved",
+        "20": "Hydraulic oil level too low",
+        "21": "Valve locked out",
+        "22-48": "Reserved",
+        "49-61": "Manufacturer specific",
+        "62": "Error",
+        "63": "Not available (parameter not supported)"
+      },
+      "description": "Reason why auxiliary valve 08 cannot accept remote commands, or why it most recently stopped accepting them."
+    },
+    {
+      "spn": 9740,
+      "name": "Auxiliary valve 08 estimated flow (high resolution)",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 132.02,
+      "description": "Estimated flow out of tractor auxiliary valve 08, reported by the controller and possibly derived from the commanded valve position. 0 % is no flow, 100 % is maximum flow out of the extend port, and -100 % is maximum flow out of the retract port. If this parameter is \"not available\" (all 1's), only the original resolution parameters (SPN 2337 and 2338) are populated. The value is estimated, not measured, so use it with caution in feedback control systems."
+    }
+  ]
+}

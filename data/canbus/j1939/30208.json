@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 30208,
+  "name": "Electrified Accessory Power Electronics Coolant Fan 3 Command",
+  "acronym": "EAPECF3C",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8027,
+      "name": "Power Electronics Coolant Fan 3 Enable Command"
+    },
+    {
+      "spn": 8028,
+      "name": "Power Electronics Coolant Fan 3 Power Hold"
+    },
+    {
+      "spn": 8029,
+      "name": "Power Electronics Coolant Fan 3 Speed Command"
+    },
+    {
+      "spn": 8030,
+      "name": "Power Electronics Coolant Fan 3 Percent Speed Command"
+    },
+    {
+      "spn": 23520,
+      "name": "Electrified Accessory Power Electronics Coolant Fan 3 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23521,
+      "name": "Electrified Accessory Power Electronics Coolant Fan 3 Command Counter"
+    },
+    {
+      "spn": 23522,
+      "name": "Electrified Accessory Power Electronics Coolant Fan 3 Command CRC"
+    }
+  ]
+}

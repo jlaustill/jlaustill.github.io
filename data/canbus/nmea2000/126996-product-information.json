@@ -1,0 +1,92 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126996,
+  "id": "productInformation",
+  "name": "Product Information",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 134,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "NMEA 2000 Version",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65.532,
+      "description": "Binary number that holds a decimal number in the format AABBB, where AA is the major release and BBB is the minor release. The decimal point position is implied."
+    },
+    {
+      "name": "Product Code",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Model ID",
+      "startBit": 32,
+      "bitLength": 256,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Software Version Code",
+      "startBit": 288,
+      "bitLength": 256,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Model Version",
+      "startBit": 544,
+      "bitLength": 256,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Model Serial Code",
+      "startBit": 800,
+      "bitLength": 256,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Certification Level",
+      "startBit": 1056,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "CERTIFICATION_LEVEL"
+    },
+    {
+      "name": "Load Equivalency",
+      "startBit": 1064,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Guaranteed maximum power consumption, in units of 50 mA per LEN."
+    }
+  ],
+  "explanation": "Product information sent onto the network. It can matter when judging the quality of data from this product."
+}

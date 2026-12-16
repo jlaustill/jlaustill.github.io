@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64872,
+  "name": "Gross Combination Vehicle Weight",
+  "acronym": "GCVW",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 5,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 417,
+      "name": "Gross Combination Weight",
+      "startBit": 0,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 32899070,
+      "description": "Total weight of the truck and all trailers that have on-board scales."
+    },
+    {
+      "spn": 413,
+      "name": "Net Vehicle Weight Change",
+      "startBit": 24,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": -16449535,
+      "unit": "kg",
+      "min": -16449535,
+      "max": 16449535,
+      "description": "Net change in vehicle weight since the vehicle net weight was last zeroed."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ACCESS_LEVEL",
+  "kind": "states",
+  "values": {
+    "0": "Locked",
+    "1": "unlocked level 1",
+    "2": "unlocked level 2"
+  }
+}

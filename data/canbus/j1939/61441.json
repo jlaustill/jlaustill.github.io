@@ -1,0 +1,398 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61441,
+  "name": "Electronic Brake Controller 1",
+  "acronym": "EBC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 561,
+      "name": "ASR Engine Control Active",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ASR engine control passive but installed",
+        "1": "ASR engine control active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether ASR engine control has been commanded active. Active means ASR is actually trying to control the engine. The signal does not depend on other engine control commands (for example from the transmission) that may have higher priority."
+    },
+    {
+      "spn": 562,
+      "name": "ASR Brake Control Active",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ASR brake control passive but installed",
+        "1": "ASR brake control active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "ASR brake control status. Active means ASR is currently applying control to wheel brake pressure on at least one wheel of the driven axle(s)."
+    },
+    {
+      "spn": 563,
+      "name": "Anti-Lock Braking (ABS) Active",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ABS passive but installed",
+        "1": "ABS active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "ABS activity flag. It turns active once ABS actually begins modulating wheel brake pressure, and returns to passive after all wheels stay stable for a certain time. It can also turn active when driven wheels slip heavily (e.g., because of a retarder). While ABS is not fully operational, because of a defect or off-road ABS operation, the signal is valid only for the part of the system that still works. With ABS switched off entirely, the flag is passive whatever the wheel slip conditions are."
+    },
+    {
+      "spn": 1121,
+      "name": "EBS Brake Switch",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Brake pedal is not being pressed",
+        "1": "Brake pedal is being pressed",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal showing the brake pedal is pressed. The EBS brake switch works independently of the brake light switch and provides no external connections."
+    },
+    {
+      "spn": 521,
+      "name": "Brake Pedal Position",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Brake pedal position as a ratio to maximum pedal position, used on electric brake systems. 0% means no braking. If the machine has two brake pedals (left, SPN 3033, and right, SPN 3032), Brake Pedal Position carries the larger of the two values."
+    },
+    {
+      "spn": 575,
+      "name": "ABS Off-road Switch",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ABS off-road switch passive",
+        "1": "ABS off-road switch active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the ABS off-road switch."
+    },
+    {
+      "spn": 576,
+      "name": "ASR Off-road Switch",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ASR off-road switch passive",
+        "1": "ASR off-road switch active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the ASR off-road switch."
+    },
+    {
+      "spn": 577,
+      "name": "ASR \"Hill Holder\" Switch",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ASR “hill holder” switch passive",
+        "1": "ASR “hill holder” switch active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the ASR \"hill holder\" switch."
+    },
+    {
+      "spn": 1238,
+      "name": "Traction Control Override Switch",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available or not installed"
+      },
+      "description": "Position of the traction control override switch. The override signal disables automatic traction control, which allows the wheels to spin."
+    },
+    {
+      "spn": 972,
+      "name": "Accelerator Interlock Switch",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal that disables the accelerator and remote accelerator inputs and makes the engine return to idle."
+    },
+    {
+      "spn": 971,
+      "name": "Engine Derate Switch",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal that activates the torque limiting feature of the engine. Check the exact behavior of torque limiting with the manufacturer."
+    },
+    {
+      "spn": 970,
+      "name": "Engine Auxiliary Shutdown Switch",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal that requests all engine fueling to stop."
+    },
+    {
+      "spn": 969,
+      "name": "Remote Accelerator Enable Switch",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Whether the remote accelerator is enabled and controls the engine. The accelerator interlock switch (SPN 972) must be disabled for the remote accelerator to control the engine.",
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 973,
+      "name": "Engine Retarder Selection",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the operator-controlled selector, in percent: the ratio of its current position to its maximum possible position. 0% means the operator requests no braking torque from the engine and 100% means maximum braking."
+    },
+    {
+      "spn": 1243,
+      "name": "ABS Fully Operational",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not Fully Operational",
+        "1": "Fully Operational",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether an ABS system is fully operational or has reduced functionality, from a defect or an intended action (for example an ABS-off-road switch or special diagnostic procedures). Some special applications need this signal to meet legal regulations (for example switching off integrated retarders)."
+    },
+    {
+      "spn": 1439,
+      "name": "EBS Red Warning Signal",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command for the EBS red optical warning signal."
+    },
+    {
+      "spn": 1438,
+      "name": "ABS/EBS Amber Warning Signal (Powered Vehicle)",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command for the ABS/EBS amber/yellow optical warning signal."
+    },
+    {
+      "spn": 1793,
+      "name": "ATC/ASR Information Signal",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command for the ATC/ASR driver information signal, for example a dash lamp."
+    },
+    {
+      "spn": 1481,
+      "name": "Source Address of Controlling Device for Brake Control",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "source address",
+      "min": 0,
+      "max": 255,
+      "description": "Source address of whichever SAE J1939 device is currently controlling the brake system. The value may be the transmitting ECU's own source address (meaning no external SAE J1939 message supplies the active command), or that of the SAE J1939 ECU currently supplying the active command in a TSC1 (PGN 0) or similar message. If the value equals the source address of the transmitting device, control may originate in a message carried on a non-SAE J1939 data link, for example SAE J1922, or on a proprietary link."
+    },
+    {
+      "spn": 2911,
+      "name": "Halt brake switch",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Halt brake switch passive",
+        "1": "Halt brake switch active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position of the halt brake switch."
+    },
+    {
+      "spn": 1836,
+      "name": "Trailer ABS Status",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Available, not active",
+        "1": "Active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "State that the ABS in the trailer is actively controlling the brakes. The trailer sends a message to the tractor (for example by PLC), and the receiving tractor device passes it to the J1939 network. At power on, the trailer sends the message to show whether this status information is supported. A timeout of the trailer ABS active state can be done by monitoring the trailer warning light information. Code 0 means the trailer reports its ABS status but the ABS is not controlling the brakes. Code 3 also covers a trailer that does not support the parameter."
+    },
+    {
+      "spn": 1792,
+      "name": "Tractor-Mounted Trailer ABS Warning Signal",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command for the optical warning signal of the trailer ABS, mounted on the tractor."
+    }
+  ]
+}

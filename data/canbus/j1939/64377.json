@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64377,
+  "name": "Engine Cylinder Pressure Gamma 3",
+  "acronym": "ECPG3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10093,
+      "name": "Engine Cylinder 9 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10094,
+      "name": "Engine Cylinder 9 Expansion Gamma Ratio"
+    },
+    {
+      "spn": 10095,
+      "name": "Engine Cylinder 10 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10096,
+      "name": "Engine Cylinder 10 Expansion Gamma Ratio"
+    },
+    {
+      "spn": 10097,
+      "name": "Engine Cylinder 11 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10098,
+      "name": "Engine Cylinder 11 Expansion Gamma Ratio"
+    },
+    {
+      "spn": 10099,
+      "name": "Engine Cylinder 12 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10100,
+      "name": "Engine Cylinder 12 Expansion Gamma Ratio"
+    }
+  ]
+}

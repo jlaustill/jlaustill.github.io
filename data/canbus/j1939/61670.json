@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61670,
+  "name": "Engine Ignition Timing Offset 2",
+  "acronym": "ITO2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7364,
+      "name": "Engine Cylinder 9 Ignition Timing Offset"
+    },
+    {
+      "spn": 7365,
+      "name": "Engine Cylinder 10 Ignition Timing Offset"
+    },
+    {
+      "spn": 7366,
+      "name": "Engine Cylinder 11 Ignition Timing Offset"
+    },
+    {
+      "spn": 7367,
+      "name": "Engine Cylinder 12 Ignition Timing Offset"
+    },
+    {
+      "spn": 7368,
+      "name": "Engine Cylinder 13 Ignition Timing Offset"
+    },
+    {
+      "spn": 7369,
+      "name": "Engine Cylinder 14 Ignition Timing Offset"
+    },
+    {
+      "spn": 7370,
+      "name": "Engine Cylinder 15 Ignition Timing Offset"
+    },
+    {
+      "spn": 7371,
+      "name": "Engine Cylinder 16 Ignition Timing Offset"
+    }
+  ]
+}

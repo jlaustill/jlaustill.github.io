@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61590,
+  "name": "High Voltage Energy Storage System Status 1",
+  "acronym": "HVESSS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8091,
+      "name": "HVESS High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 8092,
+      "name": "HVESS High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 8093,
+      "name": "HVESS High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 8094,
+      "name": "HVESS High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 8095,
+      "name": "HVESS Center of Pack Contactor State"
+    },
+    {
+      "spn": 8096,
+      "name": "HVESS High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 8097,
+      "name": "HVESS High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 8098,
+      "name": "HVESS HVIL Status"
+    },
+    {
+      "spn": 8099,
+      "name": "HVESS Inertia Switch Status"
+    },
+    {
+      "spn": 8100,
+      "name": "HVESS State of Charge Status"
+    },
+    {
+      "spn": 8101,
+      "name": "HVESS Cell Balance Status"
+    },
+    {
+      "spn": 8102,
+      "name": "HVESS Cell Balancing Active"
+    },
+    {
+      "spn": 8207,
+      "name": "HVESS Internal Charger Status"
+    },
+    {
+      "spn": 13013,
+      "name": "HVESS Status 1 Counter"
+    },
+    {
+      "spn": 8413,
+      "name": "HVESS High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 8414,
+      "name": "HVESS Operational Status"
+    },
+    {
+      "spn": 12905,
+      "name": "HVESS Number of HVESPs Ready"
+    },
+    {
+      "spn": 13014,
+      "name": "HVESS Status 1 CRC"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63862,
+  "name": "ER DC/DC Converter 4 Control",
+  "acronym": "ERDCDC4C",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24214,
+      "name": "ER DC/DC 4 Command CRC"
+    },
+    {
+      "spn": 24215,
+      "name": "ER DC/DC 4 Command  Counter"
+    },
+    {
+      "spn": 24216,
+      "name": "ER DC/DC 4 Operational Command"
+    },
+    {
+      "spn": 24217,
+      "name": "ER DC/DC 4 Operational Setpoint"
+    }
+  ]
+}

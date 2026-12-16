@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_LIKE_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "None",
+    "1": "Thumbs up",
+    "2": "Thumbs down"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64398,
+  "name": "Economy Mode Fuel Used",
+  "acronym": "EMFU",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9572,
+      "name": "Economy Mode Total Fuel Used"
+    },
+    {
+      "spn": 9573,
+      "name": "Economy Mode Trip Fuel Used"
+    }
+  ]
+}

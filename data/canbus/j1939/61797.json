@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61797,
+  "name": "Engine Cylinder 13 Combustion Timing",
+  "acronym": "ECCT13",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9985,
+      "name": "Engine Cylinder 13 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9986,
+      "name": "Engine Cylinder 13 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9987,
+      "name": "Engine Cylinder 13 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9988,
+      "name": "Engine Cylinder 13 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

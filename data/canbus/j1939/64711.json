@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64711,
+  "name": "Model Year and Certification Engine Family",
+  "acronym": "DM56",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5844,
+      "name": "Model Year"
+    },
+    {
+      "spn": 5845,
+      "name": "Certification Engine Family Name"
+    }
+  ]
+}

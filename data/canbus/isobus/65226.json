@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65226,
+  "name": "Active Diagnostic Trouble Codes",
+  "acronym": "DM1",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-12",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1214,
+      "name": "Suspect Parameter Number",
+      "startBit": 16,
+      "bitLength": 19,
+      "kind": "binary"
+    },
+    {
+      "spn": 1215,
+      "name": "Failure Mode Identifier",
+      "startBit": 32,
+      "bitLength": 5,
+      "kind": "binary",
+      "verify": "shares bits with another signal"
+    },
+    {
+      "spn": 1216,
+      "name": "Occurrence Count",
+      "startBit": 40,
+      "bitLength": 7,
+      "kind": "binary"
+    },
+    {
+      "spn": 1706,
+      "name": "SPN Conversion Method",
+      "startBit": 47,
+      "bitLength": 1,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "verify": "a value table is expected but was not found"
+    }
+  ]
+}

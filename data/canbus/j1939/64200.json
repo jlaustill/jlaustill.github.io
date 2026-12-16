@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64200,
+  "name": "Electronic Transmission Controller 14",
+  "acronym": "ETC14",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5939,
+      "name": "Transmission Clutch 1 Temperature"
+    },
+    {
+      "spn": 12965,
+      "name": "Transmission Clutch 1 Overheat Indicator"
+    },
+    {
+      "spn": 21218,
+      "name": "Transmission Launch Capability"
+    },
+    {
+      "spn": 21219,
+      "name": "Transmission Gear Shift Capability"
+    },
+    {
+      "spn": 21220,
+      "name": "Transmission Damage Threshold Status"
+    }
+  ]
+}

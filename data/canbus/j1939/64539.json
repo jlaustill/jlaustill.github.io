@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64539,
+  "name": "HVESS Thermal Management System Control 2",
+  "acronym": "HVESSTC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20460,
+      "name": "HVESS Thermal Management System Coolant Pump Speed Command"
+    },
+    {
+      "spn": 20461,
+      "name": "HVESS Thermal Management System Coolant Pump Percent Speed Command"
+    },
+    {
+      "spn": 20462,
+      "name": "HVESS Thermal Management System Compressor Speed Command"
+    },
+    {
+      "spn": 20463,
+      "name": "HVESS Thermal Management System Compressor Percent Speed Command"
+    }
+  ]
+}

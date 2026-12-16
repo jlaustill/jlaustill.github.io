@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64980,
+  "name": "Cab Message 3",
+  "acronym": "CM3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 10 s and on change of state, at most every 100 ms. Legacy definition for systems implemented before July 2010: on change or every 10 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2796,
+      "name": "Transfer Case Selector Switch",
+      "startBit": 0,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "2 wheel high (Normal or on-highway range)",
+        "1": "4 wheel high (Normal or on-highway range)",
+        "2": "Neutral",
+        "3": "2 wheel low (or off-highway range)",
+        "4": "4 wheel low (or off-highway range)",
+        "5": "Reserved for SAE assignment",
+        "6": "Error indicator",
+        "7": "Not available"
+      },
+      "description": "Operator switch that selects the transfer case condition. A transfer case that only shifts between 2-wheel and 4-wheel drive uses states 000 and 001. One with a High/Low Range function also needs states 011 and 100. SPN 3645 reports the transfer case status."
+    },
+    {
+      "spn": 3314,
+      "name": "Fifth Wheel Release Control",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Coupler Locked",
+        "1": "Coupler Unlocked, trailer can be unhitched or hitched",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Operator input that releases the fifth wheel. It works only when Fifth Wheel Release Control Security Lockout and other conditions are properly enabled."
+    },
+    {
+      "spn": 3315,
+      "name": "Fifth Wheel Release Control Security Lockout",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fifth wheel release Disabled",
+        "1": "Fifth wheel release Enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Operator interlock for the fifth wheel release control. It must be enabled before the fifth wheel release control (SPN 3314) is activated."
+    },
+    {
+      "spn": 3809,
+      "name": "Transmission Oil Level Request",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No transmission oil level reading desired",
+        "1": "Transmission oil level reading desired",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      },
+      "description": "Operator or vehicle system request for a transmission oil level reading to be taken."
+    }
+  ]
+}

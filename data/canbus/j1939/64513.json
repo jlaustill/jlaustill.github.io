@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64513,
+  "name": "Electrified Accessory Motor Status 1",
+  "acronym": "EAMS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7947,
+      "name": "Electrified Accessory Motor Speed Status"
+    },
+    {
+      "spn": 7948,
+      "name": "Electrified Accessory Motor Controller Status Reason Code"
+    },
+    {
+      "spn": 7949,
+      "name": "Electrified Accessory Motor Controller Command Status"
+    },
+    {
+      "spn": 7950,
+      "name": "Electrified Accessory Motor Speed"
+    },
+    {
+      "spn": 7951,
+      "name": "Electrified Accessory Motor Medium Temperature"
+    },
+    {
+      "spn": 7952,
+      "name": "Electrified Accessory Motor Power"
+    },
+    {
+      "spn": 7953,
+      "name": "Electrified Accessory Motor Service Indicator"
+    },
+    {
+      "spn": 7954,
+      "name": "Electrified Accessory Motor Operating Status"
+    },
+    {
+      "spn": 8308,
+      "name": "Electrified Accessory Motor Instance of Status Data Set 1"
+    }
+  ]
+}

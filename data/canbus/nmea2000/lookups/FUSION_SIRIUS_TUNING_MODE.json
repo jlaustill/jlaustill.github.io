@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_SIRIUS_TUNING_MODE",
+  "kind": "states",
+  "values": {
+    "1": "Normal",
+    "2": "Category",
+    "3": "Preset"
+  }
+}

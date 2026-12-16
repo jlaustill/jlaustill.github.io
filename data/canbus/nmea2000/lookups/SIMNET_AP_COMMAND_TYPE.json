@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_AP_COMMAND_TYPE",
+  "kind": "states",
+  "values": {
+    "2": "Follow Up",
+    "10": "AP Command"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64508,
+  "name": "Electrified Accessory Power Electronics Coolant Fan 1 Status 1",
+  "acronym": "EAPECF1S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8007,
+      "name": "Power Electronics Coolant Fan 1 Motor Speed Status"
+    },
+    {
+      "spn": 8008,
+      "name": "Power Electronics Coolant Fan 1 Controller Status Reason Code"
+    },
+    {
+      "spn": 8009,
+      "name": "Power Electronics Coolant Fan 1 Controller Command Status"
+    },
+    {
+      "spn": 8010,
+      "name": "Power Electronics Coolant Fan 1 Motor Speed"
+    },
+    {
+      "spn": 8011,
+      "name": "Power Electronics Coolant Fan 1 Control Temperature"
+    },
+    {
+      "spn": 8012,
+      "name": "Power Electronics Coolant Fan 1 Power"
+    },
+    {
+      "spn": 8013,
+      "name": "Power Electronics Coolant Fan 1 Service Indicator"
+    },
+    {
+      "spn": 8014,
+      "name": "Power Electronics Coolant Fan 1 Operating Status"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64436,
+  "name": "Well Stimulation Pump Serial Number",
+  "acronym": "WSPSN",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9189,
+      "name": "Well Stimulation Pump Power End Serial Number"
+    },
+    {
+      "spn": 9190,
+      "name": "Well Stimulation Pump Fluid End Serial Number"
+    }
+  ]
+}

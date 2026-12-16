@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61502,
+  "name": "Engine Cylinder 5 Combustion Information",
+  "acronym": "ECCI5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6412,
+      "name": "Engine Cylinder 5 Heat Release"
+    },
+    {
+      "spn": 6413,
+      "name": "Engine Cylinder 5 Peak Pressure"
+    },
+    {
+      "spn": 6414,
+      "name": "Engine Cylinder 5 Synchronous Knock Level"
+    },
+    {
+      "spn": 6415,
+      "name": "Engine Cylinder 5 Pressure Sensor Preliminary FMI"
+    },
+    {
+      "spn": 7613,
+      "name": "Engine Cylinder 5 Low Frequency Knock Level"
+    },
+    {
+      "spn": 7633,
+      "name": "Engine Cylinder 5 Maximum Pressure Increase Rate"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63905,
+  "name": "Engine Fuel/Lube Systems 4",
+  "acronym": "EFS4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23968,
+      "name": "Engine Fuel Injection System Desired Oil Pump Motor Speed"
+    },
+    {
+      "spn": 23969,
+      "name": "Engine Fuel Injection System Oil Rail 1 Pressure"
+    },
+    {
+      "spn": 23970,
+      "name": "Engine Fuel Injection System Oil Rail 2 Pressure"
+    },
+    {
+      "spn": 23971,
+      "name": "Engine Fuel Injection System Oil Pump Flow Control Valve Command"
+    },
+    {
+      "spn": 23972,
+      "name": "Engine Fuel Injection System Oil Pressure Limitation Valve Command"
+    },
+    {
+      "spn": 23973,
+      "name": "Engine Fuel Injection System Oil Pump Motor Enable Command"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "DIRECTION_REFERENCE",
+  "kind": "states",
+  "values": {
+    "0": "True",
+    "1": "Magnetic",
+    "2": "Error"
+  }
+}

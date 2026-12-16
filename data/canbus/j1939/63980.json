@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63980,
+  "name": "High Voltage Energy Storage System Internal Status 6",
+  "acronym": "HVESSIS6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23352,
+      "name": "HVESS High-Voltage Internal (Positive) Contactor 3 State"
+    },
+    {
+      "spn": 23353,
+      "name": "HVESS High-Voltage Internal (Negative) Contactor 3 State"
+    },
+    {
+      "spn": 23354,
+      "name": "HVESS High-Voltage Internal Precharge Relay 3 State"
+    },
+    {
+      "spn": 23355,
+      "name": "HVESS Thermal Management System Internal Heater 3 Status"
+    },
+    {
+      "spn": 23356,
+      "name": "HVESS High-Voltage Internal Bus Voltage Level 3"
+    },
+    {
+      "spn": 23357,
+      "name": "HVESS High-Voltage Internal (Positive) Contactor 4 State"
+    },
+    {
+      "spn": 23358,
+      "name": "HVESS High-Voltage Internal (Negative) Contactor 4 State"
+    },
+    {
+      "spn": 23359,
+      "name": "HVESS High-Voltage Internal Precharge Relay 4 State"
+    },
+    {
+      "spn": 23360,
+      "name": "HVESS Thermal Management System Internal Heater 4 Status"
+    },
+    {
+      "spn": 23361,
+      "name": "HVESS High-Voltage Internal Bus Voltage Level 4"
+    }
+  ]
+}

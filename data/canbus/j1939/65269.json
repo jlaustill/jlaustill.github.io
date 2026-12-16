@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65269,
+  "name": "Ambient Conditions",
+  "acronym": "AMB",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 108,
+      "name": "Barometric Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 125,
+      "description": "Absolute air pressure of the atmosphere."
+    },
+    {
+      "spn": 170,
+      "name": "Cab Interior Temperature",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air inside the part of the vehicle that encloses the driver and the operating controls. See also SPN 1691. SPN 1662 is an additional diagnostic SPN for cab temperature."
+    },
+    {
+      "spn": 171,
+      "name": "Ambient Air Temperature",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air surrounding the vehicle."
+    },
+    {
+      "spn": 172,
+      "name": "Engine Air Intake Temperature",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the air entering the vehicle air induction system."
+    },
+    {
+      "spn": 79,
+      "name": "Road Surface Temperature",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Indicated temperature of the road surface the vehicle is driving on."
+    }
+  ]
+}

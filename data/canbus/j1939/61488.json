@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61488,
+  "name": "Wireless Status",
+  "acronym": "WS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5750,
+      "name": "Wireless Rolling Message Counter"
+    },
+    {
+      "spn": 5751,
+      "name": "Transmitter Command State"
+    },
+    {
+      "spn": 5752,
+      "name": "Transmitter ID 1"
+    },
+    {
+      "spn": 5753,
+      "name": "Wireless Signal Strength 1"
+    }
+  ]
+}

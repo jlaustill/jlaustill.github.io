@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 54528,
+  "name": "Time/Date Adjust",
+  "acronym": "TDA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "As needed",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1603,
+      "name": "Adjust seconds",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 62.5,
+      "description": "Seconds part of the time of day, for setting the current time. It follows the time standard given by the Local Hour Offset parameter (SPN 1602). The time should be the current UTC (also called GMT) time but may be a local time zone time. SPN 1602 indicates which one SPNs 959, 960 and 961 hold."
+    },
+    {
+      "spn": 1604,
+      "name": "Adjust minutes",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "min",
+      "min": 0,
+      "max": 250,
+      "description": "Minutes part of the time of day, for setting the current time. It follows the time standard given by the Local Hour Offset parameter (SPN 1602). The time should be the current UTC (also called GMT) time but may be a local time zone time. SPN 1602 indicates which one SPNs 959, 960 and 961 hold."
+    },
+    {
+      "spn": 1605,
+      "name": "Adjust hours",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 250,
+      "description": "Hours part of the time of day, for setting the current time. It follows the time standard given by the Local Hour Offset parameter (SPN 1602). The time should be the current UTC (also called GMT) time but may be a local time zone time. SPN 1602 indicates which one SPNs 959, 960 and 961 hold."
+    },
+    {
+      "spn": 1606,
+      "name": "Adjust month",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "month",
+      "min": 0,
+      "max": 250,
+      "description": "Month part of the calendar date, for setting the current date. It follows the date standard given by the Local Hour Offset parameter (SPN 1602). The date should be the current UTC (also called GMT) date but may be a local time zone date. SPN 1602 indicates which one SPNs 962, 963 and 964 hold. A value of 0 is null. 1 is January, 2 is February, and so on."
+    },
+    {
+      "spn": 1607,
+      "name": "Adjust day",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": 0,
+      "unit": "days",
+      "min": 0,
+      "max": 62.5,
+      "description": "Day component for setting the current calendar date. Report it according to the calendar date standard indicated by SPN 1602 (Local Hour Offset). The calendar date should show the date at UTC (Universal Time Coordinate, also called GMT), but it may be the current date in a local time zone. SPN 1602 indicates whether the calendar date (SPNs 962, 963 and 964) is the UTC date or a local time zone date. A date value of 0 is null. Values 1, 2, 3 and 4 identify the first day of the month, while 5, 6, 7 and 8 mark the second day, and so on."
+    },
+    {
+      "spn": 1608,
+      "name": "Adjust year",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 1985,
+      "unit": "year",
+      "min": 1985,
+      "max": 2235,
+      "description": "Year part of the calendar date, for setting the current date. It follows the date standard given by the Local Hour Offset parameter (SPN 1602). The date should be the current UTC (also called GMT) date but may be a local time zone date. SPN 1602 indicates which one SPNs 962, 963 and 964 hold. A value of 0 is the year 1985, 1 is 1986, and so on."
+    },
+    {
+      "spn": 1609,
+      "name": "Adjust local minute offset",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "min",
+      "min": -125,
+      "max": 125,
+      "description": "Minute part for setting the offset between UTC (also called GMT) time and date and the local time zone time and date. It is the number of minutes to add to UTC to get local time. The offset is positive for time zones east of the Prime Meridian up to the International Date Line, and negative for time zones west of it. It applies only when the Time and Date parameters are reported as UTC. See SPN 1602."
+    },
+    {
+      "spn": 1610,
+      "name": "Adjust local hour offset",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "hr",
+      "min": -125,
+      "max": 125,
+      "description": "Hour part for setting the offset between UTC (also called GMT) time and date and the local time zone time and date. The source says it is the number of minutes to add to UTC to get local time. The offset is positive for time zones east of the Prime Meridian up to the International Date Line, and negative for time zones west of it. It applies only when the Time and Date parameters are reported as UTC. See SPN 1602.",
+      "note": "Source says this hour-offset parameter is a number of minutes to add to UTC, which looks like a copy of the minute-offset text. The unit is uncertain."
+    }
+  ]
+}

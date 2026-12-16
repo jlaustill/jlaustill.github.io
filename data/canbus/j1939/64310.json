@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64310,
+  "name": "Motor/Generator 5 Inverter Reference 1",
+  "acronym": "MG5IR1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12055,
+      "name": "Motor/Generator 5 Inverter Reference 1 CRC"
+    },
+    {
+      "spn": 12056,
+      "name": "Motor/Generator 5 Inverter Reference 1 Counter"
+    },
+    {
+      "spn": 12057,
+      "name": "Motor/Generator 5 Inverter Reference Torque"
+    },
+    {
+      "spn": 12058,
+      "name": "Motor/Generator 5 Inverter Reference Speed"
+    },
+    {
+      "spn": 12059,
+      "name": "Motor/Generator 5 Inverter Reference Power"
+    }
+  ]
+}

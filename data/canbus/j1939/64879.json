@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64879,
+  "name": "Electronic Engine Controller 8",
+  "acronym": "EEC8",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3821,
+      "name": "Engine Exhaust Gas Recirculation 1 (EGR1) Valve 2 Control",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Desired opening of Exhaust Gas Recirculation (EGR) valve 2, as a percentage of maximum opening. 0% is closed and 100% is maximum opening (full gas flow)."
+    },
+    {
+      "spn": 4750,
+      "name": "Engine Exhaust Gas Recirculation 1 (EGR1) Cooler Intake Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Exhaust Gas Recirculation (EGR) temperature measured at the EGR cooler intake. SPN 412 gives the Engine EGR temperature, which is typically measured at the EGR cooler outlet."
+    },
+    {
+      "spn": 4751,
+      "name": "Engine Exhaust Gas Recirculation 1 (EGR1) Cooler Intake Gas Absolute Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Absolute pressure of the Exhaust Gas Recirculation gas measured at the EGR cooler intake. SPN 3358 gives the EGR pressure measured at the EGR cooler outlet before the valve."
+    },
+    {
+      "spn": 4752,
+      "name": "Engine Exhaust Gas Recirculation 1 (EGR1) Cooler Efficiency",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Exhaust gas recirculation (EGR) cooler efficiency: how well the cooler lowers the temperature of the recirculated exhaust gas entering the intake. 0% means no temperature reduction and 100% means maximum cooling. Efficiency = (EGR cooler intake temperature - EGR gas temperature) / (EGR cooler intake temperature - engine coolant temperature)."
+    }
+  ]
+}

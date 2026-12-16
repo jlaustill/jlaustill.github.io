@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61788,
+  "name": "Engine Cylinder 4 Combustion Timing",
+  "acronym": "ECCT4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9949,
+      "name": "Engine Cylinder 4 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9950,
+      "name": "Engine Cylinder 4 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9951,
+      "name": "Engine Cylinder 4 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9952,
+      "name": "Engine Cylinder 4 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

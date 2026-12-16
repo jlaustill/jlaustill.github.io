@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "AIRMAR_FILTER",
+  "kind": "states",
+  "values": {
+    "0": "No filter",
+    "1": "Basic IIR filter"
+  }
+}

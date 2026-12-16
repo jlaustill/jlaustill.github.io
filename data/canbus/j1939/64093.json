@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64093,
+  "name": "EVSE Power Max Schedule",
+  "acronym": "EVSESCHED",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21065,
+      "name": "EVSE Schedule Index"
+    },
+    {
+      "spn": 21066,
+      "name": "EVSE Max Schedule Index"
+    },
+    {
+      "spn": 21067,
+      "name": "EVSE Schedule ID"
+    },
+    {
+      "spn": 21068,
+      "name": "EVSE PMax Schedule ID"
+    },
+    {
+      "spn": 21069,
+      "name": "EVSE Entry Power Max"
+    },
+    {
+      "spn": 21070,
+      "name": "EVSE Entry Start Time"
+    },
+    {
+      "spn": 21071,
+      "name": "EVSE Entry Duration"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61707,
+  "name": "High Voltage Energy Storage System Data 9",
+  "acronym": "HVESSD9",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8241,
+      "name": "HVESS Highest Cell Temperature Module Number"
+    },
+    {
+      "spn": 8242,
+      "name": "HVESS Highest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 8243,
+      "name": "HVESS Lowest Cell Temperature Module Number"
+    },
+    {
+      "spn": 8244,
+      "name": "HVESS Lowest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 21287,
+      "name": "HVESS Thermal Event Detected"
+    },
+    {
+      "spn": 22971,
+      "name": "HVESS Data 9 Embedded Integrity Support"
+    },
+    {
+      "spn": 22972,
+      "name": "HVESS Data 9 Counter"
+    },
+    {
+      "spn": 22973,
+      "name": "HVESS Data 9 CRC"
+    }
+  ]
+}

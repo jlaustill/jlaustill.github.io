@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64008,
+  "name": "Reference Time",
+  "acronym": "REFTIME",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23069,
+      "name": "Reference Time"
+    },
+    {
+      "spn": 23070,
+      "name": "Reference Time (Fractional)"
+    },
+    {
+      "spn": 23071,
+      "name": "Time Epoch"
+    },
+    {
+      "spn": 23072,
+      "name": "Time Tx Reason"
+    }
+  ]
+}

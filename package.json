@@ -4,11 +4,13 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node -e \"require('fs').rmSync('dist-ssr',{recursive:true,force:true})\"",
+    "dev": "node scripts/canbus/build.mjs && vite",
+    "build": "node scripts/canbus/build.mjs && tsc -b && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node -e \"require('fs').rmSync('dist-ssr',{recursive:true,force:true})\"",
     "lint": "eslint .",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "canbus": "node scripts/canbus/build.mjs",
+    "canbus:check": "node scripts/canbus/build.mjs --check"
   },
   "dependencies": {
     "@emotion/cache": "^11.14.0",
@@ -36,6 +38,7 @@
     "@types/react-dom": "^19.0.4",
     "@types/wicg-file-system-access": "^2023.10.7",
     "@vitejs/plugin-react": "^4.3.4",
+    "ajv": "^8.20.0",
     "eslint": "^9.21.0",
     "eslint-plugin-react-hooks": "^5.1.0",
     "eslint-plugin-react-refresh": "^0.4.19",

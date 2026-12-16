@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64849,
+  "name": "Aftercooler Coolant Control Valve Command",
+  "acronym": "ACCVC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "1 sec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4198,
+      "name": "Aftercooler Coolant Thermostat Mode",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "temperature control mode",
+        "1": "position control mode (used for service only)",
+        "2": "Reserved",
+        "3": "don't care/reserved"
+      },
+      "description": "Whether the aftercooler coolant thermostat valve operates in temperature control mode or position control mode."
+    },
+    {
+      "spn": 4199,
+      "name": "Desired Aftercooler Coolant Intake Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Desired temperature of the fluid in the low temperature aftercooler circuit, sent to an electronic thermostat. If the aftercooler coolant thermostat valve is in position control mode (see SPN 4198), the value should be 0xFF."
+    },
+    {
+      "spn": 4200,
+      "name": "Desired Aftercooler Coolant Thermostat Opening",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Desired position of the low temperature aftercooler temperature control valve. 0% means flow bypasses the aftercooler completely and 100% means flow goes fully through the aftercooler. If the aftercooler coolant thermostat is in temperature control mode (see SPN 4198), the value should be 0xFF."
+    }
+  ]
+}

@@ -26,3 +26,6 @@ dist-ssr
 
 # Real runway data lives outside this repo; never commit one here
 runway.json
+
+# Generated from data/canbus by scripts/canbus/build.mjs
+public/data/canbus.json

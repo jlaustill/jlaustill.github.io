@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 18944,
+  "name": "EV Multi-Connection DC Status 1",
+  "acronym": "EVMCDCS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22707,
+      "name": "EV Multi-Connection Cabin Conditioning Flag"
+    },
+    {
+      "spn": 22708,
+      "name": "EV Multi-Connection RESS Conditioning Flag"
+    },
+    {
+      "spn": 22709,
+      "name": "EV Multi-Connection Error Code"
+    },
+    {
+      "spn": 22710,
+      "name": "EV Multi-Connection State of Charge"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64383,
+  "name": "Well Stimulation Pump System Filter Information",
+  "acronym": "WSPF",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9813,
+      "name": "Well Stimulation Pump Oil Filter Differential Pressure"
+    },
+    {
+      "spn": 9814,
+      "name": "Well Stimulation Pump Gear Box Outlet Oil Pressure"
+    },
+    {
+      "spn": 9815,
+      "name": "Well Stimulation Pump Oil Filter Bypass Switch Status"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64024,
+  "name": "High Voltage Energy Storage System Internal Status 3",
+  "acronym": "HVESSIS3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22923,
+      "name": "HVESS High-Voltage Internal Voltage Level 5"
+    },
+    {
+      "spn": 22924,
+      "name": "HVESS High-Voltage Internal Current 5"
+    },
+    {
+      "spn": 22925,
+      "name": "HVESS High-Voltage Internal Voltage Level 6"
+    },
+    {
+      "spn": 22926,
+      "name": "HVESS High-Voltage Internal Current 6"
+    }
+  ]
+}

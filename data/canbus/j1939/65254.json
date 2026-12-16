@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65254,
+  "name": "Time/Date",
+  "acronym": "TD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 959,
+      "name": "Seconds",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 62.5,
+      "description": "Seconds component of the current time of day. It should be the seconds of the current time at UTC (Universal Time Coordinate, also called GMT), but may be the seconds of local time in a time zone. The Local Hour Offset parameter (SPN 1602) shows whether the time of day (SPNs 959, 960, and 961) is UTC or local time."
+    },
+    {
+      "spn": 960,
+      "name": "Minutes",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "min",
+      "min": 0,
+      "max": 250,
+      "description": "Minutes component of the current time of day. It should be the minutes of the current time at UTC (Universal Time Coordinate, also called GMT), but may be the minutes of local time in a time zone. The Local Hour Offset parameter (SPN 1602) shows whether the time of day (SPNs 959, 960, and 961) is UTC or local time."
+    },
+    {
+      "spn": 961,
+      "name": "Hours",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 250,
+      "description": "Hour component of the current time of day. It should be the hour of the current time at UTC (Universal Time Coordinate, also called GMT), but may be the hour of local time in a time zone. The Local Hour Offset parameter (SPN 1602) shows whether the time of day (SPNs 959, 960, and 961) is UTC or local time."
+    },
+    {
+      "spn": 963,
+      "name": "Month",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "month",
+      "min": 0,
+      "max": 250,
+      "description": "Month component of the current calendar date. It should be the month of the current date at UTC (Universal Time Coordinate, also called GMT), but may be the month of the local date in a time zone. The Local Hour Offset parameter (SPN 1602) shows whether the calendar date (SPNs 962, 963, and 964) is the UTC date or the local date. A value of 0 is null. The value 1 identifies January, 2 identifies February, and so on."
+    },
+    {
+      "spn": 962,
+      "name": "Day",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": 0,
+      "unit": "days",
+      "min": 0,
+      "max": 62.5,
+      "description": "Day component of the current calendar date. Preferably reported as the UTC day (Universal Time Coordinate, a.k.a. GMT), but it may instead be the day in local time. The Local Hour Offset parameter (SPN 1602) shows whether the calendar date made up of SPNs 962, 963 and 964 is the UTC date or a date in a local time zone. A date value of 0 is null. Values 1, 2, 3 and 4 identify the first day of the month, while 5, 6, 7 and 8 mark the second day, and so on."
+    },
+    {
+      "spn": 964,
+      "name": "Year",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 1985,
+      "unit": "year",
+      "min": 1985,
+      "max": 2235,
+      "description": "Year component of the current calendar date. It should be the year of the current date at UTC (Universal Time Coordinate, also called GMT), but may be the year of the local date in a time zone. The Local Hour Offset parameter (SPN 1602) shows whether the calendar date (SPNs 962, 963, and 964) is the UTC date or the local date. A value of 0 identifies the year 1985, a value of 1 identifies 1986, and so on."
+    },
+    {
+      "spn": 1601,
+      "name": "Local minute offset",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "min",
+      "min": -125,
+      "max": 125,
+      "description": "Minute part of the offset between UTC time and date and the local time zone time and date. It is the number of minutes to add to UTC to get local time. The offset is positive for time zones east of the Prime Meridian up to the International Date Line, and negative for time zones west of it. It applies only when the Time and Date parameters are reported as UTC. See SPN 1602."
+    },
+    {
+      "spn": 1602,
+      "name": "Local hour offset",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "hr",
+      "min": -125,
+      "max": 125,
+      "description": "Hour component of the offset between UTC (Universal Time Coordinate) time and date and the time and date in a local time zone. Adding this many hours to UTC (a.k.a. GMT) gives the local time zone time and date. It also gives the time reference for the Time and Date parameters, SPNs 959 through 964. The offset is positive for time zones east of the Prime Meridian to the International Date Line, and negative for time zones west of it. It applies only when Time and Date are reported as UTC. Recommended settings: applications that use the Time and Date parameters should not report $FF (Not Available), because the time standard of the reported values then becomes ambiguous. If Time and Date are given as local time, report $FA. If they are given as UTC and this offset is unsupported or unknown, report $F9. If they are given as UTC and the offset is known, report a value from $66 to $94."
+    }
+  ]
+}

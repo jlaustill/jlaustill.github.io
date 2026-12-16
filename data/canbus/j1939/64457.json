@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64457,
+  "name": "DC/DC Converter 2 High Side Limits",
+  "acronym": "DCDC2HL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8944,
+      "name": "DC/DC 2 High Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 8945,
+      "name": "DC/DC 2 High Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 8946,
+      "name": "DC/DC 2 High Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 23783,
+      "name": "DC/DC 2 High Side Current Minimum Limit Request"
+    }
+  ]
+}

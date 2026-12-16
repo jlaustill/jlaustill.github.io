@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65001,
+  "id": "bus1PhaseCBasicAcQuantities",
+  "name": "Bus #1 Phase C Basic AC Quantities",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Line-Line AC RMS Voltage",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Line-Neutral AC RMS Voltage",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "AC Frequency",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": 0,
+      "unit": "Hz",
+      "signed": false,
+      "min": 0,
+      "max": 511.96875
+    },
+    {
+      "name": "Reserved",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

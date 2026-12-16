@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62318,
+  "name": "Electrified Accessory Generator Coolant Pump Status 2",
+  "acronym": "EAGCPS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22668,
+      "name": "Generator Coolant Pump Voltage"
+    },
+    {
+      "spn": 22669,
+      "name": "Generator Coolant Pump Current"
+    },
+    {
+      "spn": 22670,
+      "name": "Generator Coolant Pump HVIL Status"
+    },
+    {
+      "spn": 23484,
+      "name": "Generator Coolant Pump Percent Speed Status"
+    },
+    {
+      "spn": 23485,
+      "name": "Generator Coolant Pump Percent Speed"
+    }
+  ]
+}

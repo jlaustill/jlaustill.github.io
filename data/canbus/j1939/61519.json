@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61519,
+  "name": "Engine Cylinder 2 Combustion Average Information",
+  "acronym": "ECCAI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6487,
+      "name": "Engine Cylinder 2 Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 6488,
+      "name": "Engine Cylinder 2 Average Start of Combustion Timing"
+    },
+    {
+      "spn": 6489,
+      "name": "Engine Cylinder 2 Average Center of Combustion Timing"
+    },
+    {
+      "spn": 6490,
+      "name": "Engine Cylinder 2 Average Combustion Duration"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64077,
+  "name": "EV Economy Information",
+  "acronym": "EVEI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20876,
+      "name": "Total Trip Energy Consumed"
+    },
+    {
+      "spn": 20875,
+      "name": "Trip Drive Energy Economy"
+    }
+  ]
+}

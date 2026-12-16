@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64420,
+  "name": "DC/AC Accessory Inverter 3 DC Side Limits",
+  "acronym": "DCAC_AI3_DCL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9281,
+      "name": "DC/AC Accessory Inverter 3 DC Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 9282,
+      "name": "DC/AC Accessory Inverter 3 DC Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 9541,
+      "name": "DC/AC Accessory Inverter 3 DC Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9542,
+      "name": "DC/AC Accessory Inverter 3 DC Side Current Minimum Limit Request"
+    }
+  ]
+}

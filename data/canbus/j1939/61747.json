@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61747,
+  "name": "Engine Pre-Chamber Fuel Valve Duration Command 1",
+  "acronym": "EPCVDC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9591,
+      "name": "Engine Pre-Chamber Fuel Valve 1 Duration"
+    },
+    {
+      "spn": 9592,
+      "name": "Engine Pre-Chamber Fuel Valve 2 Duration"
+    },
+    {
+      "spn": 9593,
+      "name": "Engine Pre-Chamber Fuel Valve 3 Duration"
+    },
+    {
+      "spn": 9594,
+      "name": "Engine Pre-Chamber Fuel Valve 4 Duration"
+    }
+  ]
+}

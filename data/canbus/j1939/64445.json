@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64445,
+  "name": "DC/DC Converter 4 High Side Limits",
+  "acronym": "DCDC4HL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9054,
+      "name": "DC/DC 4 High Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 9055,
+      "name": "DC/DC 4 High Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9056,
+      "name": "DC/DC 4 High Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 23791,
+      "name": "DC/DC 4 High Side Current Minimum Limit Request"
+    }
+  ]
+}

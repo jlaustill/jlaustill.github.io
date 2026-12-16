@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64514,
+  "name": "SCR System Information",
+  "acronym": "SCRSI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7938,
+      "name": "Diesel Exhaust Fluid Frozen Time"
+    },
+    {
+      "spn": 7934,
+      "name": "Aftertreatment 1 System Hydrocarbon"
+    },
+    {
+      "spn": 6802,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Dosing System Frozen"
+    },
+    {
+      "spn": 6803,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Dosing System Frozen"
+    },
+    {
+      "spn": 7935,
+      "name": "Aftertreatment 2 System Hydrocarbon"
+    }
+  ]
+}

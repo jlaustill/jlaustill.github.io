@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61957,
+  "name": "Motor/Generator 6 Inverter Rate Limits Active 1",
+  "acronym": "MG6IRLA1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12262,
+      "name": "Motor/Generator 6 Inverter Rate Limits Active 1 CRC"
+    },
+    {
+      "spn": 12263,
+      "name": "Motor/Generator 6 Inverter Rate Limits Active 1 Counter"
+    },
+    {
+      "spn": 12264,
+      "name": "Motor/Generator 6 Inverter Rate Limits Active Absolute Speed Rate Limit"
+    },
+    {
+      "spn": 12265,
+      "name": "Motor/Generator 6 Inverter Rate Limits Active Absolute Torque Rate Limit"
+    }
+  ]
+}

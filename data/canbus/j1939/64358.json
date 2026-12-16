@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64358,
+  "name": "Vehicle Fire Suppression System Module 4 Names",
+  "acronym": "VFSSM4NAMES",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11012,
+      "name": "VFSS Module 4 Name"
+    },
+    {
+      "spn": 11013,
+      "name": "VFSS Module 4 Detector Zone 1 Name"
+    },
+    {
+      "spn": 11014,
+      "name": "VFSS Module 4 Detector Zone 2 Name"
+    },
+    {
+      "spn": 11015,
+      "name": "VFSS Module 4 Detector Zone 3 Name"
+    },
+    {
+      "spn": 11016,
+      "name": "VFSS Module 4 Detector Zone 4 Name"
+    },
+    {
+      "spn": 11017,
+      "name": "VFSS Module 4 Detector Zone 5 Name"
+    },
+    {
+      "spn": 11018,
+      "name": "VFSS Module 4 Detector Zone 6 Name"
+    },
+    {
+      "spn": 11019,
+      "name": "VFSS Module 4 Detector Zone 7 Name"
+    },
+    {
+      "spn": 11020,
+      "name": "VFSS Module 4 Detector Zone 8 Name"
+    },
+    {
+      "spn": 11021,
+      "name": "VFSS Module 4 Heat Zone 1 Name"
+    },
+    {
+      "spn": 11022,
+      "name": "VFSS Module 4 Heat Zone 2 Name"
+    },
+    {
+      "spn": 11023,
+      "name": "VFSS Module 4 Release Zone 1 Name"
+    },
+    {
+      "spn": 11024,
+      "name": "VFSS Module 4 Release Zone 2 Name"
+    }
+  ]
+}

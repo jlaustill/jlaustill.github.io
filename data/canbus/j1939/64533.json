@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64533,
+  "name": "Vehicle Electrical Power 6",
+  "acronym": "VEP6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7712,
+      "name": "Battery Potential / Power Input 3"
+    },
+    {
+      "spn": 7713,
+      "name": "Battery Potential / Power Input 4"
+    },
+    {
+      "spn": 7714,
+      "name": "SLI Battery 3 Net Current"
+    },
+    {
+      "spn": 7715,
+      "name": "SLI Battery 4 Net Current"
+    }
+  ]
+}

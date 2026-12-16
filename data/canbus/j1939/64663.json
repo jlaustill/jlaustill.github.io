@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64663,
+  "name": "Electronic Steering Control 2",
+  "acronym": "ESC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6375,
+      "name": "Requested Steering Mode"
+    },
+    {
+      "spn": 6376,
+      "name": "Front Steering Axle Centered Status"
+    },
+    {
+      "spn": 6377,
+      "name": "Rear Steering Axle Centered Status"
+    },
+    {
+      "spn": 6378,
+      "name": "2 Wheel Steer Actuator State"
+    },
+    {
+      "spn": 6379,
+      "name": "4 Wheel Steer Actuator State"
+    },
+    {
+      "spn": 6380,
+      "name": "Circle Steer Mode Actuator State"
+    },
+    {
+      "spn": 6381,
+      "name": "Crab Steer Mode Actuator State"
+    },
+    {
+      "spn": 6374,
+      "name": "Steering Controller ECU Temperature"
+    },
+    {
+      "spn": 11733,
+      "name": "Steering Mode Two Wheel Switch Input"
+    },
+    {
+      "spn": 11734,
+      "name": "Steering Mode Crab Switch Input"
+    },
+    {
+      "spn": 11735,
+      "name": "Steering Mode Circle Switch Input"
+    },
+    {
+      "spn": 11736,
+      "name": "Steering Mode Status"
+    }
+  ]
+}

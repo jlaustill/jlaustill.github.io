@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63836,
+  "name": "Engine Crankcase Ventilation Heater Information 1",
+  "acronym": "ECVHI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 25418,
+      "name": "Engine Crankcase Ventilation Heater 1 Temperature"
+    },
+    {
+      "spn": 25419,
+      "name": "Engine Crankcase Ventilation Heater 2 Temperature"
+    },
+    {
+      "spn": 25420,
+      "name": "Engine Crankcase Ventilation Heater 3 Temperature"
+    },
+    {
+      "spn": 25421,
+      "name": "Engine Crankcase Ventilation Heater 4 Temperature"
+    }
+  ]
+}

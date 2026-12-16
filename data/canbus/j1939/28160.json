@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 28160,
+  "name": "Configurable Receive SPNs Command",
+  "acronym": "CRSC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8837,
+      "name": "Receive SPNs Commanded Port"
+    },
+    {
+      "spn": 8838,
+      "name": "Receive SPNs Transaction Mode"
+    },
+    {
+      "spn": 8839,
+      "name": "Commanded Receive SPN"
+    },
+    {
+      "spn": 8840,
+      "name": "Commanded Receive SPN Requested State"
+    },
+    {
+      "spn": 8841,
+      "name": "Commanded Receive SPN Source Address"
+    }
+  ]
+}

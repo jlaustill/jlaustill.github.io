@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65207,
+  "name": "Engine Speed/Load Factor Information",
+  "acronym": "LF",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 10,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1013,
+      "name": "Trip Maximum Engine Speed",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Highest engine speed reached since the last trip reset."
+    },
+    {
+      "spn": 1014,
+      "name": "Trip Average Engine Speed",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Average engine speed since the last trip reset. Covers idle, engine PTO governor operation (moving and non-moving) and drive operation. Ignition-on time with engine speed at zero is excluded."
+    },
+    {
+      "spn": 1015,
+      "name": "Trip Drive Average Load Factor",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Average engine load factor since the last trip reset, taken while engine speed is above zero, vehicle speed is at least 2 km/h, and neither the PTO (moving or non-moving) nor the remote PTO governor is in the hold state. Operation under cruise control is included. In marine applications, it is the average engine load factor while engine speed is above zero, since the last trip reset."
+    },
+    {
+      "spn": 1016,
+      "name": "Total Drive Average Load Factor",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Average engine load factor over the life of the engine, taken while engine speed is above zero, vehicle speed is at least 2 km/h, and neither the PTO (moving or non-moving) nor the remote PTO governor is in the hold state. Operation under cruise control is included. In marine applications, it is the average engine load factor while engine speed is above zero."
+    },
+    {
+      "spn": 1017,
+      "name": "Total Engine Cruise Time",
+      "startBit": 48,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time the engine has been in the cruise hold state over the life of the engine, excluding accelerator override time."
+    }
+  ]
+}

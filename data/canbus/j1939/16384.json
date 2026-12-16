@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 16384,
+  "name": "Fuel Cell System Current Limit Command",
+  "acronym": "FCSCLC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23172,
+      "name": "Fuel Cell System Current Limit Command CRC"
+    },
+    {
+      "spn": 23173,
+      "name": "Fuel Cell System Current Limit Command Counter"
+    },
+    {
+      "spn": 23174,
+      "name": "Fuel Cell System Net Current Maximum Limit Command"
+    },
+    {
+      "spn": 23175,
+      "name": "Fuel Cell System Net Current Minimum Limit Command"
+    }
+  ]
+}

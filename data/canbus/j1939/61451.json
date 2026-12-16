@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61451,
+  "name": "Electronic Steering Control",
+  "acronym": "ESC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "20 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2927,
+      "name": "Actual Inner wheel steering angle",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": -125,
+      "unit": "deg",
+      "min": -125,
+      "max": 125,
+      "description": "Actual steering angle of the inner wheel, meaning the wheel turn angle measured from the vehicle x-axis (the inner wheel yaw angle). Positive and negative angles follow a Z-Down axis system, with the sign set by the right-hand rule per SAE J670. In a Z-Down axis system, positive X is forward, positive Y is to the right, and positive Z is down."
+    },
+    {
+      "spn": 2928,
+      "name": "Axle Location",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Selects the device, among several similar ones such as tires or fuel tanks, that the information describes. The low 4 bits give a position number counted left to right, facing the vehicle's normal direction of travel (forward). The high 4 bits give a position number counted front to back along the vehicle. A value of 0xFF means not available. Output devices are advised to increase each position number by 1 (giving 1 to 15 instead of 0 to 14) when presenting it to drivers and service technicians. Examples: for tire pressure, location 0x00 is the left front tire. Location 0x23 is the right outside rear tire on a tractor with 3 axles and dual axle per side (3rd axle, 4th tire).",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 2923,
+      "name": "Status of Steering Axle",
+      "startBit": 24,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Steering inactive",
+        "1": "Steering active",
+        "2": "Axle centered",
+        "3": "Centered by error",
+        "4": "Inactive by error",
+        "5": "Special mode",
+        "6-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "State of the steering axle. Inactive steering (codes 0 and 4) is adhesion steering. Code 3 means the axle was centered because of an error, and code 4 means steering is inactive because of an error. Special mode covers diagnosis and calibration."
+    },
+    {
+      "spn": 2922,
+      "name": "Steerable Lift Axle Lowering Inhibit",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lowering allowed",
+        "1": "Lowering inhibited",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether lowering of a lifted axle is allowed or inhibited."
+    },
+    {
+      "spn": 2924,
+      "name": "Steering Type",
+      "startBit": 32,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Type of steering system, per ECE Regulation 79. Main steering system is the steering equipment of a vehicle that mainly determines the direction of travel. Auxiliary steering equipment steers the wheels on additional axles of category M and N vehicles in the same or the opposite direction as the main steering equipment, and/or lets the steering angle of the front and/or rear wheels be adjusted to vehicle behaviour.",
+      "states": {
+        "0": "Main steering system",
+        "1": "Auxiliary steering equipment",
+        "2-14": "Reserved",
+        "15": "Not available"
+      }
+    },
+    {
+      "spn": 2925,
+      "name": "Type of Steering Forces",
+      "startBit": 36,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Type of steering forces, per ECE Regulation 79. Manual: the forces come only from the driver's muscular effort. Power assisted: the forces come from the driver's effort plus one or more energy supplies. Full power: the forces come only from one or more energy supplies. Self tracking: the system changes the steering angle of one or more wheels only when forces and/or moments act through the contact between tire and road.",
+      "states": {
+        "0": "Manual steering equipment",
+        "1": "Power assisted steering equipment",
+        "2": "Full power steering equipment",
+        "3": "Self tracking steering equipment",
+        "4-14": "Reserved",
+        "15": "Not available"
+      }
+    },
+    {
+      "spn": 2926,
+      "name": "Type of Steering Transmission",
+      "startBit": 40,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Type of steering transmission, per ECE Regulation 79. Purely mechanical: steering forces are transmitted entirely by mechanical means. Purely hydraulic: somewhere in the transmission the forces are transmitted only by hydraulic means. Purely electric: somewhere in the transmission the forces are transmitted only by electric means. Hybrid: part of the forces goes through one of these means and part through another. A transmission whose mechanical part only gives position feedback and is too weak to carry the total steering force counts as purely hydraulic or purely electric.",
+      "states": {
+        "0": "Purely mechanical steering transmission",
+        "1": "Purely hydraulic steering transmission",
+        "2": "Purely electric steering transmission",
+        "3": "Hybrid steering transmission",
+        "4-14": "Reserved",
+        "15": "Not available"
+      }
+    }
+  ]
+}

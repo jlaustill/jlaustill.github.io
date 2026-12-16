@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 38656,
+  "name": "Noise Control Status",
+  "acronym": "NCS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 10 s and on change of state, at most once per second. Every 1 s while in tuning mode",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5059,
+      "name": "Cab Noise Control Status",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cab Noise Control System ON-Line",
+        "1": "Cab Noise Control System OFF-Line",
+        "2": "Error indicator",
+        "3": "Not Available/Not Requested"
+      },
+      "description": "Current status of the Cab Noise Control System."
+    },
+    {
+      "spn": 5060,
+      "name": "Cab Noise Control Tuning Status",
+      "startBit": 2,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Manual Tuning Mode",
+        "1": "Manual Tuning Mode – Command Complete",
+        "2": "Manual Tuning Mode – Saving Data",
+        "3": "Reserved",
+        "4": "Reserved",
+        "5": "Reserved",
+        "6": "Reserved",
+        "7": "Manual Tuning Denied – Requires Security Verification",
+        "8": "Automatic Tuning Mode",
+        "9": "Automatic Tuning Mode – Command Complete",
+        "10": "Automatic Tuning Mode – Saving Data",
+        "11": "Reserved",
+        "12": "Reserved",
+        "13": "Reserved",
+        "14": "Tuning Mode – Error",
+        "15": "Not Available/Not Tuning/Not Requested"
+      },
+      "description": "Current status of the tuning function of the Cab Noise Control System. While tuning is active, the system adjusts certain characteristics, for example to compensate for sensor or transducer degradation over time. The adjustment can be automatic or manual."
+    }
+  ]
+}

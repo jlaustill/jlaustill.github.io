@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63859,
+  "name": "ER DC/DC Converter 4 Power and Chassis Voltage",
+  "acronym": "ERDCDC4PCV",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24239,
+      "name": "ER DC/DC 4 Primary Side Power"
+    },
+    {
+      "spn": 24240,
+      "name": "ER DC/DC 4 Secondary Side Power"
+    },
+    {
+      "spn": 24241,
+      "name": "ER DC/DC 4 Primary Side Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 24242,
+      "name": "ER DC/DC 4 Secondary Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

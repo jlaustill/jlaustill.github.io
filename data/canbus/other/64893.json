@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64893,
+  "name": "Reserved for FMS Telltale status",
+  "acronym": "FMS1",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "Bus FMS-Standard",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

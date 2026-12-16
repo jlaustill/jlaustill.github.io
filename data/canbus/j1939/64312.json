@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64312,
+  "name": "Motor/Generator 5 Inverter Reference 2",
+  "acronym": "MG5IR2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12087,
+      "name": "Motor/Generator 5 Inverter Reference 2 CRC"
+    },
+    {
+      "spn": 12088,
+      "name": "Motor/Generator 5 Inverter Reference 2 Counter"
+    },
+    {
+      "spn": 12089,
+      "name": "Motor/Generator 5 Inverter Reference Current"
+    },
+    {
+      "spn": 12090,
+      "name": "Motor/Generator 5 Inverter Reference Voltage"
+    }
+  ]
+}

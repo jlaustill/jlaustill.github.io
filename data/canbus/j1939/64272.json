@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64272,
+  "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bins",
+  "acronym": "NTENS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12440,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 1 (Total)"
+    },
+    {
+      "spn": 12441,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 2"
+    },
+    {
+      "spn": 12442,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 3"
+    },
+    {
+      "spn": 12443,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 4"
+    },
+    {
+      "spn": 12444,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 5"
+    },
+    {
+      "spn": 12445,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 6"
+    },
+    {
+      "spn": 12446,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 7"
+    },
+    {
+      "spn": 12447,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 8"
+    },
+    {
+      "spn": 12448,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 9"
+    },
+    {
+      "spn": 12449,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 10"
+    },
+    {
+      "spn": 12450,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 11"
+    },
+    {
+      "spn": 12451,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 12"
+    },
+    {
+      "spn": 12452,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 13"
+    },
+    {
+      "spn": 12453,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 14"
+    },
+    {
+      "spn": 12454,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12455,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12456,
+      "name": "NOx Tracking Stored 100 Hour Engine Out NOx Mass Bin 17 (MIL On Bin)"
+    }
+  ]
+}

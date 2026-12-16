@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64334,
+  "name": "Hoist Control Information",
+  "acronym": "HCI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11727,
+      "name": "Hoist Lever Position"
+    },
+    {
+      "spn": 11728,
+      "name": "Hoist Lever Detent Position Status"
+    }
+  ]
+}

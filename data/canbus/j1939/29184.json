@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 29184,
+  "name": "Oil Debris Monitor Configuration Command",
+  "acronym": "ODMCC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8191,
+      "name": "Oil Debris Monitor Configuration Identification Number"
+    },
+    {
+      "spn": 8192,
+      "name": "Oil Debris Monitor Ferrous Bin 1 Count Command"
+    },
+    {
+      "spn": 8193,
+      "name": "Oil Debris Monitor Ferrous Bin 2 Count Command"
+    },
+    {
+      "spn": 8194,
+      "name": "Oil Debris Monitor Ferrous Bin 3 Count Command"
+    },
+    {
+      "spn": 8195,
+      "name": "Oil Debris Monitor Ferrous Bin 4 Count Command"
+    },
+    {
+      "spn": 8196,
+      "name": "Oil Debris Monitor Ferrous Bin 5 Count Command"
+    },
+    {
+      "spn": 8197,
+      "name": "Oil Debris Monitor Ferrous Bin 6 Count Command"
+    },
+    {
+      "spn": 8198,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 1 Count Command"
+    },
+    {
+      "spn": 8199,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 2 Count Command"
+    },
+    {
+      "spn": 8200,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 3 Count Command"
+    },
+    {
+      "spn": 8201,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 4 Count Command"
+    },
+    {
+      "spn": 8202,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 5 Count Command"
+    },
+    {
+      "spn": 8203,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 6 Count Command"
+    }
+  ]
+}

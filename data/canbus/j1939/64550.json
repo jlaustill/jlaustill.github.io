@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64550,
+  "name": "Aftertreatment 2 Diesel Exhaust Fluid Information 2",
+  "acronym": "A2DEFI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7529,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Controller Temperature"
+    },
+    {
+      "spn": 7535,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Controller 2 Temperature"
+    }
+  ]
+}

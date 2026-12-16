@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64716,
+  "name": "Electronic Engine Controller 12",
+  "acronym": "EEC12",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5758,
+      "name": "Engine Exhaust 1 Gas Sensor 1 Power Supply"
+    },
+    {
+      "spn": 5759,
+      "name": "Aftertreatment 1 Outlet 1 Gas Sensor Power Supply"
+    },
+    {
+      "spn": 5760,
+      "name": "Engine Exhaust 2 Gas Sensor 1 Power Supply"
+    },
+    {
+      "spn": 5761,
+      "name": "Aftertreatment 2 Outlet 1 Gas Sensor Power Supply"
+    },
+    {
+      "spn": 8146,
+      "name": "Engine Exhaust 1 Gas Sensor 2 Power Supply"
+    },
+    {
+      "spn": 8147,
+      "name": "Aftertreatment 1 Outlet 2 Gas Sensor Power Supply"
+    }
+  ]
+}

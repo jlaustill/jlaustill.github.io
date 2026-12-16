@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61770,
+  "name": "Engine Cylinder 6 Combustion Pressures",
+  "acronym": "ECCP6",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9873,
+      "name": "Engine Cylinder 6 Timing 1 Pressure"
+    },
+    {
+      "spn": 9874,
+      "name": "Engine Cylinder 6 Timing 2 Pressure"
+    },
+    {
+      "spn": 9875,
+      "name": "Engine Cylinder 6 Timing 3 Pressure"
+    },
+    {
+      "spn": 9876,
+      "name": "Engine Cylinder 6 Timing 4 Pressure"
+    }
+  ]
+}

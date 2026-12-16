@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 128259,
+  "id": "speed",
+  "name": "Speed",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Speed Water Referenced",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Speed Ground Referenced",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Speed Water Referenced Type",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "WATER_REFERENCE"
+    },
+    {
+      "name": "Speed Direction",
+      "startBit": 48,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13
+    },
+    {
+      "name": "Reserved",
+      "startBit": 52,
+      "bitLength": 12,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

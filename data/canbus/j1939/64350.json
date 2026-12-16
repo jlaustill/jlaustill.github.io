@@ -1,0 +1,111 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64350,
+  "name": "Vehicle Fire Suppression System Module 4 Detector Data",
+  "acronym": "VFSSM4DET",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10923,
+      "name": "VFSS Module 4 Detector 3 Detector Type"
+    },
+    {
+      "spn": 10924,
+      "name": "VFSS Module 4 Detector 3 Detector Data SLOT"
+    },
+    {
+      "spn": 10925,
+      "name": "VFSS Module 4 Detector 3 Data"
+    },
+    {
+      "spn": 10926,
+      "name": "VFSS Module 4 Detector 4 Detector Type"
+    },
+    {
+      "spn": 10927,
+      "name": "VFSS Module 4 Detector 4 Detector Data SLOT"
+    },
+    {
+      "spn": 10928,
+      "name": "VFSS Module 4 Detector 4 Data"
+    },
+    {
+      "spn": 10929,
+      "name": "VFSS Module 4 Detector 5 Detector Type"
+    },
+    {
+      "spn": 10930,
+      "name": "VFSS Module 4 Detector 5 Detector Data SLOT"
+    },
+    {
+      "spn": 10931,
+      "name": "VFSS Module 4 Detector 5 Data"
+    },
+    {
+      "spn": 10932,
+      "name": "VFSS Module 4 Detector 6 Detector Type"
+    },
+    {
+      "spn": 10933,
+      "name": "VFSS Module 4 Detector 6 Detector Data SLOT"
+    },
+    {
+      "spn": 10934,
+      "name": "VFSS Module 4 Detector 6 Data"
+    },
+    {
+      "spn": 10935,
+      "name": "VFSS Module 4 Detector 7 Detector Type"
+    },
+    {
+      "spn": 10936,
+      "name": "VFSS Module 4 Detector 7 Detector Data SLOT"
+    },
+    {
+      "spn": 10937,
+      "name": "VFSS Module 4 Detector 7 Data"
+    },
+    {
+      "spn": 10938,
+      "name": "VFSS Module 4 Detector 8 Detector Type"
+    },
+    {
+      "spn": 10939,
+      "name": "VFSS Module 4 Detector 8 Detector Data SLOT"
+    },
+    {
+      "spn": 10940,
+      "name": "VFSS Module 4 Detector 8 Data"
+    },
+    {
+      "spn": 10917,
+      "name": "VFSS Module 4 Detector 1 Detector Type"
+    },
+    {
+      "spn": 10918,
+      "name": "VFSS Module 4 Detector 1 Detector Data SLOT"
+    },
+    {
+      "spn": 10919,
+      "name": "VFSS Module 4 Detector 1 Data"
+    },
+    {
+      "spn": 10920,
+      "name": "VFSS Module 4 Detector 2 Detector Type"
+    },
+    {
+      "spn": 10921,
+      "name": "VFSS Module 4 Detector 2 Detector Data SLOT"
+    },
+    {
+      "spn": 10922,
+      "name": "VFSS Module 4 Detector 2 Data"
+    }
+  ]
+}

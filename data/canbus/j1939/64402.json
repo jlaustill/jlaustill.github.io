@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64402,
+  "name": "DC/DC Converter 2 Voltage",
+  "acronym": "DCDC2V",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9560,
+      "name": "DC/DC 2 Controller Input Ignition Voltage"
+    },
+    {
+      "spn": 9561,
+      "name": "DC/DC 2 Controller Input Unswitched SLI Voltage"
+    }
+  ]
+}

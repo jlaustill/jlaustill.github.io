@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "CONTROLLER_STATE",
+  "kind": "states",
+  "values": {
+    "0": "Error Active",
+    "1": "Error Passive",
+    "2": "Bus Off"
+  }
+}

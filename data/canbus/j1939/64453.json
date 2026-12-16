@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64453,
+  "name": "DC/DC Converter 2 Configuration 1",
+  "acronym": "DCDC2CFG1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8924,
+      "name": "DC/DC 2 High Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 8925,
+      "name": "DC/DC 2 High Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8926,
+      "name": "DC/DC 2 High Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8927,
+      "name": "DC/DC 2 Low Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 8928,
+      "name": "DC/DC 2 Low Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8929,
+      "name": "DC/DC 2 Low Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8930,
+      "name": "DC/DC 2 SLI Battery Terminal Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8931,
+      "name": "DC/DC 2 SLI Battery Terminal Charge Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8932,
+      "name": "DC/DC 2 SLI Battery Temperature Maximum Limit Setting"
+    },
+    {
+      "spn": 9520,
+      "name": "DC/DC 2 Low Side Voltage Buck Default Setting"
+    },
+    {
+      "spn": 23784,
+      "name": "DC/DC 2 Low Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 23785,
+      "name": "DC/DC 2 High Side Current Minimum Limit Setting"
+    }
+  ]
+}

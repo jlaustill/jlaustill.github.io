@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65143,
+  "name": "Auxiliary Pressures",
+  "acronym": "AP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 136,
+      "name": "Auxiliary Vacuum Pressure Reading",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Current vacuum pressure (relative to atmosphere), configured uniquely for each application. It does not replace defined parameters."
+    },
+    {
+      "spn": 137,
+      "name": "Auxiliary Gage Pressure Reading 1",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Current gage pressure (relative to atmosphere), configured uniquely for each application. It does not replace defined parameters."
+    },
+    {
+      "spn": 138,
+      "name": "Auxiliary Absolute Pressure Reading",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Current absolute pressure, measured relative to 0 pressure, configured uniquely for each application. Do not use it as a substitute for defined parameters."
+    }
+  ]
+}

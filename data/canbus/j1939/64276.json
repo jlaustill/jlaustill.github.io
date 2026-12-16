@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64276,
+  "name": "NOx Tracking Active 100 Hour Vehicle Distance Bins",
+  "acronym": "NTVMA",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12372,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 1 (Total)"
+    },
+    {
+      "spn": 12373,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 2"
+    },
+    {
+      "spn": 12374,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 3"
+    },
+    {
+      "spn": 12375,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 4"
+    },
+    {
+      "spn": 12376,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 5"
+    },
+    {
+      "spn": 12377,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 6"
+    },
+    {
+      "spn": 12378,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 7"
+    },
+    {
+      "spn": 12379,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 8"
+    },
+    {
+      "spn": 12380,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 9"
+    },
+    {
+      "spn": 12381,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 10"
+    },
+    {
+      "spn": 12382,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 11"
+    },
+    {
+      "spn": 12383,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 12"
+    },
+    {
+      "spn": 12384,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 13"
+    },
+    {
+      "spn": 12385,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 14"
+    },
+    {
+      "spn": 12386,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12387,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12388,
+      "name": "NOx Tracking Active 100 Hour Vehicle Distance Bin 17 (MIL On Bin)"
+    }
+  ]
+}

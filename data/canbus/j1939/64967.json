@@ -1,0 +1,164 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64967,
+  "name": "Off-Highway Engine Control Selection States",
+  "acronym": "OHCSS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "0.5 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2896,
+      "name": "Engine Auxiliary Governor State",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Control State is Auxiliary Governor disabled",
+        "1": "Control State is Auxiliary Governor enabled",
+        "2": "SAE reserved",
+        "3": "Not available"
+      },
+      "description": "State of the Engine Auxiliary Governor feature as determined by the controlling ECM. The feature lets an auxiliary input, such as pressure or tailshaft speed, control engine speed. An operator switch requests the feature."
+    },
+    {
+      "spn": 2890,
+      "name": "Engine Multi-Unit Sync State",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Control State is Functionality disabled (off)",
+        "1": "Control State is Functionality enabled (on)",
+        "2": "SAE reserved",
+        "3": "Not available"
+      },
+      "description": "State of the engine synchronization feature as determined by the controlling ECM. The feature is widely used in industry to run several engines from one command source: a master engine synchronizes one or more slave engines to run at the same speed. An operator switch requests the feature."
+    },
+    {
+      "spn": 2891,
+      "name": "Engine Alternate Low Idle Select State",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Normal idle state",
+        "1": "Alternate idle state",
+        "2": "SAE reserved",
+        "3": "Not available"
+      },
+      "description": "State of the alternate low idle feature. Many applications need an alternate low idle speed selectable by a switch input. The normal programmed low idle is the default. When Alternate Low Idle is active, an alternate preprogrammed low idle speed applies. The accelerator position control works as normal but is bounded by the different low idle speed. The selection affects Point 1 of the Engine Configuration."
+    },
+    {
+      "spn": 2888,
+      "name": "Engine Alternate Rating Select State",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Engine rating that the engine controller uses. Some off-highway applications offer several engine ratings. The default rating gives the maximum available power across the operating range, and the other ratings the engine controller may use apply alternate fueling across that range. Rating 1 is the maximum rating, 2 the next highest, 3 the next, and so on.",
+      "states": {
+        "0": "Control state is Maximum Power Fueling",
+        "1": "Control state is Alternate Power Fueling 1",
+        "2": "Control state is Alternate Power Fueling 2",
+        "3": "Control state is Alternate Power Fueling 3",
+        "4-253": "Control state is Alternate Power Fueling 4 to 253, in sequence",
+        "254": "Reserved",
+        "255": "Not available"
+      }
+    },
+    {
+      "spn": 2889,
+      "name": "Engine Alternate Droop Accelerator 1 Select State",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Normal droop",
+        "1-13": "Alternate droop setting",
+        "14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Droop setting state for Accelerator 1 as selected by the controlling ECM. Some off-highway applications benefit from several droop settings across the engine operating range. For example, an agricultural tractor can allow a higher engine speed at low load to maximize road speed between fields. Alternate droop settings can also hold engine speed independent of applied load on demand. There is a normal droop setting plus up to 13 further preprogrammed droop settings, which the user selects by switching. Codes 1 to 13 report alternate droop settings 1 to 13 in order, as selected by the controlling ECM."
+    },
+    {
+      "spn": 2893,
+      "name": "Engine Alternate Droop Accelerator 2 Select State",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Normal droop",
+        "1-13": "Alternate droop setting",
+        "14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Selects among droop settings for Accelerator 2. Some off-highway applications benefit from several droop settings across the engine operating range. For example, an agricultural tractor can allow a higher engine speed at low load to maximize road speed between fields. Alternate droop settings can also hold engine speed independent of applied load on demand. There is a normal droop setting plus up to 13 further preprogrammed droop settings, which the user selects by switching. Codes 1 to 13 report alternate droop settings 1 to 13 in order."
+    },
+    {
+      "spn": 2894,
+      "name": "Engine Alternate Droop Remote Accelerator Select State",
+      "startBit": 24,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Normal droop",
+        "1-13": "Alternate droop setting",
+        "14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Selects among droop settings for the Remote Accelerator. Some off-highway applications benefit from several droop settings across the engine operating range. For example, an agricultural tractor can allow a higher engine speed at low load to maximize road speed between fields. Alternate droop settings can also hold engine speed independent of applied load on demand. There is a normal droop setting plus up to 13 further preprogrammed droop settings, which the user selects by switching. Codes 1 to 13 report alternate droop settings 1 to 13 in order."
+    },
+    {
+      "spn": 2895,
+      "name": "Engine Alternate Droop Auxiliary Input Select State",
+      "startBit": 28,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Normal droop",
+        "1-13": "Alternate droop setting",
+        "14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Selects among droop settings for the Auxiliary Input. Some off-highway applications benefit from several droop settings across the engine operating range. For example, an agricultural tractor can allow a higher engine speed at low load to maximize road speed between fields. Alternate droop settings can also hold engine speed independent of applied load on demand. There is a normal droop setting plus up to 13 further preprogrammed droop settings, which the user selects by switching. Codes 1 to 13 report alternate droop settings 1 to 13 in order."
+    }
+  ]
+}

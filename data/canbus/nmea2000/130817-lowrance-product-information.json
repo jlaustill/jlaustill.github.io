@@ -1,0 +1,129 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130817,
+  "id": "lowranceProductInformation",
+  "name": "Lowrance: Product Information",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "fast",
+  "lengthBytes": 113,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 140,
+      "matchLabel": "Lowrance"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Product Code",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Model",
+      "startBit": 32,
+      "bitLength": 256,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "A",
+      "startBit": 288,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "B",
+      "startBit": 296,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "C",
+      "startBit": 304,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Firmware version",
+      "startBit": 312,
+      "bitLength": 80,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Firmware date",
+      "startBit": 392,
+      "bitLength": 256,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Firmware time",
+      "startBit": 648,
+      "bitLength": 256,
+      "kind": "text",
+      "offset": 0
+    }
+  ]
+}

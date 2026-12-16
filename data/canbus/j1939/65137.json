@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65137,
+  "name": "Laser Tracer Position",
+  "acronym": "LTP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1579,
+      "name": "Laser Tracer Target Deviation",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Calculated distance from the laser target to the current reference point of the laser tracer. 0xFE03 means the sensor cannot sense the laser."
+    },
+    {
+      "spn": 1580,
+      "name": "Laser Tracer Vertical Distance",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Elevation of the laser tracer sensor in a laser leveling system."
+    },
+    {
+      "spn": 1581,
+      "name": "Laser Tracer Horizontal Deviation",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Calculated percent deviation of the target distance from the center of the laser tracer."
+    },
+    {
+      "spn": 1582,
+      "name": "LED Display Data #2",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Instructs display devices on presenting the current position of the laser tracer. Values below 128 decimal are bit-mapped, and any combination of them is valid. For example, sending the \"Up LED on\" value turns the Up LED on. Sending a value with both the \"Up LED on\" bit and the \"On-Grade 'A' LED on\" bit set to \"1\" lights both the Up LED and the On-Grade \"A\" LED. Bit-mapped values: On-grade \"A\" LED on (00000001), On-grade \"B\" LED on (00000010), On-grade \"C\" LED on (00000100), Up LED on (00001000), Down LED on (00010000), Left LED on (00100000), Right LED on (01000000). Values of 128 decimal and above are discrete states. A bit-wise combination of discrete states is invalid unless the result matches a defined state. For example, adding the \"Low Coarse\" and \"Low Medium\" states gives the \"Low Medium\" state, which is valid, while adding \"Low Medium\" and \"Low Fine\" gives a value with no defined state, which is invalid. Discrete states: Low Coarse (10000000), Low Medium/Coarse (10000001), Low Medium (10000010), Low Medium/Fine (10000011), Low Fine (10000100), On Grade (10010000), High Fine (10010001), High Medium/Fine (10010010), High Medium (10010011), High Medium/Coarse (10010100), High Coarse (10010101), No data, i.e. no laser strikes (10011111), Error (11111110), Not Available (11111111). Values from 10100000 to 11111101 binary have no definition and are reserved for future use.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 1583,
+      "name": "Laser Tracer Information",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Laser tracer status reported to the operator, as bit flags: Laser power is on (00000001), Laser is ready (00000010), Valid target, 1 = yes (00000100), Previous pass, 1 = yes (00001000), Stringline, 1 = yes (00010000), Curb, 1 = yes (00100000). All other values are reserved.",
+      "verify": "a value table is expected but was not found"
+    }
+  ]
+}

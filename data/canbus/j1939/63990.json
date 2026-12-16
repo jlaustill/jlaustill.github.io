@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63990,
+  "name": "Fuel Cell System Coolant Fan 1 Command",
+  "acronym": "FCSCF1C",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23228,
+      "name": "Fuel Cell System Coolant Fan 1 Enable Command"
+    },
+    {
+      "spn": 23229,
+      "name": "Fuel Cell System Coolant Fan 1 Power Hold"
+    },
+    {
+      "spn": 23230,
+      "name": "Fuel Cell System Coolant Fan 1 Speed Command"
+    },
+    {
+      "spn": 23231,
+      "name": "Fuel Cell System Coolant Fan 1 Percent Speed Command"
+    },
+    {
+      "spn": 23547,
+      "name": "Fuel Cell System Coolant Fan 1 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23548,
+      "name": "Fuel Cell System Coolant Fan 1 Command Counter"
+    },
+    {
+      "spn": 23549,
+      "name": "Fuel Cell System Coolant Fan 1 Command CRC"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61648,
+  "name": "Engine Cylinder Combustion Request",
+  "acronym": "ECCR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6991,
+      "name": "Number of Engine Cylinders to Exclude from Combustion"
+    },
+    {
+      "spn": 6992,
+      "name": "Engine Cylinder 1 Exclude from Combustion Request"
+    },
+    {
+      "spn": 6993,
+      "name": "Engine Cylinder 2 Exclude from Combustion Request"
+    },
+    {
+      "spn": 6994,
+      "name": "Engine Cylinder 3 Exclude from Combustion Request"
+    },
+    {
+      "spn": 6995,
+      "name": "Engine Cylinder 4 Exclude from Combustion Request"
+    },
+    {
+      "spn": 6996,
+      "name": "Engine Cylinder 5 Exclude from Combustion Request"
+    },
+    {
+      "spn": 6997,
+      "name": "Engine Cylinder 6 Exclude from Combustion Request"
+    },
+    {
+      "spn": 6998,
+      "name": "Engine Cylinder 7 Exclude from Combustion Request"
+    },
+    {
+      "spn": 6999,
+      "name": "Engine Cylinder 8 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7000,
+      "name": "Engine Cylinder 9 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7001,
+      "name": "Engine Cylinder 10 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7002,
+      "name": "Engine Cylinder 11 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7003,
+      "name": "Engine Cylinder 12 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7004,
+      "name": "Engine Cylinder 13 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7005,
+      "name": "Engine Cylinder 14 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7006,
+      "name": "Engine Cylinder 15 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7007,
+      "name": "Engine Cylinder 16 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7008,
+      "name": "Engine Cylinder 17 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7009,
+      "name": "Engine Cylinder 18 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7010,
+      "name": "Engine Cylinder 19 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7011,
+      "name": "Engine Cylinder 20 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7012,
+      "name": "Engine Cylinder 21 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7013,
+      "name": "Engine Cylinder 22 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7014,
+      "name": "Engine Cylinder 23 Exclude from Combustion Request"
+    },
+    {
+      "spn": 7015,
+      "name": "Engine Cylinder 24 Exclude from Combustion Request"
+    }
+  ]
+}

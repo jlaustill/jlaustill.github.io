@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64430,
+  "name": "DC/AC Accessory Inverter 5 DC Side Limits",
+  "acronym": "DCAC_AI5_DCL",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9357,
+      "name": "DC/AC Accessory Inverter 5 DC Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 9358,
+      "name": "DC/AC Accessory Inverter 5 DC Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 9553,
+      "name": "DC/AC Accessory Inverter 5 DC Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9554,
+      "name": "DC/AC Accessory Inverter 5 DC Side Current Minimum Limit Request"
+    }
+  ]
+}

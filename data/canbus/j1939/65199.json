@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65199,
+  "name": "Fuel Consumption (Gaseous)",
+  "acronym": "GFC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1039,
+      "name": "Trip Fuel (Gaseous)",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset. It adds drive fuel, idle fuel, and PTO governor fuel (moving and non-moving), all from the trip counters."
+    },
+    {
+      "spn": 1040,
+      "name": "Total Fuel Used (Gaseous)",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed over the life of the engine. It adds drive fuel, idle fuel, and PTO governor fuel (moving and non-moving), all from the trip counters."
+    }
+  ]
+}

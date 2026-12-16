@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61760,
+  "name": "Stationary Inverter Average Basic AC Quantities",
+  "acronym": "SIAAC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9794,
+      "name": "Stationary Inverter Average AC RMS Voltage"
+    },
+    {
+      "spn": 9795,
+      "name": "Stationary Inverter Average Line-Neutral AC RMS Voltage"
+    },
+    {
+      "spn": 9796,
+      "name": "Stationary Inverter Average AC Frequency"
+    },
+    {
+      "spn": 9797,
+      "name": "Stationary Inverter Average AC RMS Current"
+    }
+  ]
+}

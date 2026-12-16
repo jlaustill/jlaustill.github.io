@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65206,
+  "name": "Trip Vehicle Speed/Cruise Distance Information",
+  "acronym": "TVI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1018,
+      "name": "Trip Maximum Vehicle Speed",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "Highest vehicle speed reached since the last trip reset while engine speed is above zero and accelerator pedal position (APS) is above 0%."
+    },
+    {
+      "spn": 1019,
+      "name": "Trip Cruise Distance",
+      "startBit": 16,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Total distance driven since the last trip reset with the engine in the cruise hold state, excluding accelerator override time."
+    }
+  ]
+}

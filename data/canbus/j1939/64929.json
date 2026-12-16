@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64929,
+  "name": "Aftertreatment 1 Fuel Control 1",
+  "acronym": "AT1FC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3480,
+      "name": "Aftertreatment 1 Fuel Pressure 1",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "First fuel pressure measurement for the aftertreatment 1 system."
+    },
+    {
+      "spn": 3481,
+      "name": "Aftertreatment 1 Fuel Rate",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "L/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Rate of fuel delivery to aftertreatment 1 for regeneration."
+    },
+    {
+      "spn": 3479,
+      "name": "Aftertreatment 1 Fuel Pressure 1 Control",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Position that the controller commands the aftertreatment 1 fuel pressure control to hold. 0% is fully closed and 100% is fully open."
+    },
+    {
+      "spn": 4097,
+      "name": "Aftertreatment 1 Fuel Drain Actuator",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether the fuel drain actuator of aftertreatment 1 is on or off."
+    },
+    {
+      "spn": 3484,
+      "name": "Aftertreatment 1 Ignition",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether the ECM has energized the aftertreatment 1 ignition circuit."
+    },
+    {
+      "spn": 3483,
+      "name": "Aftertreatment 1 Regeneration Status",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether regeneration is active or inactive in aftertreatment 1."
+    },
+    {
+      "spn": 3482,
+      "name": "Aftertreatment 1 Fuel Enable Actuator",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "not active",
+        "1": "active",
+        "2": "reserved for SAE assignment",
+        "3": "Not available"
+      },
+      "description": "Whether the aftertreatment 1 fuel enable actuator is on or off."
+    },
+    {
+      "spn": 4301,
+      "name": "Aftertreatment 1 Fuel Injector 1 Heater Control",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Heating level the controller commands for the heater of fuel injector 1 in aftertreatment 1. 0% is off and 100% is maximum."
+    }
+  ]
+}

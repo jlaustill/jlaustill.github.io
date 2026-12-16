@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62244,
+  "name": "High Voltage Energy Storage Pack 25 Data 1",
+  "acronym": "HVESP25D1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17280,
+      "name": "HVESP25 Available Discharge Power"
+    },
+    {
+      "spn": 17281,
+      "name": "HVESP25 Available Charge Power"
+    },
+    {
+      "spn": 17282,
+      "name": "HVESP25 Voltage Level"
+    },
+    {
+      "spn": 17283,
+      "name": "HVESP25 Current"
+    }
+  ]
+}

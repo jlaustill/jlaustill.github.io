@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61726,
+  "name": "DC/DC Converter 3 Operating Status",
+  "acronym": "DCDC3OS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8950,
+      "name": "DC/DC 3 Operational Status"
+    },
+    {
+      "spn": 8951,
+      "name": "DC/DC 3 HVIL Status"
+    },
+    {
+      "spn": 8952,
+      "name": "DC/DC 3 Loadshed Request"
+    },
+    {
+      "spn": 8953,
+      "name": "DC/DC 3 Power Limit due to High Side Current"
+    },
+    {
+      "spn": 8954,
+      "name": "DC/DC 3 Power Limit due to Low Side Current"
+    },
+    {
+      "spn": 8955,
+      "name": "DC/DC 3 Power Limit due to High Side Voltage Minimum"
+    },
+    {
+      "spn": 8956,
+      "name": "DC/DC 3 Power Limit due to High Side Voltage Maximum"
+    },
+    {
+      "spn": 8957,
+      "name": "DC/DC 3 Power Limit due to Low Side Voltage Minimum"
+    },
+    {
+      "spn": 8958,
+      "name": "DC/DC 3 Power Limit due to Low Side Voltage Maximum"
+    },
+    {
+      "spn": 8959,
+      "name": "DC/DC 3 Power Limit due to Converter Temperature"
+    },
+    {
+      "spn": 8960,
+      "name": "DC/DC 3 Power Limit due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 8961,
+      "name": "DC/DC 3 Power Limit due to Power Electronics Temperature"
+    },
+    {
+      "spn": 8962,
+      "name": "DC/DC 3 Power Limit due to SLI Battery Terminal Voltage"
+    },
+    {
+      "spn": 8963,
+      "name": "DC/DC 3 Power Limit due to SLI Battery Terminal Current"
+    },
+    {
+      "spn": 8964,
+      "name": "DC/DC 3 Power Limit due to SLI Battery Terminal Temperature"
+    },
+    {
+      "spn": 8965,
+      "name": "DC/DC 3 Power Limit due to Undefined Reason"
+    },
+    {
+      "spn": 7965,
+      "name": "DC/DC 3 Operating Status Counter"
+    },
+    {
+      "spn": 7966,
+      "name": "DC/DC 3 Operating Status CRC"
+    }
+  ]
+}

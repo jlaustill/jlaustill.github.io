@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61722,
+  "name": "DC/DC Converter 2 Voltage and Current",
+  "acronym": "DCDC2VC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8911,
+      "name": "DC/DC 2 Low Side Voltage"
+    },
+    {
+      "spn": 8912,
+      "name": "DC/DC 2 Low Side Current"
+    },
+    {
+      "spn": 8913,
+      "name": "DC/DC 2 High Side Voltage"
+    },
+    {
+      "spn": 8914,
+      "name": "DC/DC 2 High Side Current"
+    }
+  ]
+}

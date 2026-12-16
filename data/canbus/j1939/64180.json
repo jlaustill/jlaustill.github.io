@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64180,
+  "name": "EV DC Charging Limits 1",
+  "acronym": "EVDCLIM1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13155,
+      "name": "Hybrid or EV DC Charging Voltage Maximum"
+    },
+    {
+      "spn": 13156,
+      "name": "Hybrid or EV DC Charging Current Maximum"
+    },
+    {
+      "spn": 13157,
+      "name": "Hybrid or EV DC Charging Power Maximum"
+    },
+    {
+      "spn": 13158,
+      "name": "Hybrid or EV requested Energy Transfer Type"
+    }
+  ]
+}

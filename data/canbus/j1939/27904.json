@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 27904,
+  "name": "Well Stimulation Pump System Configuration Command",
+  "acronym": "WSPT1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8860,
+      "name": "Well Stimulation Pump Gear Box Oil Pressure Low Threshold"
+    },
+    {
+      "spn": 8861,
+      "name": "Well Stimulation Pump Gear Box Oil Pressure High Threshold"
+    },
+    {
+      "spn": 8862,
+      "name": "Well Stimulation Pump Gear Box Oil Temperature Low Threshold"
+    },
+    {
+      "spn": 8863,
+      "name": "Well Stimulation Pump Gear Box Oil Temperature High Threshold"
+    },
+    {
+      "spn": 8864,
+      "name": "Well Stimulation Pump Suction Pressure Low Threshold"
+    },
+    {
+      "spn": 8865,
+      "name": "Well Stimulation Pump Suction Pressure High Threshold"
+    },
+    {
+      "spn": 8866,
+      "name": "Well Stimulation Pump Discharge Pressure High Threshold"
+    },
+    {
+      "spn": 8867,
+      "name": "Well Stimulation Pump Crankshaft Speed Low Threshold"
+    },
+    {
+      "spn": 8868,
+      "name": "Well Stimulation Pump Crankshaft Speed High Threshold"
+    },
+    {
+      "spn": 8869,
+      "name": "Well Stimulation Pump Rod Load High Threshold"
+    },
+    {
+      "spn": 8870,
+      "name": "Well Stimulation Pump Plunger Firing Order"
+    }
+  ]
+}

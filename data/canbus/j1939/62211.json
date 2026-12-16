@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62211,
+  "name": "High Voltage Energy Storage Pack 22 Data 10",
+  "acronym": "HVESP22D10",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16948,
+      "name": "HVESP22 Highest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 16949,
+      "name": "HVESP22 Highest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 16950,
+      "name": "HVESP22 Lowest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 16951,
+      "name": "HVESP22 Lowest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 16952,
+      "name": "HVESP22 High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 16953,
+      "name": "HVESP22 High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

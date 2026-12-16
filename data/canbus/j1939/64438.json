@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64438,
+  "name": "Aftertreatment 1 Outlet Gas 4",
+  "acronym": "AT1OG4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9178,
+      "name": "Aftertreatment 1 Outlet Oxygen Pumping Current"
+    },
+    {
+      "spn": 12908,
+      "name": "Aftertreatment 1 Outlet NOx Sensor Protection Air Pressure (Absolute)"
+    }
+  ]
+}

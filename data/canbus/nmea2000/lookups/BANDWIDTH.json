@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "BANDWIDTH",
+  "kind": "states",
+  "values": {
+    "0": "Default",
+    "1": "12.5 kHz"
+  }
+}

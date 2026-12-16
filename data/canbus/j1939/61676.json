@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61676,
+  "name": "Aftertreatment 2 Outlet Gas 3",
+  "acronym": "AT2OG3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7682,
+      "name": "Aftertreatment 2 Outlet NOx 2"
+    },
+    {
+      "spn": 7683,
+      "name": "Aftertreatment 2 Outlet Percent Oxygen 2"
+    },
+    {
+      "spn": 7684,
+      "name": "Aftertreatment 2 Outlet Gas Sensor 2 Power In Range"
+    },
+    {
+      "spn": 7685,
+      "name": "Aftertreatment 2 Outlet Gas Sensor 2 at Temperature"
+    },
+    {
+      "spn": 7686,
+      "name": "Aftertreatment 2 Outlet NOx  2 Reading Stable"
+    },
+    {
+      "spn": 7687,
+      "name": "Aftertreatment 2 Outlet Wide-Range Percent Oxygen 2 Reading Stable"
+    },
+    {
+      "spn": 7688,
+      "name": "Aftertreatment 2 Outlet Gas Sensor 2 Heater Preliminary FMI"
+    },
+    {
+      "spn": 7689,
+      "name": "Aftertreatment 2 Outlet Gas Sensor 2 Heater Control"
+    },
+    {
+      "spn": 7690,
+      "name": "Aftertreatment 2 Outlet NOx Sensor 2 Preliminary FMI"
+    },
+    {
+      "spn": 7691,
+      "name": "Aftertreatment 2 Outlet NOx Sensor 2 Self-diagnosis Status"
+    },
+    {
+      "spn": 7692,
+      "name": "Aftertreatment 2 Outlet Oxygen Sensor 2 Preliminary FMI"
+    }
+  ]
+}

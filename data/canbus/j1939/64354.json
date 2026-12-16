@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64354,
+  "name": "Vehicle Fire Suppression System Module 4 Auxiliary Data",
+  "acronym": "VFSSM4AUX",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10965,
+      "name": "VFSS Module 4 Heat Zone 1 Data"
+    },
+    {
+      "spn": 10966,
+      "name": "VFSS Module 4 Heat Zone 2 Data"
+    },
+    {
+      "spn": 10967,
+      "name": "VFSS Module 4 Release Zone 1 Data"
+    },
+    {
+      "spn": 10968,
+      "name": "VFSS Module 4 Release Zone 2 Data"
+    },
+    {
+      "spn": 10969,
+      "name": "VFSS Module 4 Pressure Switch 1 Data"
+    },
+    {
+      "spn": 10970,
+      "name": "VFSS Module 4 Pressure Switch 2 Data"
+    },
+    {
+      "spn": 10971,
+      "name": "VFSS Module 4 Primary Power Voltage"
+    },
+    {
+      "spn": 10972,
+      "name": "VFSS Module 4 Secondary Power Voltage"
+    }
+  ]
+}

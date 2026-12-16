@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64950,
+  "name": "SPN Support",
+  "acronym": "DM24",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3297,
+      "name": "SPN Supported"
+    },
+    {
+      "spn": 4100,
+      "name": "Supported in Expanded Freeze Frame (e.g., DM25)"
+    },
+    {
+      "spn": 4101,
+      "name": "Supported in Data Stream"
+    },
+    {
+      "spn": 4102,
+      "name": "Supported in Scaled Test Results (e.g., DM30)"
+    },
+    {
+      "spn": 4103,
+      "name": "SPN Data Length"
+    },
+    {
+      "spn": 8557,
+      "name": "Supported in Rationality Fault SPN Data Value"
+    }
+  ]
+}

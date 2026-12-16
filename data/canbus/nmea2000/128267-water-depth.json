@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 128267,
+  "id": "waterDepth",
+  "name": "Water Depth",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Depth",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 42949672.92,
+      "description": "Depth below the transducer."
+    },
+    {
+      "name": "Offset",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -32.767,
+      "max": 32.764,
+      "description": "Distance from the transducer to the surface (positive) or to the keel (negative)."
+    },
+    {
+      "name": "Range",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 10,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 2520,
+      "description": "Maximum measurement range."
+    }
+  ]
+}

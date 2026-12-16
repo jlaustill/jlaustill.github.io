@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64059,
+  "name": "Electric PTO 1 Information",
+  "acronym": "EPTO1I",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22154,
+      "name": "ePTO 1 Current Limit"
+    },
+    {
+      "spn": 22155,
+      "name": "ePTO 1 Current"
+    },
+    {
+      "spn": 22156,
+      "name": "ePTO 1 Voltage"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61828,
+  "name": "Motor/Generator 1 Inverter Limits Active DC Side",
+  "acronym": "MG1ILADC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10212,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side Voltage Maximum"
+    },
+    {
+      "spn": 10213,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side Voltage Minimum"
+    },
+    {
+      "spn": 10214,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side Current Maximum"
+    },
+    {
+      "spn": 10215,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side Current Minimum"
+    },
+    {
+      "spn": 10210,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side CRC"
+    },
+    {
+      "spn": 10211,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side Counter"
+    }
+  ]
+}

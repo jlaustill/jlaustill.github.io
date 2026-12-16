@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61467,
+  "name": "General Purpose Message #1/7",
+  "acronym": "GPM17",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11992-3",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

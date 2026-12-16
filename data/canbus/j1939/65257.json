@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65257,
+  "name": "Fuel Consumption (Liquid)",
+  "acronym": "LFC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 182,
+      "name": "Engine Trip Fuel",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Fuel consumed during all or part of a journey. SPN 5053 gives the same value with a different resolution."
+    },
+    {
+      "spn": 250,
+      "name": "Engine Total Fuel Used",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Accumulated fuel used during vehicle operation. SPN 5054 gives the same value with a different resolution."
+    }
+  ]
+}

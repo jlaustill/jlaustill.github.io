@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64061,
+  "name": "Gaseous Fuel Supply Pressure 3",
+  "acronym": "GFSP3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21843,
+      "name": "Engine Gaseous Fuel 2 Supply Pressure 1"
+    },
+    {
+      "spn": 21844,
+      "name": "Engine Gaseous Fuel 1 Supply Pressure Regulator Outlet Pressure"
+    },
+    {
+      "spn": 21845,
+      "name": "Engine Gaseous Fuel 2 Supply Pressure Regulator Outlet Pressure"
+    },
+    {
+      "spn": 21846,
+      "name": "Engine Gaseous Fuel 1 Supply Pressure Regulator Position"
+    },
+    {
+      "spn": 21847,
+      "name": "Engine Gaseous Fuel 2 Supply Pressure Regulator Position"
+    }
+  ]
+}

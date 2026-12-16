@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64574,
+  "name": "Heat Exchanger Debris Purge Information",
+  "acronym": "HEDPI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7035,
+      "name": "Heat Exchanger Debris Purge Status"
+    },
+    {
+      "spn": 7036,
+      "name": "Heat Exchanger Debris Purge Approaching"
+    }
+  ]
+}

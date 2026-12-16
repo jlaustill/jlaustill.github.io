@@ -1,0 +1,239 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61443,
+  "name": "Electronic Engine Controller 2",
+  "acronym": "EEC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "50 msec (preferred) or Engine Speed Dependent (if required by application)",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 558,
+      "name": "Accelerator Pedal 1 Low Idle Switch",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Accelerator pedal 1 not in low idle condition",
+        "1": "Accelerator pedal 1 in low idle condition",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State of the accelerator pedal 1 low idle switch, as defined in SAE J1843."
+    },
+    {
+      "spn": 559,
+      "name": "Accelerator Pedal Kickdown Switch",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Kickdown passive",
+        "1": "Kickdown active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the accelerator pedal kickdown switch is open or closed. SAE J1843 defines the kickdown switch."
+    },
+    {
+      "spn": 1437,
+      "name": "Road Speed Limit Status",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Status of the system that limits maximum vehicle speed: active or not active. The values 00 = active and 01 = not active are intentional. They are inconsistent with other J1939 status parameters but are not typographical errors, and implementations must use them as stated.",
+      "states": {
+        "0": "Active",
+        "1": "Not active",
+        "2": "Error",
+        "3": "Not available"
+      }
+    },
+    {
+      "spn": 2970,
+      "name": "Accelerator Pedal 2 Low Idle Switch",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Accelerator pedal 2 not in low idle condition",
+        "1": "Accelerator pedal 2 in low idle condition",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "State of the low idle switch on accelerator pedal 2. The low idle switch itself is defined in SAE J1843. Values: 00 pedal 2 not in low idle condition; 01 pedal 2 in low idle condition; 10 error; 11 not available. The same switch for pedal 1 is SPN 558 and for pedal 3 is SPN 2971."
+    },
+    {
+      "spn": 91,
+      "name": "Accelerator Pedal Position 1",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the primary analog input device that requests engine speed or torque (for example an accelerator pedal or throttle lever), as a ratio of its actual position to its maximum position. Meant as the primary accelerator control within an application. An application with a single accelerator control uses SPN 91. On-highway vehicles typically use the operator's accelerator pedal here. The value feeds powertrain demand and also gives transmission and ASR algorithms advance notice of driver actions. In marine applications this is typically the operator's throttle lever. Where a low idle validation switch accompanies accelerator pedal position 1, that switch is Accelerator Pedal Low Idle Switch 1 (SPN 558). SPNs 29 and 974 give additional accelerator position parameters, and SPN 28 is an extra diagnostic SPN for accelerator position."
+    },
+    {
+      "spn": 92,
+      "name": "Engine Percent Load At Current Speed",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Ratio of actual engine percent torque (indicated) to the maximum indicated torque available at the current engine speed. The value is clipped to zero torque during engine braking."
+    },
+    {
+      "spn": 974,
+      "name": "Remote Accelerator Pedal Position",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the remote analog input device that requests engine speed or torque (for example an accelerator pedal or throttle lever), as a ratio of actual position to maximum position. In on-highway vehicles it could be an accelerator control located outside the driver's cab, or an accelerator operated by a hand lever from the operator's seat. SPN 969 is the Remote Accelerator Enable Switch, which enables remote accelerator operation. SPNs 29 and 91 give additional accelerator position parameters. A vehicle with only one accelerator position uses SPN 91. SPN 28 is an extra diagnostic SPN for accelerator position."
+    },
+    {
+      "spn": 29,
+      "name": "Accelerator Pedal Position 2",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the second analog input device that requests engine speed or torque, for example an accelerator pedal or throttle lever, as a ratio of its actual position to its maximum position. Meant as the secondary accelerator control within an application. An application with a single accelerator control uses SPN 91. In marine applications this is typically the operator's second throttle lever. Where a low idle validation switch accompanies accelerator pedal position 2, that switch is Accelerator Pedal Low Idle Switch 2 (SPN 2970). SPNs 91 and 974 cover additional accelerator position parameters."
+    },
+    {
+      "spn": 2979,
+      "name": "Vehicle Acceleration Rate Limit Status",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Limit not active",
+        "1": "Limit active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Status (active or not active) of the system that limits maximum forward vehicle acceleration. Emission control limits, such as engine exhaust smoke control, are excluded and do not count as part of this function."
+    },
+    {
+      "spn": 5021,
+      "name": "Momentary Engine Maximum Power Enable Feedback",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "disabled",
+        "1": "supported",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Momentary request for Engine Maximum Power Enable, giving feedback on feature support."
+    },
+    {
+      "spn": 5399,
+      "name": "DPF Thermal Management Active",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "DPF Thermal Management is not active",
+        "1": "DPF Thermal Management is active",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Indicates that exhaust temperatures are raised for regeneration of the diesel particulate filter aftertreatment system, or in preparation for that regeneration."
+    },
+    {
+      "spn": 5400,
+      "name": "SCR Thermal Management Active",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "SCR Thermal Management is not active",
+        "1": "SCR Thermal Management is active",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Indicates that exhaust temperatures are raised for regeneration of the SCR aftertreatment system, or in preparation for that regeneration."
+    },
+    {
+      "spn": 3357,
+      "name": "Actual Maximum Available Engine - Percent Torque",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Largest torque the engine can deliver immediately, expressed in percent of the reference engine torque (SPN 544). It accounts for every engine torque derate that could be active in the system, such as air fuel ratio control (AFC) and noise control. Unlike the percent torque points 1 to 5 in the engine configuration map, it reflects all dynamic internal inputs such as AFC and is refreshed every 50 ms."
+    },
+    {
+      "spn": 5398,
+      "name": "Estimated Pumping - Percent Torque",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Calculated torque estimating the torque loss caused by the engine air handling system. The value is included in SPN 514 (Nominal Friction - Percent Torque). It is sent as a percent of reference engine torque (from the engine configuration message, PGN 65251)."
+    }
+  ]
+}

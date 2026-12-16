@@ -1,0 +1,244 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61453,
+  "name": "Land Leveling System Operational Information",
+  "acronym": "LOI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3156,
+      "name": "Blade Control Mode Switch",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No button pressed",
+        "1": "Mode button pressed",
+        "2": "Manual button pressed",
+        "3": "Automatic button pressed",
+        "4-13": "Reserved",
+        "14": "Error indicator",
+        "15": "Not installed"
+      },
+      "description": "Blade control mode switch state that the user has set for the land leveling system. The value follows the current switch state, whatever switch type is used. It is for systems that use a single parameter to control blade movement (elevation). Systems that use two independent parameters for blade position, for example one blade edge at constant elevation and the other at constant blade angle, use parameters specific to that case. Only one state is active at a time. Reporting by switch type: a two-state toggle button reports 0010 (manual) or 0011 (auto) at all times. A momentary rocker switch or a momentary button pair reports 0000 when idle, 0010 while manual is pressed and 0011 while auto is pressed, and returns to 0000 on release. A momentary single button reports 0000 when idle and 0001 while pressed. The receiving controller tracks whether the blade is in auto or manual and switches to the opposite mode on each 0001. The switch state is read either from the direct analog switch input or by a secondary control that reads the analog input and relays it on the data link. The parameter gives other controls the actual switch state, and other systems with automated blade controls can use it because it is a measured switch value."
+    },
+    {
+      "spn": 3157,
+      "name": "Desired Grade Offset Switch",
+      "startBit": 4,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No button pressed",
+        "1": "Increment button pressed",
+        "2": "Decrement button pressed",
+        "3-13": "Reserved",
+        "14": "Error indicator",
+        "15": "Not installed"
+      },
+      "description": "Grade offset switch state set by the user on the land leveling system. The desired grade offset is the vertical distance from a given elevation reference point down to the bottom edge of the blade. The parameter suits systems that move the blade by elevation offset alone. Systems with two independent blade position parameters (for example, one edge held at constant elevation and the other at constant angle) use parameters designed for that case. Only one state is active at a time. Two switch types are covered: a momentary rocker switch and a momentary contact button pair. In both, the idle position is no button pressed. Pressing increment or decrement reports that state, and releasing returns to no button pressed. The switch state is read either from the direct analog switch input, or by a secondary control that reads the analog input and relays it over the data link. The parameter supplies other controls with the real switch state, and other systems with automated blade controls can use it because it is a measured switch value."
+    },
+    {
+      "spn": 3158,
+      "name": "Blade Auto Mode Command",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Auto Allowed",
+        "1": "Activity Allows Auto (operator must be detected before auto is allowed)",
+        "2": "Suspend Auto (auto mode temporarily suspended)",
+        "3": "Service Mode (auto allowed only during service modes)",
+        "4": "Auto Not Allowed",
+        "5-13": "Reserved",
+        "14": "Error indicator",
+        "15": "Not Supported"
+      },
+      "description": "Command from another controller to the primary control system of the land leveling system, naming the auto control mode that controller thinks fits best given the information it has. In automatic mode, the blade adjusts its position at the blade center to hold a desired grade offset. Only one state is active at a time. Auto Allowed: auto mode is permitted (the auto button was pushed, or the system came straight back from Suspend Auto). Activity Allows Auto: the sender lacks enough information to clearly permit or forbid auto mode, so auto mode is allowed only when the primary control system itself senses an operator, for instance through direct input to it. Without detected activity, auto mode is not allowed. Example: the sender has seen no operator activity but knows other sources of operator activity may exist. Suspend Auto: auto mode is temporarily disallowed, and the primary control system goes back to its earlier state (auto or manual) once the suspension ends. Service Mode: auto mode is allowed only for special services such as calibration. Auto Not Allowed: auto mode is forbidden in every case. The sender knows it cannot see everything the primary controller sees, and it may hold information the primary controller does not, such as parking brake status. In the Activity Allows Auto case, the sender knows the land leveling system has an extra display with switches and buttons that can help show whether an operator is present."
+    },
+    {
+      "spn": 3334,
+      "name": "Left Blade Control Mode Operator Control",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No change",
+        "1": "Momentary operator control request",
+        "2": "Manual operator control request",
+        "3": "Automatic operator control request",
+        "4-11": "Not defined in source",
+        "12-13": "Reserved",
+        "14": "Error indicator",
+        "15": "Not installed"
+      },
+      "description": "Left blade control mode operator control state set by the user for the land leveling system. The value follows the current operator control state for the left edge of the blade, and it sets the control mode (auto or manual) for the left side. On this system, the left and right sides of the blade adjust independently, either to change elevation from a given reference point or to change the blade angle (blade tilt, also called cross slope), depending on what the operator requests. The parameter is for systems that control the blade with two parameters (right and left). Systems that use one parameter for blade position, namely elevation, use the Blade Control Mode Switch parameter instead. Only one state is active at a time. Four switch types are covered. A two-state toggle button always sits in the manual or the auto position, and reports a manual or automatic request. A momentary rocker switch rests at no button pressed (no change), can be pressed to manual or to auto, and returns to rest on release. A momentary contact button pair works the same way, with separate manual and auto buttons. A single momentary contact button is pressed once to toggle: the receiving controller tracks whether the blade is in auto or manual, so one press from manual switches to auto, and the next press returns the blade to manual. Reading both manual and auto as pressed at once is an invalid input and reports Error Indicator. The state can be read in two ways: directly from the operator control input, or by a secondary control that reads that input and relays it over the data link. The parameter gives other controls the actual operator control state, and other systems with automated blade controls can use it because it is an actual operator control value.",
+      "note": "The source marks only the binary values 1100 and 1101 as reserved and gives no meaning for 0100 through 1011, so that range is left undefined instead of being labelled Reserved."
+    },
+    {
+      "spn": 3335,
+      "name": "Right Blade Control Mode Operator Control",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No change",
+        "1": "Momentary operator control request",
+        "2": "Manual operator control request",
+        "3": "Automatic operator control request",
+        "4-13": "Reserved",
+        "14": "Error indicator",
+        "15": "Not installed"
+      },
+      "description": "Blade control mode operator control state set by the user for the land leveling system. The parameter sets the control mode (auto or manual) of the blade. On this system, the two sides of the blade adjust independently, either to change elevation from a given reference point or to change the blade angle (blade tilt, also called cross slope), depending on what the operator requests. The parameter is for systems that control the blade with two parameters (right and left). Systems that use one parameter for blade position, namely elevation, use the Blade Control Mode Switch parameter instead. Only one state is active at a time. Four switch types are covered. A two-state toggle button always sits in the manual or the auto position, and reports a manual or automatic request. A momentary rocker switch rests at no button pressed (no change), can be pressed to manual or to auto, and returns to rest on release. A momentary contact button pair works the same way, with separate manual and auto buttons. A single momentary contact button is pressed once to toggle: the receiving controller tracks whether the blade is in auto or manual, so one press from manual switches to auto, and the next press returns the blade to manual. Reading both manual and auto as pressed at once is an invalid input and reports Error Indicator. The state can be read in two ways: directly from the operator control input, or by a secondary control that reads that input and relays it over the data link. The parameter gives other controls the actual operator control state, and other systems with automated blade controls can use it because it is an actual operator control value.",
+      "note": "This is the right blade signal, but the source text says the state correlates to the left edge of the blade and sets the mode for the left side. The description leaves out the side to avoid picking one."
+    },
+    {
+      "spn": 3336,
+      "name": "Left Desired Blade Offset Operator Control",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No Operator Control Request",
+        "1": "Increment Operator Control Request",
+        "2": "Decrement Operator Control Request",
+        "3-13": "Reserved",
+        "14": "Error indicator",
+        "15": "Not installed"
+      },
+      "description": "Operator control state for the left blade offset, as set by the user on the land leveling system. The left desired blade offset is the distance from a reference point to the lower left edge of the blade. It is used only when the land leveling control mode is auto. The parameter adjusts the elevation from a given reference point, or the blade angle (blade tilt, also called cross slope), depending on what the operator requests for the left side of the blade. It is for systems that control the blade with two parameters (left and right). Systems that use one parameter for blade position, namely elevation, use the Desired Blade Offset Switch parameter instead. Only one state is active at a time. Two switch types are covered. A momentary rocker switch rests in a neutral position with no button pressed, can be pressed to increment or to decrement, and returns to neutral on release. A momentary contact button pair behaves the same way, with separate increment and decrement buttons. Reading increment and decrement together is an invalid input and reports Error Indicator. The state can be read in two ways: directly from the operator control input, or by a secondary control that reads that input and relays it over the data link. The parameter gives other controls the actual operator control state, and other systems with automated blade controls can use it because it is an actual operator control value."
+    },
+    {
+      "spn": 3337,
+      "name": "Right Desired Blade Offset Operator Control",
+      "startBit": 24,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No Operator Control Request",
+        "1": "Increment Operator Control Request",
+        "2": "Decrement Operator Control Request",
+        "3-13": "Reserved",
+        "14": "Error indicator",
+        "15": "Not installed"
+      },
+      "description": "Operator control state for the blade offset, as set by the user on the land leveling system. The right desired blade offset is the distance from a reference point to the lower right edge of the blade. It is used only when the land leveling control mode is auto. The parameter adjusts the elevation from a given reference point, or the blade angle (blade tilt, also called cross slope), depending on what the operator requests. It is for systems that control the blade with two parameters (left and right). Systems that use one parameter for blade position, namely elevation, use the Desired Blade Offset Switch parameter instead. Only one state is active at a time. Two switch types are covered. A momentary rocker switch rests in a neutral position with no button pressed, can be pressed to increment or to decrement, and returns to neutral on release. A momentary contact button pair behaves the same way, with separate increment and decrement buttons. Reading increment and decrement together is an invalid input and reports Error Indicator. The state can be read in two ways: directly from the operator control input, or by a secondary control that reads that input and relays it over the data link. The parameter gives other controls the actual operator control state, and other systems with automated blade controls can use it because it is an actual operator control value.",
+      "note": "This is the right blade signal, but the source text says the adjustment applies to the left side of the blade. The description leaves out that side to avoid picking one."
+    },
+    {
+      "spn": 3338,
+      "name": "Side-shift Blade Control Mode Operator Control",
+      "startBit": 28,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No request",
+        "1": "Increment request",
+        "2": "Decrement request",
+        "3-13": "Reserved",
+        "14": "Error",
+        "15": "Not installed"
+      },
+      "description": "Side-shift offset operator control state chosen by the user for the land leveling system. An implement moving in a side-shift direction travels sideways, usually along its long axis. The desired side-shift offset is the distance from a chosen vertical reference point to the blade center. Only one state is active at a time. The state reported depends on the switch type in use. A momentary rocker switch rests in a neutral position with no button pressed; the user presses it to the increment position or the decrement position, and it springs back to neutral on release. A momentary contact button pair works the same way: no button pressed is the default, and the increment and decrement buttons each return to that default on release. Values: 0000 no operator control request (neutral or no button pressed); 0001 increment request (increment button pressed); 0010 decrement request (decrement button pressed); 0011 to 1101 reserved; 1110 error; 1111 not installed. Only one state is active at a time. The same codes apply to a momentary rocker switch and a pair of momentary buttons. Both rest at no request and return to it when released.",
+      "note": "The source text is cut off after the rocker switch explanation (Neutral position = ), so the value definitions are missing."
+    },
+    {
+      "spn": 3339,
+      "name": "Side-shift Desired Blade Offset Operator Control",
+      "startBit": 32,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No operator control request",
+        "1": "Momentary operator control request",
+        "2": "Manual operator control request",
+        "3": "Automatic operator control request",
+        "4-13": "Reserved",
+        "14": "Error",
+        "15": "Not installed"
+      },
+      "description": "Side-shift blade control mode operator control state set by the user for a land leveling system. Side-shift movement of an implement is side to side, usually along its longitudinal axis. The value matches the current operator control state. Only one state is active at a time. The reported value depends on the switch type. A two-state toggle button is always in the manual or auto position and reports 2 (manual) or 3 (automatic). A momentary rocker switch or a momentary button pair reports 0 (no request) when nothing is pressed, 2 when manual is pressed, and 3 when auto is pressed. A momentary single button reports 0 when not pressed and 1 when pressed. The receiving controller tracks whether the blade is in auto or manual mode, so each press of a single button changes the mode to the other one."
+    },
+    {
+      "spn": 5405,
+      "name": "Set Elevation Sensor #1 Reference Elevation",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Do not Set Reference Elevation",
+        "1": "Set Reference Elevation",
+        "2": "Reserved",
+        "3": "Don't Care / Take No Action"
+      },
+      "description": "Command from a display or other external device (for example a remote switch) telling the land leveling system controller to set the reference elevation from the data received from the corresponding land leveling sensor."
+    },
+    {
+      "spn": 5406,
+      "name": "Set Elevation Sensor #2 Reference Elevation",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Do not Set Reference Elevation",
+        "1": "Set Reference Elevation",
+        "2": "Reserved",
+        "3": "Don't Care / Take No Action"
+      },
+      "description": "Command from a display or other external device (for example a remote switch) telling the land leveling system controller to set the reference elevation from the data received from the corresponding land leveling sensor."
+    }
+  ]
+}

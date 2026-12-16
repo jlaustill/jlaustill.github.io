@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65107,
+  "name": "Retarder Continuous Torque & Speed Limit",
+  "acronym": "RTC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "5s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1776,
+      "name": "Low Limit Threshold for Maximum RPM from Retarder",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Lowest allowed value for the retarder maximum continuous speed."
+    },
+    {
+      "spn": 1777,
+      "name": "High Limit Threshold for Minimum Continuous RPM from Retarder",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Highest allowed value for the retarder minimum continuous speed."
+    },
+    {
+      "spn": 1778,
+      "name": "Low Limit Threshold for Maximum Torque from Retarder",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Lowest allowed value for the retarder maximum continuous torque."
+    },
+    {
+      "spn": 1779,
+      "name": "High Limit Threshold for Minimum Continuous Torque from Retarder",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Highest allowed value for the retarder minimum continuous torque."
+    },
+    {
+      "spn": 1780,
+      "name": "Maximum Continuous Retarder Speed",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Limit currently applied to the maximum continuous retarder RPM."
+    },
+    {
+      "spn": 1781,
+      "name": "Minimum Continuous Retarder Speed",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 32,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8000,
+      "description": "Limit currently applied to the minimum continuous retarder RPM."
+    },
+    {
+      "spn": 1782,
+      "name": "Maximum Continuous Retarder Torque",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Limit currently applied to the maximum continuous retarder torque."
+    },
+    {
+      "spn": 1783,
+      "name": "Minimum Continuous Retarder Torque",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Limit currently applied to the minimum continuous retarder torque."
+    }
+  ]
+}

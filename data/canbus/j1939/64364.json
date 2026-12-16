@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64364,
+  "name": "Motor/Generator 2 Inverter Reference 1",
+  "acronym": "MG2IR1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10234,
+      "name": "Motor/Generator 2 Inverter Reference 1 CRC"
+    },
+    {
+      "spn": 10235,
+      "name": "Motor/Generator 2 Inverter Reference 1 Counter"
+    },
+    {
+      "spn": 10236,
+      "name": "Motor/Generator 2 Inverter Reference Torque"
+    },
+    {
+      "spn": 10237,
+      "name": "Motor/Generator 2 Inverter Reference Speed"
+    },
+    {
+      "spn": 10238,
+      "name": "Motor/Generator 2 Inverter Reference Power"
+    }
+  ]
+}

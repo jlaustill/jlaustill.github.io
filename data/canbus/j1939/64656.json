@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64656,
+  "name": "Engine Fuel Injector Metering Rail Pressure Information 1",
+  "acronym": "EFIMRPI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6589,
+      "name": "Engine Fuel 1 Injector Metering Rail 1 Pressure 1"
+    },
+    {
+      "spn": 6590,
+      "name": "Engine Fuel 1 Injector Metering Rail 1 Pressure 2"
+    },
+    {
+      "spn": 6591,
+      "name": "Engine Fuel 1 Injector Metering Rail 2 Pressure 1"
+    },
+    {
+      "spn": 6592,
+      "name": "Engine Fuel 1 Injector Metering Rail 2 Pressure 2"
+    }
+  ]
+}

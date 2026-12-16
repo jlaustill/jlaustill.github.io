@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65106,
+  "name": "Vehicle Electrical Power #3",
+  "acronym": "VEP3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1795,
+      "name": "Alternator Current (High Range/Resolution)",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": -1600,
+      "unit": "A",
+      "min": -1600,
+      "max": 1612.75,
+      "description": "Electrical current delivered by the alternator of the main vehicle. SPN 115, Alternator Current, offers a lower range and resolution."
+    },
+    {
+      "spn": 2579,
+      "name": "Net Battery Current (High Range/Resolution)",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": -1600,
+      "unit": "A",
+      "min": -1600,
+      "max": 1612.75,
+      "description": "Net electrical current flowing into or out of the battery or batteries. This is the high-range, high-resolution version of SPN 114, Net Battery Current."
+    }
+  ]
+}

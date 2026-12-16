@@ -1,0 +1,576 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65088,
+  "name": "Lighting Data",
+  "acronym": "LD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "As requested.",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2404,
+      "name": "Running Light",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the vehicle running lights."
+    },
+    {
+      "spn": 2352,
+      "name": "Alternate Beam Head Light Data",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor alternate beam headlights."
+    },
+    {
+      "spn": 2350,
+      "name": "Low Beam Head Light Data",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor low beam headlights."
+    },
+    {
+      "spn": 2348,
+      "name": "High Beam Head Light Data",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor high beam headlights."
+    },
+    {
+      "spn": 2388,
+      "name": "Tractor Front Fog Lights",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor front fog lights."
+    },
+    {
+      "spn": 2386,
+      "name": "Rotating Beacon Light",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the beacon light on the tractor or on attached implements."
+    },
+    {
+      "spn": 2370,
+      "name": "Right Turn Signal Lights",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the right turn signal lights on the tractor and attached implements."
+    },
+    {
+      "spn": 2368,
+      "name": "Left Turn Signal Lights",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the left turn signal lights on the tractor and attached implements."
+    },
+    {
+      "spn": 2392,
+      "name": "Back Up Light and Alarm Horn",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the back up lights and the associated alarm, if any."
+    },
+    {
+      "spn": 2376,
+      "name": "Center Stop Light",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the center stop lights on the tractor and attached implements."
+    },
+    {
+      "spn": 2374,
+      "name": "Right Stop Light",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the right stop lights on the tractor and attached implements."
+    },
+    {
+      "spn": 2372,
+      "name": "Left Stop Light",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the left stop lights on the tractor and attached implements."
+    },
+    {
+      "spn": 2384,
+      "name": "Implement Clearance Light",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the high-mounted clearance lights on an attached implement."
+    },
+    {
+      "spn": 2382,
+      "name": "Tractor Clearance Light",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor high-mounted clearance and center ID lights."
+    },
+    {
+      "spn": 2380,
+      "name": "Implement Marker Light",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the marker lights on an attached implement, covering instrument and switch backlights, license plate lights, side running lights, rear tail lights and front position lights."
+    },
+    {
+      "spn": 2378,
+      "name": "Tractor Marker Light",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the marker lights on the tractor and attached implement, covering instrument and switch backlights, license plate lights, side running lights, rear tail lights and front position lights."
+    },
+    {
+      "spn": 2390,
+      "name": "Rear Fog Lights",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the rear fog lights of the tractor, the implement, or both."
+    },
+    {
+      "spn": 2358,
+      "name": "Tractor Underside Mounted Work Lights",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor underside-mounted work lights."
+    },
+    {
+      "spn": 2360,
+      "name": "Tractor Rear Low Mounted Work Lights",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor rear low-mounted work lights."
+    },
+    {
+      "spn": 2362,
+      "name": "Tractor Rear High Mounted Work Lights",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor rear high-mounted work lights."
+    },
+    {
+      "spn": 2364,
+      "name": "Tractor Side Low Mounted Work Lights",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor side low-mounted work lights."
+    },
+    {
+      "spn": 2366,
+      "name": "Tractor Side High Mounted Work Lights",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor side high-mounted work lights."
+    },
+    {
+      "spn": 2354,
+      "name": "Tractor Front Low Mounted Work Lights",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor front low-mounted work lights."
+    },
+    {
+      "spn": 2356,
+      "name": "Tractor Front High Mounted Work Lights",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the tractor front high-mounted work lights."
+    },
+    {
+      "spn": 2398,
+      "name": "Implement OEM Option 2 Light",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of implement OEM option light 2."
+    },
+    {
+      "spn": 2396,
+      "name": "Implement OEM Option 1 Light",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of implement OEM option light 1."
+    },
+    {
+      "spn": 2407,
+      "name": "Implement Right Facing Work Light",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the implement-mounted work lights that illuminate the area beyond the right end of the implement."
+    },
+    {
+      "spn": 2598,
+      "name": "Implement Left Forward Work Light",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activate",
+        "1": "Activate",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the implement-mounted work lights that illuminate the forward left end of the implement.",
+      "note": "The matching command (beyond the left end of the implement) and this measurement (forward left end) describe the lit area differently in the source."
+    },
+    {
+      "spn": 2402,
+      "name": "Implement Right Forward Work Light",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the forward-facing work lights at the right end of the implement."
+    },
+    {
+      "spn": 2400,
+      "name": "Implement Left Facing Work Light",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the left-facing work lights at the left end of the implement."
+    },
+    {
+      "spn": 2394,
+      "name": "Implement Rear Work Light",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "De-activated",
+        "1": "Activated",
+        "2": "Fault Detected",
+        "3": "Not available"
+      },
+      "description": "Measured state of the implement rear work lamps."
+    }
+  ]
+}

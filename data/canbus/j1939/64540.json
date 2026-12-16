@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64540,
+  "name": "Refrigeration Compartment Information 1",
+  "acronym": "RCI1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3320,
+      "name": "Refrigerated Compartment Position"
+    },
+    {
+      "spn": 3321,
+      "name": "Refrigerated Compartment ID"
+    },
+    {
+      "spn": 3449,
+      "name": "Refrigerated Compartment Humidity"
+    },
+    {
+      "spn": 3450,
+      "name": "Refrigerated Compartment Temperature"
+    }
+  ]
+}

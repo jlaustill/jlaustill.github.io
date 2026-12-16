@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61801,
+  "name": "Engine Cylinder 17 Combustion Timing",
+  "acronym": "ECCT17",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10001,
+      "name": "Engine Cylinder 17 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 10002,
+      "name": "Engine Cylinder 17 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 10003,
+      "name": "Engine Cylinder 17 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 10004,
+      "name": "Engine Cylinder 17 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

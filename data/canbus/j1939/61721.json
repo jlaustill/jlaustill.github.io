@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61721,
+  "name": "DC/DC Converter 2 Operating Status",
+  "acronym": "DCDC2OS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8899,
+      "name": "DC/DC 2 Power Limit due to Low Side Current"
+    },
+    {
+      "spn": 8900,
+      "name": "DC/DC 2 Power Limit due to High Side Voltage Minimum"
+    },
+    {
+      "spn": 8901,
+      "name": "DC/DC 2 Power Limit due to High Side Voltage Maximum"
+    },
+    {
+      "spn": 8902,
+      "name": "DC/DC 2 Power Limit due to Low Side Voltage Minimum"
+    },
+    {
+      "spn": 8903,
+      "name": "DC/DC 2 Power Limit due to Low Side Voltage Maximum"
+    },
+    {
+      "spn": 8904,
+      "name": "DC/DC 2 Power Limit due to Converter Temperature"
+    },
+    {
+      "spn": 8905,
+      "name": "DC/DC 2 Power Limit due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 8906,
+      "name": "DC/DC 2 Power Limit due to Power Electronics Temperature"
+    },
+    {
+      "spn": 8907,
+      "name": "DC/DC 2 Power Limit due to SLI Battery Terminal Voltage"
+    },
+    {
+      "spn": 8908,
+      "name": "DC/DC 2 Power Limit due to SLI Battery Terminal Current"
+    },
+    {
+      "spn": 8909,
+      "name": "DC/DC 2 Power Limit due to SLI Battery Terminal Temperature"
+    },
+    {
+      "spn": 8910,
+      "name": "DC/DC 2 Power Limit due to Undefined Reason"
+    },
+    {
+      "spn": 7961,
+      "name": "DC/DC 2 Operating Status Counter"
+    },
+    {
+      "spn": 7962,
+      "name": "DC/DC 2 Operating Status CRC"
+    },
+    {
+      "spn": 8895,
+      "name": "DC/DC 2 Operational Status"
+    },
+    {
+      "spn": 8896,
+      "name": "DC/DC 2 HVIL Status"
+    },
+    {
+      "spn": 8897,
+      "name": "DC/DC 2 Loadshed Request"
+    },
+    {
+      "spn": 8898,
+      "name": "DC/DC 2 Power Limit due to High Side Current"
+    }
+  ]
+}

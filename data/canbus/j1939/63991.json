@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63991,
+  "name": "Fuel Cell System Coolant Fan 1 Status 1",
+  "acronym": "FCSCF1S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23232,
+      "name": "Fuel Cell System Coolant Fan 1 Motor Speed Status"
+    },
+    {
+      "spn": 23233,
+      "name": "Fuel Cell System Coolant Fan 1 Controller Status Reason Code"
+    },
+    {
+      "spn": 23234,
+      "name": "Fuel Cell System Coolant Fan 1 Controller Command Status"
+    },
+    {
+      "spn": 23235,
+      "name": "Fuel Cell System Coolant Fan 1 Motor Speed"
+    },
+    {
+      "spn": 23236,
+      "name": "Fuel Cell System Coolant Fan 1 Control Temperature"
+    },
+    {
+      "spn": 23237,
+      "name": "Fuel Cell System Coolant Fan 1 Power"
+    },
+    {
+      "spn": 23238,
+      "name": "Fuel Cell System Coolant Fan 1 Service Indicator"
+    },
+    {
+      "spn": 23239,
+      "name": "Fuel Cell System Coolant Fan 1 Operating Status"
+    }
+  ]
+}

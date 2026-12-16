@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64649,
+  "name": "Fuel Cell Coolant Pump 1 Status",
+  "acronym": "FCCP1S",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21328,
+      "name": "Fuel Cell Coolant Pump 1 Speed"
+    },
+    {
+      "spn": 21329,
+      "name": "Fuel Cell Coolant Pump 1 Input Voltage"
+    },
+    {
+      "spn": 21330,
+      "name": "Fuel Cell Coolant Pump 1 Input Current"
+    },
+    {
+      "spn": 21331,
+      "name": "Fuel Cell Coolant Pump 1 Enable Status"
+    }
+  ]
+}

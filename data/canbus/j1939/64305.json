@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64305,
+  "name": "Motor/Generator 6 Inverter Reference 2",
+  "acronym": "MG6IR2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12205,
+      "name": "Motor/Generator 6 Inverter Reference 2 CRC"
+    },
+    {
+      "spn": 12206,
+      "name": "Motor/Generator 6 Inverter Reference 2 Counter"
+    },
+    {
+      "spn": 12207,
+      "name": "Motor/Generator 6 Inverter Reference Current"
+    },
+    {
+      "spn": 12208,
+      "name": "Motor/Generator 6 Inverter Reference Voltage"
+    }
+  ]
+}

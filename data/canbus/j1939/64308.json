@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64308,
+  "name": "Motor/Generator 6 Inverter Isolation Integrity",
+  "acronym": "MG6II",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12236,
+      "name": "Motor/Generator 6 Inverter Isolation Integrity CRC"
+    },
+    {
+      "spn": 12237,
+      "name": "Motor/Generator 6 Inverter Isolation Integrity Counter"
+    },
+    {
+      "spn": 12238,
+      "name": "Motor/Generator 6 Inverter DC Side Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 12239,
+      "name": "Motor/Generator 6 Inverter High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 12240,
+      "name": "Motor/Generator 6 Inverter High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 12241,
+      "name": "Motor/Generator 6 Inverter High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 12242,
+      "name": "Motor/Generator 6 Inverter High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

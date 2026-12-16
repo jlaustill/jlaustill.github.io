@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64823,
+  "name": "Aftertreatment 2 SCR Service Information",
+  "acronym": "A2SCRSI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "note": "The source document gives a default priority of 8, which does not fit the 3-bit priority field (0 to 7).",
+  "signals": [
+    {
+      "spn": 4417,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Average Consumption",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "L/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Measured diesel exhaust fluid use of a Selective Catalytic Reduction (SCR) system, averaged over the previous 15 hours of engine operation. Comparing it with the Aftertreatment 2 Commanded Diesel Exhaust Fluid Consumption parameter (SPN 4418) shows whether the SCR system uses an appropriate amount of fluid."
+    },
+    {
+      "spn": 4418,
+      "name": "Aftertreatment 2 SCR Commanded Catalyst Diesel Exhaust Fluid Consumption",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "L/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Diesel exhaust fluid use requested by the emissions control system, averaged over the previous 15 hours of engine operation. Comparing it with the Aftertreatment 2 Average Diesel Exhaust Fluid Consumption parameter (SPN 4417) shows whether the SCR system uses an appropriate amount of fluid."
+    },
+    {
+      "spn": 4419,
+      "name": "Aftertreatment 2 SCR Conversion Efficiency",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "SCR conversion efficiency in percent, calculated as 100 times (catalyst intake NOx minus catalyst outlet NOx) divided by catalyst intake NOx. The value alone does not imply emissions compliance, system function or system malfunction."
+    }
+  ]
+}

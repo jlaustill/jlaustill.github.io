@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64315,
+  "name": "Motor/Generator 5 Inverter Isolation Integrity",
+  "acronym": "MG5II",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12118,
+      "name": "Motor/Generator 5 Inverter Isolation Integrity CRC"
+    },
+    {
+      "spn": 12119,
+      "name": "Motor/Generator 5 Inverter Isolation Integrity Counter"
+    },
+    {
+      "spn": 12120,
+      "name": "Motor/Generator 5 Inverter DC Side Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 12121,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 12122,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 12123,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 12124,
+      "name": "Motor/Generator 5 Inverter High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

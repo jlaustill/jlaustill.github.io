@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62272,
+  "name": "High Voltage Energy Storage Pack 26 Data 11",
+  "acronym": "HVESP26D11",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17522,
+      "name": "HVESP26 Bus Voltage Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 17523,
+      "name": "HVESP26 Voltage Level Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 17524,
+      "name": "HVESP26 Actual Charge Rate"
+    }
+  ]
+}

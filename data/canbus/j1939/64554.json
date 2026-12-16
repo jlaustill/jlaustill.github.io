@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64554,
+  "name": "Operator Inducement Information 1",
+  "acronym": "OII1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7425,
+      "name": "Operator Inducement Torque Derate Level 1"
+    },
+    {
+      "spn": 7426,
+      "name": "Operator Inducement Time to Torque Derate Level 1"
+    },
+    {
+      "spn": 7427,
+      "name": "Operator Inducement Torque Derate Level 2"
+    },
+    {
+      "spn": 7428,
+      "name": "Operator Inducement Time to Torque Derate Level 2"
+    },
+    {
+      "spn": 7719,
+      "name": "Operator Inducement Time to Final Inducement Action"
+    }
+  ]
+}

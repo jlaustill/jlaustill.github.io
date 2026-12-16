@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64560,
+  "name": "SCR Operator Inducement Information 4",
+  "acronym": "SCROII4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7341,
+      "name": "SCR Operator Inducement Emergency Override Total Reset Occurrences"
+    },
+    {
+      "spn": 7342,
+      "name": "SCR Operator Inducement Override Mode"
+    },
+    {
+      "spn": 7343,
+      "name": "SCR Operator Inducement Override Renewal Required"
+    },
+    {
+      "spn": 7344,
+      "name": "SCR Operator Inducement Override Time Remaining (Extended Range)"
+    }
+  ]
+}

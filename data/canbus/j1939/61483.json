@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61483,
+  "name": "Crash Notification",
+  "acronym": "CN",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 0,
+  "lengthBytes": 8,
+  "rate": "On a crash event, every 20 ms for the first 100 ms, then every 1 s for 10 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4973,
+      "name": "Crash Type",
+      "startBit": 0,
+      "bitLength": 5,
+      "description": "Type of crash event: frontal crash (00001), rear crash (00010), left side crash (00100), right side crash (01000), rollover (10000). Crash types can be combined, for example a frontal plus left side crash is 00101."
+    },
+    {
+      "spn": 4974,
+      "name": "Crash Counter",
+      "startBit": 56,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 15,
+      "description": "Counter that protects against other ECUs acting on a faulty Crash Notification PGN transmission, serving as a safety mechanism. It increases by 1 for every message sent, starting with 0. The text states that 15 follows 0.",
+      "note": "The source says \"15 follows 0\", which is probably meant as 0 following 15 when the counter wraps. Not resolved here."
+    },
+    {
+      "spn": 4975,
+      "name": "Crash Checksum",
+      "startBit": 60,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 15,
+      "description": "Checksum for verifying the path of the signal between the airbag ECU and other devices during a crash. The 4-bit checksum adds the high nibble and the low nibble of a total formed from the 4-bit message counter, the first 7 data bytes and the identifier. First compute Checksum as the sum of the seven bytes Byte1, Byte2, Byte3, Byte4, Byte5, Byte6 and Byte7, the message counter masked with 0x0F (message counter&0x0F), and the message ID low byte, mid low byte, mid high byte and high byte. The final checksum is (Checksum + (Checksum >> 4)) & 0x0F."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 60160,
+  "id": "isoTransportProtocolDataTransfer",
+  "name": "ISO Transport Protocol, Data Transfer",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Sequence number of a multi-packet frame."
+    },
+    {
+      "name": "Data",
+      "startBit": 8,
+      "bitLength": 56,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "Packetized data of a multi-packet message: 56 bits organized as seven 8-bit bytes, each sent in the same order as in a standard single-frame message. Unused bytes are filled with 0xFF."
+    }
+  ],
+  "explanation": "PGN that ISO 11783 defines as part of the Transport Protocol, the method for sending messages of 9 or more data bytes. It carries one packet of a multipacket message."
+}

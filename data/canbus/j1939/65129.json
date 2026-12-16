@@ -1,0 +1,69 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65129,
+  "name": "Engine Temperature 3",
+  "acronym": "ET3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1636,
+      "name": "Engine Intake Manifold 1 Air Temperature (High Resolution)",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air in the intake manifold of the engine air supply system, before combustion. The higher resolution is needed for control purposes."
+    },
+    {
+      "spn": 1637,
+      "name": "Engine Coolant Temperature (High Resolution)",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the liquid in the engine cooling system. The higher resolution is needed for control purposes."
+    },
+    {
+      "spn": 2986,
+      "name": "Engine Intake Valve Actuation System Oil Temperature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Oil temperature in the hydraulic circuit that drives the intake valve actuation system."
+    },
+    {
+      "spn": 2630,
+      "name": "Engine Charge Air Cooler 1 Outlet Temperature",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion air after it leaves charge air cooler 1 and before any mixing with recirculated exhaust gas."
+    }
+  ]
+}

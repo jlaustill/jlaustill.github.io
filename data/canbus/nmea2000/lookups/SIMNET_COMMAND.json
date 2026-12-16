@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_COMMAND",
+  "kind": "states",
+  "values": {
+    "50": "Text"
+  }
+}

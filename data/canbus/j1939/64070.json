@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64070,
+  "name": "Security System Machine Operation Information",
+  "acronym": "SSMOI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21149,
+      "name": "Security System Time to Limit Machine Operation"
+    },
+    {
+      "spn": 21150,
+      "name": "Security System Machine Operation Disable Reason"
+    },
+    {
+      "spn": 21151,
+      "name": "Security System Machine Operation Limit Reason"
+    },
+    {
+      "spn": 21147,
+      "name": "Security System Machine Operation Status"
+    },
+    {
+      "spn": 21148,
+      "name": "Security System Time to Disable Machine Operation"
+    }
+  ]
+}

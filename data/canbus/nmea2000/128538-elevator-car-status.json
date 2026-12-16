@@ -1,0 +1,367 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 128538,
+  "id": "elevatorCarStatus",
+  "name": "Elevator Car Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 22,
+  "complete": false,
+  "missing": [
+    "FieldLengths",
+    "Resolution",
+    "Lookups",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Elevator Car ID",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Elevator Car Usage",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Smoke Sensor Status",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Limit Switch Sensor Status",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Proximity Switch Sensor Status",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Inertial Measurement Unit (IMU) Sensor Status",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Load Limit Status",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Load Balance Status",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Load Sensor 1 Status",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Load Sensor 2 Status",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Load Sensor 3 Status",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Load Sensor 4 Status",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Reserved",
+      "startBit": 44,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Elevator Car Motion Status",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Car Door Status",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Car Emergency Button Status",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Car Buzzer Status",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Open Door Button Status",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Close Door Button Status",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Reserved",
+      "startBit": 60,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Current Deck",
+      "startBit": 64,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Destination Deck",
+      "startBit": 72,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Total Number of Decks",
+      "startBit": 80,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Weight of Load Cell 1",
+      "startBit": 88,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Weight of Load Cell 2",
+      "startBit": 104,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Weight of Load Cell 3",
+      "startBit": 120,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Weight of Load Cell 4",
+      "startBit": 136,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Speed of Elevator Car",
+      "startBit": 152,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64
+    },
+    {
+      "name": "Elevator Brake Status",
+      "startBit": 168,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Elevator Motor rotation control Status",
+      "startBit": 170,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Reserved",
+      "startBit": 172,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "explanation": "Status of an elevator car, covering the car ID and type, load and weight limit sensors, smoke detection, and door, motor and brake status. Also reported: the weight and speed of the car, where it is now and where its destination deck is, the proximity switch and inertial measurement unit states, and the Emergency button and buzzer states."
+}

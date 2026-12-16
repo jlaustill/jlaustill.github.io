@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "BATTERY_CHEMISTRY",
+  "kind": "states",
+  "values": {
+    "0": "Pb (Lead)",
+    "1": "Li",
+    "2": "NiCd",
+    "3": "ZnO",
+    "4": "NiMH"
+  }
+}

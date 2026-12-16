@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61758,
+  "name": "Secondary or Front Hitch Yaw command",
+  "acronym": "FHYC",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 9719,
+      "name": "Front hitch yaw command",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -200,
+      "unit": "deg",
+      "min": -200,
+      "max": 200,
+      "description": "Command for the yaw angle of the front three-point hitch, defined like the front hitch yaw angle measurement and its reference frame. The command takes effect only when the front hitch yaw angle actual control mode has the value 0101.",
+      "verify": "stated maximum does not match offset + scale x largest raw value"
+    }
+  ]
+}

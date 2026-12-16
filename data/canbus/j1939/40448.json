@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 40448,
+  "name": "DTC Counts",
+  "acronym": "DM29",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 4104,
+      "name": "Emission-Related Pending DTC Count"
+    },
+    {
+      "spn": 4105,
+      "name": "All Pending DTC Count"
+    },
+    {
+      "spn": 4106,
+      "name": "Emission-Related MIL-On DTC Count"
+    },
+    {
+      "spn": 4107,
+      "name": "Emission-Related Previously MIL-On Diagnostic Trouble Codes Count"
+    },
+    {
+      "spn": 4108,
+      "name": "Emission-Related Permanent DTC Count"
+    }
+  ]
+}

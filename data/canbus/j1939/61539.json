@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61539,
+  "name": "Fuel Information 5 (Gaseous)",
+  "acronym": "GFI5",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6656,
+      "name": "Engine Gaseous Fuel Valve Nominal Duration Command"
+    },
+    {
+      "spn": 6657,
+      "name": "Engine Gaseous Fuel Valve Nominal Start of Actuation Command"
+    },
+    {
+      "spn": 9650,
+      "name": "Engine Pre-Chamber Fuel Valve Nominal Duration Command"
+    },
+    {
+      "spn": 9651,
+      "name": "Engine Pre-Chamber Fuel Valve Nominal Start of Actuation Command"
+    }
+  ]
+}

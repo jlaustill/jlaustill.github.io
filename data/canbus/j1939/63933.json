@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63933,
+  "name": "Fuel Cell System Coolant Information 3",
+  "acronym": "FCSCI3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23776,
+      "name": "Fuel Cell System Coolant Flow Rate (Extended Range)"
+    },
+    {
+      "spn": 23777,
+      "name": "Fuel Cell Stack Coolant Flow Rate (Extended Range)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64384,
+  "name": "PTO Governor Configuration",
+  "acronym": "PTOGC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9778,
+      "name": "Preprogrammed PTO Governor Set Speed 1"
+    },
+    {
+      "spn": 9779,
+      "name": "Preprogrammed PTO Governor Set Speed 2"
+    },
+    {
+      "spn": 9780,
+      "name": "Preprogrammed PTO Governor Set Speed 3"
+    },
+    {
+      "spn": 9781,
+      "name": "Preprogrammed PTO Governor Set Speed 4"
+    },
+    {
+      "spn": 9782,
+      "name": "Preprogrammed PTO Governor Set Speed 5"
+    },
+    {
+      "spn": 9783,
+      "name": "Preprogrammed PTO Governor Set Speed 6"
+    },
+    {
+      "spn": 9784,
+      "name": "Preprogrammed PTO Governor Set Speed 7"
+    },
+    {
+      "spn": 9785,
+      "name": "Preprogrammed PTO Governor Set Speed 8"
+    },
+    {
+      "spn": 9786,
+      "name": "Minimum PTO Governor Set Speed"
+    },
+    {
+      "spn": 9787,
+      "name": "Maximum PTO Governor Set Speed"
+    },
+    {
+      "spn": 9788,
+      "name": "PTO Governor Accelerator Override Maximum Speed"
+    }
+  ]
+}

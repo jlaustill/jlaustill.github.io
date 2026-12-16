@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 51456,
+  "name": "Request 2",
+  "acronym": "RQST2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-21 & J1939-22",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2574,
+      "name": "Parameter Group Number (RQST2)"
+    },
+    {
+      "spn": 2575,
+      "name": "Use Transfer Mode"
+    },
+    {
+      "spn": 7337,
+      "name": "Control Indicating Extended Identifier Type"
+    },
+    {
+      "spn": 7338,
+      "name": "Extended Identifier (Least Significant Byte)"
+    },
+    {
+      "spn": 7339,
+      "name": "Extended Identifier"
+    },
+    {
+      "spn": 7340,
+      "name": "Extended Identifier (Most Significant Byte)"
+    }
+  ]
+}

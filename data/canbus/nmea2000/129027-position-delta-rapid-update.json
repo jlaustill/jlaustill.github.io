@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129027,
+  "id": "positionDeltaRapidUpdate",
+  "name": "Position Delta, Rapid Update",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 100,
+  "complete": false,
+  "missing": [
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Time Delta",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "duration",
+      "scale": 0.005,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 1.26
+    },
+    {
+      "name": "Latitude Delta",
+      "startBit": 16,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 2.77778e-09,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -0.0233016861111111,
+      "max": 0.0233016777777778
+    },
+    {
+      "name": "Longitude Delta",
+      "startBit": 40,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 2.77778e-09,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -0.0233016861111111,
+      "max": 0.0233016777777778
+    }
+  ]
+}

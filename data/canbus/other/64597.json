@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64597,
+  "name": "Driving and Rest Times Driver 1",
+  "acronym": "DTR1",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 16844-4",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

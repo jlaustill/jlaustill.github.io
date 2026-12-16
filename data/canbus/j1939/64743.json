@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64743,
+  "name": "Engine Configuration 3",
+  "acronym": "EC3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 5 s and when torque/speed points change by more than 10% since the last transmission, at most every 500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5471,
+      "name": "Engine Friction Percent Torque At Idle, Point 1",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Static friction torque component at speed point 1 (SPN 188), taken from the engine torque map carried in the engine configuration message. It excludes Estimated Pumping - Percent Torque (SPN 5398). The value is expected to change with temperature. Expressed as a percentage of reference engine torque (SPN 544)."
+    },
+    {
+      "spn": 5472,
+      "name": "Engine Friction Percent Torque At Idle, Point 2",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Static friction torque component at speed point 2 (SPN 528), taken from the engine torque map carried in the engine configuration message. It excludes Estimated Pumping - Percent Torque (SPN 5398). The value is expected to change with temperature. Expressed as a percentage of reference engine torque (SPN 544)."
+    },
+    {
+      "spn": 5473,
+      "name": "Engine Friction Percent Torque At Idle, Point 3",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Static friction torque component at speed point 3 (SPN 529), taken from the engine torque map carried in the engine configuration message. It excludes Estimated Pumping - Percent Torque (SPN 5398). The value is expected to change with temperature. Expressed as a percentage of reference engine torque (SPN 544)."
+    },
+    {
+      "spn": 5474,
+      "name": "Engine Friction Percent Torque At Idle, Point 4",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Static friction torque component at speed point 4 (SPN 530), taken from the engine torque map carried in the engine configuration message. It excludes Estimated Pumping - Percent Torque (SPN 5398). The value is expected to change with temperature. Expressed as a percentage of reference engine torque (SPN 544)."
+    },
+    {
+      "spn": 5475,
+      "name": "Engine Friction Percent Torque At Idle, Point 5",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Static friction torque component at speed point 5 (SPN 531), taken from the engine torque map carried in the engine configuration message. It excludes Estimated Pumping - Percent Torque (SPN 5398). The value is expected to change with temperature. Expressed as a percentage of reference engine torque (SPN 544)."
+    },
+    {
+      "spn": 5476,
+      "name": "Engine Friction Percent Torque At Idle, Point 6",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Static part of the friction torque. For engine configuration map modes 1 and 2, it is taken from the engine torque map at speed point 6 (SPN 532). For map mode 3, it is taken at the engine speed where torque is 0, calculated using Engine Gain (Kp) Of The Endspeed Governor (SPN 545). It excludes Estimated Pumping - Percent Torque (SPN 5398). The value is expected to change with temperature. Expressed as a percentage of reference engine torque (SPN 544)."
+    },
+    {
+      "spn": 5477,
+      "name": "Engine Friction Percent Torque At Idle, Point 7",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Static friction torque component at speed point 7 (SPN 533), taken from the engine torque map carried in the engine configuration message. It excludes Estimated Pumping - Percent Torque (SPN 5398). The value is expected to change with temperature. Expressed as a percentage of reference engine torque (SPN 544)."
+    }
+  ]
+}

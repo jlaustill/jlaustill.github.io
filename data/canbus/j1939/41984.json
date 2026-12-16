@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 41984,
+  "name": "Scaled Test Results",
+  "acronym": "DM30",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 1214,
+      "name": "Suspect Parameter Number"
+    },
+    {
+      "spn": 1215,
+      "name": "Failure Mode Identifier"
+    },
+    {
+      "spn": 1224,
+      "name": "Test Identifier"
+    },
+    {
+      "spn": 4109,
+      "name": "SLOT Identifier"
+    },
+    {
+      "spn": 4110,
+      "name": "Test Value"
+    },
+    {
+      "spn": 4111,
+      "name": "Test Limit Maximum"
+    },
+    {
+      "spn": 4112,
+      "name": "Test Limit Minimum"
+    }
+  ]
+}

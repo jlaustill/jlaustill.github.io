@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64286,
+  "name": "Motor/Generator 5 Inverter Limits Request Power",
+  "acronym": "MG5IRP",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12063,
+      "name": "Motor/Generator 5 Inverter Limits Request Power CRC"
+    },
+    {
+      "spn": 12064,
+      "name": "Motor/Generator 5 Inverter Limits Request Power Counter"
+    },
+    {
+      "spn": 12065,
+      "name": "Motor/Generator 5 Inverter Limits Request Mechanical Power Maximum"
+    },
+    {
+      "spn": 12066,
+      "name": "Motor/Generator 5 Inverter Limits Request Mechanical Power Minimum"
+    },
+    {
+      "spn": 12067,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side Power Maximum"
+    },
+    {
+      "spn": 12068,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side Power Minimum"
+    }
+  ]
+}

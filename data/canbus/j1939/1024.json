@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 1024,
+  "name": "External Brake Request",
+  "acronym": "XBR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "When active: 20 ms; else 200 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2920,
+      "name": "External Acceleration Demand",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00048828125,
+      "offset": -15.687,
+      "unit": "m/s²",
+      "description": "Acceleration that the brake system is expected to realize, supplied to the brake system by external sources. It is an absolute acceleration relative to the road. Positive values increase vehicle speed and negative values decrease it. Normally only the negative range is used, but positive values are also possible, for example when driving downhill."
+    },
+    {
+      "spn": 2914,
+      "name": "XBR EBI Mode",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No endurance brakes",
+        "1": "Only endurance brakes",
+        "2": "Endurance brakes allowed",
+        "3": "Not defined"
+      },
+      "description": "XBR EBI (Endurance Brake Integration) Mode. It is an input to the brake system that prescribes the use of endurance brakes such as retarders or engine brakes. With no endurance brakes, the brake system must meet the demanded acceleration with the foundation brakes alone and must not request torque from retarders or engine brakes. With only endurance brakes, it must request torque from those devices and must not use the foundation brakes, for example to save lining wear. When allowed, it may use the foundation brakes, the other devices, or both."
+    },
+    {
+      "spn": 2915,
+      "name": "XBR Priority",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Highest priority",
+        "1": "High priority",
+        "2": "Medium priority",
+        "3": "Low priority"
+      },
+      "description": "XBR Priority. It is an input to the brake system that manages the priority of overlapping external and internal requests. Highest priority is for emergencies, for example a future collision avoidance system, and overrides the brake system's protection measures. Code 1 has no defined use. Medium priority is for adaptive cruise control systems and does not override brake protection. Low priority is used when the control mode is override disabled."
+    },
+    {
+      "spn": 2916,
+      "name": "XBR Control Mode",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Override disabled",
+        "1": "Addition mode",
+        "2": "Maximum mode",
+        "3": "Not defined"
+      },
+      "description": "XBR Control Mode. It is an input to the brake system that defines how the external acceleration demand is to be realized. Override disabled cancels any control the sender of this command had in effect. Addition mode adds the external acceleration demand to the driver's demand. Maximum mode carries out the external demand only when it is higher than the driver's demand."
+    },
+    {
+      "spn": 4099,
+      "name": "XBR urgency",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Urgency of an external brake request (XBR). It lets the EBS system adjust how it integrates endurance brakes, according to the traffic situation. A low value (0%, for instance downhill cruise control or a preceding vehicle far ahead) makes the brake system rely mainly on endurance brakes to limit lining wear. A high value (100%, for instance a vehicle close in front, or one cutting in just ahead of the host vehicle) means the brake system is expected to achieve the demanded deceleration (acceleration) as quickly as possible.\nValues: 0% means the situation is not critical and low retarder dynamics are tolerated; the foundation brakes engage after a delay if retarder performance falls short. A value y% between 0 and 100% gives faster foundation brake activation to compensate for the retarder, with linear interpolation. 100% means the foundation brakes fully make up for low retarder dynamics.\nThe parameter has an effect only when the XBR EBI switch has the value 10 (endurance brake integration allowed). XBR urgency is meaningful only when XBR requests are handled in a single device, such as the EBS controller, that also sends TSC1 to the retarders. When the XBR transmitter controls the retarder directly, XBR urgency should be set to not available.\nBackground: in adaptive cruise control (ACC), some situations call for minimal lining wear, such as keeping the set speed downhill, where foundation brakes should be used only if endurance brakes cannot cope. In emergency braking, or when reacting quickly to a vehicle cutting in at short distance, the fastest possible reaction is needed and the foundation brakes must make up for slow retarder dynamics. Endurance brakes can be integrated into ACC in two ways. (a) The EBS system handles the whole deceleration request: it receives the demand, activates the friction and/or endurance brakes, and sends TSC1 to the retarder. (b) The ACC passes XBR on to the brake controller and sends TSC1 directly to the endurance brakes. With (a), the ACC has no direct control of the endurance brakes, so this SPN is needed to tune them to the traffic situation. When retarder performance is insufficient (for example because of high retarder temperature), the foundation brakes are added automatically. Changing the EBI mode from 01 (endurance brakes only) to 10 (endurance brake integration allowed) cannot cover this case, because the retarder's actual deceleration is below the requested one and a plain switch from 01 to 10 would cause an uncomfortable jerk.\nEuropean patent EP 1 386 774 B1 defines this parameter, and it is included with permission of the patent holder, who is ready to grant a free license to an unlimited number of applicants, worldwide and on a non-discriminatory basis, for compliance with this recommended practice."
+    },
+    {
+      "spn": 3189,
+      "name": "XBR Message Counter",
+      "startBit": 56,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 15,
+      "description": "Counter that verifies the signal path from the requesting device to the brake controller on electronic brake systems. Support is mandatory. The 4-bit counter starts at an arbitrary value in the first message of a driving cycle. It then increases by 1 in each following message (0 follows 15)."
+    },
+    {
+      "spn": 3188,
+      "name": "XBR Message Checksum",
+      "startBit": 60,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 15,
+      "description": "XBR message checksum, used on electronic brake systems to check the signal path between the demanding device and the brake controller. Support is mandatory whenever PGN 1024 is supported, since the field has no way to say \"not available\". The 4-bit value is computed from the message counter (4 bits), the message identifier bytes, and the first 7 data bytes. Step one: Checksum = Byte1 + Byte2 + Byte3 + Byte4 + Byte5 + Byte6 + Byte7, plus the counter masked with 0x0F (message counter&0x0F), plus the four identifier bytes (low byte, mid low byte, mid high byte, high byte). Step two: XBR Message Checksum = ((Checksum >> 4) + Checksum) & 0x0F. On a communication failure, the XBR system state becomes '01' when the failed XBR messages have priority 01, 10 or 11, and '10' when they have priority 00."
+    }
+  ]
+}

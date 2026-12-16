@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64327,
+  "name": "Motor/Generator 3 Inverter Temperature",
+  "acronym": "MG3IT",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11867,
+      "name": "Motor/Generator 3 Inverter Temperature 1"
+    },
+    {
+      "spn": 11868,
+      "name": "Motor/Generator 3 Inverter Temperature 2"
+    },
+    {
+      "spn": 11869,
+      "name": "Motor/Generator 3 Inverter Temperature 3"
+    },
+    {
+      "spn": 11870,
+      "name": "Motor/Generator 3 Inverter Temperature 4"
+    },
+    {
+      "spn": 20916,
+      "name": "Motor/Generator 3 Inverter Temperature 5"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130910,
+  "id": "xantrexDcSourceConfigurationStatus",
+  "name": "Xantrex: DC Source Configuration Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 19,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 168,
+      "matchLabel": "Xantrex Technology Inc."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "DC Source Instance",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "DC UV Shutdown Level",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "DC UV Warning Level",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "DC UV Shutdown Delay",
+      "startBit": 56,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "DC UV Recover Level",
+      "startBit": 72,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "DC OV Shutdown Level",
+      "startBit": 88,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "DC OV Warning Level",
+      "startBit": 104,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "DC OV Shutdown Delay",
+      "startBit": 120,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "DC OV Recover Level",
+      "startBit": 136,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    }
+  ]
+}

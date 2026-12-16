@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 55040,
+  "name": "Binary Data Transfer",
+  "acronym": "DM16",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 1650,
+      "name": "Number of Occurrences of Raw Binary Data"
+    },
+    {
+      "spn": 1651,
+      "name": "Raw Binary Data"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64470,
+  "name": "Electronic Engine Controller 21",
+  "acronym": "EEC21",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8619,
+      "name": "Engine Exhaust Manifold Absolute Pressure 1"
+    },
+    {
+      "spn": 8620,
+      "name": "Engine Exhaust Manifold Absolute Pressure 2"
+    }
+  ]
+}

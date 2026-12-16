@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61662,
+  "name": "DC/AC Accessory Inverter 3 Command",
+  "acronym": "DCAC_AI3_CMD",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8356,
+      "name": "DC/AC Accessory Inverter 3 Device Maximum Frequency"
+    },
+    {
+      "spn": 8357,
+      "name": "DC/AC Accessory Inverter 3 Device Minimum Frequency"
+    },
+    {
+      "spn": 8358,
+      "name": "DC/AC Accessory Inverter 3 Device Rated Frequency"
+    },
+    {
+      "spn": 8359,
+      "name": "DC/AC Accessory Inverter 3 Device Rated RMS Voltage"
+    },
+    {
+      "spn": 8360,
+      "name": "DC/AC Accessory Inverter 3 Device Frequency Rate of Change Limit"
+    },
+    {
+      "spn": 8361,
+      "name": "DC/AC Accessory Inverter 3 Frequency Command"
+    },
+    {
+      "spn": 8362,
+      "name": "DC/AC Accessory Inverter 3 Device 1 Status"
+    },
+    {
+      "spn": 8363,
+      "name": "DC/AC Accessory Inverter 3 Device 2 Status"
+    },
+    {
+      "spn": 8364,
+      "name": "DC/AC Accessory Inverter 3 Operational Command"
+    },
+    {
+      "spn": 9540,
+      "name": "DC/AC Accessory Inverter 3 AC Side Motor Starting RMS Voltage Request"
+    }
+  ]
+}

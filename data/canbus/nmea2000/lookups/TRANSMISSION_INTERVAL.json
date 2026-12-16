@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "TRANSMISSION_INTERVAL",
+  "kind": "states",
+  "values": {
+    "0": "Acknowledge",
+    "1": "Transmit Interval/Priority not supported",
+    "2": "Transmit Interval too low",
+    "3": "Access denied",
+    "4": "Not supported"
+  }
+}

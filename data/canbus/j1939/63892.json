@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63892,
+  "name": "ER DC/DC Converter 1 Voltage Limits Request",
+  "acronym": "ERDCDC1VLR",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24067,
+      "name": "ER DC/DC 1 Primary Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 24068,
+      "name": "ER DC/DC 1 Primary Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 24069,
+      "name": "ER DC/DC 1 Secondary Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 24070,
+      "name": "ER DC/DC 1 Secondary Side Voltage Maximum Limit Request"
+    }
+  ]
+}

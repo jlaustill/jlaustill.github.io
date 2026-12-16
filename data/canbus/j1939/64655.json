@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64655,
+  "name": "Alternate Fuel 3",
+  "acronym": "AF3",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6646,
+      "name": "Engine Gaseous Fuel Supply Pressure 1 (Extended Range)"
+    },
+    {
+      "spn": 6610,
+      "name": "Engine Fuel Vaporizer 1 Discharge Temperature"
+    },
+    {
+      "spn": 6815,
+      "name": "Gaseous Fuel Accumulator Temperature"
+    },
+    {
+      "spn": 9649,
+      "name": "Engine Gaseous Fuel 1 Supply Pressure Regulator Control Command"
+    },
+    {
+      "spn": 21842,
+      "name": "Engine Gaseous Fuel 2 Supply Pressure Regulator Control Command"
+    }
+  ]
+}

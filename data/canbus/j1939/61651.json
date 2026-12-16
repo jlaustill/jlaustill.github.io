@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61651,
+  "name": "Predictive Cruise Control 1",
+  "acronym": "PCC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7316,
+      "name": "Predictive Cruise Control Set Speed Offset"
+    },
+    {
+      "spn": 7317,
+      "name": "Predictive Cruise Control State"
+    },
+    {
+      "spn": 7429,
+      "name": "Vehicle Speed Control Override Request"
+    },
+    {
+      "spn": 7431,
+      "name": "Predictive Cruise Control Event in Range"
+    },
+    {
+      "spn": 7432,
+      "name": "Roadway Present Grade"
+    },
+    {
+      "spn": 7433,
+      "name": "Roadway Next Grade"
+    },
+    {
+      "spn": 7434,
+      "name": "Predictive Cruise Control Speed Event Indicator"
+    },
+    {
+      "spn": 7435,
+      "name": "Vehicle Speed Control Override Event Indicator"
+    },
+    {
+      "spn": 7430,
+      "name": "Predictive Cruise Control Driveline Disengage Inhibit Request"
+    },
+    {
+      "spn": 9199,
+      "name": "Roadway Next Grade Distance"
+    }
+  ]
+}

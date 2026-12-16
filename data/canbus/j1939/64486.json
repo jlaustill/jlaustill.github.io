@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64486,
+  "name": "High Voltage Energy Storage System Fan Commands",
+  "acronym": "HVESSFC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8384,
+      "name": "HVESS Fan Enable Command"
+    },
+    {
+      "spn": 8385,
+      "name": "HVESS Fan Power Hold"
+    },
+    {
+      "spn": 8386,
+      "name": "HVESS Fan Speed Command"
+    },
+    {
+      "spn": 8387,
+      "name": "HVESS Fan Percent Speed Command"
+    },
+    {
+      "spn": 8388,
+      "name": "HVESS Fan Instance 1"
+    },
+    {
+      "spn": 8389,
+      "name": "HVESS Fan Instance 2"
+    },
+    {
+      "spn": 8390,
+      "name": "HVESS Fan Instance 3"
+    },
+    {
+      "spn": 8391,
+      "name": "HVESS Fan Instance 4"
+    },
+    {
+      "spn": 8392,
+      "name": "HVESS Fan Instance 5"
+    },
+    {
+      "spn": 8393,
+      "name": "HVESS Fan Instance 6"
+    },
+    {
+      "spn": 8394,
+      "name": "HVESS Fan Instance 7"
+    },
+    {
+      "spn": 8395,
+      "name": "HVESS Fan Instance 8"
+    },
+    {
+      "spn": 8396,
+      "name": "HVESS Fan Instance 9"
+    },
+    {
+      "spn": 8397,
+      "name": "HVESS Fan Instance 10"
+    },
+    {
+      "spn": 8398,
+      "name": "HVESS Fan Instance 11"
+    },
+    {
+      "spn": 8399,
+      "name": "HVESS Fan Instance 12"
+    },
+    {
+      "spn": 8400,
+      "name": "HVESS Fan Instance 13"
+    },
+    {
+      "spn": 8401,
+      "name": "HVESS Fan Instance 14"
+    },
+    {
+      "spn": 8402,
+      "name": "HVESS Fan Instance 15"
+    },
+    {
+      "spn": 23544,
+      "name": "High Voltage Energy Storage System Fan Commands Embedded Integrity Support"
+    },
+    {
+      "spn": 23545,
+      "name": "High Voltage Energy Storage System Fan Commands Counter"
+    },
+    {
+      "spn": 23546,
+      "name": "High Voltage Energy Storage System Fan Commands CRC"
+    }
+  ]
+}

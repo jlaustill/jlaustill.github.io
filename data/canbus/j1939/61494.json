@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61494,
+  "name": "High Voltage Energy Storage System Status 2",
+  "acronym": "HVESSS2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8103,
+      "name": "HVESS Discharge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 8104,
+      "name": "HVESS Discharge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 8105,
+      "name": "HVESS Discharge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 8106,
+      "name": "HVESS Discharge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 8107,
+      "name": "HVESS Discharge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 8108,
+      "name": "HVESS Discharge Power Limit Due to an Undefined Cause"
+    },
+    {
+      "spn": 22824,
+      "name": "HVESS Discharge Power Limit due to Power Module Electronics Temperature"
+    },
+    {
+      "spn": 8109,
+      "name": "HVESS Charge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 8110,
+      "name": "HVESS Charge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 8111,
+      "name": "HVESS Charge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 8112,
+      "name": "HVESS Charge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 8113,
+      "name": "HVESS Charge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 8114,
+      "name": "HVESS Charge Power Limit Due to an Undefined Cause"
+    },
+    {
+      "spn": 22823,
+      "name": "HVESS Charge Power Limit due to Power Module Electronics Temperature"
+    }
+  ]
+}

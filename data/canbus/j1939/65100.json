@@ -1,0 +1,156 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65100,
+  "name": "Military Lighting Command",
+  "acronym": "ML",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500ms or upon state change, but not faster than 100 ms.",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1840,
+      "name": "Rear Black Out Marker Select",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not Supported"
+      },
+      "description": "Rear black-out marker lamp selection."
+    },
+    {
+      "spn": 1839,
+      "name": "Front Black Out Marker Lamp Select",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not Supported"
+      },
+      "description": "Front black-out marker lamp selection."
+    },
+    {
+      "spn": 1838,
+      "name": "Convoy Lamp Select",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not Supported"
+      },
+      "description": "Black-out convoy lamp selection."
+    },
+    {
+      "spn": 1837,
+      "name": "Convoy Driving Lamp Select",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not Supported"
+      },
+      "description": "Black-out convoy driving lamp selection."
+    },
+    {
+      "spn": 1841,
+      "name": "Black Out Brake/Stop Lamp Select",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not Supported"
+      },
+      "description": "Black-out brake/stop lamp selection."
+    },
+    {
+      "spn": 1843,
+      "name": "Night Vision Illuminator Select",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not Supported"
+      },
+      "description": "Night vision illuminator selection."
+    },
+    {
+      "spn": 1842,
+      "name": "Black Out Work Lamp Select",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not Supported"
+      },
+      "description": "Black-out work lamp selection."
+    },
+    {
+      "spn": 1844,
+      "name": "Operators Black Out Intensity Selection",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Illumination intensity the operator selects in black-out mode, as a percentage of available full scale. Typically used to adjust the intensity of the dash or instrument cluster."
+    }
+  ]
+}

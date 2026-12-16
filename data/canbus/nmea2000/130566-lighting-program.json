@@ -1,0 +1,61 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130566,
+  "id": "lightingProgram",
+  "name": "Lighting Program",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Program ID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Name of Program",
+      "startBit": 8,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Description",
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Program Capabilities",
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13
+    },
+    {
+      "name": "Reserved",
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "explanation": "Describes a program available on the controller. It can be a built-in NMEA program that is required, or a custom vendor program."
+}

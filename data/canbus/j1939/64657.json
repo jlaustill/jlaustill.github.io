@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64657,
+  "name": "Engine Exhaust NOx",
+  "acronym": "EEN",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6579,
+      "name": "Engine Exhaust NOx"
+    },
+    {
+      "spn": 6580,
+      "name": "Engine Exhaust Desired NOx"
+    },
+    {
+      "spn": 9812,
+      "name": "Engine Exhaust NOx Sensor Power Supply"
+    }
+  ]
+}

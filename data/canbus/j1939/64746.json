@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64746,
+  "name": "Vehicle Electrical Power #4",
+  "acronym": "VEP4",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5464,
+      "name": "Hybrid Battery Pack Remaining Charge",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Remaining charge of the hybrid battery pack. 0% is no charge remaining, 100% is full charge remaining."
+    }
+  ]
+}

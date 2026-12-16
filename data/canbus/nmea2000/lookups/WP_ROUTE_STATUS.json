@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WP_ROUTE_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Active",
+    "1": "Inactive",
+    "2": "Deleted"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WINDLASS_MONITORING",
+  "kind": "flags",
+  "values": {
+    "0": "Controller under voltage cut-out",
+    "1": "Controller over current cut-out",
+    "2": "Controller over temperature cut-out",
+    "3": "Manufacturer defined"
+  }
+}

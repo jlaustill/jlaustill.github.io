@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61591,
+  "name": "Motor/Generator 1 Inverter Thermal Performance Status",
+  "acronym": "MG1ITPS",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22945,
+      "name": "Motor/Generator 1 Inverter Thermal Capability Used"
+    },
+    {
+      "spn": 22946,
+      "name": "Motor/Generator 1 Inverter Thermal Capability Limit"
+    }
+  ]
+}

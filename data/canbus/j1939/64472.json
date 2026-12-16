@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64472,
+  "name": "DC/DC Converter 1 Temperatures",
+  "acronym": "DCDC1T",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8592,
+      "name": "DC/DC 1 Converter Temperature"
+    },
+    {
+      "spn": 8593,
+      "name": "DC/DC 1 Converter Electronic Filter Temperature"
+    },
+    {
+      "spn": 8594,
+      "name": "DC/DC 1 Power Electronics Temperature"
+    },
+    {
+      "spn": 8822,
+      "name": "DC/DC 1 Coolant  In Temperature"
+    },
+    {
+      "spn": 8823,
+      "name": "DC/DC 1 Coolant Out Temperature"
+    }
+  ]
+}

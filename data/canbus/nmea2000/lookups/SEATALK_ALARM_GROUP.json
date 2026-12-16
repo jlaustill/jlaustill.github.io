@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SEATALK_ALARM_GROUP",
+  "kind": "states",
+  "values": {
+    "0": "Instrument",
+    "1": "Autopilot",
+    "2": "Radar",
+    "3": "Chart Plotter",
+    "4": "AIS"
+  }
+}

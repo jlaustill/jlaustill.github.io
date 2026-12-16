@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61940,
+  "name": "Motor/Generator 4 Inverter Limits Active DC Side",
+  "acronym": "MG4ILADC",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11979,
+      "name": "Motor/Generator 4 Inverter Limits Active DC Side CRC"
+    },
+    {
+      "spn": 11980,
+      "name": "Motor/Generator 4 Inverter Limits Active DC Side Counter"
+    },
+    {
+      "spn": 11981,
+      "name": "Motor/Generator 4 Inverter Limits Active DC Side Voltage Maximum"
+    },
+    {
+      "spn": 11982,
+      "name": "Motor/Generator 4 Inverter Limits Active DC Side Voltage Minimum"
+    },
+    {
+      "spn": 11983,
+      "name": "Motor/Generator 4 Inverter Limits Active DC Side Current Maximum"
+    },
+    {
+      "spn": 11984,
+      "name": "Motor/Generator 4 Inverter Limits Active DC Side Current Minimum"
+    }
+  ]
+}

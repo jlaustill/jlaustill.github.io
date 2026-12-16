@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64529,
+  "name": "Total Gaseous Fuel Information",
+  "acronym": "TGFI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7455,
+      "name": "Engine Total Gaseous Fuel Volume Used"
+    },
+    {
+      "spn": 7456,
+      "name": "Engine Total Gaseous Idle Fuel Volume Used"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 21248,
+  "name": "EVSE Control 1",
+  "acronym": "EVSEC1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12864,
+      "name": "EVSE Connector Lock Request"
+    },
+    {
+      "spn": 21084,
+      "name": "EVSE DC Stage Request"
+    },
+    {
+      "spn": 21085,
+      "name": "EV Ready"
+    },
+    {
+      "spn": 22687,
+      "name": "EVSE Contactor Command"
+    }
+  ]
+}

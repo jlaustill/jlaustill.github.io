@@ -1,0 +1,213 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126720,
+  "id": "airmarCalibrateCompass",
+  "name": "Airmar: Calibrate Compass",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 24,
+  "complete": false,
+  "missing": [
+    "Fields"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 135,
+      "matchLabel": "Airmar"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Proprietary ID",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "AIRMAR_COMMAND",
+      "match": 33,
+      "matchLabel": "Calibrate Compass"
+    },
+    {
+      "name": "Calibrate Function",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "AIRMAR_CALIBRATE_FUNCTION"
+    },
+    {
+      "name": "Calibration Status",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "AIRMAR_CALIBRATE_STATUS"
+    },
+    {
+      "name": "Verify Score",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "X-axis gain value",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64,
+      "description": "Default 100, range 50 to 500."
+    },
+    {
+      "name": "Y-axis gain value",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64,
+      "description": "Default 100, range 50 to 500."
+    },
+    {
+      "name": "Z-axis gain value",
+      "startBit": 80,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64,
+      "description": "Default 100, range 50 to 500."
+    },
+    {
+      "name": "X-axis linear offset",
+      "startBit": 96,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "T",
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64
+    },
+    {
+      "name": "Y-axis linear offset",
+      "startBit": 112,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "T",
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64
+    },
+    {
+      "name": "Z-axis linear offset",
+      "startBit": 128,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "T",
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64
+    },
+    {
+      "name": "X-axis angular offset",
+      "startBit": 144,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -3276.7,
+      "max": 3276.4
+    },
+    {
+      "name": "Pitch and Roll damping",
+      "startBit": 160,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -1638.35,
+      "max": 1638.2,
+      "description": "Default 30, range 0 to 200."
+    },
+    {
+      "name": "Compass/Rate gyro damping",
+      "startBit": 176,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -1638.35,
+      "max": 1638.2,
+      "description": "Default -30, range -2400 to 2400. A negative value means the rate gyro is used in compass calculations."
+    }
+  ]
+}

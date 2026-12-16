@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64594,
+  "name": "Bin Weight and Lift Count",
+  "acronym": "BWLN",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6845,
+      "name": "Bin Instance"
+    },
+    {
+      "spn": 6842,
+      "name": "Bin Weighing Error Status"
+    },
+    {
+      "spn": 6840,
+      "name": "Bin Lift Count"
+    },
+    {
+      "spn": 6841,
+      "name": "Net Bin Weight"
+    }
+  ]
+}

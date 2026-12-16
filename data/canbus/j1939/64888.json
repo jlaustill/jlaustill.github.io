@@ -1,0 +1,121 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64888,
+  "name": "Aftertreatment 2 Trip Information",
+  "acronym": "AT2TI",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 32,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3741,
+      "name": "Aftertreatment 2 Trip Fuel Used",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel used by aftertreatment device 2 during the current trip period. This SPN must be reset with reset PGN 56832."
+    },
+    {
+      "spn": 3742,
+      "name": "Aftertreatment 2 Trip Active Regeneration Time",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Total time that aftertreatment device 2 has spent in active regeneration during the current trip period. This SPN must be reset with reset PGN 56832."
+    },
+    {
+      "spn": 3743,
+      "name": "Aftertreatment 2 Trip Disabled Time",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Total time that regeneration of aftertreatment device 2 has been manually disabled during the current trip period. This SPN must be reset with reset PGN 56832."
+    },
+    {
+      "spn": 3744,
+      "name": "Aftertreatment 2 Trip Number of Active Regenerations",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Count of active regenerations by aftertreatment device 2 in the current trip period. This SPN is reset through reset PGN 56832."
+    },
+    {
+      "spn": 3745,
+      "name": "Aftertreatment 2 Trip Passive Regeneration Time",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Total time that aftertreatment device 2 has spent in passive regeneration during the current trip period. This SPN must be reset with reset PGN 56832."
+    },
+    {
+      "spn": 3746,
+      "name": "Aftertreatment 2 Trip Number of Passive Regenerations",
+      "startBit": 160,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Count of passive regenerations by aftertreatment device 2 in the current trip period. This SPN is reset through reset PGN 56832."
+    },
+    {
+      "spn": 3747,
+      "name": "Aftertreatment 2 Trip Number of Active Regeneration Inhibit Requests",
+      "startBit": 192,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Total number of operator requests to inhibit active regeneration on aftertreatment device 2 during the current trip period. This SPN must be reset with reset PGN 56832."
+    },
+    {
+      "spn": 3748,
+      "name": "Aftertreatment 2 Trip Number of Active Regeneration Manual Requests",
+      "startBit": 224,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Total number of operator manual requests for active regeneration on aftertreatment device 2 during the current trip period. This SPN must be reset with reset PGN 56832."
+    }
+  ]
+}

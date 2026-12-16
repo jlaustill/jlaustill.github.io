@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64280,
+  "name": "Motor/Generator 6 Inverter Control 2",
+  "acronym": "MG6IC2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12271,
+      "name": "Motor/Generator 6 Inverter PID Control Normalized Proportional Gain"
+    },
+    {
+      "spn": 12272,
+      "name": "Motor/Generator 6 Inverter PID Control Feed-Forward Torque"
+    },
+    {
+      "spn": 12266,
+      "name": "Motor/Generator 6 Inverter Rate Limits Request 2 CRC"
+    },
+    {
+      "spn": 12267,
+      "name": "Motor/Generator 6 Inverter Rate Limits Request 2 Counter"
+    },
+    {
+      "spn": 12268,
+      "name": "Motor/Generator 6 Inverter PID Control Applicable Mode"
+    },
+    {
+      "spn": 12269,
+      "name": "Motor/Generator 6 Inverter PID Control Normalized Differential Gain"
+    },
+    {
+      "spn": 12270,
+      "name": "Motor/Generator 6 Inverter PID Control Normalized Integral Gain"
+    }
+  ]
+}

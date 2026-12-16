@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64159,
+  "name": "High Voltage Energy Storage Pack 24 Configuration",
+  "acronym": "HVESP24CFG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17256,
+      "name": "HVESP24 Nominal Rated Capacity"
+    },
+    {
+      "spn": 17247,
+      "name": "HVESP24 Nominal Voltage"
+    },
+    {
+      "spn": 17248,
+      "name": "HVESP24 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 17249,
+      "name": "HVESP24 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 17250,
+      "name": "HVESP24 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 17251,
+      "name": "HVESP24 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 17252,
+      "name": "HVESP24 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 17253,
+      "name": "HVESP24 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 17254,
+      "name": "HVESP24 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 17255,
+      "name": "HVESP24 Cell Minimum Voltage Limit"
+    }
+  ]
+}

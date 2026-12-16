@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62222,
+  "name": "High Voltage Energy Storage Pack 23 Module Status 1",
+  "acronym": "HVESP23MS1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17041,
+      "name": "HVESP23 Module 1 Operational Status"
+    },
+    {
+      "spn": 17042,
+      "name": "HVESP23 Module 2 Operational Status"
+    },
+    {
+      "spn": 17043,
+      "name": "HVESP23 Module 3 Operational Status"
+    },
+    {
+      "spn": 17044,
+      "name": "HVESP23 Module 4 Operational Status"
+    },
+    {
+      "spn": 17045,
+      "name": "HVESP23 Module 5 Operational Status"
+    },
+    {
+      "spn": 17046,
+      "name": "HVESP23 Module 6 Operational Status"
+    },
+    {
+      "spn": 17047,
+      "name": "HVESP23 Module 7 Operational Status"
+    },
+    {
+      "spn": 17048,
+      "name": "HVESP23 Module 8 Operational Status"
+    },
+    {
+      "spn": 17049,
+      "name": "HVESP23 Module 9 Operational Status"
+    },
+    {
+      "spn": 17050,
+      "name": "HVESP23 Module 10 Operational Status"
+    },
+    {
+      "spn": 17051,
+      "name": "HVESP23 Module 11 Operational Status"
+    },
+    {
+      "spn": 17052,
+      "name": "HVESP23 Module 12 Operational Status"
+    },
+    {
+      "spn": 17053,
+      "name": "HVESP23 Module 13 Operational Status"
+    },
+    {
+      "spn": 17054,
+      "name": "HVESP23 Module 14 Operational Status"
+    },
+    {
+      "spn": 17055,
+      "name": "HVESP23 Module 15 Operational Status"
+    },
+    {
+      "spn": 17056,
+      "name": "HVESP23 Module 16 Operational Status"
+    },
+    {
+      "spn": 17057,
+      "name": "HVESP23 Module 17 Operational Status"
+    },
+    {
+      "spn": 17058,
+      "name": "HVESP23 Module 18 Operational Status"
+    },
+    {
+      "spn": 17059,
+      "name": "HVESP23 Module 19 Operational Status"
+    },
+    {
+      "spn": 17060,
+      "name": "HVESP23 Module 20 Operational Status"
+    },
+    {
+      "spn": 17061,
+      "name": "HVESP23 Module 21 Operational Status"
+    },
+    {
+      "spn": 17062,
+      "name": "HVESP23 Module 22 Operational Status"
+    },
+    {
+      "spn": 17063,
+      "name": "HVESP23 Module 23 Operational Status"
+    },
+    {
+      "spn": 17064,
+      "name": "HVESP23 Module 24 Operational Status"
+    },
+    {
+      "spn": 17065,
+      "name": "HVESP23 Module 25 Operational Status"
+    },
+    {
+      "spn": 17066,
+      "name": "HVESP23 Module 26 Operational Status"
+    },
+    {
+      "spn": 17067,
+      "name": "HVESP23 Module 27 Operational Status"
+    },
+    {
+      "spn": 17068,
+      "name": "HVESP23 Module 28 Operational Status"
+    },
+    {
+      "spn": 17069,
+      "name": "HVESP23 Module 29 Operational Status"
+    },
+    {
+      "spn": 17070,
+      "name": "HVESP23 Module 30 Operational Status"
+    },
+    {
+      "spn": 17071,
+      "name": "HVESP23 Module 31 Operational Status"
+    },
+    {
+      "spn": 17072,
+      "name": "HVESP23 Module 32 Operational Status"
+    }
+  ]
+}

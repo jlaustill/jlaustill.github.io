@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64137,
+  "name": "High Voltage Energy Storage Pack 13 Configuration",
+  "acronym": "HVESP13CFG",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15685,
+      "name": "HVESP13 Nominal Voltage"
+    },
+    {
+      "spn": 15686,
+      "name": "HVESP13 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 15687,
+      "name": "HVESP13 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 15688,
+      "name": "HVESP13 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 15689,
+      "name": "HVESP13 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 15690,
+      "name": "HVESP13 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 15691,
+      "name": "HVESP13 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 15692,
+      "name": "HVESP13 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 15693,
+      "name": "HVESP13 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15694,
+      "name": "HVESP13 Nominal Rated Capacity"
+    }
+  ]
+}

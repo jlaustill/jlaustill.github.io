@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64585,
+  "name": "Aftertreatment 1 Historical Information 2",
+  "acronym": "AT1HI2",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6935,
+      "name": "Aftertreatment 1 SCR System Total Cleaning Time"
+    },
+    {
+      "spn": 6936,
+      "name": "Aftertreatment 1 SCR System Total Number of System Cleaning Events"
+    },
+    {
+      "spn": 6937,
+      "name": "Aftertreatment 1 SCR System Total Number of System Cleaning Inhibit Requests"
+    },
+    {
+      "spn": 6938,
+      "name": "Aftertreatment 1 SCR System Total Number of System Cleaning Manual Requests"
+    },
+    {
+      "spn": 6939,
+      "name": "Aftertreatment 1 SCR System Average Time Between System Cleaning Events"
+    },
+    {
+      "spn": 6940,
+      "name": "Aftertreatment 1 SCR System Average Distance Between System Cleaning Events"
+    },
+    {
+      "spn": 8629,
+      "name": "Total Aftertreatment Operating Hours"
+    }
+  ]
+}

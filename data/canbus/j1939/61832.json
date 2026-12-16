@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61832,
+  "name": "Motor/Generator 2 Inverter Limits Active Mechanical",
+  "acronym": "MG2ILAM",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10260,
+      "name": "Motor/Generator 2 Inverter Limits Active Mechanical CRC"
+    },
+    {
+      "spn": 10261,
+      "name": "Motor/Generator 2 Inverter Limits Active Mechanical Counter"
+    },
+    {
+      "spn": 10262,
+      "name": "Motor/Generator 2 Inverter Limits Active Torque Maximum"
+    },
+    {
+      "spn": 10263,
+      "name": "Motor/Generator 2 Inverter Limits Active Torque Minimum"
+    },
+    {
+      "spn": 10264,
+      "name": "Motor/Generator 2 Inverter Limits Active Speed Maximum"
+    },
+    {
+      "spn": 10265,
+      "name": "Motor/Generator 2 Inverter Limits Active Speed Minimum"
+    }
+  ]
+}

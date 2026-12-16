@@ -1,0 +1,140 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129549,
+  "id": "dgnssCorrections",
+  "name": "DGNSS Corrections",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 16,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Reference Station ID",
+      "startBit": 8,
+      "bitLength": 12,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4092
+    },
+    {
+      "name": "Reference Station Type",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "GNS"
+    },
+    {
+      "name": "Time of corrections",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Station Health",
+      "startBit": 40,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "STATION_HEALTH"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 44,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Satellite ID",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "PRC",
+      "startBit": 56,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -214748.3647,
+      "max": 214748.3644
+    },
+    {
+      "name": "RRC",
+      "startBit": 88,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -3.2767,
+      "max": 3.2764
+    },
+    {
+      "name": "UDRE",
+      "startBit": 104,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "IOD",
+      "startBit": 120,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    }
+  ]
+}

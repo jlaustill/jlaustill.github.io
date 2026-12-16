@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63969,
+  "name": "HVESS Coolant Pump 2 Status 1",
+  "acronym": "HVESSCP2S1",
+  "standards": [
+    "J1939",
+    "ISOBUS"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23430,
+      "name": "HVESS Coolant Pump 2 Motor Speed Status"
+    },
+    {
+      "spn": 23431,
+      "name": "HVESS Coolant Pump 2 Controller Status Reason Code"
+    },
+    {
+      "spn": 23432,
+      "name": "HVESS Coolant Pump 2 Controller Command Status"
+    },
+    {
+      "spn": 23433,
+      "name": "HVESS Coolant Pump 2 Motor Speed"
+    },
+    {
+      "spn": 23434,
+      "name": "HVESS Coolant Pump 2 Control Temperature"
+    },
+    {
+      "spn": 23435,
+      "name": "HVESS Coolant Pump 2 Power"
+    },
+    {
+      "spn": 23436,
+      "name": "HVESS Coolant Pump 2 Service Indicator"
+    },
+    {
+      "spn": 23437,
+      "name": "HVESS Coolant Pump 2 Operating Status"
+    }
+  ]
+}
