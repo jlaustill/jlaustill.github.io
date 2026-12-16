@@ -4,8 +4,7 @@
   "name": "SAE J2012 3-Byte DTC Display",
   "acronym": "J2012_3B",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

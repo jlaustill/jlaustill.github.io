@@ -4,7 +4,7 @@
   "name": "CiA 602-2 AUTOSAR CAN-NM (Obsolete)",
   "acronym": "CACN",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "layout": "unknown",
   "note": "Only the names are public so far. Contributions of the bit layout are welcome."

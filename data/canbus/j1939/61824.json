@@ -4,8 +4,7 @@
   "name": "Engine Cylinder 20 Combustion Metrics",
   "acronym": "EECM20",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

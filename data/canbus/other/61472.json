@@ -4,7 +4,7 @@
   "name": "Electronic Brake System #2/5",
   "acronym": "EBS25",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "ISO 11992-2",
   "layout": "unknown",

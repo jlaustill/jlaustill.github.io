@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 17 History",
   "acronym": "HVESP17HIST",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Aftertreatment 1 SCR Exhaust Gas Pressures 2",
   "acronym": "A1SCREGP2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

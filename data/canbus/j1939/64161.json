@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 25 Configuration",
   "acronym": "HVESP25CFG",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

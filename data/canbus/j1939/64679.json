@@ -4,8 +4,7 @@
   "name": "Engine Spark Maximum Voltage 3",
   "acronym": "ESVMAX3",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

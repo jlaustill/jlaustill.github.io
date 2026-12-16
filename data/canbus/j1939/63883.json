@@ -4,8 +4,7 @@
   "name": "ER DC/DC Converter 2 Voltage Limit Settings",
   "acronym": "ERDCDC2VLS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

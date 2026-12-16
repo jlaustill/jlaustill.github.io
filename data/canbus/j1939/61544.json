@@ -4,8 +4,7 @@
   "name": "Engine Gaseous Fuel Valve Duration Command 5",
   "acronym": "EGFVDC5",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

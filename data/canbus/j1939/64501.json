@@ -4,8 +4,7 @@
   "name": "Aftertreatment 1 Diesel Oxidation Catalyst 2",
   "acronym": "A1DOC2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

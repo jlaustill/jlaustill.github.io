@@ -4,8 +4,7 @@
   "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bins",
   "acronym": "NTEHEA",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

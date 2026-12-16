@@ -4,8 +4,7 @@
   "name": "Aftertreatment 2 SCR Ammonia Information",
   "acronym": "A2SCRAI",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 3,

@@ -4,8 +4,7 @@
   "name": "Engine Throttle / Fuel Actuator Control Command 2",
   "acronym": "TFAC2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

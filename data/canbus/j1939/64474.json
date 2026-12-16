@@ -4,8 +4,7 @@
   "name": "DC/DC Converter 1 High Side Limits",
   "acronym": "DCDC1HL",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

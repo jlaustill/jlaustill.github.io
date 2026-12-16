@@ -4,8 +4,7 @@
   "name": "Engine Protection Speed Derate Information",
   "acronym": "EPSDI",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

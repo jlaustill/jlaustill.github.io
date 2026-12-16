@@ -4,8 +4,7 @@
   "name": "Aftertreatment 1 Diesel Exhaust Fluid Pump 1 Information",
   "acronym": "AT1P1I",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

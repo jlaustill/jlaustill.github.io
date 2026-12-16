@@ -4,8 +4,7 @@
   "name": "Engine Speed/Load Factor Information 2",
   "acronym": "LF2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "SAE J2012 DTC Display",
   "acronym": "J2012",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 7,

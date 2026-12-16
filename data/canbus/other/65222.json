@@ -4,7 +4,7 @@
   "name": "Electronic Brake System #2/3",
   "acronym": "EBS23",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "ISO 11992-2",
   "layout": "unknown",

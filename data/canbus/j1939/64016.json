@@ -4,8 +4,7 @@
   "name": "On Board Programming Event Time/Date",
   "acronym": "OBPETD",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

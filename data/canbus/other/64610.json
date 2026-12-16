@@ -4,7 +4,7 @@
   "name": "Encoder Acceleration",
   "acronym": "EACC",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CiA 406-J",
   "layout": "unknown",

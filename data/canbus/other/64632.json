@@ -4,7 +4,7 @@
   "name": "Electronic Control Unit",
   "acronym": "ECU",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "DIN 4630",
   "layout": "unknown",

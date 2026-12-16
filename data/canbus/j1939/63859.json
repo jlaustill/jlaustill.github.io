@@ -4,8 +4,7 @@
   "name": "ER DC/DC Converter 4 Power and Chassis Voltage",
   "acronym": "ERDCDC4PCV",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

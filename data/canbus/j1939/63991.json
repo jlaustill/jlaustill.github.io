@@ -4,8 +4,7 @@
   "name": "Fuel Cell System Coolant Fan 1 Status 1",
   "acronym": "FCSCF1S1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

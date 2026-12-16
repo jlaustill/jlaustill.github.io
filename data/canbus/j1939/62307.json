@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 12 Data 13",
   "acronym": "HVESP12D13",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

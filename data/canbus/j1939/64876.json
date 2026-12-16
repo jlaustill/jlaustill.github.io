@@ -4,8 +4,7 @@
   "name": "Aftertreatment 2 Air Control 2",
   "acronym": "AT2AC2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 6,

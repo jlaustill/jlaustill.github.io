@@ -4,8 +4,7 @@
   "name": "Motor/Generator 4 Inverter Rate Limits Active 1",
   "acronym": "MG4IRLA1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

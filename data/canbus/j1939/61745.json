@@ -4,8 +4,7 @@
   "name": "DC/AC Accessory Inverter 5 Voltage",
   "acronym": "DCAC_AI5_V",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

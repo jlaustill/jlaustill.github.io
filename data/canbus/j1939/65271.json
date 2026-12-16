@@ -4,8 +4,7 @@
   "name": "Vehicle Electrical Power 1",
   "acronym": "VEP1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 6,

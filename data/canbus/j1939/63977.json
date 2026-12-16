@@ -4,8 +4,7 @@
   "name": "Aftertreatment System Information 7",
   "acronym": "ASI7",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

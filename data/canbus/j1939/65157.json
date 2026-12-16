@@ -4,8 +4,7 @@
   "name": "Ignition Timing 4",
   "acronym": "IT4",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 7,

@@ -12,7 +12,7 @@
     "id": { "type": "string", "description": "NMEA 2000 only: canboat's identifier, unique among messages that share a PGN." },
     "name": { "type": "string", "minLength": 1 },
     "acronym": { "type": "string" },
-    "standards": { "type": "array", "items": { "enum": ["J1939", "ISOBUS", "NMEA 2000"] }, "uniqueItems": true, "minItems": 1 },
+    "standards": { "type": "array", "items": { "enum": ["J1939", "ISOBUS", "NMEA 2000", "Other"] }, "uniqueItems": true, "minItems": 1, "description": "The standard that defines the message. Other: a standard that shares the bus, named in definedIn." },
     "definedIn": { "type": "string", "description": "Name of the standard that defines the message, e.g. J1939-71 or ISO 11783-7." },
     "priority": { "type": "integer", "minimum": 0, "maximum": 7 },
     "lengthBytes": { "oneOf": [{ "type": "integer", "minimum": 0 }, { "const": "variable" }] },

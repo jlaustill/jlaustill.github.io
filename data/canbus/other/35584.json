@@ -4,7 +4,7 @@
   "name": "CCP Data Transmission Object",
   "acronym": "CCP_DTO",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CAN Calibration Protocol",
   "layout": "unknown",

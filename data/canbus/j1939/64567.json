@@ -4,8 +4,7 @@
   "name": "Engine Oil Mist Detection Information 2",
   "acronym": "EOMDI2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

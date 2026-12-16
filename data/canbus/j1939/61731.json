@@ -4,8 +4,7 @@
   "name": "DC/DC Converter 4 Operating Status",
   "acronym": "DCDC4OS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

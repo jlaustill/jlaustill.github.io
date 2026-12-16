@@ -4,7 +4,7 @@
   "name": "CCP Command Receive Object",
   "acronym": "CCP_CRO",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CAN Calibration Protocol",
   "layout": "unknown",

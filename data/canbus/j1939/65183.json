@@ -4,8 +4,7 @@
   "name": "Exhaust Port Temperature 5",
   "acronym": "EPT5",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 7,

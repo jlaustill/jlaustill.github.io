@@ -4,7 +4,7 @@
   "name": "Collision Avoidance System 4",
   "acronym": "CXD4",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "ISO 21815-2",
   "layout": "unknown",

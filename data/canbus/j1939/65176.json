@@ -4,8 +4,7 @@
   "name": "Turbocharger Information 4",
   "acronym": "TCI4",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 6,

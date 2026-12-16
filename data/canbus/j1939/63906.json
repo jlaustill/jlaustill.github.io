@@ -4,8 +4,7 @@
   "name": "Alternate Fuel 6",
   "acronym": "AF6",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

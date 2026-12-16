@@ -4,8 +4,7 @@
   "name": "Engine Cylinder 10 Combustion Pressures",
   "acronym": "ECCP10",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

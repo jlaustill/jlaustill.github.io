@@ -4,8 +4,7 @@
   "name": "Motor/Generator 2 Inverter Reference 1",
   "acronym": "MG2IR1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

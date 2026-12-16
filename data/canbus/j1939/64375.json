@@ -4,8 +4,7 @@
   "name": "Engine Cylinder Pressure Gamma 1",
   "acronym": "ECPG1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

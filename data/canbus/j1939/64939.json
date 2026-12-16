@@ -3,8 +3,7 @@
   "pgn": 64939,
   "name": "Request For Complete Configurable Message Set (no longer used)",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-74",
   "layout": "unknown",

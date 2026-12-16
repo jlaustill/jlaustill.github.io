@@ -4,8 +4,7 @@
   "name": "Electric PTO 1 Information",
   "acronym": "EPTO1I",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

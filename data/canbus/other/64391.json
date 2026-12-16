@@ -4,7 +4,7 @@
   "name": "Vehicle To Alcohol Interlock",
   "acronym": "VTOAI",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CENELEC EN 50436-4",
   "layout": "unknown",

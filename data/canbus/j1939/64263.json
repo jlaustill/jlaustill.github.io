@@ -4,8 +4,7 @@
   "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bins",
   "acronym": "NTEHV",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

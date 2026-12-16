@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage System Thermal Management System Chiller 1",
   "acronym": "HVESSTCH1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

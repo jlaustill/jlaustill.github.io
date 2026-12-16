@@ -4,8 +4,7 @@
   "name": "Vehicle Electrical Power 13",
   "acronym": "VEP13",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

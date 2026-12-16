@@ -4,8 +4,7 @@
   "name": "ER DC/DC Converter 1 References",
   "acronym": "ERDCDC1RF",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

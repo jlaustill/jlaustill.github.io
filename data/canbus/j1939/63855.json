@@ -4,8 +4,7 @@
   "name": "ER DC/DC Converter 4 Power Limit Settings",
   "acronym": "ERDCDC4PLS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

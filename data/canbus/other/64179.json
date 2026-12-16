@@ -4,7 +4,7 @@
   "name": "AUTOSAR Time Synchronization",
   "acronym": "CanTSyn",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "AUTOSAR",
   "layout": "unknown",

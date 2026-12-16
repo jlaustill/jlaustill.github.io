@@ -4,8 +4,7 @@
   "name": "Rebuild Information",
   "acronym": "RBI",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 7,

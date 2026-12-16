@@ -4,8 +4,7 @@
   "name": "Electronic Logging Device Hours of Service",
   "acronym": "ELDHOS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

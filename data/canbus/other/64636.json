@@ -4,7 +4,7 @@
   "name": "Heating And Refrigerating Unit 1",
   "acronym": "HRU1",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "DIN 4630",
   "layout": "unknown",

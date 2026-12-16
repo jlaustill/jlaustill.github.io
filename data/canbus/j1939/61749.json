@@ -4,8 +4,7 @@
   "name": "Engine Pre-Chamber Fuel Valve Duration Command 3",
   "acronym": "EPCVDC3",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

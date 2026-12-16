@@ -4,8 +4,7 @@
   "name": "ER DC/DC Converter 2 Control",
   "acronym": "ERDCDC2C",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Articulation Control",
   "acronym": "ACTL",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 7,

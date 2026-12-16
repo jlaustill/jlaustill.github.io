@@ -4,8 +4,7 @@
   "name": "Cab Illumination Data",
   "acronym": "CID",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

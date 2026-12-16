@@ -4,7 +4,7 @@
   "name": "Encoder High Resolution Position",
   "acronym": "EHRPOS",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CiA 406-J",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Proprietary B",
   "acronym": "PropB_E1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-21 & J1939-22",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Motor/Generator 5 Inverter Mode Feedback 1",
   "acronym": "MG5IMF1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

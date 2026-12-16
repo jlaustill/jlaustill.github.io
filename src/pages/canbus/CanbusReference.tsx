@@ -20,7 +20,7 @@ import { searchMessages } from './search';
 import type { ICanbusData, TStandard } from './types';
 import useCanbusData from './useCanbusData';
 
-const STANDARDS: TStandard[] = ['J1939', 'ISOBUS', 'NMEA 2000'];
+const STANDARDS: TStandard[] = ['J1939', 'ISOBUS', 'NMEA 2000', 'Other'];
 const PAGE_SIZE = 100;
 
 const Reference = ({ data }: { data: ICanbusData }) => {

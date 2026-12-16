@@ -3,8 +3,7 @@
   "pgn": 129814,
   "name": "AIS Single Slot Binary Message",
   "standards": [
-    "NMEA 2000",
-    "ISOBUS"
+    "NMEA 2000"
   ],
   "definedIn": "NMEA 2000",
   "layout": "unknown",

@@ -4,7 +4,7 @@
   "name": "Windshield Wiper Request",
   "acronym": "WWR",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "DIN 4630",
   "layout": "unknown",

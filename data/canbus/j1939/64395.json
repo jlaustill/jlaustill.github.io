@@ -4,8 +4,7 @@
   "name": "Economy Mode Inactive Hours",
   "acronym": "EMIH",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

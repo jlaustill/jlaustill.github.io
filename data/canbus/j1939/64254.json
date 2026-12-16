@@ -4,8 +4,7 @@
   "name": "GHG Tracking Active 100 Hour Array Data",
   "acronym": "GHGTA",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -1,7 +1,7 @@
 // Shapes of public/data/canbus.json, built from data/canbus by scripts/canbus/build.mjs.
 // data/canbus/schema/message.schema.json is the authority for these fields.
 
-export type TStandard = 'J1939' | 'ISOBUS' | 'NMEA 2000';
+export type TStandard = 'J1939' | 'ISOBUS' | 'NMEA 2000' | 'Other';
 export type TLayout = 'known' | 'unknown' | 'multiplexed';
 export type TStates = Record<string, string>;
 

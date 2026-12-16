@@ -4,8 +4,7 @@
   "name": "DC/AC Accessory Inverter 3 Voltage",
   "acronym": "DCAC_AI3_V",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

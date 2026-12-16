@@ -4,7 +4,7 @@
   "name": "Encoder Position with Speed and Acceleration",
   "acronym": "EPSAC",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CiA 406-J",
   "layout": "unknown",

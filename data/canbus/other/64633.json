@@ -4,7 +4,7 @@
   "name": "ECU Power Supply",
   "acronym": "ECU_PWR",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "DIN 4630",
   "layout": "unknown",

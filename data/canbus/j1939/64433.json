@@ -4,8 +4,7 @@
   "name": "DC/AC Accessory Inverter 5 Lifetime Data",
   "acronym": "DCAC_AI5_LD",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,7 +4,7 @@
   "name": "CANopen Application Message #1/1",
   "acronym": "CAM11",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CiA 510",
   "layout": "unknown",

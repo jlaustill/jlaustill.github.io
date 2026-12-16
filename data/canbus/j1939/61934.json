@@ -4,8 +4,7 @@
   "name": "Motor/Generator 3 Inverter Low Voltage",
   "acronym": "MG3ILV",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Extended DTC information",
   "acronym": "DM60",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-73",
   "layout": "unknown",

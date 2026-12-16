@@ -4,8 +4,7 @@
   "name": "Joystick 1 Lamp Status",
   "acronym": "JS1LS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -3,8 +3,7 @@
   "pgn": 127001,
   "name": "Cyclic Alert List - IEC 61924-2",
   "standards": [
-    "NMEA 2000",
-    "ISOBUS"
+    "NMEA 2000"
   ],
   "definedIn": "NMEA 2000",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "DC/AC Accessory Inverter 3 Configuration 1",
   "acronym": "DCAC_AI3_CFG1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

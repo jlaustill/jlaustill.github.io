@@ -4,8 +4,7 @@
   "name": "Bus #1/Utility Sync Check Status",
   "acronym": "BUSC",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

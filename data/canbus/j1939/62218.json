@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 23 Data 5",
   "acronym": "HVESP23D5",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

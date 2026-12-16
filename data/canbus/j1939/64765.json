@@ -4,8 +4,7 @@
   "name": "Electronic Engine Controller 9",
   "acronym": "EEC9",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 4,

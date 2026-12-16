@@ -4,8 +4,7 @@
   "name": "Aftertreatment 2 Historical Information 2",
   "acronym": "AT2HI2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

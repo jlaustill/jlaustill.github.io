@@ -4,7 +4,7 @@
   "name": "XCP Get Slave ID",
   "acronym": "XCP_ID",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CAN Calibration Protocol",
   "layout": "unknown",

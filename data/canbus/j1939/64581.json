@@ -4,8 +4,7 @@
   "name": "Tire Wireless Signal Strength Indicator",
   "acronym": "TWSSI",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

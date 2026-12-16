@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 9 Module Status 1",
   "acronym": "HVESP9MS1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

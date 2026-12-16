@@ -4,8 +4,7 @@
   "name": "EV Multi-Connection DC Charging Limits 1",
   "acronym": "EVMCDCLIM1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

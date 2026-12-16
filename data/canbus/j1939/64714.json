@@ -4,8 +4,7 @@
   "name": "Engine Exhaust Gas Recirculation 2 Actuator",
   "acronym": "EEGR2A",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

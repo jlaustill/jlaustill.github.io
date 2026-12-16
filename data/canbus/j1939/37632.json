@@ -4,8 +4,7 @@
   "name": "NAME Management Message",
   "acronym": "NM",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-81",
   "layout": "unknown",

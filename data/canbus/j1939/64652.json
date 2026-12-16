@@ -4,8 +4,7 @@
   "name": "Aftertreatment 1 Particulate Sensor Information 1",
   "acronym": "AFT1PSI1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

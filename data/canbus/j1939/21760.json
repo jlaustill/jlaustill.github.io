@@ -4,8 +4,7 @@
   "name": "Air Suspension Control 8",
   "acronym": "ASC8",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

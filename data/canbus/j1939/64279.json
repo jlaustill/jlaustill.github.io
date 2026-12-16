@@ -4,8 +4,7 @@
   "name": "NOx Tracking Active 100 Hour System Out NOx Mass Bins",
   "acronym": "NTSNA",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

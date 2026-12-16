@@ -4,8 +4,7 @@
   "name": "Vehicle Fire Suppression System Module 3 Detector Data",
   "acronym": "VFSSM3DET",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

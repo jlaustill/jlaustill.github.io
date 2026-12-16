@@ -4,8 +4,7 @@
   "name": "Hydrogen System Status",
   "acronym": "H2SS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

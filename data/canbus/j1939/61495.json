@@ -4,8 +4,7 @@
   "name": "Engine Turbocharger Blowoff Actuator 1",
   "acronym": "ETBA1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

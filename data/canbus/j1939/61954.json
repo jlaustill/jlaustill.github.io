@@ -4,8 +4,7 @@
   "name": "Motor/Generator 6 Inverter Limits Active DC Side",
   "acronym": "MG6ILADC",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

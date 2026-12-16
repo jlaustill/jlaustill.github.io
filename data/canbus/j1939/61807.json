@@ -4,8 +4,7 @@
   "name": "Engine Cylinder 3 Combustion Metrics",
   "acronym": "EECM3",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

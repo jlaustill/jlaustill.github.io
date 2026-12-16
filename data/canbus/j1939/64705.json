@@ -4,8 +4,7 @@
   "name": "Transmission Fluids 3",
   "acronym": "TRF3",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

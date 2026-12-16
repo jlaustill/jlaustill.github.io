@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 11 Configuration",
   "acronym": "HVESP11CFG",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

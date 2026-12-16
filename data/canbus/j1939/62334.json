@@ -4,8 +4,7 @@
   "name": "HVESS Coolant Pump 1 Status 2",
   "acronym": "HVESSCP1S2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

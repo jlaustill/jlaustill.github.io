@@ -4,8 +4,7 @@
   "name": "Engine Exhaust Particulate Control System Info 2",
   "acronym": "EEPCSI2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

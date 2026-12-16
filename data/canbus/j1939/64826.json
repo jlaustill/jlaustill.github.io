@@ -4,8 +4,7 @@
   "name": "Aftertreatment 2 SCR Dosing System Requests 2",
   "acronym": "A2SCRDSR2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "lengthBytes": 8,

@@ -8,11 +8,11 @@ fix or add to with a pull request.
 
 | Folder | What it holds | File name |
 | --- | --- | --- |
-| `j1939/` | J1939 parameter groups, many also used by ISOBUS | `{pgn}.json` |
+| `j1939/` | J1939 parameter groups (ISOBUS uses many of them too) | `{pgn}.json` |
 | `isobus/` | Parameter groups defined by ISO 11783 | `{pgn}.json` |
 | `nmea2000/` | NMEA 2000 messages from [canboat](nmea2000/NOTICE.md) | `{pgn}-{name}.json` |
 | `nmea2000/lookups/` | Value tables shared by several NMEA 2000 fields | `{NAME}.json` |
-| `other/` | Parameter groups from other standards that share the bus (ISO 11992, DIN 4630, ...) | `{pgn}.json` |
+| `other/` | Parameter groups from other standards that share the bus (ISO 11992, DIN 4630, ...), tagged `Other` | `{pgn}.json` |
 | `schema/` | JSON Schemas for the files above | |
 
 Several NMEA 2000 messages can share one PGN. Manufacturer-specific ones are told apart by a field
@@ -26,7 +26,7 @@ with a `match` value, usually the manufacturer code.
   "pgn": 65262,
   "name": "Engine Temperature 1",
   "acronym": "ET1",
-  "standards": ["J1939", "ISOBUS"],
+  "standards": ["J1939"],
   "definedIn": "J1939-71",
   "priority": 6,
   "lengthBytes": 8,

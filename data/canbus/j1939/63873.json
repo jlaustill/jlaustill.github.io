@@ -4,8 +4,7 @@
   "name": "ER DC/DC Converter 3 Voltage and Current",
   "acronym": "ERDCDC3VC",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

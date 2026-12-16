@@ -4,8 +4,7 @@
   "name": "FD Transport Protocol - Connection Mgmt",
   "acronym": "FD.TP.CM",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-22",
   "layout": "unknown",

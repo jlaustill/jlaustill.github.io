@@ -4,8 +4,7 @@
   "name": "Vehicle Fire Suppression System Module 1 Auxiliary Data",
   "acronym": "VFSSM1AUX",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

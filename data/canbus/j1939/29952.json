@@ -4,8 +4,7 @@
   "name": "Electrified Accessory Propulsion Motor Coolant Fan 1 Command",
   "acronym": "EAPMCF1C",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

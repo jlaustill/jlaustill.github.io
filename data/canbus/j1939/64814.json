@@ -4,8 +4,7 @@
   "name": "Basic Joystick Message 5",
   "acronym": "BJM5",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 3,

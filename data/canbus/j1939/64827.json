@@ -4,8 +4,7 @@
   "name": "Aftertreatment 2 SCR Dosing System Information 2",
   "acronym": "A2SCRDSI2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 6,

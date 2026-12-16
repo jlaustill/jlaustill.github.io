@@ -3,8 +3,7 @@
   "pgn": 130568,
   "name": "Entertainment - Diagnostic Status",
   "standards": [
-    "NMEA 2000",
-    "ISOBUS"
+    "NMEA 2000"
   ],
   "definedIn": "NMEA 2000",
   "layout": "unknown",

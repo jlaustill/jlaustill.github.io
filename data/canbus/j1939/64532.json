@@ -3,8 +3,7 @@
   "pgn": 64532,
   "name": "Vehicle Electrical Power 3 (obsolete, use PGN 65106)",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

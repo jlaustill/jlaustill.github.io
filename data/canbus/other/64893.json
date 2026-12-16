@@ -4,7 +4,7 @@
   "name": "Reserved for FMS Telltale status",
   "acronym": "FMS1",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "Bus FMS-Standard",
   "layout": "unknown",

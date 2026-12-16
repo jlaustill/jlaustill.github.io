@@ -4,8 +4,7 @@
   "name": "Power Converter 2 Reference 2",
   "acronym": "PC2IR2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

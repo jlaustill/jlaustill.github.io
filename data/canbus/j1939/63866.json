@@ -4,8 +4,7 @@
   "name": "ER DC/DC Converter 3 Voltage Limits Request",
   "acronym": "ERDCDC3VLR",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Engine Ignition Timing Offset 1",
   "acronym": "ITO1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

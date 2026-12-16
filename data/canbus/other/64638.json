@@ -4,7 +4,7 @@
   "name": "Heating And Refrigerating Unit 3",
   "acronym": "HRU3",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "DIN 4630",
   "layout": "unknown",

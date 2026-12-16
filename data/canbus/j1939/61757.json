@@ -4,8 +4,7 @@
   "name": "Active Steering System Controls 1",
   "acronym": "ASSC1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

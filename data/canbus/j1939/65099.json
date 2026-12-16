@@ -4,8 +4,7 @@
   "name": "Transmission Configuration 2",
   "acronym": "TCFG2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 6,

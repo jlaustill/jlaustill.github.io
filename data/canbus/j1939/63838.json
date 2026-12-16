@@ -4,8 +4,7 @@
   "name": "OBFCM Engine Output Energy Static Data",
   "acronym": "OBFCME",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

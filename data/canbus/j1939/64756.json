@@ -4,8 +4,7 @@
   "name": "Charge Air Cooler 2",
   "acronym": "CAC2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 6,

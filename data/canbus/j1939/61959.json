@@ -4,8 +4,7 @@
   "name": "Winch Information 1",
   "acronym": "WINCH1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

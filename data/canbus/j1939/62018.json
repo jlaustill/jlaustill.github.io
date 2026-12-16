@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 10 Data 1",
   "acronym": "HVESP10D1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

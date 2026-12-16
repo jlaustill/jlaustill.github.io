@@ -4,8 +4,7 @@
   "name": "Hybrid or EV System Control 1",
   "acronym": "HSC1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

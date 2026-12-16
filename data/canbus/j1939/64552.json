@@ -4,8 +4,7 @@
   "name": "Cruise Control / Vehicle Speed 6",
   "acronym": "CCVS6",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

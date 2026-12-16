@@ -4,7 +4,7 @@
   "name": "Collision Avoidance System 1",
   "acronym": "CXD1",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "ISO 21815-2",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Aftertreatment 1 SCR Exhaust Gas Temperature",
   "acronym": "A1SCREGT",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 5,

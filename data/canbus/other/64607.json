@@ -4,7 +4,7 @@
   "name": "Encoder Position",
   "acronym": "EPOS",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CiA 406-J",
   "layout": "unknown",

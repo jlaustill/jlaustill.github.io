@@ -4,8 +4,7 @@
   "name": "NOx Tracking Valid NOx Lifetime Fuel Consumption Bins",
   "acronym": "NTFCV",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

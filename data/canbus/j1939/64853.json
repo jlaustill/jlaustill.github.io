@@ -4,8 +4,7 @@
   "name": "DTCs - C, Confirmed and Active",
   "acronym": "DM51",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-73",
   "layout": "unknown",

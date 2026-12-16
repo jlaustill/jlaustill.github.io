@@ -4,8 +4,7 @@
   "name": "Air Supply Pressure 3",
   "acronym": "AIR3",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

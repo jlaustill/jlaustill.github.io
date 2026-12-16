@@ -4,8 +4,7 @@
   "name": "Fuel Cell System Minimum Current Information",
   "acronym": "FCSMNCI",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

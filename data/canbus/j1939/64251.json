@@ -4,8 +4,7 @@
   "name": "Evaporative System Pressure and Control",
   "acronym": "ESPC",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

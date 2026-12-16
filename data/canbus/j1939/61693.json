@@ -4,8 +4,7 @@
   "name": "Aftertreatment 1 SCR Dosing System Information 4",
   "acronym": "A1SCRDSI4",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 22 Data 11",
   "acronym": "HVESP22D11",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,7 +4,7 @@
   "name": "Inclinometer Slope Longitudinal (32 bit)",
   "acronym": "ISLONG32",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CiA 410-J",
   "layout": "unknown",

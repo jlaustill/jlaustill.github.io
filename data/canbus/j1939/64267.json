@@ -4,8 +4,7 @@
   "name": "NOx Tracking Valid NOx Lifetime System Out NOx Mass Bins",
   "acronym": "NTSNV",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

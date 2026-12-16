@@ -4,7 +4,7 @@
   "name": "Vehicle Load",
   "acronym": "AXL",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "DIN 4630",
   "layout": "unknown",

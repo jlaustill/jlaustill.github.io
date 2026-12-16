@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 8 Data 2",
   "acronym": "HVESP8D2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

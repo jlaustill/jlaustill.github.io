@@ -4,8 +4,7 @@
   "name": "EVSE AC 3-Phase Load",
   "acronym": "EVSEAC3PL",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

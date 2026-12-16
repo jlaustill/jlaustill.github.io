@@ -4,7 +4,7 @@
   "name": "CANopen Emergency Message",
   "acronym": "CEM",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "CiA 510",
   "layout": "unknown",

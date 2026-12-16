@@ -4,8 +4,7 @@
   "name": "Battery Charger 1 Command 1",
   "acronym": "BCH1C1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

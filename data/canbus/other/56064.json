@@ -4,7 +4,7 @@
   "name": "Reserved for ISO 15765-2",
   "acronym": "DIAG4",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "ISO 15765-2",
   "layout": "unknown",

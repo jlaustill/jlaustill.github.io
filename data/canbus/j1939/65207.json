@@ -4,8 +4,7 @@
   "name": "Engine Speed/Load Factor Information",
   "acronym": "LF",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939-71",
   "priority": 7,

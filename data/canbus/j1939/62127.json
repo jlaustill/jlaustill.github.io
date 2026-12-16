@@ -4,8 +4,7 @@
   "name": "High Voltage Energy Storage Pack 17 Data 4",
   "acronym": "HVESP17D4",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

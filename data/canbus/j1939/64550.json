@@ -4,8 +4,7 @@
   "name": "Aftertreatment 2 Diesel Exhaust Fluid Information 2",
   "acronym": "A2DEFI2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

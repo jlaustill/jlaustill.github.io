@@ -4,8 +4,7 @@
   "name": "Electronic Engine Controller 12",
   "acronym": "EEC12",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

@@ -4,8 +4,7 @@
   "name": "Engine Crankcase Ventilation Heater Information 2",
   "acronym": "ECVHI2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

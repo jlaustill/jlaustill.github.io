@@ -4,8 +4,7 @@
   "name": "Payload System Totals 2",
   "acronym": "PLST2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

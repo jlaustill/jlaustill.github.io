@@ -4,8 +4,7 @@
   "name": "Gaseous Fuel Supply Pressure 1",
   "acronym": "GFSP1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

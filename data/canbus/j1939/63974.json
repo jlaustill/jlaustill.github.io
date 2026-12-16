@@ -4,8 +4,7 @@
   "name": "Operator Inducement Vehicle Speed Information 2",
   "acronym": "OIVSI2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

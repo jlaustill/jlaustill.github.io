@@ -4,8 +4,7 @@
   "name": "Transmission 1 History",
   "acronym": "T1HIST",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

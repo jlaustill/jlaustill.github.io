@@ -4,8 +4,7 @@
   "name": "Motor/Generator 5 Inverter Thermal Performance Status",
   "acronym": "MG5ITPS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

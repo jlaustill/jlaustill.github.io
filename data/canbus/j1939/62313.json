@@ -4,8 +4,7 @@
   "name": "Electrified Accessory Power Electronics Coolant Fan 2 Status 2",
   "acronym": "EAPECF2S2",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

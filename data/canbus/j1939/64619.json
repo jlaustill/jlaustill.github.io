@@ -3,8 +3,7 @@
   "pgn": 64619,
   "name": "Engine Maximum Net Torque Map (obsolete, use PGN 64248)",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

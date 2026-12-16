@@ -4,7 +4,7 @@
   "name": "Acoustic Warning Request",
   "acronym": "AWR",
   "standards": [
-    "ISOBUS"
+    "Other"
   ],
   "definedIn": "DIN 4630",
   "layout": "unknown",

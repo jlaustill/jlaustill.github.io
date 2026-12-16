@@ -4,8 +4,7 @@
   "name": "Hybrid Charge Depleting or Increasing Operation Stored 100 Hours",
   "acronym": "HCDIOS",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

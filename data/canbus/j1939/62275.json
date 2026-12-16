@@ -4,8 +4,7 @@
   "name": "Electronic Park Brake Controller 1",
   "acronym": "EPBC1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",

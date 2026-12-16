@@ -4,8 +4,7 @@
   "name": "Aftercooler and Oil Cooler Fluids 1",
   "acronym": "ACOCF1",
   "standards": [
-    "J1939",
-    "ISOBUS"
+    "J1939"
   ],
   "definedIn": "J1939DA",
   "layout": "unknown",
