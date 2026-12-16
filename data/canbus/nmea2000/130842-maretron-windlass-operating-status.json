@@ -1,0 +1,209 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130842,
+  "id": "maretronWindlassOperatingStatus",
+  "name": "Maretron: Windlass Operating Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 7,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 137,
+      "matchLabel": "Maretron"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Windlass Operating Events",
+      "startBit": 16,
+      "bitLength": 6,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 61
+    },
+    {
+      "name": "Windlass Instance",
+      "startBit": 22,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13
+    },
+    {
+      "name": "Windlass Direction Control",
+      "startBit": 26,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13
+    },
+    {
+      "name": "Speed Control",
+      "startBit": 30,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Power Enable",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Mechanical Enable",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Anchor Docking Control",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Deck and Anchor Wash",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Anchor Light",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Auxiliary A Control",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Auxiliary B Control",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Auxiliary C Control",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Auxiliary D Control",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    }
+  ]
+}

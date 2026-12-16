@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65128,
+  "name": "Vehicle Fluids",
+  "acronym": "VF",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1638,
+      "name": "Hydraulic Temperature",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the hydraulic fluid."
+    },
+    {
+      "spn": 1713,
+      "name": "Hydraulic Oil Filter Restriction Switch",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No restriction",
+        "1": "Restriction exists on oil filter",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that indicates whether the hydraulic oil filter is clogged. It is not the transmission oil filter restriction switch, which is SPN 3359."
+    },
+    {
+      "spn": 1857,
+      "name": "Winch Oil Pressure Switch",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "NOT OK- Oil pressure is too low",
+        "1": "OK - Oil pressure is above minimum",
+        "2": "Error - Switch state cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the switch that detects whether winch oil pressure is above the desired minimum."
+    },
+    {
+      "spn": 2602,
+      "name": "Hydraulic Oil Level",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Hydraulic fluid level in the tank, as the ratio of current volume to total tank volume. It reports the level in the system tank or reservoir for the entire hydraulic system of a piece of equipment."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64096,
+  "name": "EV DC Charging In Progress",
+  "acronym": "EVDCCIP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21079,
+      "name": "EV Bulk Charging Complete"
+    },
+    {
+      "spn": 21080,
+      "name": "EV Full Charging Complete"
+    },
+    {
+      "spn": 21081,
+      "name": "EV Bulk Charge Time Remaining"
+    },
+    {
+      "spn": 21082,
+      "name": "EV Full Charge Time Remaining"
+    },
+    {
+      "spn": 21083,
+      "name": "EV Departure Time"
+    }
+  ]
+}

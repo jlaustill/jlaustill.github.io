@@ -1,0 +1,556 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 39168,
+  "name": "Joystick Lamp Command Message",
+  "acronym": "JLCM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4460,
+      "name": "Joystick 1 Lamp 1 Command",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 1 to on, off or blinking."
+    },
+    {
+      "spn": 4461,
+      "name": "Joystick 1 Lamp 2 Command",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 2 to on, off or blinking."
+    },
+    {
+      "spn": 4462,
+      "name": "Joystick 1 Lamp 3 Command",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 3 to on, off or blinking."
+    },
+    {
+      "spn": 4463,
+      "name": "Joystick 1 Lamp 4 Command",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 4 to on, off or blinking."
+    },
+    {
+      "spn": 4464,
+      "name": "Joystick 1 Lamp 5 Command",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 5 to on, off or blinking."
+    },
+    {
+      "spn": 4465,
+      "name": "Joystick 1 Lamp 6 Command",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 6 to on, off or blinking."
+    },
+    {
+      "spn": 4466,
+      "name": "Joystick 1 Lamp 7 Command",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 7 to on, off or blinking."
+    },
+    {
+      "spn": 4467,
+      "name": "Joystick 1 Lamp 8 Command",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 8 to on, off or blinking."
+    },
+    {
+      "spn": 4468,
+      "name": "Joystick 1 Lamp 9 Command",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 9 to on, off or blinking."
+    },
+    {
+      "spn": 4469,
+      "name": "Joystick 1 Lamp 10 Command",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 1 to set lamp 10 to on, off or blinking."
+    },
+    {
+      "spn": 4470,
+      "name": "Joystick 2 Lamp 1 Command",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 1 to on, off or blinking."
+    },
+    {
+      "spn": 4471,
+      "name": "Joystick 2 Lamp 2 Command",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 2 to on, off or blinking."
+    },
+    {
+      "spn": 4472,
+      "name": "Joystick 2 Lamp 3 Command",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 3 to on, off or blinking."
+    },
+    {
+      "spn": 4473,
+      "name": "Joystick 2 Lamp 4 Command",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 4 to on, off or blinking."
+    },
+    {
+      "spn": 4474,
+      "name": "Joystick 2 Lamp 5 Command",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 5 to on, off or blinking."
+    },
+    {
+      "spn": 4475,
+      "name": "Joystick 2 Lamp 6 Command",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 6 to on, off or blinking."
+    },
+    {
+      "spn": 4476,
+      "name": "Joystick 2 Lamp 7 Command",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 7 to on, off or blinking."
+    },
+    {
+      "spn": 4477,
+      "name": "Joystick 2 Lamp 8 Command",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 8 to on, off or blinking."
+    },
+    {
+      "spn": 4478,
+      "name": "Joystick 2 Lamp 9 Command",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 9 to on, off or blinking."
+    },
+    {
+      "spn": 4479,
+      "name": "Joystick 2 Lamp 10 Command",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 2 to set lamp 10 to on, off or blinking."
+    },
+    {
+      "spn": 4480,
+      "name": "Joystick 3 Lamp 1 Command",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 1 to on, off or blinking."
+    },
+    {
+      "spn": 4481,
+      "name": "Joystick 3 Lamp 2 Command",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 2 to on, off or blinking."
+    },
+    {
+      "spn": 4482,
+      "name": "Joystick 3 Lamp 3 Command",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 3 to on, off or blinking."
+    },
+    {
+      "spn": 4483,
+      "name": "Joystick 3 Lamp 4 Command",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 4 to on, off or blinking."
+    },
+    {
+      "spn": 4484,
+      "name": "Joystick 3 Lamp 5 Command",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 5 to on, off or blinking."
+    },
+    {
+      "spn": 4485,
+      "name": "Joystick 3 Lamp 6 Command",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 6 to on, off or blinking."
+    },
+    {
+      "spn": 4486,
+      "name": "Joystick 3 Lamp 7 Command",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 7 to on, off or blinking."
+    },
+    {
+      "spn": 4487,
+      "name": "Joystick 3 Lamp 8 Command",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 8 to on, off or blinking."
+    },
+    {
+      "spn": 4488,
+      "name": "Joystick 3 Lamp 9 Command",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 9 to on, off or blinking."
+    },
+    {
+      "spn": 4489,
+      "name": "Joystick 3 Lamp 10 Command",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Blinking",
+        "3": "Not available or not installed"
+      },
+      "description": "Command to joystick 3 to set lamp 10 to on, off or blinking."
+    }
+  ]
+}

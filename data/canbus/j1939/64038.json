@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64038,
+  "name": "High Voltage Energy Storage System Data 14",
+  "acronym": "HVESSD14",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22355,
+      "name": "HVESS Maximum Instantaneous Discharge Current Limit (Extended Range)"
+    },
+    {
+      "spn": 22356,
+      "name": "HVESS Maximum Instantaneous Charge Current Limit (Extended Range)"
+    },
+    {
+      "spn": 22357,
+      "name": "HVESS Bus Voltage (Extended Range)"
+    },
+    {
+      "spn": 23055,
+      "name": "HVESS Minimum Discharge Voltage Limit"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61531,
+  "name": "Engine Cylinder 14 Combustion Average Information",
+  "acronym": "ECCAI14",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6535,
+      "name": "Engine Cylinder 14 Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 6536,
+      "name": "Engine Cylinder 14 Average Start of Combustion Timing"
+    },
+    {
+      "spn": 6537,
+      "name": "Engine Cylinder 14 Average Center of Combustion Timing"
+    },
+    {
+      "spn": 6538,
+      "name": "Engine Cylinder 14 Average Combustion Duration"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64748,
+  "name": "Aftertreatment 1 NOx Adsorber Information",
+  "acronym": "AFT1NAI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5459,
+      "name": "Aftertreatment 1 NOx Adsorber deNOx Regeneration Status",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "State (active or inactive) of deNOx regeneration for the NOx adsorber in the first aftertreatment system."
+    },
+    {
+      "spn": 5461,
+      "name": "Aftertreatment 1 NOx Adsorber deSOx Regeneration Status",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "State (active or inactive) of deSOx regeneration for the NOx adsorber in the first aftertreatment system."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64762,
+  "name": "Electronic Engine Controller 11",
+  "acronym": "EEC11",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5264,
+      "name": "Engine Exhaust Gas Recirculation 2 (EGR2) Valve Control",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Desired opening of the Exhaust Gas Recirculation 2 (EGR2) valve as a percentage of maximum. 0% means closed. 100% means maximum opening (full gas flow)."
+    },
+    {
+      "spn": 5265,
+      "name": "Engine Exhaust Gas Recirculation 2 (EGR2) Valve 2 Control",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Desired opening of EGR2 valve 2 of the Exhaust Gas Recirculation 2 (EGR2) system as a percentage of maximum. 0% means closed. 100% means maximum opening (full gas flow)."
+    }
+  ]
+}

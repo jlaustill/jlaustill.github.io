@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61960,
+  "name": "Motor/Generator 3 Inverter Control",
+  "acronym": "MG3IC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11808,
+      "name": "Motor/Generator 3 Inverter Control CRC"
+    },
+    {
+      "spn": 11809,
+      "name": "Motor/Generator 3 Inverter Control Counter"
+    },
+    {
+      "spn": 11810,
+      "name": "Motor/Generator 3 Inverter Control Limits Request Override Mode"
+    },
+    {
+      "spn": 11811,
+      "name": "Motor/Generator 3 Inverter Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 11812,
+      "name": "Motor/Generator 3 Inverter Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 24337,
+      "name": "Motor/Generator 3 Rotor Position Sensing Request"
+    },
+    {
+      "spn": 11813,
+      "name": "Motor/Generator 3 Inverter Control Setpoint Mode Request"
+    },
+    {
+      "spn": 11814,
+      "name": "Motor/Generator 3 Inverter Control Setpoint Request"
+    }
+  ]
+}

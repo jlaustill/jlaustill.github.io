@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65037,
+  "name": "Working Set Master",
+  "acronym": "WSMSTR",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2409,
+      "name": "Number of Members in Working Set",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "A working set is identified by the NAME of its working set master, which is tied to the source address (SA) of the message carrying this parameter. A member, identified by its NAME rather than by CF, can belong to only one working set at a time."
+    }
+  ]
+}

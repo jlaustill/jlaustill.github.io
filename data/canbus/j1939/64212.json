@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64212,
+  "name": "EVSE AC Status 2",
+  "acronym": "EVSEACS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12866,
+      "name": "EVSE AC RMS Current"
+    },
+    {
+      "spn": 12867,
+      "name": "EVSE AC RMS Voltage"
+    }
+  ]
+}

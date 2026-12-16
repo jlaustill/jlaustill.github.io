@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61768,
+  "name": "Engine Cylinder 4 Combustion Pressures",
+  "acronym": "ECCP4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9865,
+      "name": "Engine Cylinder 4 Timing 1 Pressure"
+    },
+    {
+      "spn": 9866,
+      "name": "Engine Cylinder 4 Timing 2 Pressure"
+    },
+    {
+      "spn": 9867,
+      "name": "Engine Cylinder 4 Timing 3 Pressure"
+    },
+    {
+      "spn": 9868,
+      "name": "Engine Cylinder 4 Timing 4 Pressure"
+    }
+  ]
+}

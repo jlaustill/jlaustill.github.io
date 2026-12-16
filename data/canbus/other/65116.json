@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65116,
+  "name": "Running Gear Equipment #2/2",
+  "acronym": "RGE22",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "ISO 11992-2",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

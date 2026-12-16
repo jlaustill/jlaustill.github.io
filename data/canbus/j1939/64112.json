@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64112,
+  "name": "Inverter 1 Lifetime Data",
+  "acronym": "PC1LD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20607,
+      "name": "Power Converter 1 Total Energy Consumed"
+    },
+    {
+      "spn": 20608,
+      "name": "Power Converter 1 Total Energy Generated"
+    },
+    {
+      "spn": 20609,
+      "name": "Power Converter 1 Total Charge Consumed"
+    },
+    {
+      "spn": 20610,
+      "name": "Power Converter 1 Total Charge Generated"
+    }
+  ]
+}

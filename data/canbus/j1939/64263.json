@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64263,
+  "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bins",
+  "acronym": "NTEHV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12593,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 1 (Total)"
+    },
+    {
+      "spn": 12594,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 2"
+    },
+    {
+      "spn": 12595,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 3"
+    },
+    {
+      "spn": 12596,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 4"
+    },
+    {
+      "spn": 12597,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 5"
+    },
+    {
+      "spn": 12598,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 6"
+    },
+    {
+      "spn": 12599,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 7"
+    },
+    {
+      "spn": 12600,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 8"
+    },
+    {
+      "spn": 12601,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 9"
+    },
+    {
+      "spn": 12602,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 10"
+    },
+    {
+      "spn": 12603,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 11"
+    },
+    {
+      "spn": 12604,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 12"
+    },
+    {
+      "spn": 12605,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 13"
+    },
+    {
+      "spn": 12606,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 14"
+    },
+    {
+      "spn": 12607,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12608,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12609,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Run Time Bin 17 (MIL On Bin)"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65402,
+  "name": "Proprietary B",
+  "acronym": "PropB_7A",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-21 & J1939-22",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2551,
+      "name": "Manufacturer Defined Usage (PropB_PDU2)"
+    }
+  ]
+}

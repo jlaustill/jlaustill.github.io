@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130824,
+  "id": "bGKeyValueData",
+  "name": "B&G: key-value data",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "rateMs": 1000,
+  "complete": false,
+  "missing": [
+    "Lookups"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 381,
+      "matchLabel": "B & G"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Key",
+      "startBit": 16,
+      "bitLength": 12,
+      "kind": "dynamic_field_key",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4092
+    },
+    {
+      "name": "Length",
+      "startBit": 28,
+      "bitLength": 4,
+      "kind": "dynamic_field_length",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "Length of field 6."
+    },
+    {
+      "name": "Value",
+      "startBit": 32,
+      "kind": "dynamic_field_value",
+      "offset": 0,
+      "description": "Data value."
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 4,
+      "size": 3
+    }
+  ],
+  "explanation": "Any number of key/value pairs, sent by B&G devices such as MFDs and Sailing Processors."
+}

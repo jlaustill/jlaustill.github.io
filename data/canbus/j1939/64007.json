@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64007,
+  "name": "Vehicle Speed Profile",
+  "acronym": "VSP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23073,
+      "name": "VSP Number of Points"
+    },
+    {
+      "spn": 23074,
+      "name": "VSP Point Distance"
+    },
+    {
+      "spn": 23075,
+      "name": "VSP Speed Value"
+    }
+  ]
+}

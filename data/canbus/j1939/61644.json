@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61644,
+  "name": "DC/AC Accessory Inverter 2 Voltage",
+  "acronym": "DCAC_AI2_V",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9239,
+      "name": "DC/AC Accessory Inverter 2 Ignition Voltage"
+    },
+    {
+      "spn": 9240,
+      "name": "DC/AC Accessory Inverter 2 Unswitched SLI Voltage"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 33792,
+  "name": "Aftertreatment 1 Particulate Sensor Control",
+  "acronym": "AFT1PSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6782,
+      "name": "Aftertreatment 1 Particulate Sensor Shutdown Request"
+    },
+    {
+      "spn": 6783,
+      "name": "Aftertreatment 1 Particulate Sensor Regeneration Request"
+    },
+    {
+      "spn": 6784,
+      "name": "Aftertreatment 1 Particulate Sensor Dewpoint"
+    },
+    {
+      "spn": 6785,
+      "name": "Aftertreatment 1 Particulate Sensor Exhaust Temperature"
+    },
+    {
+      "spn": 6829,
+      "name": "Aftertreatment 1 Particulate Sensor Exhaust Velocity"
+    }
+  ]
+}

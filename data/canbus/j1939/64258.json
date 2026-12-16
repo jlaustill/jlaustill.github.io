@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64258,
+  "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bins",
+  "acronym": "NTFCEA",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12675,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 1 (Total)"
+    },
+    {
+      "spn": 12676,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 2"
+    },
+    {
+      "spn": 12677,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 3"
+    },
+    {
+      "spn": 12678,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 4"
+    },
+    {
+      "spn": 12679,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 5"
+    },
+    {
+      "spn": 12680,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 6"
+    },
+    {
+      "spn": 12681,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 7"
+    },
+    {
+      "spn": 12682,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 8"
+    },
+    {
+      "spn": 12683,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 9"
+    },
+    {
+      "spn": 12684,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 10"
+    },
+    {
+      "spn": 12685,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 11"
+    },
+    {
+      "spn": 12686,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 12"
+    },
+    {
+      "spn": 12687,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 13"
+    },
+    {
+      "spn": 12688,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 14"
+    },
+    {
+      "spn": 12689,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12690,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12713,
+      "name": "NOx Tracking Engine Activity Lifetime Fuel Consumption Bin 17 (MIL On Bin)"
+    }
+  ]
+}

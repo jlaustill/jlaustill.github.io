@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61800,
+  "name": "Engine Cylinder 16 Combustion Timing",
+  "acronym": "ECCT16",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9997,
+      "name": "Engine Cylinder 16 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9998,
+      "name": "Engine Cylinder 16 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9999,
+      "name": "Engine Cylinder 16 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 10000,
+      "name": "Engine Cylinder 16 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

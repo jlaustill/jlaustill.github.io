@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64015,
+  "name": "Motor/Generator 6 Thermal Performance Status",
+  "acronym": "MG6TPS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22963,
+      "name": "Motor/Generator 6 Thermal Capability Used"
+    },
+    {
+      "spn": 22964,
+      "name": "Motor/Generator 6 Thermal Capability Limit"
+    }
+  ]
+}

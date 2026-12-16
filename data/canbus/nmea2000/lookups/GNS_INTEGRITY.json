@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "GNS_INTEGRITY",
+  "kind": "states",
+  "values": {
+    "0": "No integrity checking",
+    "1": "Safe",
+    "2": "Caution",
+    "3": "Unsafe"
+  }
+}

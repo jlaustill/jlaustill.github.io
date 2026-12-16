@@ -1,0 +1,11 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 27648,
+  "name": "CiA 602-2 XCP (Obsolete)",
+  "acronym": "CXCP",
+  "standards": [
+    "Other"
+  ],
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

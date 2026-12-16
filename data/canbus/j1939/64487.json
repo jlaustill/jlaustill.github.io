@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64487,
+  "name": "SCR Operator Inducement Information 5",
+  "acronym": "SCROII5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8327,
+      "name": "Aftertreatment 1 SCR Intake High Temperature Time"
+    },
+    {
+      "spn": 9179,
+      "name": "SCR Operator Inducement Emergency Override Total Activation Time"
+    }
+  ]
+}

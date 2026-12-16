@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64850,
+  "name": "Engine Coolant Control Valve Command",
+  "acronym": "ECCVC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "1 sec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4195,
+      "name": "Engine Coolant Thermostat Mode",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "temperature control mode",
+        "1": "position control mode (used for service only)",
+        "2": "Reserved",
+        "3": "don't care/reserved"
+      },
+      "description": "Whether the engine coolant thermostat valve operates in temperature control mode or position control mode."
+    },
+    {
+      "spn": 4196,
+      "name": "Desired Engine Coolant Pump Outlet Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Desired engine coolant temperature, sent to an electronic thermostat. If the electronic thermostat valve is in position control mode (see SPN 4195), 0xFF is sent."
+    },
+    {
+      "spn": 4197,
+      "name": "Desired Engine Coolant Thermostat Opening",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Desired position of the engine coolant control valve. 0% means flow bypasses the radiator completely and 100% means flow goes fully through the radiator. If the electronic thermostat is in temperature control mode (SPN 4195), 0xFF is sent."
+    },
+    {
+      "spn": 5546,
+      "name": "Engine Auxiliary Cooler Supply Valve 1 Actuator Command",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Control command to the engine auxiliary cooler supply valve 1 actuator, where 0% is closed and 100% is open. SPN 4197 covers the primary engine thermostat valve."
+    },
+    {
+      "spn": 5547,
+      "name": "Engine Auxiliary Cooler Supply Valve 2 Actuator Command",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Control command to the engine auxiliary cooler supply valve 2 actuator, where 0% is closed and 100% is open."
+    }
+  ]
+}

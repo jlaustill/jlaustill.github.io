@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64694,
+  "name": "Vehicle Electrical Power 5",
+  "acronym": "VEP5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5981,
+      "name": "SLI Battery Pack State of Charge"
+    },
+    {
+      "spn": 5982,
+      "name": "SLI Battery Pack Capacity"
+    },
+    {
+      "spn": 5983,
+      "name": "SLI Battery Pack Health"
+    },
+    {
+      "spn": 7497,
+      "name": "SLI Cranking Predicted Minimum Battery Voltage"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61943,
+  "name": "Motor/Generator 4 Inverter Rate Limits Active 1",
+  "acronym": "MG4IRLA1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12026,
+      "name": "Motor/Generator 4 Inverter Rate Limits Active 1 CRC"
+    },
+    {
+      "spn": 12027,
+      "name": "Motor/Generator 4 Inverter Rate Limits Active 1 Counter"
+    },
+    {
+      "spn": 12028,
+      "name": "Motor/Generator 4 Inverter Rate Limits Active Absolute Speed Rate Limit"
+    },
+    {
+      "spn": 12029,
+      "name": "Motor/Generator 4 Inverter Rate Limits Active Absolute Torque Rate Limit"
+    }
+  ]
+}

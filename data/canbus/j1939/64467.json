@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64467,
+  "name": "Well Stimulation Pump System Lifetime Totals",
+  "acronym": "WSPT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8656,
+      "name": "Well Stimulation Pump Fluid End Working Hours"
+    },
+    {
+      "spn": 8657,
+      "name": "Well Stimulation Pump Power End Working Hours"
+    },
+    {
+      "spn": 8658,
+      "name": "Well Stimulation Pump Working Hours"
+    },
+    {
+      "spn": 8659,
+      "name": "Well Stimulation Pump Cycle Count"
+    }
+  ]
+}

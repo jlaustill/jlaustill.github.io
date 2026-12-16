@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64612,
+  "name": "Inclinometer Slope Longitudinal (16 bit)",
+  "acronym": "ISLONG16",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "CiA 410-J",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61949,
+  "name": "Motor/Generator 5 Inverter Status 2",
+  "acronym": "MG5IS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12110,
+      "name": "Motor/Generator 5 Inverter Status 2 CRC"
+    },
+    {
+      "spn": 12111,
+      "name": "Motor/Generator 5 Inverter Status 2 Counter"
+    },
+    {
+      "spn": 12112,
+      "name": "Motor/Generator 5 Available Maximum Torque"
+    },
+    {
+      "spn": 12113,
+      "name": "Motor/Generator 5 Available Minimum Torque"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 14336,
+  "name": "Version Negotiation Section",
+  "acronym": "CJVGM",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "GB/T 27930-2023",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64298,
+  "name": "Motor/Generator 3 Inverter Limits Request DC Side",
+  "acronym": "MG3ILRDC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11855,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side CRC"
+    },
+    {
+      "spn": 11856,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side Counter"
+    },
+    {
+      "spn": 11857,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side Voltage Maximum"
+    },
+    {
+      "spn": 11858,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side Voltage Minimum"
+    },
+    {
+      "spn": 11859,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side Current Maximum"
+    },
+    {
+      "spn": 11860,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side Current Minimum"
+    }
+  ]
+}

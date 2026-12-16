@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 51968,
+  "name": "Process Data Message",
+  "acronym": "PD",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-10",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5199,
+      "name": "Process data command",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Action the controller performs, using the process variable value on the data dictionary entity (DD identifier) at the element given in bytes 3 and 4.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5200,
+      "name": "Process data element number",
+      "startBit": 4,
+      "bitLength": 12,
+      "min": 0,
+      "max": 4095,
+      "description": "Number of the controllable element that must act on the command. It is a 12-bit field made of byte 1 bits 5 to 8 and all of byte 2. The device description defines the set of numbers. Configurations are described with {element number, parent number} pairs."
+    },
+    {
+      "spn": 5201,
+      "name": "Process data data dictionary identifier",
+      "startBit": 16,
+      "bitLength": 16,
+      "min": 0,
+      "max": 65535,
+      "description": "2-byte identifier of the data dictionary entity that defines the attributes of the data in the process variable value field. ISO 11783-11 lists the entities."
+    },
+    {
+      "spn": 5202,
+      "name": "Process data variable value",
+      "startBit": 32,
+      "bitLength": 32,
+      "description": "4-byte data of the Process Data message, as a signed long integer."
+    }
+  ]
+}

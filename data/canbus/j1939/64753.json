@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64753,
+  "name": "Engine Turbocharger Wastegate Actuator and Exhaust Back Pressure Regulator Information 1",
+  "acronym": "ETWAI1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5384,
+      "name": "Engine Turbocharger Wastegate Actuator 2 Preliminary FMI",
+      "startBit": 0,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's software detected in engine turbocharger wastegate actuator 2. FMI 31 is sent when there is no failure. With several failures, the most severe is sent."
+    },
+    {
+      "spn": 5385,
+      "name": "Engine Turbocharger Wastegate Actuator 2 Temperature Status",
+      "startBit": 5,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "High most severe",
+        "1": "High Least severe",
+        "2": "In Range",
+        "3": "Low Least severe",
+        "4": "Low Most severe",
+        "5": "Not defined",
+        "6": "Error",
+        "7": "Not available"
+      },
+      "description": "Status of the drive circuitry temperature of engine turbocharger wastegate actuator 2. Temperature excursions may affect torque output."
+    },
+    {
+      "spn": 5451,
+      "name": "Engine Turbocharger Wastegate Actuator 1 Operation Status",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Status of engine turbocharger wastegate actuator 1. Alarm means the actuator is fully operational but needs service. High severity alarm means it is functional but transient performance may be reduced. Derate active means torque output is reduced by environmental conditions. A controlled shutdown drives the actuator to its default position, usually closed. An uncontrolled shutdown means actuator current is off, so the actuator is limp.",
+      "states": {
+        "0": "Normal",
+        "1": "Alarm",
+        "2": "Alarm, high severity",
+        "3": "Derate active",
+        "4": "Controlled shutdown active",
+        "5": "Uncontrolled shutdown active",
+        "6-13": "Reserved",
+        "14": "Error"
+      },
+      "note": "The source stops at code 14 and does not define code 15."
+    },
+    {
+      "spn": 5452,
+      "name": "Engine Turbocharger Wastegate Actuator 2 Operation Status",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Status of engine turbocharger wastegate actuator 2. Alarm means the actuator is fully operational but needs service. High severity alarm means it is functional but transient performance may be reduced. Derate active means torque output is reduced by environmental conditions. A controlled shutdown drives the actuator to its default position, usually closed. An uncontrolled shutdown means actuator current is off, so the actuator is limp.",
+      "states": {
+        "0": "Normal",
+        "1": "Alarm",
+        "2": "Alarm, high severity",
+        "3": "Derate active",
+        "4": "Controlled shutdown active",
+        "5": "Uncontrolled shutdown active",
+        "6-13": "Reserved",
+        "14": "Error"
+      },
+      "note": "The source stops at code 14 and does not define code 15."
+    },
+    {
+      "spn": 5625,
+      "name": "Engine Exhaust Back Pressure Regulator Position",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the Exhaust Back Pressure Regulator (EBPR) as a percentage of full travel. Zero percent means fully open, giving the minimum available restriction. One hundred percent means fully closed, giving maximum restriction of the engine's exhaust gas flow."
+    },
+    {
+      "spn": 5626,
+      "name": "Engine Exhaust Back Pressure Regulator Preliminary FMI",
+      "startBit": 24,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's software detects in the Engine Exhaust Back Pressure Regulator (EBPR). FMI 31 is transmitted when there is no failure. With multiple failures, the most severe one is transmitted."
+    },
+    {
+      "spn": 5627,
+      "name": "Engine Exhaust Back Pressure Regulator Temperature Status",
+      "startBit": 29,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "High most severe",
+        "1": "High Least severe",
+        "2": "In Range",
+        "3": "Low Least severe",
+        "4": "Low Most severe",
+        "5": "Not defined",
+        "6": "Error",
+        "7": "Not available"
+      },
+      "description": "Status of the temperature of the Engine Exhaust Back Pressure Regulator (EBPR) drive circuitry. Temperature excursions may affect torque output."
+    },
+    {
+      "spn": 5628,
+      "name": "Engine Exhaust Back Pressure Regulator Control Operation Status",
+      "startBit": 32,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Normal",
+        "1": "Alarm",
+        "2": "Alarm, high severity",
+        "3": "Derate active",
+        "4": "Controlled shutdown active",
+        "5": "Uncontrolled shutdown active",
+        "6-13": "Reserved",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Status of the Engine Exhaust Back Pressure Regulator (EBPR). Alarm means the regulator is fully operational but needs service. High severity alarm means it is functional but transient performance may be reduced. Derate active means torque output is reduced by environmental conditions. A controlled shutdown drives the regulator to its default position, usually closed. An uncontrolled shutdown means actuator current is off, so the regulator is limp."
+    }
+  ]
+}

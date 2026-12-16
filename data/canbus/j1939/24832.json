@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 24832,
+  "name": "Personnel Detect Interlock",
+  "acronym": "PDI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10142,
+      "name": "Personnel Detect Alarm Receive Status"
+    },
+    {
+      "spn": 10143,
+      "name": "Personnel Detect Sequence Counter Echo"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 33024,
+  "name": "Aftertreatment System Control",
+  "acronym": "AFTSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7331,
+      "name": "Aftertreatment Thermal Management Inhibit Request"
+    },
+    {
+      "spn": 7515,
+      "name": "Request to Permit DEF Hydraulic Stiffness Check"
+    },
+    {
+      "spn": 7516,
+      "name": "Request to Permit SCR Dosing Test Injection"
+    },
+    {
+      "spn": 7851,
+      "name": "Aftertreatment System Enable Status"
+    },
+    {
+      "spn": 8149,
+      "name": "Aftertreatment Diesel Exhaust Fluid Doser Ready Status"
+    },
+    {
+      "spn": 24658,
+      "name": "NOx Sensor Automatic Dew Point Detection Command"
+    }
+  ]
+}

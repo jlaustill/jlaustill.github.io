@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64080,
+  "name": "Aftercooler Valve",
+  "acronym": "AV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20807,
+      "name": "Engine Aftercooler Coolant Temperature"
+    },
+    {
+      "spn": 20808,
+      "name": "Engine Desired Aftercooler Coolant Intake Temperature (High Resolution)"
+    },
+    {
+      "spn": 20809,
+      "name": "Engine Aftercooler Coolant Differential Pressure Switch Status"
+    },
+    {
+      "spn": 20810,
+      "name": "Engine Aftercooler Coolant Pump Control"
+    },
+    {
+      "spn": 23500,
+      "name": "Engine Aftercooler Coolant Diverter Valve Position"
+    }
+  ]
+}

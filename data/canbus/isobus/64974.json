@@ -1,0 +1,20 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64974,
+  "name": "Working Set Member Message (Obsolete - See PGN 65088)",
+  "acronym": "WSMM",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2845,
+      "name": "NAME of Working Set Member",
+      "description": "NAME, in the format specified by ISO 117835, that identifies a member of a working set. It is the same NAME the member used when it claimed its source address.",
+      "note": "Source writes the standard as \"ISO 117835\", probably meaning ISO 11783-5; it is kept as written."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63971,
+  "name": "Hydrogen Sensor Information",
+  "acronym": "H2SNSINF",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23395,
+      "name": "Hydrogen Information CRC"
+    },
+    {
+      "spn": 23396,
+      "name": "Hydrogen Information Counter"
+    },
+    {
+      "spn": 23397,
+      "name": "Hydrogen Concentration"
+    },
+    {
+      "spn": 23398,
+      "name": "Hydrogen Concentration Preliminary FMI"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61964,
+  "name": "Motor/Generator 5 Inverter Control",
+  "acronym": "MG5IC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12044,
+      "name": "Motor/Generator 5 Inverter Control CRC"
+    },
+    {
+      "spn": 12045,
+      "name": "Motor/Generator 5 Inverter Control Counter"
+    },
+    {
+      "spn": 12046,
+      "name": "Motor/Generator 5 Inverter Control Limits Request Override Mode"
+    },
+    {
+      "spn": 12047,
+      "name": "Motor/Generator 5 Inverter Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 12048,
+      "name": "Motor/Generator 5 Inverter Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 24339,
+      "name": "Motor/Generator 5 Rotor Position Sensing Request"
+    },
+    {
+      "spn": 12049,
+      "name": "Motor/Generator 5 Inverter Control Setpoint Mode Request"
+    },
+    {
+      "spn": 12050,
+      "name": "Motor/Generator 5 Inverter Control Setpoint Request"
+    }
+  ]
+}

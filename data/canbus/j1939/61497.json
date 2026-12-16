@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61497,
+  "name": "Engine Air System Information",
+  "acronym": "EASI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6392,
+      "name": "Engine Desired Air Fuel Ratio"
+    },
+    {
+      "spn": 6393,
+      "name": "Engine Fuel System 1 Total Intake Mass Air Flow Rate"
+    },
+    {
+      "spn": 8310,
+      "name": "Engine Fuel System 2 Total Intake Mass Air Flow Rate"
+    },
+    {
+      "spn": 23212,
+      "name": "Commanded Equivalence Ratio"
+    }
+  ]
+}

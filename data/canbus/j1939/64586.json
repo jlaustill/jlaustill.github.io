@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64586,
+  "name": "SCR System Cleaning",
+  "acronym": "SCRSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6915,
+      "name": "SCR System Cleaning Lamp Command"
+    },
+    {
+      "spn": 6916,
+      "name": "SCR System Cleaning Status"
+    },
+    {
+      "spn": 6917,
+      "name": "SCR System Cleaning Inhibited Status"
+    },
+    {
+      "spn": 6918,
+      "name": "SCR System Cleaning Inhibited Due to Inhibit Switch"
+    },
+    {
+      "spn": 6919,
+      "name": "SCR System Cleaning Inhibited Due to Clutch Disengaged"
+    },
+    {
+      "spn": 6920,
+      "name": "SCR System Cleaning Inhibited Due to Service Brake Active"
+    },
+    {
+      "spn": 6921,
+      "name": "SCR System Cleaning Inhibited Due to PTO Active"
+    },
+    {
+      "spn": 6922,
+      "name": "SCR System Cleaning Inhibited Due to Accelerator Pedal Off Idle"
+    },
+    {
+      "spn": 6923,
+      "name": "SCR System Cleaning Inhibited Due to Out of Neutral"
+    },
+    {
+      "spn": 6924,
+      "name": "SCR System Cleaning Inhibited Due to Vehicle Speed Above Allowed Speed"
+    },
+    {
+      "spn": 6925,
+      "name": "SCR System Cleaning Inhibited Due to Parking Brake Not Set"
+    },
+    {
+      "spn": 6926,
+      "name": "SCR System Cleaning Inhibited Due to Low Exhaust Temperature"
+    },
+    {
+      "spn": 6927,
+      "name": "SCR System Cleaning Inhibited Due to System Fault Active"
+    },
+    {
+      "spn": 6928,
+      "name": "SCR System Cleaning Inhibited Due to System Timeout"
+    },
+    {
+      "spn": 6929,
+      "name": "SCR System Cleaning Inhibited Due to Temporary System Lockout"
+    },
+    {
+      "spn": 6930,
+      "name": "SCR System Cleaning Inhibited Due to Permanent System Lockout"
+    },
+    {
+      "spn": 6931,
+      "name": "SCR System Cleaning Inhibited Due to Engine Not Warmed Up"
+    },
+    {
+      "spn": 6932,
+      "name": "SCR System Cleaning Inhibited Due to Vehicle Speed Below Allowed Speed"
+    },
+    {
+      "spn": 6933,
+      "name": "SCR System Cleaning Automatic Initiation Configuration"
+    },
+    {
+      "spn": 6934,
+      "name": "SCR System Cleaning Forced Status"
+    },
+    {
+      "spn": 7848,
+      "name": "Aftertreatment 1 SCR System Conditions Not Met for Active Cleaning"
+    }
+  ]
+}

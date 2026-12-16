@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64471,
+  "name": "Configurable Transmit PGNs Status",
+  "acronym": "CTPS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8599,
+      "name": "Transmit PGNs Port"
+    },
+    {
+      "spn": 8600,
+      "name": "Transmit PGNs Port Pending Changes Status"
+    },
+    {
+      "spn": 8601,
+      "name": "Transmit PGNs Port Command Status"
+    },
+    {
+      "spn": 8602,
+      "name": "Configurable Transmit PGN"
+    },
+    {
+      "spn": 8603,
+      "name": "Configurable Transmit PGN Current Transmit Status"
+    },
+    {
+      "spn": 8604,
+      "name": "Configurable Transmit PGN Pending Change Status"
+    },
+    {
+      "spn": 8605,
+      "name": "Configurable Transmit PGN Modified Status"
+    }
+  ]
+}

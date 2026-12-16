@@ -1,0 +1,187 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129541,
+  "id": "gpsAlmanacData",
+  "name": "GPS Almanac Data",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 26,
+  "complete": false,
+  "missing": [
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "PRN",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "GPS Week number",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "SV Health Bits",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Eccentricity",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 4.76837e-07,
+      "offset": 0,
+      "unit": "m/m",
+      "signed": false,
+      "min": 0,
+      "max": 0.0312480926513672,
+      "description": "Parameter 'e' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Almanac Reference Time",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4096,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 1032192,
+      "description": "Parameter 't oa' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Inclination Angle",
+      "startBit": 56,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1.90735e-06,
+      "offset": 0,
+      "unit": "semi-circle",
+      "signed": true,
+      "min": -0.0624980926513672,
+      "max": 0.0624923706054688,
+      "description": "Parameter 'delta i' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Rate of Right Ascension",
+      "startBit": 72,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 3.63798e-12,
+      "offset": 0,
+      "unit": "semi-circle/s",
+      "signed": true,
+      "min": -1.19205651571974e-07,
+      "max": 1.19194737635553e-07,
+      "description": "Parameter 'OMEGADOT' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Root of Semi-major Axis",
+      "startBit": 88,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 0.000488281,
+      "offset": 0,
+      "unit": "sqrt(m)",
+      "signed": false,
+      "min": 0,
+      "max": 8191.998046875,
+      "description": "Parameter '(A)^0.5' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Argument of Perigee",
+      "startBit": 112,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 1.19209e-07,
+      "offset": 0,
+      "unit": "semi-circle",
+      "signed": true,
+      "min": -0.99999988079071,
+      "max": 0.999999523162842,
+      "description": "Parameter '(OMEGA)0' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Longitude of Ascension Node",
+      "startBit": 136,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 1.19209e-07,
+      "offset": 0,
+      "unit": "semi-circle",
+      "signed": true,
+      "min": -0.99999988079071,
+      "max": 0.999999523162842,
+      "description": "Parameter 'small-omega' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Mean Anomaly",
+      "startBit": 160,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 1.19209e-07,
+      "offset": 0,
+      "unit": "semi-circle",
+      "signed": true,
+      "min": -0.99999988079071,
+      "max": 0.999999523162842,
+      "description": "Parameter 'M 0' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Clock Parameter 1",
+      "startBit": 184,
+      "bitLength": 11,
+      "kind": "scaled",
+      "scale": 9.53674e-07,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -0.000975608825683594,
+      "max": 0.000972747802734375,
+      "description": "Parameter 'a f0' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Clock Parameter 2",
+      "startBit": 195,
+      "bitLength": 11,
+      "kind": "scaled",
+      "scale": 3.63798e-12,
+      "offset": 0,
+      "unit": "s/s",
+      "signed": true,
+      "min": -3.72165231965482e-09,
+      "max": 3.71073838323355e-09,
+      "description": "Parameter 'a f1' as named in ICD-GPS-200."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 206,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

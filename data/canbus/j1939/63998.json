@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63998,
+  "name": "APIs Supported",
+  "acronym": "APISUP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23216,
+      "name": "EV API Supported Roles"
+    },
+    {
+      "spn": 23217,
+      "name": "EV API Major Version"
+    },
+    {
+      "spn": 23218,
+      "name": "EV API Minor Version"
+    },
+    {
+      "spn": 23219,
+      "name": "EV API Minor Version Minimum"
+    },
+    {
+      "spn": 23220,
+      "name": "EV API Grouping"
+    },
+    {
+      "spn": 23221,
+      "name": "EV API Active By Default"
+    },
+    {
+      "spn": 23222,
+      "name": "EV API Optional Features"
+    },
+    {
+      "spn": 23214,
+      "name": "EV API ID"
+    },
+    {
+      "spn": 23215,
+      "name": "EV API Manufacturer ID"
+    }
+  ]
+}

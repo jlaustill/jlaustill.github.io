@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61772,
+  "name": "Engine Cylinder 8 Combustion Pressures",
+  "acronym": "ECCP8",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9881,
+      "name": "Engine Cylinder 8 Timing 1 Pressure"
+    },
+    {
+      "spn": 9882,
+      "name": "Engine Cylinder 8 Timing 2 Pressure"
+    },
+    {
+      "spn": 9883,
+      "name": "Engine Cylinder 8 Timing 3 Pressure"
+    },
+    {
+      "spn": 9884,
+      "name": "Engine Cylinder 8 Timing 4 Pressure"
+    }
+  ]
+}

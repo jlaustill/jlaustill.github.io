@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61728,
+  "name": "DC/DC Converter 3 SLI Battery Status",
+  "acronym": "DCDC3SBS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8970,
+      "name": "DC/DC 3 SLI Battery Terminal Voltage"
+    },
+    {
+      "spn": 8971,
+      "name": "DC/DC 3 SLI Battery Terminal Current"
+    },
+    {
+      "spn": 8972,
+      "name": "DC/DC 3 SLI Battery Terminal Temperature"
+    }
+  ]
+}

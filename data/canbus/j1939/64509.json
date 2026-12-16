@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64509,
+  "name": "Electrified Accessory Propulsion Motor Oil Pump Status 1",
+  "acronym": "EAPMOPS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7995,
+      "name": "Propulsion Motor Oil Pump Motor Speed Status"
+    },
+    {
+      "spn": 7996,
+      "name": "Propulsion Motor Oil Pump Controller Status Reason Code"
+    },
+    {
+      "spn": 7997,
+      "name": "Propulsion Motor Oil Pump Controller Command Status"
+    },
+    {
+      "spn": 7998,
+      "name": "Propulsion Motor Oil Pump Motor Speed"
+    },
+    {
+      "spn": 7999,
+      "name": "Propulsion Motor Oil Pump Control Temperature"
+    },
+    {
+      "spn": 8000,
+      "name": "Propulsion Motor Oil Pump Power"
+    },
+    {
+      "spn": 8001,
+      "name": "Propulsion Motor Oil Pump Service Indicator"
+    },
+    {
+      "spn": 8002,
+      "name": "Propulsion Motor Oil Pump Operating Status"
+    }
+  ]
+}

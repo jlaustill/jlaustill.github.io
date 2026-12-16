@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64689,
+  "name": "Engine Ignition Control Module Status",
+  "acronym": "ICMSTS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6214,
+      "name": "Engine Ignition Control Module 1 Temperature"
+    },
+    {
+      "spn": 6215,
+      "name": "Engine Ignition Control Module 2 Temperature"
+    },
+    {
+      "spn": 6216,
+      "name": "Engine Ignition Control Module 1 State"
+    },
+    {
+      "spn": 6217,
+      "name": "Engine Ignition Control Module 2 State"
+    }
+  ]
+}

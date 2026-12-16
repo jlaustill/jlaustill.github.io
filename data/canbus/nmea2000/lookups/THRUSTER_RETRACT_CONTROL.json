@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "THRUSTER_RETRACT_CONTROL",
+  "kind": "states",
+  "values": {
+    "0": "Off",
+    "1": "Extend",
+    "2": "Retract"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62252,
+  "name": "High Voltage Energy Storage Pack 25 Module Status 1",
+  "acronym": "HVESP25MS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17325,
+      "name": "HVESP25 Module 1 Operational Status"
+    },
+    {
+      "spn": 17326,
+      "name": "HVESP25 Module 2 Operational Status"
+    },
+    {
+      "spn": 17327,
+      "name": "HVESP25 Module 3 Operational Status"
+    },
+    {
+      "spn": 17328,
+      "name": "HVESP25 Module 4 Operational Status"
+    },
+    {
+      "spn": 17329,
+      "name": "HVESP25 Module 5 Operational Status"
+    },
+    {
+      "spn": 17330,
+      "name": "HVESP25 Module 6 Operational Status"
+    },
+    {
+      "spn": 17331,
+      "name": "HVESP25 Module 7 Operational Status"
+    },
+    {
+      "spn": 17332,
+      "name": "HVESP25 Module 8 Operational Status"
+    },
+    {
+      "spn": 17333,
+      "name": "HVESP25 Module 9 Operational Status"
+    },
+    {
+      "spn": 17334,
+      "name": "HVESP25 Module 10 Operational Status"
+    },
+    {
+      "spn": 17335,
+      "name": "HVESP25 Module 11 Operational Status"
+    },
+    {
+      "spn": 17336,
+      "name": "HVESP25 Module 12 Operational Status"
+    },
+    {
+      "spn": 17337,
+      "name": "HVESP25 Module 13 Operational Status"
+    },
+    {
+      "spn": 17338,
+      "name": "HVESP25 Module 14 Operational Status"
+    },
+    {
+      "spn": 17339,
+      "name": "HVESP25 Module 15 Operational Status"
+    },
+    {
+      "spn": 17340,
+      "name": "HVESP25 Module 16 Operational Status"
+    },
+    {
+      "spn": 17341,
+      "name": "HVESP25 Module 17 Operational Status"
+    },
+    {
+      "spn": 17342,
+      "name": "HVESP25 Module 18 Operational Status"
+    },
+    {
+      "spn": 17343,
+      "name": "HVESP25 Module 19 Operational Status"
+    },
+    {
+      "spn": 17344,
+      "name": "HVESP25 Module 20 Operational Status"
+    },
+    {
+      "spn": 17345,
+      "name": "HVESP25 Module 21 Operational Status"
+    },
+    {
+      "spn": 17346,
+      "name": "HVESP25 Module 22 Operational Status"
+    },
+    {
+      "spn": 17347,
+      "name": "HVESP25 Module 23 Operational Status"
+    },
+    {
+      "spn": 17348,
+      "name": "HVESP25 Module 24 Operational Status"
+    },
+    {
+      "spn": 17349,
+      "name": "HVESP25 Module 25 Operational Status"
+    },
+    {
+      "spn": 17350,
+      "name": "HVESP25 Module 26 Operational Status"
+    },
+    {
+      "spn": 17351,
+      "name": "HVESP25 Module 27 Operational Status"
+    },
+    {
+      "spn": 17352,
+      "name": "HVESP25 Module 28 Operational Status"
+    },
+    {
+      "spn": 17353,
+      "name": "HVESP25 Module 29 Operational Status"
+    },
+    {
+      "spn": 17354,
+      "name": "HVESP25 Module 30 Operational Status"
+    },
+    {
+      "spn": 17355,
+      "name": "HVESP25 Module 31 Operational Status"
+    },
+    {
+      "spn": 17356,
+      "name": "HVESP25 Module 32 Operational Status"
+    }
+  ]
+}

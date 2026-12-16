@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130576,
+  "id": "smallCraftStatus",
+  "name": "Small Craft Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 200,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Port trim tab",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "signed": true,
+      "min": -127,
+      "max": 124
+    },
+    {
+      "name": "Starboard trim tab",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "signed": true,
+      "min": -127,
+      "max": 124
+    },
+    {
+      "name": "Reserved",
+      "startBit": 16,
+      "bitLength": 48,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

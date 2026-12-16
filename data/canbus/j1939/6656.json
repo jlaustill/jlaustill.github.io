@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 6656,
+  "name": "High Voltage Energy Storage Pack 22 Control 1",
+  "acronym": "HVESP22C1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16831,
+      "name": "HVESP22 High-Voltage Bus Connect Command"
+    },
+    {
+      "spn": 16832,
+      "name": "HVESP22 Power-Down Command"
+    },
+    {
+      "spn": 16833,
+      "name": "HVESP22 High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 16834,
+      "name": "HVESP22 High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 16835,
+      "name": "HVESP22 Cell Balancing Command"
+    },
+    {
+      "spn": 16836,
+      "name": "HVESP22 Enable Internal Charger Command"
+    },
+    {
+      "spn": 16837,
+      "name": "HVESP22 Operation Consent"
+    },
+    {
+      "spn": 16838,
+      "name": "HVESP22 High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 16839,
+      "name": "HVESP22 High-Voltage Bus Low Side Resistor Connect Request"
+    },
+    {
+      "spn": 20900,
+      "name": "HVESP22 Thermal Management Maintenance Request"
+    },
+    {
+      "spn": 16840,
+      "name": "HVESP22 Control 1 Counter"
+    },
+    {
+      "spn": 16841,
+      "name": "HVESP22 Control 1 CRC"
+    }
+  ]
+}

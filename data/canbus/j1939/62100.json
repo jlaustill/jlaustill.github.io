@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62100,
+  "name": "High Voltage Energy Storage Pack 15 Status 1",
+  "acronym": "HVESP15S1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15885,
+      "name": "HVESP15 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 15886,
+      "name": "HVESP15 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 15887,
+      "name": "HVESP15 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 15888,
+      "name": "HVESP15 High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 15889,
+      "name": "HVESP15 Center of Pack Contactor State"
+    },
+    {
+      "spn": 15890,
+      "name": "HVESP15 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 15891,
+      "name": "HVESP15 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 15892,
+      "name": "HVESP15 HVIL Status"
+    },
+    {
+      "spn": 15893,
+      "name": "HVESP15 Inertia Switch Status"
+    },
+    {
+      "spn": 15894,
+      "name": "HVESP15 State of Charge Status"
+    },
+    {
+      "spn": 15895,
+      "name": "HVESP15 Cell Balance Status"
+    },
+    {
+      "spn": 15896,
+      "name": "HVESP15 Cell Balancing Active"
+    },
+    {
+      "spn": 15897,
+      "name": "HVESP15 Internal Charger Status"
+    },
+    {
+      "spn": 15898,
+      "name": "HVESP15 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 15899,
+      "name": "HVESP15 Operational Status"
+    },
+    {
+      "spn": 15900,
+      "name": "HVESP15 Status 1 Counter"
+    },
+    {
+      "spn": 15901,
+      "name": "HVESP15 Status 1 CRC"
+    }
+  ]
+}

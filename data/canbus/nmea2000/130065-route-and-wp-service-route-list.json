@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130065,
+  "id": "routeAndWpServiceRouteList",
+  "name": "Route and WP Service - Route List",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Start Route ID",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "nItems",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Number of Routes in Database",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Database ID",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Route ID",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Route Name",
+      "startBit": 80,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Reserved",
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "WP Identification Method",
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "WP_IDENTIFICATION_METHOD"
+    },
+    {
+      "name": "Route Status",
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "WP_ROUTE_STATUS"
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 5,
+      "size": 5,
+      "countField": 2
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64269,
+  "name": "NOx Tracking Stored 100 Hour Engine Run Time Bins",
+  "acronym": "NTEHS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12491,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 1 (Total)"
+    },
+    {
+      "spn": 12492,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 2"
+    },
+    {
+      "spn": 12493,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 3"
+    },
+    {
+      "spn": 12494,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 4"
+    },
+    {
+      "spn": 12495,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 5"
+    },
+    {
+      "spn": 12496,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 6"
+    },
+    {
+      "spn": 12497,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 7"
+    },
+    {
+      "spn": 12498,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 8"
+    },
+    {
+      "spn": 12499,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 9"
+    },
+    {
+      "spn": 12500,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 10"
+    },
+    {
+      "spn": 12501,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 11"
+    },
+    {
+      "spn": 12502,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 12"
+    },
+    {
+      "spn": 12503,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 13"
+    },
+    {
+      "spn": 12504,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 14"
+    },
+    {
+      "spn": 12505,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12506,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12507,
+      "name": "NOx Tracking Stored 100 Hour Engine Run Time Bin 17 (MIL On Bin)"
+    }
+  ]
+}

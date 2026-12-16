@@ -1,0 +1,161 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 44032,
+  "name": "Agricultural Guidance Machine Info",
+  "acronym": "GMS",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5238,
+      "name": "Estimated curvature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": -8032,
+      "unit": "km-1",
+      "min": -8032,
+      "max": 8031.75,
+      "description": "Curvature of the turn in progress, as estimated by the machine steering system. The value is positive while the vehicle travels forward and turns toward the driver's right."
+    },
+    {
+      "spn": 5243,
+      "name": "Mechanical system lockout",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not active",
+        "1": "Active",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "State of a lockout switch that lets operators disable automatic steering system functions.",
+      "note": "The source ends with a 'Value Meaning' table header but no table, so no states are given."
+    },
+    {
+      "spn": 5242,
+      "name": "Guidance steering system readiness",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Indicates that the machine steering system is free of faults that would prevent guidance system operation.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5241,
+      "name": "Steering input position status",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5240,
+      "name": "Request reset command status",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Reset not required",
+        "1": "Reset required",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "The machine steering system asks the automatic guidance system to switch the Curvature Command Status from 'Intended to steer' to 'Not intended to steer'.",
+      "note": "The source ends with a 'Value Meaning' table header but no table, so no states are given."
+    },
+    {
+      "spn": 5726,
+      "name": "Guidance Limit Status",
+      "startBit": 29,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Not limited",
+        "1": "Operator limited",
+        "2": "Limited high",
+        "3": "Limited low",
+        "4-5": "Reserved",
+        "6": "Non-recoverable fault",
+        "7": "Not available"
+      },
+      "description": "Present limit status of the steering system for guidance commands that are persistent (not transient, temporary or one-shot). Operator limited means the request cannot be implemented. Limited high means only lower command values change the result, and limited low means only higher command values do. Code 7 means the parameter is not supported.",
+      "note": "The source ends with a 'Value Meaning' table header but no table, so no states are given."
+    },
+    {
+      "spn": 5725,
+      "name": "Guidance system command exit/reason code",
+      "startBit": 32,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 63,
+      "states": {
+        "0": "No reason",
+        "1": "Operator presence not detected",
+        "2": "Implement released control",
+        "3": "Operator override",
+        "4": "Operator control not in valid position",
+        "5": "Remote command timeout",
+        "6": "Remote command invalid",
+        "7": "Function not calibrated",
+        "8": "Operator control fault",
+        "9": "Function fault",
+        "10-19": "Reserved",
+        "20": "Hydraulic oil level too low",
+        "21": "Hydraulic oil temperature too low",
+        "22": "Gear blocks remote commands",
+        "23": "Vehicle speed too low",
+        "24": "Vehicle speed too high",
+        "25": "Alternate guidance system active",
+        "26": "Control unit in diagnostic mode",
+        "27-48": "Reserved",
+        "49-61": "Manufacturer specific",
+        "62": "Error",
+        "63": "Not available"
+      },
+      "description": "Reason the guidance system cannot currently accept remote commands, or most recently stopped accepting them. Code 0 means no reason and all clear. Code 1 means the required level of operator presence or awareness was not detected. Code 5 is a timeout and code 6 an out of range value. Code 22 covers transmission gears, such as park, that do not allow remote commands. Code 63 means the parameter is not supported.",
+      "note": "The source ends with a 'Value Meaning' table header but no table, so no states are given."
+    },
+    {
+      "spn": 9726,
+      "name": "Guidance system Remote Engage Switch Status",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "verify": "a value table is expected but was not found"
+    }
+  ]
+}

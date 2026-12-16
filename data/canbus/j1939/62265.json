@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62265,
+  "name": "High Voltage Energy Storage Pack 26 Status 1",
+  "acronym": "HVESP26S1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17447,
+      "name": "HVESP26 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 17448,
+      "name": "HVESP26 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 17449,
+      "name": "HVESP26 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 17450,
+      "name": "HVESP26 High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 17451,
+      "name": "HVESP26 Center of Pack Contactor State"
+    },
+    {
+      "spn": 17452,
+      "name": "HVESP26 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 17453,
+      "name": "HVESP26 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 17454,
+      "name": "HVESP26 HVIL Status"
+    },
+    {
+      "spn": 17455,
+      "name": "HVESP26 Inertia Switch Status"
+    },
+    {
+      "spn": 17456,
+      "name": "HVESP26 State of Charge Status"
+    },
+    {
+      "spn": 17457,
+      "name": "HVESP26 Cell Balance Status"
+    },
+    {
+      "spn": 17458,
+      "name": "HVESP26 Cell Balancing Active"
+    },
+    {
+      "spn": 17459,
+      "name": "HVESP26 Internal Charger Status"
+    },
+    {
+      "spn": 17460,
+      "name": "HVESP26 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 17461,
+      "name": "HVESP26 Operational Status"
+    },
+    {
+      "spn": 17462,
+      "name": "HVESP26 Status 1 Counter"
+    },
+    {
+      "spn": 17463,
+      "name": "HVESP26 Status 1 CRC"
+    }
+  ]
+}

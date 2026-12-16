@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64488,
+  "name": "Aftertreatment System Information 2",
+  "acronym": "ASI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8326,
+      "name": "Aftertreatment Total Diesel Exhaust Fluid Used"
+    },
+    {
+      "spn": 12748,
+      "name": "Aftertreatment Diesel Exhaust Fluid Used This Operating Cycle"
+    },
+    {
+      "spn": 12749,
+      "name": "Aftertreatment 1 DEF Dosing Mode"
+    },
+    {
+      "spn": 12743,
+      "name": "Hydrocarbon Doser Duty Cycle"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64494,
+  "name": "Oil Debris Monitor Counts Non-Ferrous Bins 1 & 2",
+  "acronym": "ODMCNF1_2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8176,
+      "name": "Oil Debris Monitor Non-Ferrous Bins 1 and 2 Identification Number"
+    },
+    {
+      "spn": 8177,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 1 Count"
+    },
+    {
+      "spn": 8178,
+      "name": "Oil Debris Monitor Non-Ferrous Bin 2 Count"
+    }
+  ]
+}

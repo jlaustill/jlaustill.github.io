@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64190,
+  "name": "Motor/Generator 2 Lifetime Data",
+  "acronym": "MG2LD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13085,
+      "name": "Motor/Generator 2 Total Energy Consumed"
+    },
+    {
+      "spn": 13086,
+      "name": "Motor/Generator 2 Total Energy Generated"
+    },
+    {
+      "spn": 13087,
+      "name": "Motor/Generator 2 Total Charge Consumed"
+    },
+    {
+      "spn": 13088,
+      "name": "Motor/Generator 2 Total Charge Generated"
+    }
+  ]
+}

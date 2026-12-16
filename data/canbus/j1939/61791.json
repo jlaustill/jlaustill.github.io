@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61791,
+  "name": "Engine Cylinder 7 Combustion Timing",
+  "acronym": "ECCT7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9961,
+      "name": "Engine Cylinder 7 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9962,
+      "name": "Engine Cylinder 7 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9963,
+      "name": "Engine Cylinder 7 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9964,
+      "name": "Engine Cylinder 7 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64162,
+  "name": "High Voltage Energy Storage Pack 26 History",
+  "acronym": "HVESP26HIST",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17525,
+      "name": "HVESP26 State of Health"
+    },
+    {
+      "spn": 17526,
+      "name": "HVESP26 Contactor Open Under Load Count"
+    },
+    {
+      "spn": 17527,
+      "name": "HVESP26 Total Energy Throughput"
+    },
+    {
+      "spn": 17528,
+      "name": "HVESP26 Total Accumulated Charge"
+    },
+    {
+      "spn": 17529,
+      "name": "HVESP26 Total Lifetime Energy Input"
+    },
+    {
+      "spn": 17530,
+      "name": "HVESP26 Total Lifetime Energy Output"
+    }
+  ]
+}

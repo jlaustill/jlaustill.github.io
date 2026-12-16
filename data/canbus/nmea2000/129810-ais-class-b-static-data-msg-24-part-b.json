@@ -1,0 +1,195 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129810,
+  "id": "aisClassBStaticDataMsg24PartB",
+  "name": "AIS Class B static data (msg 24 Part B)",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 35,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Message ID",
+      "startBit": 0,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 61,
+      "lookup": "AIS_MESSAGE_ID"
+    },
+    {
+      "name": "Repeat Indicator",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3,
+      "lookup": "REPEAT_INDICATOR"
+    },
+    {
+      "name": "User ID",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Type of ship",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "SHIP_TYPE"
+    },
+    {
+      "name": "Vendor ID",
+      "startBit": 48,
+      "bitLength": 56,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Callsign",
+      "startBit": 104,
+      "bitLength": 56,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Length",
+      "startBit": 160,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Beam",
+      "startBit": 176,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Position reference from Starboard",
+      "startBit": 192,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Position reference from Bow",
+      "startBit": 208,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Mothership User ID",
+      "startBit": 224,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Reserved",
+      "startBit": 256,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Spare",
+      "startBit": 258,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "GNSS type",
+      "startBit": 260,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "POSITION_FIX_DEVICE"
+    },
+    {
+      "name": "AIS Transceiver information",
+      "startBit": 264,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 29,
+      "lookup": "AIS_TRANSCEIVER"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 269,
+      "bitLength": 3,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Sequence ID",
+      "startBit": 272,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    }
+  ]
+}

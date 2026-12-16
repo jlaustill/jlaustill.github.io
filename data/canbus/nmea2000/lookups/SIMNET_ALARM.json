@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_ALARM",
+  "kind": "states",
+  "values": {
+    "57": "Low boat speed",
+    "56": "No autopilot computer",
+    "58": "Nav data missing"
+  }
+}

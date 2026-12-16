@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64296,
+  "name": "Motor/Generator 3 Inverter Limits Request Power",
+  "acronym": "MG3IRP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11827,
+      "name": "Motor/Generator 3 Inverter Limits Request Power CRC"
+    },
+    {
+      "spn": 11828,
+      "name": "Motor/Generator 3 Inverter Limits Request Power Counter"
+    },
+    {
+      "spn": 11829,
+      "name": "Motor/Generator 3 Inverter Limits Request Mechanical Power Maximum"
+    },
+    {
+      "spn": 11830,
+      "name": "Motor/Generator 3 Inverter Limits Request Mechanical Power Minimum"
+    },
+    {
+      "spn": 11831,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side Power Maximum"
+    },
+    {
+      "spn": 11832,
+      "name": "Motor/Generator 3 Inverter Limits Request DC Side Power Minimum"
+    }
+  ]
+}

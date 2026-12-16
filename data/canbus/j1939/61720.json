@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61720,
+  "name": "DC/DC Converter 2 Control",
+  "acronym": "DCDC2C",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8892,
+      "name": "DC/DC 2 Operational Command"
+    },
+    {
+      "spn": 7959,
+      "name": "DC/DC 2 Control Counter"
+    },
+    {
+      "spn": 8893,
+      "name": "DC/DC 2 Low Side Voltage Buck Setpoint"
+    },
+    {
+      "spn": 8894,
+      "name": "DC/DC 2 High Side Voltage Boost Setpoint"
+    },
+    {
+      "spn": 9516,
+      "name": "DC/DC 2 Low Side Voltage Buck Default Setpoint"
+    },
+    {
+      "spn": 7960,
+      "name": "DC/DC 2 Control CRC"
+    }
+  ]
+}

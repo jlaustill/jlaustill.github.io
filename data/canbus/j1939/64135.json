@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64135,
+  "name": "High Voltage Energy Storage Pack 12 Configuration",
+  "acronym": "HVESP12CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15543,
+      "name": "HVESP12 Nominal Voltage"
+    },
+    {
+      "spn": 15544,
+      "name": "HVESP12 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 15545,
+      "name": "HVESP12 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 15546,
+      "name": "HVESP12 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 15547,
+      "name": "HVESP12 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 15548,
+      "name": "HVESP12 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 15549,
+      "name": "HVESP12 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 15550,
+      "name": "HVESP12 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 15551,
+      "name": "HVESP12 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15552,
+      "name": "HVESP12 Nominal Rated Capacity"
+    }
+  ]
+}

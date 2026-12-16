@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63907,
+  "name": "Engine Catalyst Diverter Actuator Control",
+  "acronym": "ECDAC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23962,
+      "name": "Engine Gas Oxidation Catalyst Diverter Actuator 1 Command"
+    },
+    {
+      "spn": 24301,
+      "name": "Engine Gas Oxidation Catalyst Diverter Actuator 2 Command"
+    },
+    {
+      "spn": 25403,
+      "name": "Engine Gas Oxidation Catalyst Flow Status"
+    }
+  ]
+}

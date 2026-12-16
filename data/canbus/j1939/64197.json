@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64197,
+  "name": "EVSE AC 3-Phase Load",
+  "acronym": "EVSEAC3PL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13009,
+      "name": "HVESS Charger RMS current L1"
+    },
+    {
+      "spn": 13010,
+      "name": "HVESS Charger RMS current L2"
+    },
+    {
+      "spn": 13011,
+      "name": "HVESS Charger RMS current L3"
+    },
+    {
+      "spn": 13012,
+      "name": "HVESS Charger Neutral RMS current"
+    }
+  ]
+}

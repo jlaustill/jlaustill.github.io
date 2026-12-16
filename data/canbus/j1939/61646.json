@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61646,
+  "name": "Engine Turbocharger Control 4",
+  "acronym": "ETCC4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22967,
+      "name": "Engine Turbocharger Wastegate Actuator 3 Command"
+    },
+    {
+      "spn": 22968,
+      "name": "Engine Turbocharger Wastegate Actuator 4 Command"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64056,
+  "name": "Well Stimulation Pump Protection System Configuration Command 1",
+  "acronym": "WSPPS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22199,
+      "name": "Well Stimulation Pump Outlet Pressure Level 1 Percent"
+    },
+    {
+      "spn": 22200,
+      "name": "Well Stimulation Pump Outlet Pressure Level 2 Percent"
+    },
+    {
+      "spn": 22201,
+      "name": "Well Stimulation Pump Outlet Pressure Level 3 Percent"
+    },
+    {
+      "spn": 22202,
+      "name": "Well Stimulation Pump Outlet Pressure Level 4 Percent"
+    },
+    {
+      "spn": 22203,
+      "name": "Well Stimulation Pump Outlet Pressure Level 5 Percent"
+    },
+    {
+      "spn": 22204,
+      "name": "Well Stimulation Pad Operating Pressure Upper Limit"
+    },
+    {
+      "spn": 22205,
+      "name": "Well Stimulation Pump Outlet Pressure Difference From Average"
+    },
+    {
+      "spn": 22206,
+      "name": "Well Stimulation System Controller Enable Status"
+    }
+  ]
+}

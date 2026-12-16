@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64595,
+  "name": "Engine Gaseous Leakage Information",
+  "acronym": "EGLI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6834,
+      "name": "Gaseous Fuel Leakage 1 Concentration"
+    },
+    {
+      "spn": 6835,
+      "name": "Gaseous Fuel Leakage 2 Concentration"
+    },
+    {
+      "spn": 6836,
+      "name": "Gaseous Fuel Leakage 3 Concentration"
+    },
+    {
+      "spn": 6837,
+      "name": "Gas Leakage Detection 1 Pressure"
+    },
+    {
+      "spn": 6838,
+      "name": "Gas Leakage Detection 2 Pressure"
+    },
+    {
+      "spn": 6839,
+      "name": "Gas Leakage Detection 3 Pressure"
+    }
+  ]
+}

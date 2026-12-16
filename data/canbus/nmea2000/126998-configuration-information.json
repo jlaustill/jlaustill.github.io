@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126998,
+  "id": "configurationInformation",
+  "name": "Configuration Information",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Installation Description #1",
+      "startBit": 0,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Installation Description #2",
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Manufacturer Information",
+      "kind": "text",
+      "offset": 0
+    }
+  ],
+  "explanation": "Free-form alphanumeric fields that describe where the device is installed (for example, starboard engine room) and hold installation notes (for example, calibration data)."
+}

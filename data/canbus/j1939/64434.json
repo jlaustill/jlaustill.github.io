@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64434,
+  "name": "Well Stimulation Pump Sensor Calibration Status",
+  "acronym": "WSPSCS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9193,
+      "name": "Well Stimulation Pump Suction Pressure Calibration Set Point"
+    },
+    {
+      "spn": 9194,
+      "name": "Well Stimulation Pump Suction Pressure Calibration Set Point Status"
+    },
+    {
+      "spn": 9195,
+      "name": "Well Stimulation Pump Discharge Pressure Calibration Set Point"
+    },
+    {
+      "spn": 9196,
+      "name": "Well Stimulation Pump Discharge Pressure Calibration Set Point Status"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_COMMAND",
+  "kind": "states",
+  "values": {
+    "1": "Play",
+    "2": "Pause",
+    "4": "Next",
+    "6": "Prev"
+  }
+}

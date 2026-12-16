@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61474,
+  "name": "Machine Selected Speed",
+  "acronym": "MSS",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4305,
+      "name": "Machine selected speed",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m/s/bit, upper byte 0.256 m/s",
+      "min": 0,
+      "max": 64,
+      "description": "Current machine speed, taken from one of the available machine speed sources (wheel-based, ground-based, or navigation-based). The machine picks the source it judges to represent its speed best.",
+      "verify": "stated maximum does not match offset + scale x largest raw value"
+    },
+    {
+      "spn": 4306,
+      "name": "Machine selected distance",
+      "startBit": 16,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m",
+      "min": 0,
+      "max": 4,
+      "description": "Distance the machine has travelled, calculated from the selected machine speed (SPN 4305). Once the distance passes 4 211 081,215 m, the counter returns to zero and keeps accumulating.",
+      "verify": "stated maximum does not match offset + scale x largest raw value"
+    },
+    {
+      "spn": 5818,
+      "name": "Machine selected speed exit/reason code",
+      "startBit": 48,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 63,
+      "states": {
+        "0": "No reason",
+        "1": "Operator presence not detected",
+        "2": "Implement released control",
+        "3": "Operator override",
+        "4": "Operator control not in valid position",
+        "5": "Remote command timeout",
+        "6": "Remote command invalid",
+        "7": "Function not calibrated",
+        "8": "Operator control fault",
+        "9": "Function fault",
+        "10-21": "Reserved",
+        "22": "Gear blocks remote commands",
+        "23-48": "Reserved",
+        "49-61": "Manufacturer specific",
+        "62": "Error",
+        "63": "Not available"
+      },
+      "description": "Reason why the vehicle speed control unit cannot currently accept remote commands, or why it most recently stopped accepting them. Code 0 means no reason and all clear. Code 1 means the required level of operator presence or awareness was not detected. Code 5 is a timeout and code 6 an out of range value. Code 22 covers transmission gears, such as park, that do not allow remote commands. Code 63 means the parameter is not supported."
+    },
+    {
+      "spn": 4309,
+      "name": "Machine selected direction",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Reverse",
+        "1": "Forward",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "Current direction of travel of the machine."
+    },
+    {
+      "spn": 4308,
+      "name": "Machine selected speed source",
+      "startBit": 58,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Wheel-based speed",
+        "1": "Ground-based speed",
+        "2": "Navigation-based speed",
+        "3": "Blended speed",
+        "4": "Simulated speed",
+        "5": "Reserved",
+        "6": "Reserved",
+        "7": "Not available"
+      },
+      "description": "Source of the speed currently reported in the machine selected speed parameter (SPN 4305). A simulated speed is a system-generated speed message that lets implements operate while the machine is stationary. A blended speed message combines the actual speed sources according to logic selected by the operator or manufacturer. Example: when a ground-based source reads under 0,5 m/s, the message switches to the wheel speed source."
+    },
+    {
+      "spn": 4307,
+      "name": "Machine selected speed limit status",
+      "startBit": 61,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Not limited",
+        "1": "Operator limited",
+        "2": "Limited high",
+        "3": "Limited low",
+        "4-5": "Reserved",
+        "6": "Non-recoverable fault",
+        "7": "Not available"
+      },
+      "description": "Present limit status of the Tractor ECU for a parameter whose commands are persistent (not transient, temporary or one-shot). Operator limited means the request cannot be implemented. Limited high means only lower command values change the result, and limited low means only higher command values do. Code 7 means the parameter is not supported."
+    }
+  ]
+}

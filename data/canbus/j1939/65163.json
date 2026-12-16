@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65163,
+  "name": "Gaseous Fuel Pressure",
+  "acronym": "GFP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1390,
+      "name": "Engine Fuel Valve 1 Intake Absolute Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Absolute gas pressure on the intake side of the first system control valve. SPN 3466 gives the same measurement for Engine Fuel Valve 2."
+    },
+    {
+      "spn": 1391,
+      "name": "Engine Fuel Valve Differential Pressure",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Pressure difference between the intake and the outlet of a gaseous fuel valve."
+    },
+    {
+      "spn": 1392,
+      "name": "Engine Air to Fuel Differential Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Pressure difference between the gaseous fuel and the air intake manifold."
+    },
+    {
+      "spn": 2980,
+      "name": "Engine Fuel Valve 1 Outlet Absolute Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Absolute gas pressure on the outlet side of the first or only fuel system control valve. SPN 3469 gives the same for the second fuel control valve."
+    }
+  ]
+}

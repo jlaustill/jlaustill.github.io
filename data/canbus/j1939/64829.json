@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64829,
+  "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Information",
+  "acronym": "A1DEFT2I",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4367,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Level",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Fill level of diesel exhaust fluid tank 2 (0% is empty, 100% is full), in percent, for aftertreatment system 1 (exhaust bank 1). Tank 2 serves as the quick thaw diesel exhaust fluid tank. SPN 4369 has the alternate SLOT."
+    },
+    {
+      "spn": 4368,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of diesel exhaust fluid tank 2 for aftertreatment system 1 (exhaust bank 1). Tank 2 is the quick thaw diesel exhaust fluid tank."
+    },
+    {
+      "spn": 4369,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Level 2",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Level height of diesel exhaust fluid tank 2 in mm for aftertreatment system 1 (exhaust bank 1). Tank 2 is the quick thaw diesel exhaust fluid tank. SPN 4367 gives the same quantity with an alternate SLOT."
+    },
+    {
+      "spn": 4370,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Level Preliminary FMI",
+      "startBit": 32,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI detected in the level of diesel exhaust fluid tank 2 in exhaust bank 1, as determined by the manufacturer's control software. FMI 31 is sent when there is no failure. With several failures, the most severe is sent."
+    },
+    {
+      "spn": 4371,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Temperature Prelminary FMI",
+      "startBit": 40,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI detected in the temperature of diesel exhaust fluid tank 2 in exhaust bank 1, as determined by the manufacturer's control software. FMI 31 is sent when there is no failure. With several failures, the most severe is sent."
+    },
+    {
+      "spn": 4372,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Heater",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Heater output for diesel exhaust fluid tank 2 as a percentage for aftertreatment system 1 (exhaust bank 1). 0% is off. SPN 5414 is the command for this tank heater."
+    },
+    {
+      "spn": 4373,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Heater Prelminary FMI",
+      "startBit": 56,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI detected in the heater of diesel exhaust fluid tank 2 in exhaust bank 1, as determined by the manufacturer's control software. FMI 31 is sent when there is no failure. With several failures, the most severe is sent."
+    }
+  ]
+}

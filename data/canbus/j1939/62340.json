@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62340,
+  "name": "Engine Supercharger Information",
+  "acronym": "ESI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23979,
+      "name": "Engine Supercharger 1 Bypass Actuator Position"
+    },
+    {
+      "spn": 23980,
+      "name": "Engine Supercharger 2 Bypass Actuator Position"
+    },
+    {
+      "spn": 23981,
+      "name": "Engine Supercharger 1 Clutch Valve Command"
+    },
+    {
+      "spn": 23982,
+      "name": "Engine Supercharger 2 Clutch Valve Command"
+    },
+    {
+      "spn": 23983,
+      "name": "Engine Supercharger 1 Speed"
+    },
+    {
+      "spn": 23984,
+      "name": "Engine Supercharger 2 Speed"
+    }
+  ]
+}

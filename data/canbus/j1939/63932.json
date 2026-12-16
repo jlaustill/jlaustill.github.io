@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63932,
+  "name": "Engine Fluid Level/Pressure 15",
+  "acronym": "EFL/P15",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23844,
+      "name": "Engine Crankcase Breather Oil Separator Intake Pressure"
+    },
+    {
+      "spn": 15217,
+      "name": "Engine Prelube Oil Pressure"
+    }
+  ]
+}

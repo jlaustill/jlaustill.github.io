@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "TIDE",
+  "kind": "states",
+  "values": {
+    "0": "Falling",
+    "1": "Rising"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64031,
+  "name": "Aftertreatment System Information 6",
+  "acronym": "ASI6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22719,
+      "name": "Aftertreatment 2 DEF Dosing Mode"
+    }
+  ]
+}

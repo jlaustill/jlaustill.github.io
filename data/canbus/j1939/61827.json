@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61827,
+  "name": "Motor/Generator 1 Inverter Limits Active Mechanical",
+  "acronym": "MG1ILAM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10194,
+      "name": "Motor/Generator 1 Inverter Limits Active Mechanical CRC"
+    },
+    {
+      "spn": 10195,
+      "name": "Motor/Generator 1 Inverter Limits Active Mechanical Counter"
+    },
+    {
+      "spn": 10196,
+      "name": "Motor/Generator 1 Inverter Limits Active Torque Maximum"
+    },
+    {
+      "spn": 10197,
+      "name": "Motor/Generator 1 Inverter Limits Active Torque Minimum"
+    },
+    {
+      "spn": 10198,
+      "name": "Motor/Generator 1 Inverter Limits Active Speed Maximum"
+    },
+    {
+      "spn": 10199,
+      "name": "Motor/Generator 1 Inverter Limits Active Speed Minimum"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64054,
+  "name": "Engine Fluid Level/Pressure 14",
+  "acronym": "EFL/P14",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22309,
+      "name": "Engine Throttle Valve 1 Outlet Pressure"
+    },
+    {
+      "spn": 22310,
+      "name": "Engine Throttle Valve 1 Outlet Absolute Pressure"
+    },
+    {
+      "spn": 22311,
+      "name": "Engine Throttle Valve 2 Outlet Pressure"
+    },
+    {
+      "spn": 22312,
+      "name": "Engine Throttle Valve 2 Outlet Absolute Pressure"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64474,
+  "name": "DC/DC Converter 1 High Side Limits",
+  "acronym": "DCDC1HL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8563,
+      "name": "DC/DC 1 High Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 8564,
+      "name": "DC/DC 1 High Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 8565,
+      "name": "DC/DC 1 High Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 23779,
+      "name": "DC/DC 1 High Side Current Minimum Limit Request"
+    }
+  ]
+}

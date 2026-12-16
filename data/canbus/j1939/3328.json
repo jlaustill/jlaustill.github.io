@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 3328,
+  "name": "Transmission Control 2",
+  "acronym": "TC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6569,
+      "name": "Transmission Mode 9"
+    },
+    {
+      "spn": 6570,
+      "name": "Transmission Mode 10"
+    },
+    {
+      "spn": 11751,
+      "name": "Transmission Pre-Defined Maximum Gear Activation Request"
+    },
+    {
+      "spn": 11752,
+      "name": "Transmission Output Shaft Brake Request"
+    },
+    {
+      "spn": 11753,
+      "name": "Transmission Requested Reverse Launch Gear"
+    },
+    {
+      "spn": 11754,
+      "name": "Selected Maximum Gear Limit Activation Request"
+    },
+    {
+      "spn": 12949,
+      "name": "Transmission Mode 11"
+    },
+    {
+      "spn": 12950,
+      "name": "Transmission Mode 12"
+    },
+    {
+      "spn": 12951,
+      "name": "Transmission Mode 13"
+    },
+    {
+      "spn": 12952,
+      "name": "Transmission Mode 14"
+    },
+    {
+      "spn": 12953,
+      "name": "Transmission Mode 15"
+    },
+    {
+      "spn": 12954,
+      "name": "Transmission Mode 16"
+    },
+    {
+      "spn": 12955,
+      "name": "Transmission Mode 17"
+    },
+    {
+      "spn": 12956,
+      "name": "Transmission Mode 18"
+    },
+    {
+      "spn": 12957,
+      "name": "Transmission Mode 19"
+    },
+    {
+      "spn": 12958,
+      "name": "Transmission Mode 20"
+    },
+    {
+      "spn": 13072,
+      "name": "Disengage Differential Lock Request - Rear Axle 3"
+    },
+    {
+      "spn": 22217,
+      "name": "Transmission Coast Mode Disable Request"
+    },
+    {
+      "spn": 23296,
+      "name": "Transmission Explicit Manual Mode Request"
+    }
+  ]
+}

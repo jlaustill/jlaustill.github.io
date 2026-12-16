@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64891,
+  "name": "Aftertreatment 1 Service",
+  "acronym": "AT1S",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3719,
+      "name": "Diesel Particulate Filter 1 Soot Load Percent",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Soot load of diesel particulate filter 1, in percent. 100% is the level at which active regeneration of the filter should start, and the soot load can keep growing past 100% when conditions do not favor regeneration. In normal operation and during regeneration, 0% means a fully regenerated filter. Values of 25%, 50% and 75% show the general soot level before the 100% point where active regeneration is needed."
+    },
+    {
+      "spn": 3720,
+      "name": "Diesel Particulate Filter 1 Ash Load Percent",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Ash load of diesel particulate filter 1 as a percentage. 100% is the level at which ash service should be performed. It is the target ash service interval, and if service is not done immediately, ash loading can continue beyond 100%."
+    },
+    {
+      "spn": 3721,
+      "name": "Diesel Particulate Filter 1 Time Since Last Active Regeneration",
+      "startBit": 16,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Time since the last active regeneration event of diesel particulate filter 1."
+    },
+    {
+      "spn": 5466,
+      "name": "Aftertreatment 1 Diesel Particulate Filter Soot Load Regeneration Threshold",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Value in aftertreatment 1 that is first to trigger DPF regeneration. Several parameters can cause DPF regeneration (for example percent soot load, or DPF delta pressure converted to a normalized percentage). At 100% active regeneration of the diesel particulate filter should be triggered; this is the active regeneration trigger level. During normal operation and regeneration, 0% means the diesel particulate filter is fully regenerated. Values of 25%, 50% and 75% show the general soot level below the 100% level at which an active regeneration is needed. If conditions are unfavorable for regeneration, soot loading can continue beyond 100%."
+    }
+  ]
+}

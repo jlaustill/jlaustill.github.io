@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61574,
+  "name": "Power Converter 1 Status 1",
+  "acronym": "PC1IS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20692,
+      "name": "Power Converter 1 Status 1 CRC"
+    },
+    {
+      "spn": 20693,
+      "name": "Power Converter 1 Status 1 Counter"
+    },
+    {
+      "spn": 20694,
+      "name": "Power Converter 1 Current"
+    },
+    {
+      "spn": 20695,
+      "name": "Power Converter 1 Frequency"
+    },
+    {
+      "spn": 20696,
+      "name": "Power Converter 1 DC Energy Source 1 Current"
+    },
+    {
+      "spn": 20697,
+      "name": "Power Converter 1 DC Energy Source 1 Voltage"
+    }
+  ]
+}

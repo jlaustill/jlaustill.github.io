@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64123,
+  "name": "Power Converter 2 Phase Current",
+  "acronym": "S21PC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20706,
+      "name": "Power Converter 2 Phase U Current"
+    },
+    {
+      "spn": 20707,
+      "name": "Power Converter 2 Phase V Current"
+    },
+    {
+      "spn": 20708,
+      "name": "Power Converter 2 Phase W Current"
+    }
+  ]
+}

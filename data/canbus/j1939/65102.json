@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65102,
+  "name": "Door Control 1",
+  "acronym": "DC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1821,
+      "name": "Position of doors",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "At least 1 door is open",
+        "1": "Closing last door",
+        "2": "All doors closed",
+        "3-13": "Not defined",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Actual position of the doors."
+    },
+    {
+      "spn": 1820,
+      "name": "Ramp / Wheel Chair Lift Position",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inside bus",
+        "1": "Outside bus",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Actual position of the ramp or wheelchair lift."
+    },
+    {
+      "spn": 3411,
+      "name": "Status 2 of doors",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "all bus doors are disabled",
+        "1": "at least 1 bus door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Composite indication of the status of all bus doors. Enabled means the doors can be opened or closed automatically."
+    }
+  ]
+}

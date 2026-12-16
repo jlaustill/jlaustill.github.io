@@ -1,0 +1,140 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 127491,
+  "id": "electricEnergyStorageStatusDynamic",
+  "name": "Electric Energy Storage Status, Dynamic",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 15,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Energy Storage Identifier",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "State of Charge",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Time Remaining",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 60,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 3931920,
+      "description": "Time remaining at the current rate of discharge."
+    },
+    {
+      "name": "Highest Cell Temperature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "K",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Lowest Cell Temperature",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "K",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Average Cell Temperature",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "K",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Max Discharge Current",
+      "startBit": 80,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "A",
+      "signed": true,
+      "min": -3276.7,
+      "max": 3276.4
+    },
+    {
+      "name": "Max Charge Current",
+      "startBit": 96,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "A",
+      "signed": true,
+      "min": -3276.7,
+      "max": 3276.4
+    },
+    {
+      "name": "Cooling System Status",
+      "startBit": 112,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13
+    },
+    {
+      "name": "Heating System Status",
+      "startBit": 116,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13
+    }
+  ],
+  "explanation": "Status and related data of an electric propulsion motor."
+}

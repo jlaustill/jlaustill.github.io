@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61994,
+  "name": "High Voltage Energy Storage Pack 8 Status 1",
+  "acronym": "HVESP8S1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14228,
+      "name": "HVESP8 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 14229,
+      "name": "HVESP8 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 14230,
+      "name": "HVESP8 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 14231,
+      "name": "HVESP8 High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 14232,
+      "name": "HVESP8 Center of Pack Contactor State"
+    },
+    {
+      "spn": 14233,
+      "name": "HVESP8 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 14234,
+      "name": "HVESP8 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 14235,
+      "name": "HVESP8 HVIL Status"
+    },
+    {
+      "spn": 14236,
+      "name": "HVESP8 Inertia Switch Status"
+    },
+    {
+      "spn": 14237,
+      "name": "HVESP8 State of Charge Status"
+    },
+    {
+      "spn": 14238,
+      "name": "HVESP8 Cell Balance Status"
+    },
+    {
+      "spn": 14239,
+      "name": "HVESP8 Cell Balancing Active"
+    },
+    {
+      "spn": 14240,
+      "name": "HVESP8 Internal Charger Status"
+    },
+    {
+      "spn": 14241,
+      "name": "HVESP8 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 14242,
+      "name": "HVESP8 Operational Status"
+    },
+    {
+      "spn": 14243,
+      "name": "HVESP8 Status 1 Counter"
+    },
+    {
+      "spn": 14244,
+      "name": "HVESP8 Status 1 CRC"
+    }
+  ]
+}

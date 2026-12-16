@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130820,
+  "id": "fusionSiriusxmSignal",
+  "name": "Fusion: SiriusXM Signal",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "fast",
+  "lengthBytes": 6,
+  "complete": false,
+  "missing": [
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 419,
+      "matchLabel": "Fusion Electronics"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Message ID",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "lookup": "FUSION_STATUS_MESSAGE_ID",
+      "match": 32809,
+      "matchLabel": "SiriusXm Signal"
+    },
+    {
+      "name": "Source ID",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Signal",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    }
+  ]
+}

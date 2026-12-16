@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63986,
+  "name": "Engine Cylinder Average Ignition Delay Angle 5",
+  "acronym": "ECAIDA5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23314,
+      "name": "Engine Cylinder 17 Average Ignition Delay Angle"
+    },
+    {
+      "spn": 23315,
+      "name": "Engine Cylinder 18 Average Ignition Delay Angle"
+    },
+    {
+      "spn": 23316,
+      "name": "Engine Cylinder 19 Average Ignition Delay Angle"
+    },
+    {
+      "spn": 23317,
+      "name": "Engine Cylinder 20 Average Ignition Delay Angle"
+    }
+  ]
+}

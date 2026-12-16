@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "GNSS_MODE",
+  "kind": "states",
+  "values": {
+    "0": "1D",
+    "1": "2D",
+    "2": "3D",
+    "3": "Auto"
+  }
+}

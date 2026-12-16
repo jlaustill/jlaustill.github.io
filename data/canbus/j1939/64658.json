@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64658,
+  "name": "Air Fuel Ratio 1",
+  "acronym": "AFR1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6575,
+      "name": "Engine Main Chamber Air Fuel Ratio"
+    },
+    {
+      "spn": 6576,
+      "name": "Engine Main Chamber Desired Air Fuel Ratio"
+    },
+    {
+      "spn": 6577,
+      "name": "Engine Prechamber Air Fuel Ratio"
+    },
+    {
+      "spn": 6578,
+      "name": "Engine Prechamber Desired Air Fuel Ratio"
+    }
+  ]
+}

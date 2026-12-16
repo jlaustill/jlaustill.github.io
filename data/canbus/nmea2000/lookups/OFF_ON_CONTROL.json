@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "OFF_ON_CONTROL",
+  "kind": "states",
+  "values": {
+    "0": "Off",
+    "1": "On",
+    "2": "Reserved",
+    "3": "Take no action (no change)"
+  }
+}

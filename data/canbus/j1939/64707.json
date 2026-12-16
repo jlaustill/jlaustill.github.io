@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64707,
+  "name": "Fuel Information 4 (Gaseous)",
+  "acronym": "GFI4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5867,
+      "name": "Supply Gas Methane Percentage"
+    },
+    {
+      "spn": 23569,
+      "name": "Gaseous Fuel Methane Number"
+    }
+  ]
+}

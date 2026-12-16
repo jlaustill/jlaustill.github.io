@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61510,
+  "name": "Engine Cylinder 13 Combustion Information",
+  "acronym": "ECCI13",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6444,
+      "name": "Engine Cylinder 13 Heat Release"
+    },
+    {
+      "spn": 6445,
+      "name": "Engine Cylinder 13 Peak Pressure"
+    },
+    {
+      "spn": 6446,
+      "name": "Engine Cylinder 13 Synchronous Knock Level"
+    },
+    {
+      "spn": 6447,
+      "name": "Engine Cylinder 13 Pressure Sensor Preliminary FMI"
+    },
+    {
+      "spn": 7621,
+      "name": "Engine Cylinder 13 Low Frequency Knock Level"
+    },
+    {
+      "spn": 7641,
+      "name": "Engine Cylinder 13 Maximum Pressure Increase Rate"
+    }
+  ]
+}

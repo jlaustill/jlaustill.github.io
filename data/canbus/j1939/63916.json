@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63916,
+  "name": "Aftertreatment System Information 15",
+  "acronym": "ASI15",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23941,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Tank 1 Empty Time"
+    },
+    {
+      "spn": 23942,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Tank 1 Empty Count"
+    }
+  ]
+}

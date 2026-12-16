@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64501,
+  "name": "Aftertreatment 1 Diesel Oxidation Catalyst 2",
+  "acronym": "A1DOC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8160,
+      "name": "Aftertreatment 1 Diesel Oxidation Catalyst Intake Pressure"
+    },
+    {
+      "spn": 8161,
+      "name": "Aftertreatment 1 Diesel Oxidation Catalyst Outlet Pressure"
+    },
+    {
+      "spn": 8162,
+      "name": "Aftertreatment 1 DOC Intake to DPF Outlet Delta Pressure"
+    }
+  ]
+}

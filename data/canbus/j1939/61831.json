@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61831,
+  "name": "Motor/Generator 2 Inverter Limits Active Power",
+  "acronym": "MG2ILAP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10248,
+      "name": "Motor/Generator 2 Inverter Limits Active Power CRC"
+    },
+    {
+      "spn": 10249,
+      "name": "Motor/Generator 2 Inverter Limits Active Power Counter"
+    },
+    {
+      "spn": 10250,
+      "name": "Motor/Generator 2 Inverter Limits Active Mechanical Power Maximum"
+    },
+    {
+      "spn": 10251,
+      "name": "Motor/Generator 2 Inverter Limits Active Mechanical Power Minimum"
+    },
+    {
+      "spn": 10252,
+      "name": "Motor/Generator 2 Inverter Limits Active DC Side Power Maximum"
+    },
+    {
+      "spn": 10253,
+      "name": "Motor/Generator 2 Inverter Limits Active DC Side Power Minimum"
+    }
+  ]
+}

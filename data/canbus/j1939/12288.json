@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 12288,
+  "name": "High Voltage Energy Storage Pack 7 Control 1",
+  "acronym": "HVESP7C1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14037,
+      "name": "HVESP7 High-Voltage Bus Connect Command"
+    },
+    {
+      "spn": 14038,
+      "name": "HVESP7 Power-Down Command"
+    },
+    {
+      "spn": 14039,
+      "name": "HVESP7 High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 14040,
+      "name": "HVESP7 High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 14041,
+      "name": "HVESP7 Cell Balancing Command"
+    },
+    {
+      "spn": 14042,
+      "name": "HVESP7 Enable Internal Charger Command"
+    },
+    {
+      "spn": 14043,
+      "name": "HVESP7 Operation Consent"
+    },
+    {
+      "spn": 14044,
+      "name": "HVESP7 High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 14045,
+      "name": "HVESP7 High-Voltage Bus Low Side Resistor Connect Request"
+    },
+    {
+      "spn": 20885,
+      "name": "HVESP7 Thermal Management Maintenance Request"
+    },
+    {
+      "spn": 14046,
+      "name": "HVESP7 Control 1 Counter"
+    },
+    {
+      "spn": 14047,
+      "name": "HVESP7 Control 1 CRC"
+    }
+  ]
+}

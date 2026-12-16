@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129033,
+  "id": "timeDate",
+  "name": "Time & Date",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Date",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "date",
+      "scale": 1,
+      "offset": 0,
+      "unit": "d",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Time",
+      "startBit": 16,
+      "bitLength": 32,
+      "kind": "time",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 86401,
+      "description": "Seconds since midnight."
+    },
+    {
+      "name": "Local Offset",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 60,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -1966020,
+      "max": 1965840
+    }
+  ]
+}

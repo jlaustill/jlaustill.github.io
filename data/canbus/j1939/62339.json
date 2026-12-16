@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62339,
+  "name": "Engine Gas Flow Rate 2",
+  "acronym": "EGF2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23976,
+      "name": "Engine Turbocharger 1 Compressor Intake Flow Rate"
+    },
+    {
+      "spn": 23977,
+      "name": "Engine Turbocharger 2 Compressor Intake Flow Rate"
+    },
+    {
+      "spn": 23978,
+      "name": "Engine Intake Air Mass Flow Rate (Extended Range)"
+    }
+  ]
+}

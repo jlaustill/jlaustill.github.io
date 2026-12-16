@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65266,
+  "name": "Fuel Economy (Liquid)",
+  "acronym": "LFE1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 183,
+      "name": "Engine Fuel Rate",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "L/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Amount of fuel the engine consumes per unit of time. SPN 1600 gives the same value with a different resolution."
+    },
+    {
+      "spn": 184,
+      "name": "Engine Instantaneous Fuel Economy",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001953125,
+      "offset": 0,
+      "unit": "km/L",
+      "min": 0,
+      "max": 125.5,
+      "description": "Fuel economy at the current vehicle speed."
+    },
+    {
+      "spn": 185,
+      "name": "Engine Average Fuel Economy",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001953125,
+      "offset": 0,
+      "unit": "km/L",
+      "min": 0,
+      "max": 125.5,
+      "description": "Average of the instantaneous fuel economy over the segment of vehicle operation of interest."
+    },
+    {
+      "spn": 51,
+      "name": "Engine Throttle Valve 1 Position",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the valve that regulates the supply of a fluid to an engine, usually air or an air/fuel mixture. 0% is no supply and 100% is full supply."
+    },
+    {
+      "spn": 3673,
+      "name": "Engine Throttle Valve 2 Position",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position feedback of the second throttle plate, from its own electrical actuator. The valve regulates the supply of a fluid, usually air or a fuel/air mixture. 0% is no supply and 100% is full supply. SPN 51 carries the feedback for the first throttle."
+    }
+  ]
+}

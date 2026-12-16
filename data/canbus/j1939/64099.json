@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64099,
+  "name": "Lighting Command 2",
+  "acronym": "LCMD2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20798,
+      "name": "Lighting Data 2 Request Command"
+    },
+    {
+      "spn": 20799,
+      "name": "Tractor Hazard Lights Command"
+    }
+  ]
+}

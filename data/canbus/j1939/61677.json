@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61677,
+  "name": "Engine Start Control",
+  "acronym": "ENGSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7745,
+      "name": "Engine Start Request"
+    },
+    {
+      "spn": 7746,
+      "name": "Engine Start Consent"
+    },
+    {
+      "spn": 7788,
+      "name": "Transmission Shift Selector Requested Vehicle Direction"
+    },
+    {
+      "spn": 7747,
+      "name": "Engine Start Abort Request"
+    },
+    {
+      "spn": 7748,
+      "name": "Engine Starter 1 Feedback"
+    },
+    {
+      "spn": 7749,
+      "name": "Engine Starter 2 Feedback"
+    },
+    {
+      "spn": 7750,
+      "name": "Engine Start Control Message Counter"
+    },
+    {
+      "spn": 7751,
+      "name": "Engine Start Control Checksum"
+    }
+  ]
+}

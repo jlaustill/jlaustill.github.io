@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_SHUFFLE_BITFIELD",
+  "kind": "flags",
+  "values": {
+    "0": "Play queue",
+    "1": "All"
+  }
+}

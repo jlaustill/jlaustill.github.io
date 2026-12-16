@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61708,
+  "name": "High Voltage Energy Storage System Data 10",
+  "acronym": "HVESSD10",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8245,
+      "name": "HVESS Highest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 8246,
+      "name": "HVESS Highest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 8247,
+      "name": "HVESS Lowest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 8248,
+      "name": "HVESS Lowest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 8431,
+      "name": "HVESS High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 8432,
+      "name": "HVESS High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

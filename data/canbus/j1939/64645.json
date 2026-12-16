@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64645,
+  "name": "Fuel Cell Auxiliary Heater Control",
+  "acronym": "FCHTRC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21314,
+      "name": "Fuel Cell Auxiliary Heater Mode Request"
+    },
+    {
+      "spn": 21315,
+      "name": "Fuel Cell Auxiliary Heater Output Power Percent Command"
+    },
+    {
+      "spn": 21316,
+      "name": "Fuel Cell Auxiliary Heater Output Coolant Temperature Setpoint"
+    }
+  ]
+}

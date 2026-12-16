@@ -1,0 +1,556 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64933,
+  "name": "Door Control 2",
+  "acronym": "DC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3412,
+      "name": "Lock Status of Door 1",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 1."
+    },
+    {
+      "spn": 3413,
+      "name": "Open Status of Door 1",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 1."
+    },
+    {
+      "spn": 3414,
+      "name": "Enable Status of Door 1",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 1. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3415,
+      "name": "Lock Status of Door 2",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 2."
+    },
+    {
+      "spn": 3416,
+      "name": "Open Status of Door 2",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 2."
+    },
+    {
+      "spn": 3417,
+      "name": "Enable Status of Door 2",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 2. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3418,
+      "name": "Lock Status of Door 3",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 3."
+    },
+    {
+      "spn": 3419,
+      "name": "Open Status of Door 3",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 3."
+    },
+    {
+      "spn": 3420,
+      "name": "Enable Status of Door 3",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 3. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3421,
+      "name": "Lock Status of Door 4",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 4."
+    },
+    {
+      "spn": 3422,
+      "name": "Open Status of Door 4",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 4."
+    },
+    {
+      "spn": 3423,
+      "name": "Enable Status of Door 4",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 4. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3424,
+      "name": "Lock Status of Door 5",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 5."
+    },
+    {
+      "spn": 3425,
+      "name": "Open Status of Door 5",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 5."
+    },
+    {
+      "spn": 3426,
+      "name": "Enable Status of Door 5",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 5. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3427,
+      "name": "Lock Status of Door 6",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 6."
+    },
+    {
+      "spn": 3428,
+      "name": "Open Status of Door 6",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 6."
+    },
+    {
+      "spn": 3429,
+      "name": "Enable Status of Door 6",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 6. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3430,
+      "name": "Lock Status of Door 7",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 7."
+    },
+    {
+      "spn": 3431,
+      "name": "Open Status of Door 7",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 7."
+    },
+    {
+      "spn": 3432,
+      "name": "Enable Status of Door 7",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 7. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3433,
+      "name": "Lock Status of Door 8",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 8."
+    },
+    {
+      "spn": 3434,
+      "name": "Open Status of Door 8",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 8."
+    },
+    {
+      "spn": 3435,
+      "name": "Enable Status of Door 8",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 8. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3436,
+      "name": "Lock Status of Door 9",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 9."
+    },
+    {
+      "spn": 3437,
+      "name": "Open Status of Door 9",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 9."
+    },
+    {
+      "spn": 3438,
+      "name": "Enable Status of Door 9",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 9. Enabled means the doors can be opened or closed automatically."
+    },
+    {
+      "spn": 3439,
+      "name": "Lock Status of Door 10",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "unlocked",
+        "1": "locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Lock status of bus door 10."
+    },
+    {
+      "spn": 3440,
+      "name": "Open Status of Door 10",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door closed",
+        "1": "door opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Open status of bus door 10."
+    },
+    {
+      "spn": 3441,
+      "name": "Enable Status of Door 10",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "door disabled",
+        "1": "door enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of bus door 10. Enabled means the doors can be opened or closed automatically."
+    }
+  ]
+}

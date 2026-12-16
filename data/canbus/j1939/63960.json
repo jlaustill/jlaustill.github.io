@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63960,
+  "name": "High Voltage Bus Connection Command 2",
+  "acronym": "HVBCC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23628,
+      "name": "High-Voltage Bus Interface 25 Connect Command"
+    },
+    {
+      "spn": 23629,
+      "name": "High-Voltage Bus Interface 26 Connect Command"
+    },
+    {
+      "spn": 23630,
+      "name": "High-Voltage Bus Interface 27 Connect Command"
+    },
+    {
+      "spn": 23631,
+      "name": "High-Voltage Bus Interface 28 Connect Command"
+    },
+    {
+      "spn": 23632,
+      "name": "High-Voltage Bus Interface 29 Connect Command"
+    },
+    {
+      "spn": 23633,
+      "name": "High-Voltage Bus Interface 30 Connect Command"
+    },
+    {
+      "spn": 23634,
+      "name": "High-Voltage Bus Interface 31 Connect Command"
+    },
+    {
+      "spn": 23635,
+      "name": "High-Voltage Bus Interface 32 Connect Command"
+    },
+    {
+      "spn": 23636,
+      "name": "HVBCC2 Embedded Integrity Support"
+    },
+    {
+      "spn": 23637,
+      "name": "HVBCC2 Counter"
+    },
+    {
+      "spn": 23638,
+      "name": "HVBCC2 CRC"
+    }
+  ]
+}

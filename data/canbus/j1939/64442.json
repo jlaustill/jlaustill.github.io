@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64442,
+  "name": "DC/DC Converter 4 SLI Battery Limits",
+  "acronym": "DCDC4SBL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9043,
+      "name": "DC/DC 4 SLI Battery Terminal Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9044,
+      "name": "DC/DC 4 SLI Battery Terminal Charge Current Maximum Limit Request"
+    },
+    {
+      "spn": 9045,
+      "name": "DC/DC 4 SLI Battery Temperature Maximum Limit Request"
+    }
+  ]
+}

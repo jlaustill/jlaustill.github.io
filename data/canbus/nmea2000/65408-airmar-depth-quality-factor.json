@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65408,
+  "id": "airmarDepthQualityFactor",
+  "name": "Airmar: Depth Quality Factor",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 135,
+      "matchLabel": "Airmar"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "SID",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Depth Quality Factor",
+      "startBit": 24,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "AIRMAR_DEPTH_QUALITY_FACTOR"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 28,
+      "bitLength": 36,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

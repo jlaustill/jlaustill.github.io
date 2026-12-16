@@ -1,0 +1,148 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65133,
+  "name": "Heater Information",
+  "acronym": "HTR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1687,
+      "name": "Auxiliary Heater Output Coolant Temperature",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the coolant leaving the auxiliary heater (water, in a water heater system)."
+    },
+    {
+      "spn": 1688,
+      "name": "Auxiliary Heater Input Air Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the air entering an auxiliary heater system."
+    },
+    {
+      "spn": 1689,
+      "name": "Auxiliary Heater Output Power Percent",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Current output power of the auxiliary heater as a fraction of its maximum output power."
+    },
+    {
+      "spn": 1677,
+      "name": "Auxiliary Heater Mode",
+      "startBit": 24,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Heater not active",
+        "1": "Off for ADR regulations",
+        "2": "Economy mode",
+        "3": "Normal mode",
+        "4-13": "Not defined",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "State of the auxiliary heater. Code 1 means the heater is off to comply with ADR, the European regulations for transport of hazardous materials."
+    },
+    {
+      "spn": 1676,
+      "name": "Auxiliary Heater Water Pump Status",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Water Pump is not running",
+        "1": "Water Pump is running",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether the auxiliary heater water pump is running."
+    },
+    {
+      "spn": 1678,
+      "name": "Cab Ventilation",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cab not ventilated",
+        "1": "Cab is ventilated",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether the cab is being ventilated."
+    },
+    {
+      "spn": 1679,
+      "name": "Engine Heating Zone",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Engine heating zone off",
+        "1": "Engine heating zone on",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether the engine zone is being heated."
+    },
+    {
+      "spn": 1680,
+      "name": "Cab Heating Zone",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Cab heating zone off",
+        "1": "Cab heating zone on",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether the cab zone is being heated."
+    }
+  ]
+}

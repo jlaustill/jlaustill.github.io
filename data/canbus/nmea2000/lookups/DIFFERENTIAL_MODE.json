@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "DIFFERENTIAL_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Manual",
+    "1": "Auto Power",
+    "2": "Auto Range"
+  }
+}

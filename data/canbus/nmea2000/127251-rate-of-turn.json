@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 127251,
+  "id": "rateOfTurn",
+  "name": "Rate of Turn",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 100,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Rate",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 3.125e-08,
+      "offset": 0,
+      "unit": "rad/s",
+      "signed": true,
+      "min": -67.10886396875,
+      "max": 67.108863875
+    },
+    {
+      "name": "Reserved",
+      "startBit": 40,
+      "bitLength": 24,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

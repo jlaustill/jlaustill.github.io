@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61976,
+  "name": "High Voltage Energy Storage Pack 7 Data 4",
+  "acronym": "HVESP7D4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14072,
+      "name": "HVESP7 Discharge Capacity"
+    },
+    {
+      "spn": 14073,
+      "name": "HVESP7 Charge Capacity"
+    },
+    {
+      "spn": 14074,
+      "name": "HVESP7 Cell Balancing Count"
+    }
+  ]
+}

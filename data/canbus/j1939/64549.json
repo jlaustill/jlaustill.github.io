@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64549,
+  "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 1 Information 2",
+  "acronym": "AT1T1I2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7530,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank Volume 2"
+    },
+    {
+      "spn": 7572,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank Temperature 2"
+    },
+    {
+      "spn": 7573,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank Heater 2"
+    }
+  ]
+}

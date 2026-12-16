@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64482,
+  "name": "Diode Temperature 1",
+  "acronym": "DT1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8451,
+      "name": "Power Rectifier Diode 1 Temperature"
+    },
+    {
+      "spn": 8452,
+      "name": "Power Rectifier Diode 2 Temperature"
+    },
+    {
+      "spn": 8453,
+      "name": "Power Rectifier Diode 3 Temperature"
+    },
+    {
+      "spn": 8454,
+      "name": "Power Rectifier Diode 4 Temperature"
+    },
+    {
+      "spn": 8455,
+      "name": "Power Rectifier Diode 5 Temperature"
+    },
+    {
+      "spn": 8456,
+      "name": "Power Rectifier Diode 6 Temperature"
+    },
+    {
+      "spn": 8457,
+      "name": "Power Rectifier Diode 7 Temperature"
+    },
+    {
+      "spn": 8458,
+      "name": "Power Rectifier Diode 8 Temperature"
+    }
+  ]
+}

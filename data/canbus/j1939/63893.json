@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63893,
+  "name": "ER DC/DC Converter 1 Temperatures",
+  "acronym": "ERDCDC1T",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24062,
+      "name": "ER DC/DC 1 Converter Temperature"
+    },
+    {
+      "spn": 24063,
+      "name": "ER DC/DC 1 Converter Electronic Filter Temperature"
+    },
+    {
+      "spn": 24064,
+      "name": "ER DC/DC 1 Power Electronics Temperature"
+    },
+    {
+      "spn": 24065,
+      "name": "ER DC/DC 1 Coolant  In Temperature"
+    },
+    {
+      "spn": 24066,
+      "name": "ER DC/DC 1 Coolant Out Temperature"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126993,
+  "id": "heartbeat",
+  "name": "Heartbeat",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 60000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Data transmit offset",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 655.32,
+      "description": "Offset of the transmit time from the time of the request command. 0x0 means transmit immediately. 0xFFFF means leave the offset unchanged."
+    },
+    {
+      "name": "Sequence Counter",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Controller 1 State",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "CONTROLLER_STATE"
+    },
+    {
+      "name": "Controller 2 State",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "CONTROLLER_STATE"
+    },
+    {
+      "name": "Equipment Status",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "EQUIPMENT_STATUS"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 30,
+      "bitLength": 34,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "explanation": "PGN whose reception confirms that a device is still present on the network. A receiver may also use it to maintain an address-to-NAME association table, and may use the transmission interval to set the time-out for connection supervision. Field 1 holds the current transmission interval of this PGN, and any change to the interval must appear in Field 1. The interval can be changed only with Request Group Function PGN 126208 carrying no request parameter pairs. Field 3 of that request may hold values from 1,000ms to 60,000ms. Neither the ISO Request PGN 059904 nor Request Group Function PGN 126208 can request this PGN. In Request Group Function PGN 126208, setting Field 3 to 0xFFFF FFFF and Field 4 to 0xFFFF ('Transmit now without changing timing variables.') is prohibited for this PGN. Command Group Function PGN 126208 must not be used with it. Fields 3 and 4 of this PGN help tell short disturbances from permanent failures."
+}

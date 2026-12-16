@@ -44,6 +44,12 @@ const routeMeta: IRouteMeta[] = [
     description:
       'Personal financial runway calculator — loads and saves a local runway.json file, no data leaves your device.',
   },
+  {
+    path: '/canbus',
+    title: 'CAN Bus Reference | joSUu ostel',
+    description:
+      'Searchable J1939, ISOBUS and NMEA 2000 reference: PGN and SPN layouts, scaling, value tables and a frame decoder. Open data, contributions welcome.',
+  },
 ];
 
 export function getRouteMeta(path: string): IRouteMeta {

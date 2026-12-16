@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63853,
+  "name": "ER DC/DC Converter 4 Voltage Limits Request",
+  "acronym": "ERDCDC4VLR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24262,
+      "name": "ER DC/DC 4 Primary Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 24263,
+      "name": "ER DC/DC 4 Primary Side Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 24264,
+      "name": "ER DC/DC 4 Secondary Side Voltage Minimum Limit Request"
+    },
+    {
+      "spn": 24265,
+      "name": "ER DC/DC 4 Secondary Side Voltage Maximum Limit Request"
+    }
+  ]
+}

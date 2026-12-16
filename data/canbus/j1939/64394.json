@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64394,
+  "name": "High Voltage Energy Storage System Data 11",
+  "acronym": "HVESSD11",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9580,
+      "name": "HVESS Bus Voltage Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 9581,
+      "name": "HVESS Voltage Level Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 13071,
+      "name": "HVESS Actual Charge Rate"
+    },
+    {
+      "spn": 22821,
+      "name": "HVESS Total Stored Energy Source Level"
+    },
+    {
+      "spn": 22822,
+      "name": "HVESS Power Module Electronics Temperature"
+    }
+  ]
+}

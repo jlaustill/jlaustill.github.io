@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64213,
+  "name": "EVSE AC Status 1",
+  "acronym": "EVSEACS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12865,
+      "name": "EVSE AC RMS Current Limit L1"
+    },
+    {
+      "spn": 13003,
+      "name": "EVSE AC RMS Current Limit L2"
+    },
+    {
+      "spn": 13004,
+      "name": "EVSE AC RMS Current Limit L3"
+    },
+    {
+      "spn": 13005,
+      "name": "EVSE AC RMS Current Limit Neutral"
+    }
+  ]
+}

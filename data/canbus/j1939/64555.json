@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64555,
+  "name": "Cruise Control / Vehicle Speed 4",
+  "acronym": "CCVS4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7420,
+      "name": "Applied Vehicle Speed Limit (High Resolution)"
+    },
+    {
+      "spn": 7495,
+      "name": "Cruise Control Adjusted Maximum Speed"
+    },
+    {
+      "spn": 8441,
+      "name": "Engine External Idle Request Feedback"
+    },
+    {
+      "spn": 9844,
+      "name": "Source Address of Controlling Device for Setting Cruise Control"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 38912,
+  "name": "Noise Control 1",
+  "acronym": "NC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 10 s and on change of state, at most once per second",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5057,
+      "name": "Cab Noise Control Command",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Take Cab Noise Control System Off Line",
+        "1": "Bring Cab Noise Control System On Line",
+        "2": "Reserved",
+        "3": "Don't Care/Not Commanded"
+      },
+      "description": "Command that switches the Cab Noise Control System between on-line and off-line."
+    },
+    {
+      "spn": 5058,
+      "name": "Cab Noise Control Tuning Command",
+      "startBit": 2,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Manual tuning",
+        "1": "Automatic tuning",
+        "2": "Automatic tuning, save, exit",
+        "3": "Stay in tuning, save",
+        "4": "Exit, do not save",
+        "5": "Exit, save",
+        "6": "Reserved",
+        "7": "Don't care, not commanded"
+      },
+      "description": "Command for the tuning state of the Cab Noise Control System. In the tuning state the system adjusts certain characteristics, for example to compensate for microphone or speaker degradation over time. Codes 0 and 1 activate manual or automatic tuning and wait for save and exit commands. Code 2 activates automatic tuning, saves the parameters and exits when finished. Code 3 stays in tuning and saves the current parameters. Codes 4 and 5 exit tuning without or with saving the parameters."
+    }
+  ]
+}

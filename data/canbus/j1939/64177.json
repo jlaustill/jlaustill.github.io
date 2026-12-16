@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64177,
+  "name": "High Voltage Energy Storage Pack 7 Configuration",
+  "acronym": "HVESP7CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14171,
+      "name": "HVESP7 Nominal Voltage"
+    },
+    {
+      "spn": 14172,
+      "name": "HVESP7 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 14173,
+      "name": "HVESP7 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 14174,
+      "name": "HVESP7 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 14175,
+      "name": "HVESP7 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 14176,
+      "name": "HVESP7 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 14177,
+      "name": "HVESP7 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 14178,
+      "name": "HVESP7 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 14179,
+      "name": "HVESP7 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15255,
+      "name": "HVESP7 Nominal Rated Capacity"
+    }
+  ]
+}

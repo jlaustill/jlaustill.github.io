@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63962,
+  "name": "Service Needed DTC Information",
+  "acronym": "SNDI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23565,
+      "name": "Service Needed DTC SPN"
+    },
+    {
+      "spn": 23566,
+      "name": "Service Needed DTC FMI"
+    },
+    {
+      "spn": 23567,
+      "name": "Service Needed DTC Derate Status"
+    },
+    {
+      "spn": 23568,
+      "name": "Service Needed DTC Hours"
+    }
+  ]
+}

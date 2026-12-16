@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64483,
+  "name": "Alternator Temperature 2",
+  "acronym": "AT2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8443,
+      "name": "Engine Alternator Winding 7 Temperature"
+    },
+    {
+      "spn": 8444,
+      "name": "Engine Alternator Winding 8 Temperature"
+    },
+    {
+      "spn": 8445,
+      "name": "Engine Alternator Winding 9 Temperature"
+    },
+    {
+      "spn": 8446,
+      "name": "Engine Alternator Winding 10 Temperature"
+    },
+    {
+      "spn": 8447,
+      "name": "Engine Alternator Winding 11 Temperature"
+    },
+    {
+      "spn": 8448,
+      "name": "Engine Alternator Winding 12 Temperature"
+    },
+    {
+      "spn": 8449,
+      "name": "Alternator Air Cooler Air Intake Temperature"
+    },
+    {
+      "spn": 8450,
+      "name": "Alternator Air Cooler Air Outlet Temperature"
+    }
+  ]
+}

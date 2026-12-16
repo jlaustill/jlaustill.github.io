@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61673,
+  "name": "Aftertreatment 1 Intake Gas 3",
+  "acronym": "AT1IG3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7649,
+      "name": "Engine Exhaust 1 NOx 2"
+    },
+    {
+      "spn": 7650,
+      "name": "Engine Exhaust 1 Percent Oxygen 2"
+    },
+    {
+      "spn": 7651,
+      "name": "Engine Exhaust 1 Gas Sensor 2 Power In Range"
+    },
+    {
+      "spn": 7652,
+      "name": "Engine Exhaust 1 Gas Sensor 2 at Temperature"
+    },
+    {
+      "spn": 7653,
+      "name": "Engine Exhaust 1 NOx 2 Reading Stable"
+    },
+    {
+      "spn": 7654,
+      "name": "Engine Exhaust 1 Wide-Range Percent Oxygen 2 Reading Stable"
+    },
+    {
+      "spn": 7655,
+      "name": "Engine Exhaust 1 Gas Sensor 2 Heater Preliminary FMI"
+    },
+    {
+      "spn": 7656,
+      "name": "Engine Exhaust 1 Gas Sensor 2 Heater Control"
+    },
+    {
+      "spn": 7657,
+      "name": "Engine Exhaust 1 NOx Sensor 2 Preliminary FMI"
+    },
+    {
+      "spn": 7658,
+      "name": "Engine Exhaust 1 NOx Sensor 2 Self-diagnosis Status"
+    },
+    {
+      "spn": 7659,
+      "name": "Engine Exhaust 1 Oxygen Sensor 2 Preliminary FMI"
+    }
+  ]
+}

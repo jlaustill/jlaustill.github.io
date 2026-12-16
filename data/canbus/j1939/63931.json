@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63931,
+  "name": "Route Information",
+  "acronym": "RTI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23845,
+      "name": "Route Remaining Time"
+    },
+    {
+      "spn": 23846,
+      "name": "Route Remaining Distance"
+    },
+    {
+      "spn": 23847,
+      "name": "Route Next Waypoint"
+    },
+    {
+      "spn": 23848,
+      "name": "Route Identifier"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62273,
+  "name": "External Steering Request",
+  "acronym": "XSR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21090,
+      "name": "External Steering Request Operating Mode"
+    },
+    {
+      "spn": 21091,
+      "name": "External Steering Wheel Position Request"
+    },
+    {
+      "spn": 21092,
+      "name": "External Steering Wheel Torque Request"
+    },
+    {
+      "spn": 21093,
+      "name": "External Steering Request Priority"
+    },
+    {
+      "spn": 21094,
+      "name": "XSR Message Counter"
+    },
+    {
+      "spn": 21095,
+      "name": "XSR Message Checksum"
+    }
+  ]
+}

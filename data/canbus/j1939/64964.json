@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64964,
+  "name": "Electronic Brake Controller 5",
+  "acronym": "EBC5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3839,
+      "name": "Brake Temperature Warning",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not Active",
+        "1": "Active",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the temperature in the service brakes exceeds a set value. It can serve as a warning to the driver. The warning temperature is specific to the vehicle manufacturer."
+    },
+    {
+      "spn": 2913,
+      "name": "Halt brake mode",
+      "startBit": 2,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Active, malfunctioning",
+        "3-5": "Not defined",
+        "6": "Not functional",
+        "7": "Not available"
+      },
+      "description": "Current mode of the halt brake function. When active, the halt brake applies brake pressure to keep a stationary vehicle from moving. Code 2 means the halt brake is active but not working properly. It can be used to warn the driver."
+    },
+    {
+      "spn": 2912,
+      "name": "Hill holder mode",
+      "startBit": 5,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Active, ending soon",
+        "3-5": "Reserved",
+        "6": "Not functional",
+        "7": "Not available"
+      },
+      "description": "Current mode of the hill holder function. Code 2 means the hill holder is active but will become inactive shortly. It can be used to warn the driver."
+    },
+    {
+      "spn": 2919,
+      "name": "Foundation Brake Use",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Foundation brakes not in use",
+        "1": "Foundation brakes in use",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether the brake system is currently using the foundation brakes."
+    },
+    {
+      "spn": 2917,
+      "name": "XBR System State",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "All demands accepted",
+        "1": "Only highest priority accepted",
+        "2": "No demands accepted",
+        "3": "Not available"
+      },
+      "description": "Which external brake control is allowed. Code 0 applies when the brake system is fully operational. Code 1 applies for example when the brake system temperature limit is exceeded, and accepts only demands with XBR priority 0. Code 2 applies for example when the brake system has a fault."
+    },
+    {
+      "spn": 2918,
+      "name": "XBR Active Control Mode",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No brake demand",
+        "1": "Driver demand only",
+        "2": "Addition mode",
+        "3": "Maximum mode",
+        "4-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Which XBR control mode the brake system is executing. Code 0 is the default. Code 1 means the driver's brake demand is being carried out with no external demand. Codes 2 and 3 mean XBR acceleration control is running in addition mode or maximum mode."
+    },
+    {
+      "spn": 2921,
+      "name": "XBR Acceleration Limit",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -12.5,
+      "unit": "m/s²",
+      "description": "Limit on the maximum braking performance that the brake system offers to external systems. The brake system can set a temporary limit, for example because of high brake temperature, or a general limit defined by the vehicle manufacturer, for example -2.5 m/s² for liability reasons. The current limit is communicated to the external systems that request braking. It applies only in XBR priorities 01 to 11. It is an absolute acceleration relative to the road."
+    },
+    {
+      "spn": 5275,
+      "name": "Parking Brake Actuator Fully Activated",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Parking Brake Actuator not fully activated",
+        "1": "Parking Brake Actuator fully activated",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates that the parking brake actuator is fully activated. See also SPN 70 and SPN 619."
+    }
+  ]
+}

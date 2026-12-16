@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61856,
+  "name": "High Voltage Energy Storage Pack 2 Data 1",
+  "acronym": "HVESP2D1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11166,
+      "name": "HVESP2 Available Discharge Power"
+    },
+    {
+      "spn": 11167,
+      "name": "HVESP2 Available Charge Power"
+    },
+    {
+      "spn": 11168,
+      "name": "HVESP2 Voltage Level"
+    },
+    {
+      "spn": 11169,
+      "name": "HVESP2 Current"
+    }
+  ]
+}

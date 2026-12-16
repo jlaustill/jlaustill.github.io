@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64497,
+  "name": "Oil Debris Monitoring System Status",
+  "acronym": "ODMSS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8185,
+      "name": "Oil Debris Monitor Status Identification Number"
+    },
+    {
+      "spn": 8186,
+      "name": "Oil Debris Monitor Total number of Sensors"
+    },
+    {
+      "spn": 8187,
+      "name": "Oil Debris Monitor Environment Status"
+    },
+    {
+      "spn": 8188,
+      "name": "Oil Debris Monitor Sensing Element Status"
+    },
+    {
+      "spn": 8189,
+      "name": "Oil Debris Monitor Signal Processing Electronics Status"
+    },
+    {
+      "spn": 8190,
+      "name": "Oil Debris Monitor Electronics Temperature Status"
+    }
+  ]
+}

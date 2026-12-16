@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126992,
+  "id": "systemTime",
+  "name": "System Time",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Counter that increases over time and ties related information together across different PGNs. For example, the SID links the COG, SOG and RAIM values to one position."
+    },
+    {
+      "name": "Source",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "SYSTEM_TIME"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Date",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "date",
+      "scale": 1,
+      "offset": 0,
+      "unit": "d",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Time",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "time",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 86401,
+      "description": "Seconds since midnight."
+    }
+  ],
+  "explanation": "Regular transmission of UTC time and date, and synchronization for measurement data."
+}

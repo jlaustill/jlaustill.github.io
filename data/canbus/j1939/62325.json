@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62325,
+  "name": "Fuel Cell System Maximum Current Information",
+  "acronym": "FCSMXCI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23181,
+      "name": "Fuel Cell System Maximum Current Information CRC"
+    },
+    {
+      "spn": 23182,
+      "name": "Fuel Cell System Maximum Current Information Counter"
+    },
+    {
+      "spn": 23183,
+      "name": "Fuel Cell System Actual Maximum Available Net Current"
+    },
+    {
+      "spn": 23184,
+      "name": "Fuel Cell System Internal Maximum Available Net Current"
+    },
+    {
+      "spn": 23185,
+      "name": "Fuel Cell System Actual Maximum Available Net Current Source Address"
+    }
+  ]
+}

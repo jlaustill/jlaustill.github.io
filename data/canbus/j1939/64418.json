@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64418,
+  "name": "DC/AC Accessory Inverter 2 Lifetime Data",
+  "acronym": "DCAC_AI2_LD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9259,
+      "name": "DC/AC Accessory Inverter 2 Total DC Input Charge"
+    },
+    {
+      "spn": 9260,
+      "name": "DC/AC Accessory Inverter 2 Total DC Input Energy"
+    }
+  ]
+}

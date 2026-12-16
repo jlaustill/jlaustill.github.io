@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61589,
+  "name": "High Voltage Energy Storage System Data 6",
+  "acronym": "HVESSD6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8086,
+      "name": "HVESS Bus Voltage"
+    },
+    {
+      "spn": 8087,
+      "name": "HVESS Ignition Voltage"
+    },
+    {
+      "spn": 8088,
+      "name": "HVESS Intake Coolant Temperature"
+    },
+    {
+      "spn": 8089,
+      "name": "HVESS Outlet Coolant Temperature"
+    },
+    {
+      "spn": 8204,
+      "name": "HVESS Electronics Temperature"
+    },
+    {
+      "spn": 9119,
+      "name": "HVESS Temperature"
+    }
+  ]
+}

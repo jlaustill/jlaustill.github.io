@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63935,
+  "name": "Enrichment Information",
+  "acronym": "ENRI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23735,
+      "name": "Trip Enrichment Percent Time"
+    },
+    {
+      "spn": 23736,
+      "name": "Trip Enrichment Percent Time due to Accelerator Pedal"
+    },
+    {
+      "spn": 23737,
+      "name": "Trip Enrichment Percent Time due to Engine Protection"
+    },
+    {
+      "spn": 23738,
+      "name": "Trip Enrichment Percent Time due to Aftertreatment Protection"
+    },
+    {
+      "spn": 23739,
+      "name": "Lifetime Enrichment Percent Time"
+    },
+    {
+      "spn": 23740,
+      "name": "Lifetime Enrichment Percent Time due to Accelerator Pedal"
+    },
+    {
+      "spn": 23741,
+      "name": "Lifetime Enrichment Percent Time due to Engine Protection"
+    },
+    {
+      "spn": 23742,
+      "name": "Lifetime Enrichment Percent Time due to Aftertreatment Protection"
+    }
+  ]
+}

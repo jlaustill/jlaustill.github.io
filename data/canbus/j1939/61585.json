@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61585,
+  "name": "High Voltage Energy Storage System Data 2",
+  "acronym": "HVESSD2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5921,
+      "name": "HVESS Fast Update State of Charge"
+    },
+    {
+      "spn": 5922,
+      "name": "HVESS Highest Cell Voltage"
+    },
+    {
+      "spn": 5923,
+      "name": "HVESS Lowest Cell Voltage"
+    },
+    {
+      "spn": 5924,
+      "name": "HVESS Cell Voltage Differential Status"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129796,
+  "id": "aisAcknowledge",
+  "name": "AIS Acknowledge",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Message ID",
+      "startBit": 0,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 61,
+      "lookup": "AIS_MESSAGE_ID"
+    },
+    {
+      "name": "Repeat Indicator",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3,
+      "lookup": "REPEAT_INDICATOR"
+    },
+    {
+      "name": "Source ID",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Reserved",
+      "startBit": 40,
+      "bitLength": 1,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "AIS Transceiver information",
+      "startBit": 41,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 29,
+      "lookup": "AIS_TRANSCEIVER"
+    },
+    {
+      "name": "Spare",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Destination ID",
+      "startBit": 48,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Sequence Number",
+      "startBit": 80,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3
+    },
+    {
+      "name": "Reserved",
+      "startBit": 82,
+      "bitLength": 6,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 7,
+      "size": 3
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64934,
+  "name": "Voltage Regulator Excitation Status",
+  "acronym": "VREP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3380,
+      "name": "Generator Excitation Field Voltage"
+    },
+    {
+      "spn": 3381,
+      "name": "Generator Excitation Field Current"
+    },
+    {
+      "spn": 3382,
+      "name": "Generator Output Voltage Bias Percentage"
+    }
+  ]
+}

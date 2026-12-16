@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61565,
+  "name": "Power Converter 2 Limits Active DC Energy Source 1",
+  "acronym": "PC2ILADC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20585,
+      "name": "Power Converter 2 Limits Active DC Energy Source 1 CRC"
+    },
+    {
+      "spn": 20586,
+      "name": "Power Converter 2 Limits Active DC Energy Source 1 Counter"
+    },
+    {
+      "spn": 20587,
+      "name": "Power Converter 2 Limits Active DC Energy Source 1 Voltage Maximum"
+    },
+    {
+      "spn": 20588,
+      "name": "Power Converter 2 Limits Active DC Energy Source 1 Voltage Minimum"
+    },
+    {
+      "spn": 20589,
+      "name": "Power Converter 2 Limits Active DC Energy Source 1 Current Maximum"
+    },
+    {
+      "spn": 20590,
+      "name": "Power Converter 2 Limits Active DC Energy Source 1 Current Minimum"
+    }
+  ]
+}

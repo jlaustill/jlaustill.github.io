@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64639,
+  "name": "Heating And Refrigerating Unit 4",
+  "acronym": "HRU4",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "DIN 4630",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61503,
+  "name": "Engine Cylinder 6 Combustion Information",
+  "acronym": "ECCI6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6416,
+      "name": "Engine Cylinder 6 Heat Release"
+    },
+    {
+      "spn": 6417,
+      "name": "Engine Cylinder 6 Peak Pressure"
+    },
+    {
+      "spn": 6418,
+      "name": "Engine Cylinder 6 Synchronous Knock Level"
+    },
+    {
+      "spn": 6419,
+      "name": "Engine Cylinder 6 Pressure Sensor Preliminary FMI"
+    },
+    {
+      "spn": 7614,
+      "name": "Engine Cylinder 6 Low Frequency Knock Level"
+    },
+    {
+      "spn": 7634,
+      "name": "Engine Cylinder 6 Maximum Pressure Increase Rate"
+    }
+  ]
+}

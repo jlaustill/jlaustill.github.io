@@ -1,0 +1,123 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130842,
+  "id": "simnetAisClassBStaticDataMsg24PartA",
+  "name": "Simnet: AIS Class B static data (msg 24 Part A)",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 29,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 1857,
+      "matchLabel": "Simrad"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Message ID",
+      "startBit": 16,
+      "bitLength": 6,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 61,
+      "match": 0,
+      "matchLabel": "Msg 24 Part A"
+    },
+    {
+      "name": "Repeat Indicator",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3,
+      "lookup": "REPEAT_INDICATOR"
+    },
+    {
+      "name": "D",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "E",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "User ID",
+      "startBit": 40,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Name",
+      "startBit": 72,
+      "bitLength": 160,
+      "kind": "text",
+      "offset": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64659,
+  "name": "Gaseous Fuel Pressure 2",
+  "acronym": "GFP2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6571,
+      "name": "Engine Main Chamber Fuel Absolute Pressure"
+    },
+    {
+      "spn": 6572,
+      "name": "Engine Main Chamber Fuel Desired Absolute Pressure"
+    },
+    {
+      "spn": 6573,
+      "name": "Engine Prechamber Fuel Absolute Pressure"
+    },
+    {
+      "spn": 6574,
+      "name": "Engine Prechamber Fuel Desired Absolute Pressure"
+    }
+  ]
+}

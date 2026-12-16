@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61455,
+  "name": "Aftertreatment 1 Outlet Gas 1",
+  "acronym": "AT1OG1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3226,
+      "name": "Aftertreatment 1 Outlet NOx",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": -200,
+      "unit": "ppm",
+      "min": -200,
+      "max": 3012.75,
+      "description": "Combined NO and NO2 in the exhaust leaving the aftertreatment system, measured by a NOx sensor at the aftertreatment outlet in exhaust bank 1. Expressed as parts per million of NOx molecules relative to non-NOx molecules in the exhaust."
+    },
+    {
+      "spn": 3227,
+      "name": "Aftertreatment 1 Outlet O2",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.000514,
+      "offset": -12,
+      "unit": "%",
+      "min": -12,
+      "max": 21,
+      "description": "Actual oxidation factor (%O2) of the gas in the exhaust stream, measured at the aftertreatment outlet of exhaust bank 1. A positive value is the percent oxygen above the amount stoichiometric combustion needs. A negative value is proportional to how much oxygen the sensor is pumping. -12% (0x0000) marks rich and 21% (0xFAFF) marks lean. Switching O2 sensors may optionally report these two points as their rich and lean states, rather than broadcasting threshold %O2 values. Diagnostic Tools may display the text \"Rich\" or \"Lean\" where the implied %O2 values would otherwise show, which is also acceptable."
+    },
+    {
+      "spn": 3228,
+      "name": "Aftertreatment 1 Outlet Gas Sensor Power Status",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in range",
+        "1": "In range",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the outlet gas sensor of the aftertreatment system (NOx or O2) receives power within the manufacturer's specification, for exhaust bank 1."
+    },
+    {
+      "spn": 3229,
+      "name": "Aftertreatment 1 Outlet Gas Sensor at Temperature",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not in range",
+        "1": "In range",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the heater element of the aftertreatment outlet gas sensor (NOx or O2) is within the manufacturer's specified range for accurate measurement, in exhaust bank 1."
+    },
+    {
+      "spn": 3230,
+      "name": "Aftertreatment 1 Outlet NOx Reading Stable",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not stable",
+        "1": "Stable",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the aftertreatment outlet NOx sensor gives a stable NOx reading. The manufacturer's control software makes that decision. Applies to exhaust bank 1."
+    },
+    {
+      "spn": 3231,
+      "name": "Aftertreatment 1 Outlet Wide-Range %O2 Reading Stable",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not stable",
+        "1": "Stable",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the aftertreatment outlet gas sensor (NOx or O2) gives a stable %O2 reading. The manufacturer's control software makes that decision. Applies to exhaust bank 1."
+    },
+    {
+      "spn": 3232,
+      "name": "Aftertreatment 1 Outlet Gas Sensor Heater Preliminary FMI",
+      "startBit": 40,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's sensor control software detected in the heater of the outlet exhaust gas sensor (NOx or O2), in exhaust bank 1. FMI 31 is sent when there is no failure. With multiple failures, the most severe is sent."
+    },
+    {
+      "spn": 3233,
+      "name": "Aftertreatment 1 Outlet Gas Sensor Heater Control",
+      "startBit": 45,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Automatic",
+        "1": "Preheat 2",
+        "2": "Preheat 1",
+        "3": "Heater off"
+      },
+      "description": "Heater status during warm-up in exhaust bank 1. After a power-up command, the gas sensor ramps up along a manufacturer-defined profile. Preheat 1, Preheat 2, and Automatic are regions within that profile."
+    },
+    {
+      "spn": 3234,
+      "name": "Aftertreatment 1 Outlet NOx Sensor Preliminary FMI",
+      "startBit": 48,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's sensor control software detected in the aftertreatment outlet NOx sensor, in exhaust bank 1. FMI 31 is sent when there is no failure. With multiple failures, the most severe is sent."
+    },
+    {
+      "spn": 3235,
+      "name": "Aftertreatment 1 Outlet Oxygen Sensor Preliminary FMI",
+      "startBit": 56,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's sensor control software detected in the aftertreatment outlet oxygen sensor, in exhaust bank 1. FMI 31 is sent when there is no failure. With multiple failures, the most severe is sent."
+    }
+  ]
+}

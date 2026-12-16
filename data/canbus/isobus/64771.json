@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64771,
+  "name": "Implement Operating state command",
+  "acronym": "IOS",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5139,
+      "name": "Implement operating state command",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Set implement to field working state",
+        "1": "Set implement to transport state",
+        "2": "Set implement to park state",
+        "3": "Take no action"
+      },
+      "description": "Command for the operating state of a connected implement system."
+    }
+  ]
+}

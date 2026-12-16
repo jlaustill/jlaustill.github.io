@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65031,
+  "name": "Exhaust Temperature",
+  "acronym": "ET",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "0.5 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2433,
+      "name": "Engine Exhaust Gas Temperature - Right Manifold",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion byproducts in the right engine exhaust manifold. Engines with a single manifold use exhaust temperature (SPN 173) instead."
+    },
+    {
+      "spn": 2434,
+      "name": "Engine Exhaust Gas Temperature - Left Manifold",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion byproducts in the left engine exhaust manifold. Engines with a single manifold use exhaust temperature (SPN 173) instead."
+    }
+  ]
+}

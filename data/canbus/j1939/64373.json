@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64373,
+  "name": "Motor/Generator 1 Inverter Reference 1",
+  "acronym": "MG1IR1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10168,
+      "name": "Motor/Generator 1 Inverter Reference 1 CRC"
+    },
+    {
+      "spn": 10169,
+      "name": "Motor/Generator 1 Inverter Reference 1 Counter"
+    },
+    {
+      "spn": 10170,
+      "name": "Motor/Generator 1 Inverter Reference Torque"
+    },
+    {
+      "spn": 10171,
+      "name": "Motor/Generator 1 Inverter Reference Speed"
+    },
+    {
+      "spn": 10172,
+      "name": "Motor/Generator 1 Inverter Reference Power"
+    }
+  ]
+}

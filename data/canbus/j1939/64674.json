@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64674,
+  "name": "Engine Spark Misfire Rate 2",
+  "acronym": "ESMR2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6278,
+      "name": "Engine Spark Plug 9 Misfire Rate"
+    },
+    {
+      "spn": 6279,
+      "name": "Engine Spark Plug 10 Misfire Rate"
+    },
+    {
+      "spn": 6280,
+      "name": "Engine Spark Plug 11 Misfire Rate"
+    },
+    {
+      "spn": 6281,
+      "name": "Engine Spark Plug 12 Misfire Rate"
+    },
+    {
+      "spn": 6282,
+      "name": "Engine Spark Plug 13 Misfire Rate"
+    },
+    {
+      "spn": 6283,
+      "name": "Engine Spark Plug 14 Misfire Rate"
+    },
+    {
+      "spn": 6284,
+      "name": "Engine Spark Plug 15 Misfire Rate"
+    },
+    {
+      "spn": 6285,
+      "name": "Engine Spark Plug 16 Misfire Rate"
+    }
+  ]
+}

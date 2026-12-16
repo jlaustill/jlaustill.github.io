@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64255,
+  "name": "Green House Gas Stored 100 Hour Active Technology Tracking",
+  "acronym": "GHGTTS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12697,
+      "name": "GHG Tracking Stored 100 Hour Active Technology Index"
+    },
+    {
+      "spn": 12698,
+      "name": "GHG Tracking Stored 100 Hour Active Technology Time"
+    },
+    {
+      "spn": 12699,
+      "name": "GHG Tracking Stored 100 Hour Active Technology Vehicle Distance"
+    }
+  ]
+}

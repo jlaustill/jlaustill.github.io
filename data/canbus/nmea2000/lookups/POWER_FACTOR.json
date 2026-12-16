@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "POWER_FACTOR",
+  "kind": "states",
+  "values": {
+    "0": "Leading",
+    "1": "Lagging",
+    "2": "Error"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61930,
+  "name": "Motor/Generator 3 Inverter Mode Feedback 1",
+  "acronym": "MG3IMF1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11815,
+      "name": "Motor/Generator 3 Inverter Mode Feedback 1 CRC"
+    },
+    {
+      "spn": 11816,
+      "name": "Motor/Generator 3 Inverter Mode Feedback 1 Counter"
+    },
+    {
+      "spn": 11817,
+      "name": "Motor/Generator 3 Inverter Control Limits Override Mode"
+    },
+    {
+      "spn": 11818,
+      "name": "Motor/Generator 3 Inverter Control Setpoint Mode"
+    },
+    {
+      "spn": 11805,
+      "name": "Motor/Generator 3 Inverter HVIL Status"
+    },
+    {
+      "spn": 24343,
+      "name": "Motor/Generator 3 Rotor Position Sensing Status"
+    },
+    {
+      "spn": 25433,
+      "name": "Motor/Generator 3 Inverter Safe Torque Off Request Feedback"
+    }
+  ]
+}

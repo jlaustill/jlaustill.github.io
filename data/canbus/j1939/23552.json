@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 23552,
+  "name": "Motor/Generator 2 Inverter Limits Request Mechanical",
+  "acronym": "MG2ILRM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10254,
+      "name": "Motor/Generator 2 Inverter Limits Request Mechanical CRC"
+    },
+    {
+      "spn": 10255,
+      "name": "Motor/Generator 2 Inverter Limits Request Mechanical Counter"
+    },
+    {
+      "spn": 10256,
+      "name": "Motor/Generator 2 Inverter Limits Request Torque Maximum"
+    },
+    {
+      "spn": 10257,
+      "name": "Motor/Generator 2 Inverter Limits Request Torque Minimum"
+    },
+    {
+      "spn": 10258,
+      "name": "Motor/Generator 2 Inverter Limits Request Speed Maximum"
+    },
+    {
+      "spn": 10259,
+      "name": "Motor/Generator 2 Inverter Limits Request Speed Minimum"
+    }
+  ]
+}

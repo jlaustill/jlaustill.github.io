@@ -1,0 +1,519 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65114,
+  "name": "Air Suspension Control 1",
+  "acronym": "ASC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1734,
+      "name": "Nominal Level Front Axle",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Level not specified",
+        "1": "Normal level 1",
+        "2": "Normal level 2",
+        "3": "Normal level 3",
+        "4": "Preset level",
+        "5": "Customer level",
+        "6": "Upper level",
+        "7": "Lower level",
+        "8": "Not defined",
+        "9": "Raising",
+        "10": "Lowering",
+        "11-13": "Not defined",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Nominal (desired) height of the front axle that the suspension system controls. The heights are discrete levels: preset, customer, upper, lower, and normal levels 1, 2 and 3. The upper level is the highest height the vehicle can reach mechanically, and the lower level is the lowest. Normal levels are heights used in ordinary driving. Normal level 1 is the most common and is fixed by design. Normal level 2 can be set below level 1, for example to cut fuel consumption on highways. Normal level 3 can be set above level 1 for off-road driving. The preset level must be set through ASC 6 (PGN 53504). Raising and Lowering are active only when the matching states are requested in SPN 1751, which allows adjusting the vehicle to a level outside the predefined ones. Level not specified means the axle is at none of the named levels, which is not an error. The preset level is defined from outside over CAN, and the customer level through parameter setting."
+    },
+    {
+      "spn": 1733,
+      "name": "Nominal Level Rear Axle",
+      "startBit": 4,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Level not specified",
+        "1": "Normal level 1",
+        "2": "Normal level 2",
+        "3": "Normal level 3",
+        "4": "Preset level",
+        "5": "Customer level",
+        "6": "Upper level",
+        "7": "Lower level",
+        "8": "Not defined",
+        "9": "Raising",
+        "10": "Lowering",
+        "11-13": "Not defined",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Nominal (desired) rear axle height, regulated by the suspension system. Further explanation is under SPN 1734 (Nominal Level Front Axle). Level not specified means the nominal level is none of the listed levels and is not an error. Normal level 1 is the level for normal driving, set by design; level 2 is allowed for driving, for example lowering the vehicle at high speed; level 3 is allowed for driving, for example lifting it off road. The preset level is defined externally over CAN, the customer level through parameter setting, and the upper and lower levels are the highest and lowest levels controlled."
+    },
+    {
+      "spn": 1738,
+      "name": "Below Nominal Level Front Axle",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not below",
+        "1": "Below",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the actual height of the front axle is below its nominal (desired) level. For the meaning of nominal level, see SPN 1734."
+    },
+    {
+      "spn": 1754,
+      "name": "Below Nominal Level Rear Axle",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not below",
+        "1": "Below",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the actual height of the rear axle is below its nominal (desired) level. For the meaning of nominal level, see SPN 1734."
+    },
+    {
+      "spn": 1737,
+      "name": "Above Nominal Level Front Axle",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not above",
+        "1": "Above",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the actual height of the front axle is above its nominal (desired) level. For the meaning of nominal level, see SPN 1734."
+    },
+    {
+      "spn": 1736,
+      "name": "Above Nominal Level Rear Axle",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not above",
+        "1": "Above",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the actual height of the rear axle is above its nominal (desired) level. For the meaning of nominal level, see SPN 1734."
+    },
+    {
+      "spn": 1740,
+      "name": "Lowering Control Mode Front Axle",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lowering not active",
+        "1": "Lowering active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Actual lowering level change at the front axle."
+    },
+    {
+      "spn": 1755,
+      "name": "Lowering Control Mode Rear Axle",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lowering not active",
+        "1": "Lowering active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Actual lowering level change at the rear axle."
+    },
+    {
+      "spn": 1739,
+      "name": "Lifting Control Mode Front Axle",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lifting not active",
+        "1": "Lifting active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Actual lifting level change at the front axle."
+    },
+    {
+      "spn": 1756,
+      "name": "Lifting Control Mode Rear Axle",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lifting not active",
+        "1": "Lifting active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Actual lifting level change at the rear axle."
+    },
+    {
+      "spn": 1742,
+      "name": "Kneeling Information",
+      "startBit": 24,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Not active",
+        "1": "Lowering active",
+        "2": "Kneeling level reached",
+        "3": "Lifting active",
+        "4": "Kneeling aborted",
+        "5-13": "Not defined",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Actual level change during the kneeling function. Lowering happens because of a kneeling request, and lifting because of a recover request. Kneeling level reached means the vehicle is at the fixed kneeling level. Aborted means that, with manual actuation, the request ended before the kneeling level was reached."
+    },
+    {
+      "spn": 1741,
+      "name": "Level Control Mode",
+      "startBit": 28,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Normal operation",
+        "1": "Traction help",
+        "2": "Load fixing",
+        "3": "Pressure ratio 1",
+        "4": "Pressure ratio 2",
+        "5": "Optimum traction 1",
+        "6": "Optimum traction 2",
+        "7": "Traction help, load reduce",
+        "8": "Exhausting bellows",
+        "9": "Air suspension control prohibited",
+        "10": "Automatic control prohibited",
+        "11-13": "Not defined",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Actual control mode of the air suspension system. Normal operation is pure control of the vehicle height. Traction help loads the driven axle to a maximum set by legislation or design, load fixing loads it to a value the driver defines, and load reduce brings it back to normal load. The pressure ratio modes hold the driven axle to third axle pressure ratio at fixed value 1 or 2, optimum traction holds driven axle pressure at fixed value 1 or 2, exhausting bellows empties the bellows completely, and the prohibited mode holds current pressures in all suspension devices."
+    },
+    {
+      "spn": 1746,
+      "name": "Security Device",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not active",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the security device, for example a curbstone feeler under the doors of a bus. If the device becomes active during kneeling, the lowering stops and the vehicle lifts back to the starting level."
+    },
+    {
+      "spn": 1745,
+      "name": "Vehicle Motion Inhibit",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Vehicle may be moved",
+        "1": "Vehicle motion is inhibited",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether vehicle motion is inhibited."
+    },
+    {
+      "spn": 1744,
+      "name": "Door Release",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Doors may not be opened",
+        "1": "Doors may be opened",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates that the doors may be opened (note the plural: doors, not door). While a kneeling request is active and the vehicle is lowering, the ASC sends \"doors shall not be opened\" as a safety indication until the kneeling level is reached. It then sends \"doors may be opened\"."
+    },
+    {
+      "spn": 1743,
+      "name": "Lift Axle 1 Position",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lift axle position down / tag axle laden",
+        "1": "Lift axle position up / tag axle unladen",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position or load condition of lift axle or tag axle #1. Lift and tag axles are numbered starting at the front axle."
+    },
+    {
+      "spn": 1824,
+      "name": "Front Axle in Bumper Range",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Actual level out of bumper range",
+        "1": "Actual level within bumper range",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Front axle vehicle height (SPNs 1721 and 1722) lies within the bumper range."
+    },
+    {
+      "spn": 1823,
+      "name": "Rear Axle in Bumper Range",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Actual level out of bumper range",
+        "1": "Actual level within bumper range",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Rear axle vehicle height (SPNs 1723 and 1724) lies within the bumper range."
+    },
+    {
+      "spn": 1822,
+      "name": "Lift Axle 2 Position",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lift axle position down / tag axle laden",
+        "1": "Lift axle position up / tag axle unladen",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Position or load condition of lift axle or tag axle #2. Lift and tag axles are numbered starting at the front axle."
+    },
+    {
+      "spn": 1826,
+      "name": "Suspension Remote Control 1",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not active",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates that remote control #1 controls the suspension system. A remote control is an external unit for operating the suspension system."
+    },
+    {
+      "spn": 1825,
+      "name": "Suspension Remote control 2",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not active",
+        "1": "Active",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates that remote control #2 controls the suspension system. A remote control is an external unit for operating the suspension system."
+    },
+    {
+      "spn": 5294,
+      "name": "Allow Level Control During Braking Status",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Deactivated",
+        "1": "Activated",
+        "2": "Reserved",
+        "3": "Don’t care/take no action"
+      },
+      "description": "Indicates whether the Allow Level Control During Braking function is active. SPN 5293 activates the function."
+    },
+    {
+      "spn": 5296,
+      "name": "Speed Dependant Level Control Status",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Inactive",
+        "1": "Active",
+        "2": "Reserved",
+        "3": "Don’t' care/take no action"
+      },
+      "description": "Indicates whether the Speed Dependent Level Control function is active. SPN 5295 activates the function."
+    },
+    {
+      "spn": 1827,
+      "name": "Suspension Control Refusal Information",
+      "startBit": 56,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Actual request not refused",
+        "1": "Axle load limit reached (load transfer)",
+        "2": "Would exceed axle load limit (tag axle)",
+        "3": "Bogie differential not locked",
+        "4": "Above speed limit",
+        "5": "Below speed limit",
+        "6": "General reject; I.e. no specified reason applies",
+        "7": "Requested level not available",
+        "8-13": "Not defined",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Indicates that the air suspension control cannot perform a request because of the operating conditions, and gives the reason for the refusal."
+    },
+    {
+      "spn": 5432,
+      "name": "Memory level",
+      "startBit": 60,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No memory level",
+        "1": "Memory level 1 selected",
+        "2": "Memory level 2 selected",
+        "3": "Memory level 3 selected",
+        "4": "Memory level 4 selected",
+        "5": "Memory level 5 selected",
+        "6": "Reserved",
+        "7": "Reserved",
+        "8": "Reserved",
+        "9": "Memory level 1 stored",
+        "10": "Memory level 2 stored",
+        "11": "Memory level 3 stored",
+        "12": "Memory level 4 stored",
+        "13": "Memory level 5 stored",
+        "14": "Error indicator",
+        "15": "Not available"
+      },
+      "description": "Air suspension control status showing that memory levels are selected or stored. It answers the memory level request in ASC2 (byte 8.5). When the request has been executed, the matching status is set. Otherwise \"requested level not available\" is set in the suspension control refusal information (ASC1 byte 8.1)."
+    }
+  ]
+}

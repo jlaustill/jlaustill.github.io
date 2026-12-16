@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64431,
+  "name": "DC/AC Accessory Inverter 5 AC Side Limits",
+  "acronym": "DCAC_AI5_ACL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9359,
+      "name": "DC/AC Accessory Inverter 5 AC Side RMS Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 9360,
+      "name": "DC/AC Accessory Inverter 5 AC Side RMS Current Maximum Limit Request"
+    },
+    {
+      "spn": 9527,
+      "name": "DC/AC Accessory Inverter 5 AC Side Default Frequency Request"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61789,
+  "name": "Engine Cylinder 5 Combustion Timing",
+  "acronym": "ECCT5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9953,
+      "name": "Engine Cylinder 5 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9954,
+      "name": "Engine Cylinder 5 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9955,
+      "name": "Engine Cylinder 5 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9956,
+      "name": "Engine Cylinder 5 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

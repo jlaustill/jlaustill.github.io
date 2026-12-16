@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61738,
+  "name": "DC/AC Accessory Inverter 3 Feedback 2",
+  "acronym": "DCAC_AI3_FDBK2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9271,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to DC Side Current"
+    },
+    {
+      "spn": 9272,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to AC Side RMS Current"
+    },
+    {
+      "spn": 9273,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to DC Side Voltage Minimum"
+    },
+    {
+      "spn": 9274,
+      "name": "DC/AC Accessory Inverter 3 Frequency Command below Minimum"
+    },
+    {
+      "spn": 9275,
+      "name": "DC/AC Accessory Inverter 3 Frequency Command exceeds Maximum"
+    },
+    {
+      "spn": 9276,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to Controller Temperature"
+    },
+    {
+      "spn": 9277,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 9278,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to Power Electronics Temperature"
+    },
+    {
+      "spn": 9279,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to Rate of Change Limit"
+    },
+    {
+      "spn": 9280,
+      "name": "DC/AC Accessory Inverter 3 Power Limited due to Undefined Reason"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62210,
+  "name": "High Voltage Energy Storage Pack 22 Data 9",
+  "acronym": "HVESP22D9",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16944,
+      "name": "HVESP22 Highest Cell Temperature Module Number"
+    },
+    {
+      "spn": 16945,
+      "name": "HVESP22 Highest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 16946,
+      "name": "HVESP22 Lowest Cell Temperature Module Number"
+    },
+    {
+      "spn": 16947,
+      "name": "HVESP22 Lowest Cell Temperature Cell Number"
+    },
+    {
+      "spn": 21309,
+      "name": "HVESS22 Thermal Event Detected"
+    },
+    {
+      "spn": 23037,
+      "name": "HVESP22 Data 9 Embedded Integrity Support"
+    },
+    {
+      "spn": 23038,
+      "name": "HVESP22 Data 9 Counter"
+    },
+    {
+      "spn": 23039,
+      "name": "HVESP22 Data 9 CRC"
+    }
+  ]
+}

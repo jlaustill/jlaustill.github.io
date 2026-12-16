@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 7424,
+  "name": "Engine Ignition Controller",
+  "acronym": "EIC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7355,
+      "name": "Engine Timing Advance"
+    }
+  ]
+}

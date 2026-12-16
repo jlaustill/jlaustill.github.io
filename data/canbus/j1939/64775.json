@@ -1,0 +1,232 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64775,
+  "name": "Direct Lamp Control Command 1",
+  "acronym": "DLCC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 1 s and on change of state, at most every 100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5077,
+      "name": "Engine Protect Lamp Command",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Protect Lamp. Diagnostics for this lamp are reported with SPN 987."
+    },
+    {
+      "spn": 5078,
+      "name": "Engine Amber Warning Lamp Command",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Amber Warning Lamp. Diagnostics for this lamp are reported with SPN 624."
+    },
+    {
+      "spn": 5079,
+      "name": "Engine Red Stop Lamp Command",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Red Stop Lamp. Diagnostics for this lamp are reported with SPN 623."
+    },
+    {
+      "spn": 5080,
+      "name": "OBD Malfunction Indicator Lamp Command",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the OBD Malfunction Indicator Lamp. Diagnostics for this lamp are reported with SPN 1213."
+    },
+    {
+      "spn": 5081,
+      "name": "Engine Brake Active Lamp Command",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Brake Active Lamp."
+    },
+    {
+      "spn": 3987,
+      "name": "Compression Brake Enable Switch Indicator Lamp Command",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp OFF",
+        "1": "Lamp ON",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the compression brake enable switch indicator lamp. The indicator shows the status of the compression brake enable switch to the operator."
+    },
+    {
+      "spn": 5082,
+      "name": "Engine Oil Pressure Low Lamp Command",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Oil Pressure Low Lamp."
+    },
+    {
+      "spn": 5083,
+      "name": "Engine Coolant Temperature High Lamp Command",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Coolant Temperature High Lamp."
+    },
+    {
+      "spn": 5084,
+      "name": "Engine Coolant Level Low Lamp Command",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Coolant Level Low Lamp."
+    },
+    {
+      "spn": 5085,
+      "name": "Engine Idle Management Active Lamp Command",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Idle Management Active Lamp. Diagnostics for this lamp are reported with SPN 1661."
+    },
+    {
+      "spn": 5086,
+      "name": "Engine Air Filter Restriction Lamp Command",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that directly controls the Engine Air Filter Restriction Lamp."
+    },
+    {
+      "spn": 5469,
+      "name": "Engine Fuel Filter Restricted Lamp Command",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp Off",
+        "1": "Lamp On",
+        "2": "Flash (1 hz)",
+        "3": "Not available"
+      },
+      "description": "Command signal that directly controls the engine fuel filter restricted lamp."
+    }
+  ]
+}

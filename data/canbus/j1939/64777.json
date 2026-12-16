@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64777,
+  "name": "High Resolution Fuel Consumption (Liquid)",
+  "acronym": "HRLFC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5053,
+      "name": "High Resolution Engine Trip Fuel",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 4211081.215,
+      "description": "Fuel consumed during all or part of a trip, at high resolution for calculations and fleet management systems. SPN 182 has the same quantity at a different resolution."
+    },
+    {
+      "spn": 5054,
+      "name": "High Resolution Engine Total Fuel Used",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 4211081.215,
+      "description": "Accumulated fuel used during vehicle operation, at high resolution for calculations and fleet management systems. SPN 250 has the same quantity at a different resolution."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129550,
+  "id": "gnssDifferentialCorrectionReceiverInterface",
+  "name": "GNSS Differential Correction Receiver Interface",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Channel",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Frequency",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 10,
+      "offset": 0,
+      "unit": "Hz",
+      "signed": false,
+      "min": 0,
+      "max": 42949672920
+    },
+    {
+      "name": "Serial Interface Bit Rate",
+      "startBit": 40,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 29,
+      "lookup": "SERIAL_BIT_RATE"
+    },
+    {
+      "name": "Serial Interface Detection Mode",
+      "startBit": 45,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "SERIAL_DETECTION_MODE"
+    },
+    {
+      "name": "Differential Source",
+      "startBit": 48,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "DIFFERENTIAL_SOURCE"
+    },
+    {
+      "name": "Differential Operation Mode",
+      "startBit": 52,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "DIFFERENTIAL_MODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

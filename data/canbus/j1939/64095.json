@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64095,
+  "name": "EV DC Charging Limits 2",
+  "acronym": "EVDCLIM2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21075,
+      "name": "EV Bulk State of Charge"
+    },
+    {
+      "spn": 21076,
+      "name": "EV Full State of Charge"
+    },
+    {
+      "spn": 21077,
+      "name": "EV Energy Capacity"
+    },
+    {
+      "spn": 21078,
+      "name": "EV Energy Requested"
+    }
+  ]
+}

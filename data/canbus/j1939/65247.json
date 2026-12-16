@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65247,
+  "name": "Electronic Engine Controller 3",
+  "acronym": "EEC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Preferably every 250 ms, or engine speed dependent if the application requires it",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 514,
+      "name": "Nominal Friction - Percent Torque",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Calculated torque that the basic engine itself requires, plus the loss torque of accessories. It includes friction and thermodynamic losses of the engine itself, plus pumping torque loss (SPN 5398), and losses in the fuel pump, oil pump and cooling pump. Transmitted as indicated torque in percent of reference engine torque (PGN 65251, the engine configuration message). The value can come from a map keyed by engine speed and engine temperature, with an offset value for additional loss torques. SPN 2978 indicates whether engine parasitic losses such as the cooling fan are included in this value."
+    },
+    {
+      "spn": 515,
+      "name": "Engine's Desired Operating Speed",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Engine-provided indication of the optimal engine speed for the conditions that currently exist. The conditions may involve the torque generated to satisfy powertrain demands: operator input (accelerator pedal), ASR, road speed limit governors and cruise control. The calculation excludes dynamic commands coming from functions like smoke control or shift control."
+    },
+    {
+      "spn": 519,
+      "name": "Engine's Desired Operating Speed Asymmetry Adjustment",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 250,
+      "description": "Byte used in transmission gear selection. It shows whether the engine prefers lower or higher speeds when its desired speed cannot be reached. The value is a scaled ratio: 125 means an equal preference for lower or higher speed than the engine's indicated desired speed. The further the value is above 125, the more the engine prefers to run at or above its desired speed. The further it is below 125, the more the engine prefers to run at or below it. The adjustment is typically based on fuel consumption. The engine may also include other factors such as temperatures, pressures and other operating parameters."
+    },
+    {
+      "spn": 2978,
+      "name": "Estimated Engine Parasitic Losses - Percent Torque",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Calculated estimate of torque lost to engine parasitics such as the cooling fan, air compressor, and air conditioning, as a percent of Engine Reference Torque. When several devices on a network provide this parameter, users add the values to get the total parasitic torque loss. A device other than the engine that provides it uses the Engine Reference Torque the engine transmitted during the current key cycle to work out the percent loss as the engine sees it. A value of FB means all parasitic losses calculated by the engine are already included in the Engine's Nominal Friction Percent Torque (SPN 514)."
+    },
+    {
+      "spn": 3236,
+      "name": "Aftertreatment 1 Exhaust Gas Mass Flow",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.2,
+      "offset": 0,
+      "unit": "kg/h",
+      "min": 0,
+      "max": 12851,
+      "description": "Measured or calculated exhaust gas mass upstream of the aftertreatment system, in exhaust banks 1 and 2."
+    },
+    {
+      "spn": 3237,
+      "name": "Aftertreatment 1 Intake Dew Point",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not exceeded the dew point",
+        "1": "Exceeded the dew point",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the temperature at the intake side of the aftertreatment system is above the dew point. The ECM estimates this for exhaust bank 1."
+    },
+    {
+      "spn": 3238,
+      "name": "Aftertreatment 1 Exhaust Dew Point",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not exceeded the dew point",
+        "1": "Exceeded the dew point",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the temperature at the exhaust side of the aftertreatment system is above the dew point. The ECM estimates this for exhaust bank 1."
+    },
+    {
+      "spn": 3239,
+      "name": "Aftertreatment 2 Intake Dew Point",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not exceeded the dew point",
+        "1": "Exceeded the dew point",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the temperature at the intake side of the aftertreatment system is above the dew point. The ECM estimates this for exhaust bank 2."
+    },
+    {
+      "spn": 3240,
+      "name": "Aftertreatment 2 Exhaust Dew Point",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not exceeded the dew point",
+        "1": "Exceeded the dew point",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Indicates whether the temperature at the exhaust side of the aftertreatment system is above the dew point. The ECM estimates this for exhaust bank 2."
+    }
+  ]
+}

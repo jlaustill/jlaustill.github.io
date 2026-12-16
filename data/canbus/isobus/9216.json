@@ -1,0 +1,874 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 9216,
+  "name": "Tractor Implement Management (TIM) Client to TIM Server",
+  "acronym": "TIM21",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-1",
+  "priority": 0,
+  "layout": "multiplexed",
+  "note": "Tractor Implement Management (TIM) is multiplexed: a message-type field selects which signals fill these bytes. The selector values for each signal set are not in the public tables yet.",
+  "signals": [
+    {
+      "spn": 23575,
+      "name": "TIM v1 Client to Server function ID / Message Code",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "description": "1st multiplexer in the PGN. It identifies whether the message belongs to connection establishment or carries data for one specific TIM function."
+    },
+    {
+      "spn": 23881,
+      "name": "Number of TIM function assignment request actions to follow",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "byte",
+      "min": 0,
+      "max": 250,
+      "description": "Number of TIM function assignment requests that follow in the message."
+    },
+    {
+      "spn": 13285,
+      "name": "TIM client heartbeat counter",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "TIM client heartbeat that shows the TIM server is alive.",
+      "note": "The source says the client heartbeat indicates TIM server aliveness, which may be a copy error from the server heartbeat. Kept as written.",
+      "verify": "the value table does not match the field width; a value table is expected but was not found"
+    },
+    {
+      "spn": 13313,
+      "name": "TIM_FunctionsAssignmentRequest Number of TIM function assignments",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13323,
+      "name": "TIM_ExternalGuidanceRequest request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13324,
+      "name": "TIM_FrontPTORequest request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13325,
+      "name": "TIM_RearPTORequest request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13326,
+      "name": "TIM_FrontHitchRequest request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13327,
+      "name": "TIM_RearHitchRequest request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13328,
+      "name": "TIM_VehicleSpeedRequest request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13329,
+      "name": "TIM_AuxiliaryValve1Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13330,
+      "name": "TIM_AuxiliaryValve2Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13331,
+      "name": "TIM_AuxiliaryValve3Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13332,
+      "name": "TIM_AuxiliaryValve4Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13333,
+      "name": "TIM_AuxiliaryValve5Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13334,
+      "name": "TIM_AuxiliaryValve6Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13335,
+      "name": "TIM_AuxiliaryValve7Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13336,
+      "name": "TIM_AuxiliaryValve8Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13337,
+      "name": "TIM_AuxiliaryValve9Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13338,
+      "name": "TIM_AuxiliaryValve10Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13339,
+      "name": "TIM_AuxiliaryValve11Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13340,
+      "name": "TIM_AuxiliaryValve12Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13341,
+      "name": "TIM_AuxiliaryValve13Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13342,
+      "name": "TIM_AuxiliaryValve14Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13343,
+      "name": "TIM_AuxiliaryValve15Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13344,
+      "name": "TIM_AuxiliaryValve16Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13345,
+      "name": "TIM_AuxiliaryValve17Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13346,
+      "name": "TIM_AuxiliaryValve18Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13347,
+      "name": "TIM_AuxiliaryValve19Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13348,
+      "name": "TIM_AuxiliaryValve20Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13349,
+      "name": "TIM_AuxiliaryValve21Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13350,
+      "name": "TIM_AuxiliaryValve22Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13351,
+      "name": "TIM_AuxiliaryValve23Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13352,
+      "name": "TIM_AuxiliaryValve24Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13353,
+      "name": "TIM_AuxiliaryValve25Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13354,
+      "name": "TIM_AuxiliaryValve26Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13355,
+      "name": "TIM_AuxiliaryValve27Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13356,
+      "name": "TIM_AuxiliaryValve28Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13357,
+      "name": "TIM_AuxiliaryValve29Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13358,
+      "name": "TIM_AuxiliaryValve30Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13359,
+      "name": "TIM_AuxiliaryValve31Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13360,
+      "name": "TIM_AuxiliaryValve32Request request counter",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 23576,
+      "name": "TIM v1 Client to Server Message type",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "TIM v1 client-to-server message type. Used together with the TIM function IDs in TIM function messages to distinguish the purpose of the message.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 13287,
+      "name": "TIM Client Implemented TIM version number",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250
+    },
+    {
+      "spn": 13289,
+      "name": "TIM_ConnectionVersionRequest Implemented TIM version number",
+      "startBit": 16,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13314,
+      "name": "TIM_FunctionsAssignmentRequest Requested TIM server function ID",
+      "startBit": 16,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13286,
+      "name": "TIM client state",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "description": "Operational state of the TIM client.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 13288,
+      "name": "TIM Client Minimum TIM version number",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250
+    },
+    {
+      "spn": 13290,
+      "name": "TIM_ConnectionVersionRequest Minimum TIM version number",
+      "startBit": 24,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13316,
+      "name": "TIM_FunctionsAssignmentRequest Request type",
+      "startBit": 24,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13315,
+      "name": "TIM_FunctionsAssignmentRequest Request information - Request type",
+      "startBit": 29,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 23882,
+      "name": "TIM function assignment request action",
+      "startBit": 29,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "description": "Action of the TIM function assignment request.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 8796,
+      "name": "Auxiliary Valve 18 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 18."
+    },
+    {
+      "spn": 8797,
+      "name": "Auxiliary Valve 19 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 19."
+    },
+    {
+      "spn": 8798,
+      "name": "Auxiliary Valve 20 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 20."
+    },
+    {
+      "spn": 8799,
+      "name": "Auxiliary Valve 21 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 21."
+    },
+    {
+      "spn": 8800,
+      "name": "Auxiliary Valve 22 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 22."
+    },
+    {
+      "spn": 8801,
+      "name": "Auxiliary Valve 23 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 23."
+    },
+    {
+      "spn": 8802,
+      "name": "Auxiliary Valve 24 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 24."
+    },
+    {
+      "spn": 8803,
+      "name": "Auxiliary Valve 25 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 25."
+    },
+    {
+      "spn": 8804,
+      "name": "Auxiliary Valve 26 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 26."
+    },
+    {
+      "spn": 8805,
+      "name": "Auxiliary Valve 27 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 27."
+    },
+    {
+      "spn": 8806,
+      "name": "Auxiliary Valve 28 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 28."
+    },
+    {
+      "spn": 8807,
+      "name": "Auxiliary Valve 29 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 29."
+    },
+    {
+      "spn": 8808,
+      "name": "Auxiliary Valve 30 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 30."
+    },
+    {
+      "spn": 8809,
+      "name": "Auxiliary Valve 31 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 31."
+    },
+    {
+      "spn": 8810,
+      "name": "Auxiliary Valve 32 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 32."
+    },
+    {
+      "spn": 8811,
+      "name": "Front PTO Output Shaft Speed Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": -4016,
+      "unit": "1/min",
+      "min": -4016,
+      "max": 4016,
+      "description": "Output shaft speed request for the front PTO."
+    },
+    {
+      "spn": 8812,
+      "name": "Rear PTO Output Shaft Speed Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": -4016,
+      "unit": "1/min",
+      "min": -4016,
+      "max": 4016,
+      "description": "Output shaft speed request for the rear PTO."
+    },
+    {
+      "spn": 8813,
+      "name": "Front Hitch Position Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position request for the front hitch.",
+      "verify": "stated maximum does not match offset + scale x largest raw value"
+    },
+    {
+      "spn": 8814,
+      "name": "Rear Hitch Position Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position request for the rear hitch.",
+      "verify": "stated maximum does not match offset + scale x largest raw value"
+    },
+    {
+      "spn": 8815,
+      "name": "Machine Speed Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": -32.128,
+      "unit": "m/s",
+      "min": -32.128,
+      "max": 32.127,
+      "description": "Vehicle speed request for the tractor."
+    },
+    {
+      "spn": 8816,
+      "name": "External Guidance Curvature Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": -8032,
+      "unit": "km-1",
+      "min": -8032,
+      "max": 8031.72,
+      "description": "External guidance curvature request for the tractor."
+    },
+    {
+      "spn": 8779,
+      "name": "Auxiliary Valve 1 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 1."
+    },
+    {
+      "spn": 8780,
+      "name": "Auxiliary Valve 2 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 2."
+    },
+    {
+      "spn": 8781,
+      "name": "Auxiliary Valve 3 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 3."
+    },
+    {
+      "spn": 8782,
+      "name": "Auxiliary Valve 4 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 4."
+    },
+    {
+      "spn": 8783,
+      "name": "Auxiliary Valve 5 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 5."
+    },
+    {
+      "spn": 8784,
+      "name": "Auxiliary Valve 6 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 6."
+    },
+    {
+      "spn": 8785,
+      "name": "Auxiliary Valve 7 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 7."
+    },
+    {
+      "spn": 8786,
+      "name": "Auxiliary Valve 8 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 8."
+    },
+    {
+      "spn": 8787,
+      "name": "Auxiliary Valve 9 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 9."
+    },
+    {
+      "spn": 8788,
+      "name": "Auxiliary Valve 10 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 10."
+    },
+    {
+      "spn": 8789,
+      "name": "Auxiliary Valve 11 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 11."
+    },
+    {
+      "spn": 8790,
+      "name": "Auxiliary Valve 12 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 12."
+    },
+    {
+      "spn": 8791,
+      "name": "Auxiliary Valve 13 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 13."
+    },
+    {
+      "spn": 8792,
+      "name": "Auxiliary Valve 14 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 14."
+    },
+    {
+      "spn": 8793,
+      "name": "Auxiliary Valve 15 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 15."
+    },
+    {
+      "spn": 8794,
+      "name": "Auxiliary Valve 16 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 16."
+    },
+    {
+      "spn": 8795,
+      "name": "Auxiliary Valve 17 Flow Request",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": -128.512,
+      "unit": "% flow",
+      "min": -128.512,
+      "max": 128.508,
+      "description": "Flow request for auxiliary valve number 17."
+    }
+  ]
+}

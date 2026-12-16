@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 16128,
+  "name": "Fuel Cell System Power Limit Command",
+  "acronym": "FCSPLC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23158,
+      "name": "Fuel Cell System Power Limit Command CRC"
+    },
+    {
+      "spn": 23159,
+      "name": "Fuel Cell System Power Limit Command Counter"
+    },
+    {
+      "spn": 23160,
+      "name": "Fuel Cell System Net Power Maximum Limit Command"
+    },
+    {
+      "spn": 23161,
+      "name": "Fuel Cell System Net Power Minimum Limit Command"
+    }
+  ]
+}

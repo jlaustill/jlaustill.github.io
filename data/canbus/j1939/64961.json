@@ -1,0 +1,81 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64961,
+  "name": "Engine Fluid Level/Pressure 3",
+  "acronym": "EFL/P3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2948,
+      "name": "Engine Intake Valve Actuation System Oil Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "MPa",
+      "min": 0,
+      "max": 251,
+      "description": "Gage pressure of the oil in the hydraulic circuit that drives the engine intake valve actuation system."
+    },
+    {
+      "spn": 3358,
+      "name": "Engine Exhaust Gas Recirculation 1 Intake Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "EGR intake gage pressure, measured after the EGR cooler and before the EGR valve."
+    },
+    {
+      "spn": 4287,
+      "name": "Engine Exhaust Valve Actuation System Oil Pressure",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "MPa",
+      "min": 0,
+      "max": 251,
+      "description": "Absolute pressure of the oil in the hydraulic system that drives the engine exhaust valve actuation system."
+    },
+    {
+      "spn": 5019,
+      "name": "Engine Exhaust Gas Recirculation 1 Outlet Pressure",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "EGR outlet pressure, measured directly after the EGR valve."
+    },
+    {
+      "spn": 5631,
+      "name": "Engine Throttle Valve Differential Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Differential pressure of a throttle valve, measured at the intake relative to the outlet."
+    }
+  ]
+}

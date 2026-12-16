@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62283,
+  "name": "Genset Real Power Control 2",
+  "acronym": "GRPC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22293,
+      "name": "Desired Secondary Frequency Control Real Power Offset"
+    },
+    {
+      "spn": 22294,
+      "name": "Integral Local Frequency Control Real Power Offset"
+    },
+    {
+      "spn": 22295,
+      "name": "Secondary Frequency Control Status"
+    },
+    {
+      "spn": 22296,
+      "name": "Integral Local Frequency Control Status"
+    },
+    {
+      "spn": 22297,
+      "name": "Integral Local Frequency Control or Secondary Frequency Control Status"
+    },
+    {
+      "spn": 22298,
+      "name": "Integral Local Frequency Control Reset Status"
+    },
+    {
+      "spn": 22299,
+      "name": "Real Power Reversion Status"
+    },
+    {
+      "spn": 22300,
+      "name": "Real Power and Reactive Power Reversion Status"
+    },
+    {
+      "spn": 22301,
+      "name": "Secondary Real Power Active Setpoint Offset Source"
+    },
+    {
+      "spn": 22302,
+      "name": "Secondary Real Power Offset Ramp Rate Source"
+    },
+    {
+      "spn": 23865,
+      "name": "Reactive Power Reversion Status"
+    }
+  ]
+}

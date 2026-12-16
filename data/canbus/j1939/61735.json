@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61735,
+  "name": "Slope Sensor Information 3",
+  "acronym": "SSI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9181,
+      "name": "Grade Threshold Indicator 1"
+    },
+    {
+      "spn": 9182,
+      "name": "Grade Threshold Indicator 2"
+    },
+    {
+      "spn": 9183,
+      "name": "Grade Threshold Indicator 3"
+    },
+    {
+      "spn": 9184,
+      "name": "Grade Threshold Indicator 4"
+    },
+    {
+      "spn": 9185,
+      "name": "Grade Threshold Indicator 5"
+    },
+    {
+      "spn": 9186,
+      "name": "Grade Threshold Indicator 6"
+    }
+  ]
+}

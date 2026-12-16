@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64087,
+  "name": "Heat Exchanger 4",
+  "acronym": "HE4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20846,
+      "name": "Heat Exchanger 4 Primary Intake Temperature"
+    },
+    {
+      "spn": 20847,
+      "name": "Heat Exchanger 4 Primary Outlet Temperature"
+    },
+    {
+      "spn": 20848,
+      "name": "Heat Exchanger 4 Secondary Intake Temperature"
+    },
+    {
+      "spn": 20849,
+      "name": "Heat Exchanger 4 Secondary Outlet Temperature"
+    }
+  ]
+}

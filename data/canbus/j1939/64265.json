@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64265,
+  "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bins",
+  "acronym": "NTEEV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12563,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 5"
+    },
+    {
+      "spn": 12564,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 6"
+    },
+    {
+      "spn": 12565,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 7"
+    },
+    {
+      "spn": 12566,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 8"
+    },
+    {
+      "spn": 12567,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 9"
+    },
+    {
+      "spn": 12568,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 10"
+    },
+    {
+      "spn": 12569,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 11"
+    },
+    {
+      "spn": 12570,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 12"
+    },
+    {
+      "spn": 12571,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 13"
+    },
+    {
+      "spn": 12572,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 14"
+    },
+    {
+      "spn": 12573,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12574,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12575,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 17 (MIL On Bin)"
+    },
+    {
+      "spn": 12559,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 1 (Total)"
+    },
+    {
+      "spn": 12560,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 2"
+    },
+    {
+      "spn": 12561,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 3"
+    },
+    {
+      "spn": 12562,
+      "name": "NOx Tracking Valid NOx Lifetime Engine Output Energy Bin 4"
+    }
+  ]
+}

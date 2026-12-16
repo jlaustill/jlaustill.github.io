@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64859,
+  "name": "DTCs - B1, Confirmed and Active",
+  "acronym": "DM45",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-73",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 623,
+      "name": "Red Stop Lamp"
+    },
+    {
+      "spn": 624,
+      "name": "Amber Warning Lamp"
+    },
+    {
+      "spn": 987,
+      "name": "Protect Lamp"
+    },
+    {
+      "spn": 1213,
+      "name": "Malfunction Indicator Lamp"
+    },
+    {
+      "spn": 1214,
+      "name": "Suspect Parameter Number"
+    },
+    {
+      "spn": 1215,
+      "name": "Failure Mode Identifier"
+    },
+    {
+      "spn": 1216,
+      "name": "Occurrence Count"
+    },
+    {
+      "spn": 1706,
+      "name": "SPN Conversion Method"
+    },
+    {
+      "spn": 3038,
+      "name": "Flash Malfunction Indicator Lamp"
+    },
+    {
+      "spn": 3039,
+      "name": "Flash Red Stop Lamp (RSL)"
+    },
+    {
+      "spn": 3040,
+      "name": "Flash Amber Warning Lamp (AWL)"
+    },
+    {
+      "spn": 3041,
+      "name": "Flash Protect Lamp"
+    }
+  ]
+}

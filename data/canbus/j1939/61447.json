@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61447,
+  "name": "Forward Lane Image urgent msg",
+  "acronym": "FLI1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "50 ms (only when active)",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3565,
+      "name": "Lane Departure Left",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not departing left",
+        "1": "Departing left",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Indication that the middle of the vehicle departs the lane on the left side, meaning the vehicle is changing lanes to the left."
+    },
+    {
+      "spn": 3566,
+      "name": "Lane Departure Right",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not departing right",
+        "1": "Departing right",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Indication that the middle of the vehicle departs the lane on the right side, meaning the vehicle is changing lanes to the right."
+    },
+    {
+      "spn": 1701,
+      "name": "Lane Departure Imminent, Right Side",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not imminent",
+        "1": "Imminent",
+        "2": "Reserved",
+        "3": "Not used"
+      },
+      "description": "Whether a lane departure is imminent on the right side of the lane."
+    },
+    {
+      "spn": 1700,
+      "name": "Lane Departure Imminent, Left Side",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not imminent",
+        "1": "Imminent",
+        "2": "Reserved",
+        "3": "Not used"
+      },
+      "description": "Whether a lane departure is imminent on the left side of the lane."
+    }
+  ]
+}

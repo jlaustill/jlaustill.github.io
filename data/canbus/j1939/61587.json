@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61587,
+  "name": "High Voltage Energy Storage System Data 4",
+  "acronym": "HVESSD4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8079,
+      "name": "HVESS Discharge Capacity"
+    },
+    {
+      "spn": 8080,
+      "name": "HVESS Charge Capacity"
+    },
+    {
+      "spn": 8081,
+      "name": "HVESS Cell Balancing Count"
+    }
+  ]
+}

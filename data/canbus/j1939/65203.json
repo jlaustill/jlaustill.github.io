@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65203,
+  "name": "Fuel Information (Liquid)",
+  "acronym": "LFI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1028,
+      "name": "Total Engine PTO Governor Fuel Used",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel used over the life of the engine while the PTO or remote PTO governor is in the hold state and engine speed is above zero. For liquid-fueled engines. SPN 1030 gives an alternate resolution."
+    },
+    {
+      "spn": 1029,
+      "name": "Trip Average Fuel Rate",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "L/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Average fuel rate since the last trip reset: trip fuel divided by trip time while engine speed is above zero. Covers idle, engine PTO governor operation (moving and non-moving) and drive operation. Ignition-on time with engine speed at zero rpm is excluded. For liquid-fueled engines. SPN 1031 gives an alternate resolution."
+    },
+    {
+      "spn": 5458,
+      "name": "Flexible Fuel Percentage",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Measured percentage of alcohol in the fuel in use. 0% is no alcohol in the fuel, 100% is alcohol only."
+    }
+  ]
+}

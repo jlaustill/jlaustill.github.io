@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64706,
+  "name": "Hybrid or EV System Status 1",
+  "acronym": "HSS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5872,
+      "name": "Hybrid or EV System Warning Indicator"
+    },
+    {
+      "spn": 5873,
+      "name": "Hybrid or EV System Overheat Indicator"
+    },
+    {
+      "spn": 5874,
+      "name": "Hybrid or EV System Stop Indicator"
+    },
+    {
+      "spn": 6810,
+      "name": "Hybrid or EV System OBD Related DTC Status"
+    },
+    {
+      "spn": 7315,
+      "name": "Propulsion System Active"
+    },
+    {
+      "spn": 7418,
+      "name": "Hybrid System Engine Assist Status"
+    },
+    {
+      "spn": 7448,
+      "name": "Hybrid or EV System Service Indicator"
+    },
+    {
+      "spn": 7449,
+      "name": "Hybrid or EV System Motor Overspeed Indicator"
+    },
+    {
+      "spn": 7450,
+      "name": "Hybrid or EV System Motor Overspeed Audible Alarm"
+    },
+    {
+      "spn": 7451,
+      "name": "Hybrid or EV System Electric Alternator Indicator"
+    },
+    {
+      "spn": 7452,
+      "name": "Hybrid or EV System Regenerative Braking Indicator"
+    },
+    {
+      "spn": 7453,
+      "name": "Hybrid or EV System Initialization Indicator"
+    },
+    {
+      "spn": 7454,
+      "name": "Hybrid or EV System High Voltage Exposure Indicator"
+    },
+    {
+      "spn": 7893,
+      "name": "Stored Energy Source Only Mode Allowed"
+    },
+    {
+      "spn": 7894,
+      "name": "Stored Energy Source Increasing Mode Allowed"
+    },
+    {
+      "spn": 7895,
+      "name": "Stored Energy Source Level"
+    },
+    {
+      "spn": 7896,
+      "name": "Hybrid Propulsion Mode Status"
+    },
+    {
+      "spn": 7897,
+      "name": "Hybrid Propulsion Mode Transition Status"
+    },
+    {
+      "spn": 7898,
+      "name": "External Energy Source Connection Status"
+    },
+    {
+      "spn": 8267,
+      "name": "Hybrid or EV System Propulsion Disable Status"
+    },
+    {
+      "spn": 23054,
+      "name": "Hybrid or EV Towing Allowed Status"
+    }
+  ]
+}

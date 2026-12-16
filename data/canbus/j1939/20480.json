@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 20480,
+  "name": "Monthly Data Transfer",
+  "acronym": "MDT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12983,
+      "name": "Monthly Message Instance"
+    },
+    {
+      "spn": 12984,
+      "name": "Monthly Message Instances Remaining"
+    },
+    {
+      "spn": 12985,
+      "name": "Monthly Data Manufacturer ID"
+    },
+    {
+      "spn": 12986,
+      "name": "Monthly Data Set ID"
+    },
+    {
+      "spn": 12987,
+      "name": "Monthly Data"
+    }
+  ]
+}

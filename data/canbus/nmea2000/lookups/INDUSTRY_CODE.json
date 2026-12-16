@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "INDUSTRY_CODE",
+  "kind": "states",
+  "values": {
+    "0": "Global",
+    "1": "Highway",
+    "2": "Agriculture",
+    "3": "Construction",
+    "4": "Marine Industry",
+    "5": "Industrial"
+  }
+}

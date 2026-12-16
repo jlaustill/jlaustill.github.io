@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65221,
+  "name": "Electronic Transmission Controller 4",
+  "acronym": "ETC4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 53,
+      "name": "Transmission Synchronizer Clutch Value",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Current modulated value of the air supply to the synchronizer clutch."
+    },
+    {
+      "spn": 54,
+      "name": "Transmission Synchronizer Brake Value",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Current modulated value of the air supply to the synchronizer brake."
+    }
+  ]
+}

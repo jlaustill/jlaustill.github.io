@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61666,
+  "name": "DC/AC Accessory Inverter 4 Command",
+  "acronym": "DCAC_AI4_CMD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8370,
+      "name": "DC/AC Accessory Inverter 4 Device Maximum Frequency"
+    },
+    {
+      "spn": 8371,
+      "name": "DC/AC Accessory Inverter 4 Device Minimum Frequency"
+    },
+    {
+      "spn": 8372,
+      "name": "DC/AC Accessory Inverter 4 Device Rated Frequency"
+    },
+    {
+      "spn": 8373,
+      "name": "DC/AC Accessory Inverter 4 Device Rated RMS Voltage"
+    },
+    {
+      "spn": 8374,
+      "name": "DC/AC Accessory Inverter 4 Device Frequency Rate of Change Limit"
+    },
+    {
+      "spn": 8375,
+      "name": "DC/AC Accessory Inverter 4 Frequency Command"
+    },
+    {
+      "spn": 8376,
+      "name": "DC/AC Accessory Inverter 4 Device 1 Status"
+    },
+    {
+      "spn": 8377,
+      "name": "DC/AC Accessory Inverter 4 Device 2 Status"
+    },
+    {
+      "spn": 8378,
+      "name": "DC/AC Accessory Inverter 4 Operational Command"
+    },
+    {
+      "spn": 9546,
+      "name": "DC/AC Accessory Inverter 4 AC Side Motor Starting RMS Voltage Request"
+    }
+  ]
+}

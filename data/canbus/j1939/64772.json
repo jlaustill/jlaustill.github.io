@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64772,
+  "name": "Direct Lamp Control Data 2",
+  "acronym": "DLCD2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5104,
+      "name": "Vehicle Battery Voltage Low Lamp Data",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Vehicle Battery Voltage Low Lamp."
+    },
+    {
+      "spn": 5105,
+      "name": "Vehicle Fuel Level Low Lamp Data",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Vehicle Fuel Level Low Lamp."
+    },
+    {
+      "spn": 5106,
+      "name": "Vehicle Air Pressure Low Lamp Data",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Vehicle Air Pressure Low Lamp."
+    },
+    {
+      "spn": 5107,
+      "name": "Vehicle HVAC Recirculation Lamp Data",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Vehicle HVAC Recirculation Lamp."
+    },
+    {
+      "spn": 5108,
+      "name": "Vehicle Battery Charging Lamp Data",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Vehicle Battery Charging Lamp."
+    }
+  ]
+}

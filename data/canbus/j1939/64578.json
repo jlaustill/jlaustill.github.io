@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64578,
+  "name": "Tire Condition Message 2",
+  "acronym": "TIRE2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6987,
+      "name": "Tire Location"
+    },
+    {
+      "spn": 6988,
+      "name": "Tire Pressure (Extended Range)"
+    },
+    {
+      "spn": 6989,
+      "name": "Required Tire Pressure"
+    }
+  ]
+}

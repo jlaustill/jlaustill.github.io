@@ -1,0 +1,149 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129285,
+  "id": "navigationRouteWpInformation",
+  "name": "Navigation - Route/WP Information",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Start RPS#",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "nItems",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Database ID",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Route ID",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Navigation direction in route",
+      "startBit": 64,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "DIRECTION"
+    },
+    {
+      "name": "Supplementary Route/WP data available",
+      "startBit": 67,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 69,
+      "bitLength": 3,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Route Name",
+      "startBit": 72,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Reserved",
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "WP ID",
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "WP Name",
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "WP Latitude",
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -90,
+      "max": 90
+    },
+    {
+      "name": "WP Longitude",
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -180,
+      "max": 180
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 10,
+      "size": 4,
+      "countField": 2
+    }
+  ]
+}

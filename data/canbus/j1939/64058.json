@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64058,
+  "name": "Electric PTO Drive Engagement 1",
+  "acronym": "EPTODE1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22146,
+      "name": "Electric PTO Drive Engagement 1 CRC"
+    },
+    {
+      "spn": 22147,
+      "name": "Electric PTO Drive Engagement 1 Counter"
+    },
+    {
+      "spn": 22148,
+      "name": "Enable Switch – ePTO 1"
+    },
+    {
+      "spn": 22149,
+      "name": "Engagement Consent – ePTO 1"
+    },
+    {
+      "spn": 22150,
+      "name": "Engagement Status – ePTO 1"
+    },
+    {
+      "spn": 22151,
+      "name": "Emergency De-energize Switch - ePTO 1"
+    },
+    {
+      "spn": 22152,
+      "name": "System Readiness - ePTO 1"
+    },
+    {
+      "spn": 22153,
+      "name": "Error Indicator - ePTO 1"
+    }
+  ]
+}

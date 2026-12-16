@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64538,
+  "name": "HVESS Thermal Management System Control 1",
+  "acronym": "HVESSTC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20454,
+      "name": "HVESS Thermal Management System Inlet Coolant Temperature Request"
+    },
+    {
+      "spn": 20455,
+      "name": "HVESS Thermal Management System Outlet Coolant Temperature Request"
+    },
+    {
+      "spn": 20456,
+      "name": "HVESS Thermal Management System Coolant Flow Rate Request"
+    },
+    {
+      "spn": 20457,
+      "name": "HVESS Thermal Management System Heater Enable Command"
+    },
+    {
+      "spn": 20458,
+      "name": "HVESS Thermal Management System Coolant Pump Enable Command"
+    },
+    {
+      "spn": 20459,
+      "name": "HVESS Thermal Management System Compressor Enable Command"
+    }
+  ]
+}

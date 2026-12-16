@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65284,
+  "id": "bepMarineCzoneCircuitStatus",
+  "name": "BEP Marine: CZone Circuit Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 295,
+      "matchLabel": "BEP Marine 2"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Dipswitch",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Type",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Observed as 0x0F in circuit-state reports."
+    },
+    {
+      "name": "Bitmap",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "32-bit bitmap of circuits, least significant bit first. If bit n is set, the circuit at slot n is ON."
+    }
+  ],
+  "explanation": "Periodic report from a CZone module of which of its circuits are on right now. It also serves as the module heartbeat: the plotter's tLoadGroupMonitorCZone keeps a moving average of the intervals between arrivals (window of the last 20 intervals, initial baseline 1000 ms) and removes the module from the CZone panel when one interval exceeds 3 times that average. A reasonable broadcast interval is 0.5 to 2 seconds. A query form also exists (third byte = 0xC8), in which a controller asks every module to report; the bitmap bytes are then unused."
+}

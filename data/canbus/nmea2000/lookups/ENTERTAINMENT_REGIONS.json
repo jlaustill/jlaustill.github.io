@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_REGIONS",
+  "kind": "states",
+  "values": {
+    "0": "USA",
+    "1": "Europe",
+    "2": "Asia",
+    "3": "Middle East",
+    "4": "Latin America",
+    "5": "Australia",
+    "6": "Russia",
+    "7": "Japan"
+  }
+}

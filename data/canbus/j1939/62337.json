@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62337,
+  "name": "PTO Drive Engagement 2",
+  "acronym": "PTODE2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23765,
+      "name": "Enable Switch – Transmission input shaft PTO 3"
+    },
+    {
+      "spn": 23768,
+      "name": "Enable Switch – Transmission input shaft PTO 4"
+    },
+    {
+      "spn": 23766,
+      "name": "Engagement Consent – Transmission input shaft PTO 3"
+    },
+    {
+      "spn": 23769,
+      "name": "Engagement Consent – Transmission input shaft PTO 4"
+    },
+    {
+      "spn": 23767,
+      "name": "Engagement Status – Transmission input shaft PTO 3"
+    },
+    {
+      "spn": 23770,
+      "name": "Engagement Status – Transmission input shaft PTO 4"
+    }
+  ]
+}

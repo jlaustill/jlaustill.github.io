@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 51200,
+  "name": "Extended Transport Protocol - Connection Management",
+  "acronym": "ETP.CM",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

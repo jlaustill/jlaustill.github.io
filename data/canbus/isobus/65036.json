@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65036,
+  "name": "Working Set Member",
+  "acronym": "WSMEM",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2845,
+      "name": "NAME of Working Set Member",
+      "startBit": 0,
+      "bitLength": 64,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 1.8446744073709552e+19,
+      "description": "NAME, in the format specified by ISO 117835, that identifies a member of a working set. It is the same NAME the member used when it claimed its source address.",
+      "note": "Source writes the standard as \"ISO 117835\", probably meaning ISO 11783-5; it is kept as written."
+    }
+  ]
+}

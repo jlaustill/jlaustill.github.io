@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "AGS_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Off",
+    "1": "On",
+    "2": "Automatic"
+  }
+}

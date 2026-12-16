@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64603,
+  "name": "Synchronized Service Delay/Operational Time Based Information",
+  "acronym": "SSOTI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21202,
+      "name": "Synchronized Service Delay/Operational Time"
+    },
+    {
+      "spn": 21203,
+      "name": "Synchronized Service Component #2 Identifier"
+    }
+  ]
+}

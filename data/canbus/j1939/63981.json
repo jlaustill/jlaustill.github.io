@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63981,
+  "name": "High Voltage Energy Storage System Internal Status 7",
+  "acronym": "HVESSIS7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23362,
+      "name": "HVESS Number of Internal Circuits Ready"
+    }
+  ]
+}

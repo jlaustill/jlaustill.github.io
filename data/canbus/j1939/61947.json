@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61947,
+  "name": "Motor/Generator 5 Inverter Limits Active DC Side",
+  "acronym": "MG5ILADC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12097,
+      "name": "Motor/Generator 5 Inverter Limits Active DC Side CRC"
+    },
+    {
+      "spn": 12098,
+      "name": "Motor/Generator 5 Inverter Limits Active DC Side Counter"
+    },
+    {
+      "spn": 12099,
+      "name": "Motor/Generator 5 Inverter Limits Active DC Side Voltage Maximum"
+    },
+    {
+      "spn": 12100,
+      "name": "Motor/Generator 5 Inverter Limits Active DC Side Voltage Minimum"
+    },
+    {
+      "spn": 12101,
+      "name": "Motor/Generator 5 Inverter Limits Active DC Side Current Maximum"
+    },
+    {
+      "spn": 12102,
+      "name": "Motor/Generator 5 Inverter Limits Active DC Side Current Minimum"
+    }
+  ]
+}

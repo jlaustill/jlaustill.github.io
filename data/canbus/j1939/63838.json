@@ -1,0 +1,634 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63838,
+  "name": "OBFCM Engine Output Energy Static Data",
+  "acronym": "OBFCME",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 25283,
+      "name": "OBFCM Engine Output Energy Bin 109"
+    },
+    {
+      "spn": 25284,
+      "name": "OBFCM Engine Output Energy Bin 110"
+    },
+    {
+      "spn": 25285,
+      "name": "OBFCM Engine Output Energy Bin 111"
+    },
+    {
+      "spn": 25286,
+      "name": "OBFCM Engine Output Energy Bin 112"
+    },
+    {
+      "spn": 25287,
+      "name": "OBFCM Engine Output Energy Bin 113"
+    },
+    {
+      "spn": 25288,
+      "name": "OBFCM Engine Output Energy Bin 114"
+    },
+    {
+      "spn": 25289,
+      "name": "OBFCM Engine Output Energy Bin 115"
+    },
+    {
+      "spn": 25290,
+      "name": "OBFCM Engine Output Energy Bin 116"
+    },
+    {
+      "spn": 25291,
+      "name": "OBFCM Engine Output Energy Bin 117"
+    },
+    {
+      "spn": 25292,
+      "name": "OBFCM Engine Output Energy Bin 118"
+    },
+    {
+      "spn": 25293,
+      "name": "OBFCM Engine Output Energy Bin 119"
+    },
+    {
+      "spn": 25294,
+      "name": "OBFCM Engine Output Energy Bin 120"
+    },
+    {
+      "spn": 25295,
+      "name": "OBFCM Engine Output Energy Bin 121"
+    },
+    {
+      "spn": 25296,
+      "name": "OBFCM Engine Output Energy Bin 122"
+    },
+    {
+      "spn": 25297,
+      "name": "OBFCM Engine Output Energy Bin 123"
+    },
+    {
+      "spn": 25298,
+      "name": "OBFCM Engine Output Energy Bin 124"
+    },
+    {
+      "spn": 25299,
+      "name": "OBFCM Engine Output Energy Bin 125"
+    },
+    {
+      "spn": 25300,
+      "name": "OBFCM Engine Output Energy Bin 126"
+    },
+    {
+      "spn": 25301,
+      "name": "OBFCM Engine Output Energy Bin 127"
+    },
+    {
+      "spn": 25302,
+      "name": "OBFCM Engine Output Energy Bin 128"
+    },
+    {
+      "spn": 25303,
+      "name": "OBFCM Engine Output Energy Bin 129"
+    },
+    {
+      "spn": 25304,
+      "name": "OBFCM Engine Output Energy Bin 130"
+    },
+    {
+      "spn": 25305,
+      "name": "OBFCM Engine Output Energy Bin 131"
+    },
+    {
+      "spn": 25306,
+      "name": "OBFCM Engine Output Energy Bin 132"
+    },
+    {
+      "spn": 25307,
+      "name": "OBFCM Engine Output Energy Bin 133"
+    },
+    {
+      "spn": 25308,
+      "name": "OBFCM Engine Output Energy Bin 134"
+    },
+    {
+      "spn": 25309,
+      "name": "OBFCM Engine Output Energy Bin 135"
+    },
+    {
+      "spn": 25310,
+      "name": "OBFCM Engine Output Energy Bin 136"
+    },
+    {
+      "spn": 25311,
+      "name": "OBFCM Engine Output Energy Bin 137"
+    },
+    {
+      "spn": 25312,
+      "name": "OBFCM Engine Output Energy Bin 138"
+    },
+    {
+      "spn": 25313,
+      "name": "OBFCM Engine Output Energy Bin 139"
+    },
+    {
+      "spn": 25314,
+      "name": "OBFCM Engine Output Energy Bin 140"
+    },
+    {
+      "spn": 25315,
+      "name": "OBFCM Engine Output Energy Bin 141"
+    },
+    {
+      "spn": 25316,
+      "name": "OBFCM Engine Output Energy Bin 142"
+    },
+    {
+      "spn": 25317,
+      "name": "OBFCM Engine Output Energy Bin 143"
+    },
+    {
+      "spn": 25318,
+      "name": "OBFCM Engine Output Energy Bin 144"
+    },
+    {
+      "spn": 25319,
+      "name": "OBFCM Engine Output Energy Bin 145"
+    },
+    {
+      "spn": 25320,
+      "name": "OBFCM Engine Output Energy Bin 146"
+    },
+    {
+      "spn": 25321,
+      "name": "OBFCM Engine Output Energy Bin 147"
+    },
+    {
+      "spn": 25322,
+      "name": "OBFCM Engine Output Energy Bin 148"
+    },
+    {
+      "spn": 25323,
+      "name": "OBFCM Engine Output Energy Bin 149"
+    },
+    {
+      "spn": 25324,
+      "name": "OBFCM Engine Output Energy Bin 150"
+    },
+    {
+      "spn": 25325,
+      "name": "OBFCM Engine Output Energy Bin 151"
+    },
+    {
+      "spn": 25326,
+      "name": "OBFCM Engine Output Energy Bin 152"
+    },
+    {
+      "spn": 25327,
+      "name": "OBFCM Engine Output Energy Bin 153"
+    },
+    {
+      "spn": 25328,
+      "name": "OBFCM Engine Output Energy Bin 154"
+    },
+    {
+      "spn": 25329,
+      "name": "OBFCM Engine Output Energy Bin 155"
+    },
+    {
+      "spn": 25175,
+      "name": "OBFCM Engine Output Energy Bin 1"
+    },
+    {
+      "spn": 25176,
+      "name": "OBFCM Engine Output Energy Bin 2"
+    },
+    {
+      "spn": 25177,
+      "name": "OBFCM Engine Output Energy Bin 3"
+    },
+    {
+      "spn": 25178,
+      "name": "OBFCM Engine Output Energy Bin 4"
+    },
+    {
+      "spn": 25179,
+      "name": "OBFCM Engine Output Energy Bin 5"
+    },
+    {
+      "spn": 25180,
+      "name": "OBFCM Engine Output Energy Bin 6"
+    },
+    {
+      "spn": 25181,
+      "name": "OBFCM Engine Output Energy Bin 7"
+    },
+    {
+      "spn": 25182,
+      "name": "OBFCM Engine Output Energy Bin 8"
+    },
+    {
+      "spn": 25183,
+      "name": "OBFCM Engine Output Energy Bin 9"
+    },
+    {
+      "spn": 25184,
+      "name": "OBFCM Engine Output Energy Bin 10"
+    },
+    {
+      "spn": 25185,
+      "name": "OBFCM Engine Output Energy Bin 11"
+    },
+    {
+      "spn": 25186,
+      "name": "OBFCM Engine Output Energy Bin 12"
+    },
+    {
+      "spn": 25187,
+      "name": "OBFCM Engine Output Energy Bin 13"
+    },
+    {
+      "spn": 25188,
+      "name": "OBFCM Engine Output Energy Bin 14"
+    },
+    {
+      "spn": 25189,
+      "name": "OBFCM Engine Output Energy Bin 15"
+    },
+    {
+      "spn": 25190,
+      "name": "OBFCM Engine Output Energy Bin 16"
+    },
+    {
+      "spn": 25191,
+      "name": "OBFCM Engine Output Energy Bin 17"
+    },
+    {
+      "spn": 25192,
+      "name": "OBFCM Engine Output Energy Bin 18"
+    },
+    {
+      "spn": 25193,
+      "name": "OBFCM Engine Output Energy Bin 19"
+    },
+    {
+      "spn": 25194,
+      "name": "OBFCM Engine Output Energy Bin 20"
+    },
+    {
+      "spn": 25195,
+      "name": "OBFCM Engine Output Energy Bin 21"
+    },
+    {
+      "spn": 25196,
+      "name": "OBFCM Engine Output Energy Bin 22"
+    },
+    {
+      "spn": 25197,
+      "name": "OBFCM Engine Output Energy Bin 23"
+    },
+    {
+      "spn": 25198,
+      "name": "OBFCM Engine Output Energy Bin 24"
+    },
+    {
+      "spn": 25199,
+      "name": "OBFCM Engine Output Energy Bin 25"
+    },
+    {
+      "spn": 25200,
+      "name": "OBFCM Engine Output Energy Bin 26"
+    },
+    {
+      "spn": 25201,
+      "name": "OBFCM Engine Output Energy Bin 27"
+    },
+    {
+      "spn": 25202,
+      "name": "OBFCM Engine Output Energy Bin 28"
+    },
+    {
+      "spn": 25203,
+      "name": "OBFCM Engine Output Energy Bin 29"
+    },
+    {
+      "spn": 25204,
+      "name": "OBFCM Engine Output Energy Bin 30"
+    },
+    {
+      "spn": 25205,
+      "name": "OBFCM Engine Output Energy Bin 31"
+    },
+    {
+      "spn": 25206,
+      "name": "OBFCM Engine Output Energy Bin 32"
+    },
+    {
+      "spn": 25207,
+      "name": "OBFCM Engine Output Energy Bin 33"
+    },
+    {
+      "spn": 25208,
+      "name": "OBFCM Engine Output Energy Bin 34"
+    },
+    {
+      "spn": 25209,
+      "name": "OBFCM Engine Output Energy Bin 35"
+    },
+    {
+      "spn": 25210,
+      "name": "OBFCM Engine Output Energy Bin 36"
+    },
+    {
+      "spn": 25211,
+      "name": "OBFCM Engine Output Energy Bin 37"
+    },
+    {
+      "spn": 25212,
+      "name": "OBFCM Engine Output Energy Bin 38"
+    },
+    {
+      "spn": 25213,
+      "name": "OBFCM Engine Output Energy Bin 39"
+    },
+    {
+      "spn": 25214,
+      "name": "OBFCM Engine Output Energy Bin 40"
+    },
+    {
+      "spn": 25215,
+      "name": "OBFCM Engine Output Energy Bin 41"
+    },
+    {
+      "spn": 25216,
+      "name": "OBFCM Engine Output Energy Bin 42"
+    },
+    {
+      "spn": 25217,
+      "name": "OBFCM Engine Output Energy Bin 43"
+    },
+    {
+      "spn": 25218,
+      "name": "OBFCM Engine Output Energy Bin 44"
+    },
+    {
+      "spn": 25219,
+      "name": "OBFCM Engine Output Energy Bin 45"
+    },
+    {
+      "spn": 25220,
+      "name": "OBFCM Engine Output Energy Bin 46"
+    },
+    {
+      "spn": 25221,
+      "name": "OBFCM Engine Output Energy Bin 47"
+    },
+    {
+      "spn": 25222,
+      "name": "OBFCM Engine Output Energy Bin 48"
+    },
+    {
+      "spn": 25223,
+      "name": "OBFCM Engine Output Energy Bin 49"
+    },
+    {
+      "spn": 25224,
+      "name": "OBFCM Engine Output Energy Bin 50"
+    },
+    {
+      "spn": 25225,
+      "name": "OBFCM Engine Output Energy Bin 51"
+    },
+    {
+      "spn": 25226,
+      "name": "OBFCM Engine Output Energy Bin 52"
+    },
+    {
+      "spn": 25227,
+      "name": "OBFCM Engine Output Energy Bin 53"
+    },
+    {
+      "spn": 25228,
+      "name": "OBFCM Engine Output Energy Bin 54"
+    },
+    {
+      "spn": 25229,
+      "name": "OBFCM Engine Output Energy Bin 55"
+    },
+    {
+      "spn": 25230,
+      "name": "OBFCM Engine Output Energy Bin 56"
+    },
+    {
+      "spn": 25231,
+      "name": "OBFCM Engine Output Energy Bin 57"
+    },
+    {
+      "spn": 25232,
+      "name": "OBFCM Engine Output Energy Bin 58"
+    },
+    {
+      "spn": 25233,
+      "name": "OBFCM Engine Output Energy Bin 59"
+    },
+    {
+      "spn": 25234,
+      "name": "OBFCM Engine Output Energy Bin 60"
+    },
+    {
+      "spn": 25235,
+      "name": "OBFCM Engine Output Energy Bin 61"
+    },
+    {
+      "spn": 25236,
+      "name": "OBFCM Engine Output Energy Bin 62"
+    },
+    {
+      "spn": 25237,
+      "name": "OBFCM Engine Output Energy Bin 63"
+    },
+    {
+      "spn": 25238,
+      "name": "OBFCM Engine Output Energy Bin 64"
+    },
+    {
+      "spn": 25239,
+      "name": "OBFCM Engine Output Energy Bin 65"
+    },
+    {
+      "spn": 25240,
+      "name": "OBFCM Engine Output Energy Bin 66"
+    },
+    {
+      "spn": 25241,
+      "name": "OBFCM Engine Output Energy Bin 67"
+    },
+    {
+      "spn": 25242,
+      "name": "OBFCM Engine Output Energy Bin 68"
+    },
+    {
+      "spn": 25243,
+      "name": "OBFCM Engine Output Energy Bin 69"
+    },
+    {
+      "spn": 25244,
+      "name": "OBFCM Engine Output Energy Bin 70"
+    },
+    {
+      "spn": 25245,
+      "name": "OBFCM Engine Output Energy Bin 71"
+    },
+    {
+      "spn": 25246,
+      "name": "OBFCM Engine Output Energy Bin 72"
+    },
+    {
+      "spn": 25247,
+      "name": "OBFCM Engine Output Energy Bin 73"
+    },
+    {
+      "spn": 25248,
+      "name": "OBFCM Engine Output Energy Bin 74"
+    },
+    {
+      "spn": 25249,
+      "name": "OBFCM Engine Output Energy Bin 75"
+    },
+    {
+      "spn": 25250,
+      "name": "OBFCM Engine Output Energy Bin 76"
+    },
+    {
+      "spn": 25251,
+      "name": "OBFCM Engine Output Energy Bin 77"
+    },
+    {
+      "spn": 25252,
+      "name": "OBFCM Engine Output Energy Bin 78"
+    },
+    {
+      "spn": 25253,
+      "name": "OBFCM Engine Output Energy Bin 79"
+    },
+    {
+      "spn": 25254,
+      "name": "OBFCM Engine Output Energy Bin 80"
+    },
+    {
+      "spn": 25255,
+      "name": "OBFCM Engine Output Energy Bin 81"
+    },
+    {
+      "spn": 25256,
+      "name": "OBFCM Engine Output Energy Bin 82"
+    },
+    {
+      "spn": 25257,
+      "name": "OBFCM Engine Output Energy Bin 83"
+    },
+    {
+      "spn": 25258,
+      "name": "OBFCM Engine Output Energy Bin 84"
+    },
+    {
+      "spn": 25259,
+      "name": "OBFCM Engine Output Energy Bin 85"
+    },
+    {
+      "spn": 25260,
+      "name": "OBFCM Engine Output Energy Bin 86"
+    },
+    {
+      "spn": 25261,
+      "name": "OBFCM Engine Output Energy Bin 87"
+    },
+    {
+      "spn": 25262,
+      "name": "OBFCM Engine Output Energy Bin 88"
+    },
+    {
+      "spn": 25263,
+      "name": "OBFCM Engine Output Energy Bin 89"
+    },
+    {
+      "spn": 25264,
+      "name": "OBFCM Engine Output Energy Bin 90"
+    },
+    {
+      "spn": 25265,
+      "name": "OBFCM Engine Output Energy Bin 91"
+    },
+    {
+      "spn": 25266,
+      "name": "OBFCM Engine Output Energy Bin 92"
+    },
+    {
+      "spn": 25267,
+      "name": "OBFCM Engine Output Energy Bin 93"
+    },
+    {
+      "spn": 25268,
+      "name": "OBFCM Engine Output Energy Bin 94"
+    },
+    {
+      "spn": 25269,
+      "name": "OBFCM Engine Output Energy Bin 95"
+    },
+    {
+      "spn": 25270,
+      "name": "OBFCM Engine Output Energy Bin 96"
+    },
+    {
+      "spn": 25271,
+      "name": "OBFCM Engine Output Energy Bin 97"
+    },
+    {
+      "spn": 25272,
+      "name": "OBFCM Engine Output Energy Bin 98"
+    },
+    {
+      "spn": 25273,
+      "name": "OBFCM Engine Output Energy Bin 99"
+    },
+    {
+      "spn": 25274,
+      "name": "OBFCM Engine Output Energy Bin 100"
+    },
+    {
+      "spn": 25275,
+      "name": "OBFCM Engine Output Energy Bin 101"
+    },
+    {
+      "spn": 25276,
+      "name": "OBFCM Engine Output Energy Bin 102"
+    },
+    {
+      "spn": 25277,
+      "name": "OBFCM Engine Output Energy Bin 103"
+    },
+    {
+      "spn": 25278,
+      "name": "OBFCM Engine Output Energy Bin 104"
+    },
+    {
+      "spn": 25279,
+      "name": "OBFCM Engine Output Energy Bin 105"
+    },
+    {
+      "spn": 25280,
+      "name": "OBFCM Engine Output Energy Bin 106"
+    },
+    {
+      "spn": 25281,
+      "name": "OBFCM Engine Output Energy Bin 107"
+    },
+    {
+      "spn": 25282,
+      "name": "OBFCM Engine Output Energy Bin 108"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64027,
+  "name": "Electronic Engine Controller 24",
+  "acronym": "EEC24",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22791,
+      "name": "Engine Crankcase Pressure Control Actuator 1 Temperature"
+    },
+    {
+      "spn": 22792,
+      "name": "Engine Crankcase Pressure Control Actuator 1 Position"
+    },
+    {
+      "spn": 22793,
+      "name": "Engine Crankcase Pressure Control Actuator 1 Desired Position"
+    },
+    {
+      "spn": 22794,
+      "name": "Engine Crankcase Pressure Control Actuator 1 Preliminary FMI"
+    },
+    {
+      "spn": 22795,
+      "name": "Engine Crankcase Pressure Control Actuator 1 Temperature Status"
+    },
+    {
+      "spn": 22796,
+      "name": "Engine Crankcase Pressure Control Actuator 1 Operation Status"
+    }
+  ]
+}

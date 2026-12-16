@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 5376,
+  "name": "High Voltage Energy Storage Pack 17 Control 1",
+  "acronym": "HVESP17C1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16121,
+      "name": "HVESP17 High-Voltage Bus Connect Command"
+    },
+    {
+      "spn": 16122,
+      "name": "HVESP17 Power-Down Command"
+    },
+    {
+      "spn": 16123,
+      "name": "HVESP17 High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 16124,
+      "name": "HVESP17 High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 16125,
+      "name": "HVESP17 Cell Balancing Command"
+    },
+    {
+      "spn": 16126,
+      "name": "HVESP17 Enable Internal Charger Command"
+    },
+    {
+      "spn": 16127,
+      "name": "HVESP17 Operation Consent"
+    },
+    {
+      "spn": 16128,
+      "name": "HVESP17 High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 16129,
+      "name": "HVESP17 High-Voltage Bus Low Side Resistor Connect Request"
+    },
+    {
+      "spn": 20895,
+      "name": "HVESP17 Thermal Management Maintenance Request"
+    },
+    {
+      "spn": 16130,
+      "name": "HVESP17 Control 1 Counter"
+    },
+    {
+      "spn": 16131,
+      "name": "HVESP17 Control 1 CRC"
+    }
+  ]
+}

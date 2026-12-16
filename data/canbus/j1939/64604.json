@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64604,
+  "name": "Synchronized Service Delay/Calendar Time Based Information",
+  "acronym": "SSCTI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21204,
+      "name": "Synchronized Service Delay/Calendar Time"
+    },
+    {
+      "spn": 21205,
+      "name": "Synchronized Service Component #3 Identifier"
+    }
+  ]
+}

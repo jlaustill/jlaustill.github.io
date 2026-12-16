@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "AIRMAR_TEMPERATURE_INSTANCE",
+  "kind": "states",
+  "values": {
+    "0": "Device Sensor",
+    "1": "Onboard Water Sensor",
+    "2": "Optional Water Sensor"
+  }
+}

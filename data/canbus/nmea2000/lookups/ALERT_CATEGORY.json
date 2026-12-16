@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ALERT_CATEGORY",
+  "kind": "states",
+  "values": {
+    "0": "Navigational",
+    "1": "Technical"
+  }
+}

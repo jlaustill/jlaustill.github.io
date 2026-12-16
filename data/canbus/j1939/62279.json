@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62279,
+  "name": "Genset Real Power Control",
+  "acronym": "GRPC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21272,
+      "name": "Real Power Active Setpoint Source"
+    },
+    {
+      "spn": 21273,
+      "name": "Real Power Ramp Rate Source"
+    },
+    {
+      "spn": 21274,
+      "name": "Real Power Setpoint Percentage"
+    },
+    {
+      "spn": 21275,
+      "name": "Real Power Increase Ramp Rate Setpoint"
+    },
+    {
+      "spn": 21276,
+      "name": "Real Power Decrease Ramp Rate Setpoint"
+    },
+    {
+      "spn": 22284,
+      "name": "Primary Real Power Active Setpoint Offset Source"
+    },
+    {
+      "spn": 22285,
+      "name": "Primary Real Power Offset Ramp Rate Source"
+    },
+    {
+      "spn": 23908,
+      "name": "Real Power Remote Input Compensation Status"
+    }
+  ]
+}

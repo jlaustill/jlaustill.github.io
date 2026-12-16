@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62326,
+  "name": "Hydrogen Storage System Information",
+  "acronym": "HSSI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23189,
+      "name": "Hydrogen Storage System Information CRC"
+    },
+    {
+      "spn": 23190,
+      "name": "Hydrogen Storage System Information Counter"
+    },
+    {
+      "spn": 23191,
+      "name": "Hydrogen Supply Active Status"
+    }
+  ]
+}

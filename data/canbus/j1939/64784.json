@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64784,
+  "name": "Aftertreatment 1 Intake Gas NOx Sensor correction data 2",
+  "acronym": "AT1IGC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5027,
+      "name": "Aftertreatment 1 Intake Gas NOx Sensor Correction of Pressure Lambda",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%/bar",
+      "min": 0,
+      "max": 125,
+      "description": "Pressure correction of the lambda signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    },
+    {
+      "spn": 5028,
+      "name": "Aftertreatment 1 Intake Gas NOx Sensor Correction of Pressure NOx",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%/bar",
+      "min": 0,
+      "max": 125,
+      "description": "Pressure correction of the NOx signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    },
+    {
+      "spn": 5029,
+      "name": "Aftertreatment 1 Intake Gas NOx Sensor NO2 Correction",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 125,
+      "description": "Correction for NO2 in the NOx signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    },
+    {
+      "spn": 5030,
+      "name": "Aftertreatment 1 Intake Gas NOx Sensor NH3 Correction",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 125,
+      "description": "Correction for NH3 in the NOx signal, used by the engine ECU to correct (recalculate) the sensor signal."
+    }
+  ]
+}

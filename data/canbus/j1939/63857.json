@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63857,
+  "name": "ER DC/DC Converter 4 Voltage Limit Settings",
+  "acronym": "ERDCDC4VLS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24245,
+      "name": "ER DC/DC 4 Primary Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 24246,
+      "name": "ER DC/DC 4 Primary Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 24247,
+      "name": "ER DC/DC 4 Secondary Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 24248,
+      "name": "ER DC/DC 4 Secondary Side Voltage Maximum Limit Setting"
+    }
+  ]
+}

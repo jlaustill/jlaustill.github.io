@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64690,
+  "name": "Switched Power Output Current",
+  "acronym": "SPOC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6112,
+      "name": "Switched Output #1 Current"
+    },
+    {
+      "spn": 6113,
+      "name": "Switched Output #2 Current"
+    },
+    {
+      "spn": 6114,
+      "name": "Switched Output #3 Current"
+    },
+    {
+      "spn": 6115,
+      "name": "Switched Output #4 Current"
+    },
+    {
+      "spn": 6116,
+      "name": "Switched Output #5 Current"
+    },
+    {
+      "spn": 6117,
+      "name": "Switched Output #6 Current"
+    },
+    {
+      "spn": 6118,
+      "name": "Switched Output #7 Current"
+    },
+    {
+      "spn": 6119,
+      "name": "Switched Output #8 Current"
+    },
+    {
+      "spn": 6120,
+      "name": "Switched Output #9 Current"
+    },
+    {
+      "spn": 6121,
+      "name": "Switched Output #10 Current"
+    },
+    {
+      "spn": 6122,
+      "name": "Switched Output #11 Current"
+    },
+    {
+      "spn": 6123,
+      "name": "Switched Output #12 Current"
+    },
+    {
+      "spn": 6124,
+      "name": "Switched Output #13 Current"
+    },
+    {
+      "spn": 6125,
+      "name": "Switched Output #14 Current"
+    },
+    {
+      "spn": 6126,
+      "name": "Switched Output #15 Current"
+    },
+    {
+      "spn": 6127,
+      "name": "Switched Output #16 Current"
+    },
+    {
+      "spn": 6128,
+      "name": "Switched Output #17 Current"
+    },
+    {
+      "spn": 6129,
+      "name": "Switched Output #18 Current"
+    },
+    {
+      "spn": 6130,
+      "name": "Switched Output #19 Current"
+    },
+    {
+      "spn": 6131,
+      "name": "Switched Output #20 Current"
+    },
+    {
+      "spn": 6132,
+      "name": "Switched Output #21 Current"
+    },
+    {
+      "spn": 6133,
+      "name": "Switched Output #22 Current"
+    },
+    {
+      "spn": 6134,
+      "name": "Switched Output #23 Current"
+    },
+    {
+      "spn": 6135,
+      "name": "Switched Output #24 Current"
+    },
+    {
+      "spn": 6136,
+      "name": "Switched Output #25 Current"
+    },
+    {
+      "spn": 6137,
+      "name": "Switched Output #26 Current"
+    },
+    {
+      "spn": 6138,
+      "name": "Switched Output #27 Current"
+    },
+    {
+      "spn": 6139,
+      "name": "Switched Output #28 Current"
+    },
+    {
+      "spn": 6140,
+      "name": "Switched Output #29 Current"
+    },
+    {
+      "spn": 6141,
+      "name": "Switched Output #30 Current"
+    },
+    {
+      "spn": 6142,
+      "name": "Switched Output #31 Current"
+    },
+    {
+      "spn": 6143,
+      "name": "Switched Output #32 Current"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64966,
+  "name": "Cold Start Aids",
+  "acronym": "CSA",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "As required",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 626,
+      "name": "Engine Start Enable Device 1",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "start enable OFF",
+        "1": "start enable ON",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "State (on or off) of start enable device 1, the primary starting aid. Starting aids are devices that help an engine start, for example intake heaters and ether."
+    },
+    {
+      "spn": 1804,
+      "name": "Engine Start Enable Device 2",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "start enable OFF",
+        "1": "start enable ON",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Whether start enable device 2 is on or off. Start enable devices assist an engine in starting, for example intake heaters, ether, or an alternate or secondary starting aid. Device 2 can be of the same type as Start Enable Device 1 (SPN 626) or a different type."
+    },
+    {
+      "spn": 2899,
+      "name": "Engine Start Enable Device 1 Configuration",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "no start enable device 1 installed",
+        "1": "glow plugs installed",
+        "2": "fuelled start installed",
+        "3": "ether injection installed",
+        "4": "electric intake air heater installed",
+        "5-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Start enable device installed for start enable device 1."
+    },
+    {
+      "spn": 2898,
+      "name": "Engine Start Enable Device 2 Configuration",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "no start enable device 2 installed",
+        "1": "glow plugs installed",
+        "2": "fuelled start installed",
+        "3": "ether injection installed",
+        "4": "electric intake air heater installed",
+        "5-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Start enable device installed for start enable device 2."
+    },
+    {
+      "spn": 5548,
+      "name": "Engine Cold Start Fuel Igniter Command",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Control command for the engine cold start fuel igniter, normalized to percent, where 0% is fully off and 100% is fully on."
+    },
+    {
+      "spn": 5549,
+      "name": "Engine Cold Start Fuel Igniter Relay Command",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Control command for the engine cold start fuel igniter relay. It controls the relay itself, not the igniter."
+    },
+    {
+      "spn": 5550,
+      "name": "Engine Cold Start Fuel Igniter Relay Feedback",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Feedback state of the engine cold start fuel igniter relay, showing the relay output status."
+    }
+  ]
+}

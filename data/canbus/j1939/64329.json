@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64329,
+  "name": "Motor/Generator 3 Inverter Isolation Integrity",
+  "acronym": "MG3II",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11882,
+      "name": "Motor/Generator 3 Inverter Isolation Integrity CRC"
+    },
+    {
+      "spn": 11883,
+      "name": "Motor/Generator 3 Inverter Isolation Integrity Counter"
+    },
+    {
+      "spn": 11884,
+      "name": "Motor/Generator 3 Inverter DC Side Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 11885,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 11886,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 11887,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 11888,
+      "name": "Motor/Generator 3 Inverter High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

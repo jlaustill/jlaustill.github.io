@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64193,
+  "name": "Motor/Generator 5 Lifetime Data",
+  "acronym": "MG5LD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13097,
+      "name": "Motor/Generator 5 Total Energy Consumed"
+    },
+    {
+      "spn": 13098,
+      "name": "Motor/Generator 5 Total Energy Generated"
+    },
+    {
+      "spn": 13099,
+      "name": "Motor/Generator 5 Total Charge Consumed"
+    },
+    {
+      "spn": 13100,
+      "name": "Motor/Generator 5 Total Charge Generated"
+    }
+  ]
+}

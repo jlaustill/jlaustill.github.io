@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64249,
+  "name": "Aftertreatment 1 SCR 2 NOx Mass and NH3 Storage",
+  "acronym": "ATNXMS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12754,
+      "name": "Aftertreatment 1 SCR 2 Inlet NOx Mass Flow"
+    },
+    {
+      "spn": 12755,
+      "name": "Aftertreatment 1 SCR 2 Outlet NOx Mass Flow"
+    },
+    {
+      "spn": 12756,
+      "name": "Aftertreatment 1 SCR 2 Modeled NH3 Storage Level"
+    },
+    {
+      "spn": 12757,
+      "name": "Aftertreatment 1 SCR 2 Target NH3 Storage Level"
+    }
+  ]
+}

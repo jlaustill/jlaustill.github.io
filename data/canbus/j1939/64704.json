@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64704,
+  "name": "Electronic Transmission Controller #11",
+  "acronym": "ETC11",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 4218,
+      "name": "Transmission Shift Rail 1 Position"
+    },
+    {
+      "spn": 4219,
+      "name": "Transmission Shift Rail 2 Position"
+    },
+    {
+      "spn": 4220,
+      "name": "Transmission Shift Rail 3 Position"
+    },
+    {
+      "spn": 5941,
+      "name": "Transmission Shift Rail 4 Position"
+    },
+    {
+      "spn": 5942,
+      "name": "Transmission Shift Rail 5 Position"
+    },
+    {
+      "spn": 5943,
+      "name": "Transmission Shift Rail 6 Position"
+    }
+  ]
+}

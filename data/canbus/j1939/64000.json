@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64000,
+  "name": "Fuel Cell System Coolant Information 1",
+  "acronym": "FCSCI1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23201,
+      "name": "Fuel Cell System Coolant Inlet Temperature Setpoint"
+    },
+    {
+      "spn": 23202,
+      "name": "Fuel Cell System Coolant Inlet Temperature"
+    },
+    {
+      "spn": 23203,
+      "name": "Fuel Cell Stack Coolant Inlet Temperature"
+    },
+    {
+      "spn": 23204,
+      "name": "Fuel Cell Stack Coolant Outlet Temperature"
+    }
+  ]
+}

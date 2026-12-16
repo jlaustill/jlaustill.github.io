@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64032,
+  "name": "EV Multi-Connection DC Charging Limits 2",
+  "acronym": "EVMCDCLIM2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22696,
+      "name": "EVMCDCLIM2 Extended ID"
+    },
+    {
+      "spn": 22697,
+      "name": "EV Multi-Connection Bulk State of Charge"
+    },
+    {
+      "spn": 22698,
+      "name": "EV Multi-Connection Full State of Charge"
+    },
+    {
+      "spn": 22699,
+      "name": "EV Multi-Connection Energy Capacity"
+    },
+    {
+      "spn": 22700,
+      "name": "EV Multi-Connection Energy Requested"
+    }
+  ]
+}

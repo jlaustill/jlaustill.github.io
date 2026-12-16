@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_ID_TYPE",
+  "kind": "states",
+  "values": {
+    "0": "Group",
+    "1": "File",
+    "2": "Encrypted group",
+    "3": "Encrypted file"
+  }
+}

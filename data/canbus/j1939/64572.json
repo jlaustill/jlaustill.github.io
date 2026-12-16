@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64572,
+  "name": "Engine End Bearing Temperature 2",
+  "acronym": "EEBT2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7051,
+      "name": "Engine End Bearing 9 Temperature"
+    },
+    {
+      "spn": 7052,
+      "name": "Engine End Bearing 10 Temperature"
+    },
+    {
+      "spn": 7053,
+      "name": "Engine End Bearing 11 Temperature"
+    },
+    {
+      "spn": 7054,
+      "name": "Engine End Bearing 12 Temperature"
+    },
+    {
+      "spn": 7055,
+      "name": "Engine End Bearing 13 Temperature"
+    },
+    {
+      "spn": 7056,
+      "name": "Engine End Bearing 14 Temperature"
+    },
+    {
+      "spn": 7057,
+      "name": "Engine End Bearing 15 Temperature"
+    },
+    {
+      "spn": 7058,
+      "name": "Engine End Bearing 16 Temperature"
+    }
+  ]
+}

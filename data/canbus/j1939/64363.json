@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64363,
+  "name": "High Voltage Bus Information",
+  "acronym": "HVBI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10298,
+      "name": "High Voltage DC Bus Availability"
+    },
+    {
+      "spn": 20802,
+      "name": "High Voltage Bus Driveline Availability"
+    },
+    {
+      "spn": 20803,
+      "name": "High Voltage Bus Auxiliaries Availability"
+    },
+    {
+      "spn": 20804,
+      "name": "High Voltage Bus ePTO Availability"
+    },
+    {
+      "spn": 20805,
+      "name": "High Voltage Bus On-Board Charger Availability"
+    },
+    {
+      "spn": 20806,
+      "name": "High Voltage Bus Off-Board Charger Availability"
+    }
+  ]
+}

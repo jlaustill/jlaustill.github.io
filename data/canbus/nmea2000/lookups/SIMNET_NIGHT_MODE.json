@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_NIGHT_MODE",
+  "kind": "states",
+  "values": {
+    "2": "Day",
+    "4": "Night"
+  }
+}

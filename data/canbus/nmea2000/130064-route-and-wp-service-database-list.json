@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130064,
+  "id": "routeAndWpServiceDatabaseList",
+  "name": "Route and WP Service - Database List",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Start Database ID",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "nItems",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Number of Databases Available",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Database ID",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Database Name",
+      "startBit": 64,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Database Timestamp",
+      "bitLength": 32,
+      "kind": "time",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 86401,
+      "description": "Seconds since midnight."
+    },
+    {
+      "name": "Database Datestamp",
+      "bitLength": 16,
+      "kind": "date",
+      "scale": 1,
+      "offset": 0,
+      "unit": "d",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "WP Position Resolution",
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "WP_POSITION_RESOLUTION"
+    },
+    {
+      "name": "Reserved",
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Number of Routes in Database",
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Number of WPs in Database",
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    },
+    {
+      "name": "Number of Bytes in Database",
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 4,
+      "size": 9,
+      "countField": 2
+    }
+  ]
+}

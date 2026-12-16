@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64060,
+  "name": "Engine Exhaust O2 Sensor  Information",
+  "acronym": "E02SI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22139,
+      "name": "Engine Exhaust O2 Sensor 1 Air/Fuel Equivalence Ratio"
+    },
+    {
+      "spn": 22140,
+      "name": "Engine Exhaust O2 Sensor 1 Voltage"
+    },
+    {
+      "spn": 22141,
+      "name": "Engine Exhaust O2 Sensor 2 Air/Fuel Equivalence Ratio"
+    },
+    {
+      "spn": 22142,
+      "name": "Engine Exhaust O2 Sensor 2 Voltage"
+    }
+  ]
+}

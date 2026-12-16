@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63871,
+  "name": "ER DC/DC Converter 3 Low Voltage",
+  "acronym": "ERDCDC3LV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24178,
+      "name": "ER DC/DC 3 Controller Input Ignition Voltage"
+    },
+    {
+      "spn": 24179,
+      "name": "ER DC/DC 3 Controller Input Unswitched SLI Voltage"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62118,
+  "name": "High Voltage Energy Storage Pack 16 Thermal Management System Status 1",
+  "acronym": "HVESP16TS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16079,
+      "name": "HVESP16 Thermal Management System SLI Input Power"
+    },
+    {
+      "spn": 16080,
+      "name": "HVESP16 Thermal Management System High-Voltage Input Power"
+    },
+    {
+      "spn": 16081,
+      "name": "HVESP16 Thermal Management System Compressor Speed"
+    },
+    {
+      "spn": 16082,
+      "name": "HVESP16 Thermal Management System Relative Humidty"
+    },
+    {
+      "spn": 16083,
+      "name": "HVESP16 Thermal Management System Heater Status"
+    },
+    {
+      "spn": 16084,
+      "name": "HVESP16 Thermal Management System HVIL Status"
+    },
+    {
+      "spn": 16085,
+      "name": "HVESP16 Thermal Management System Mode"
+    },
+    {
+      "spn": 16086,
+      "name": "HVESP16 Thermal Management System Coolant Level"
+    }
+  ]
+}

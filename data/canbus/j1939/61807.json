@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61807,
+  "name": "Engine Cylinder 3 Combustion Metrics",
+  "acronym": "EECM3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10023,
+      "name": "Engine Cylinder 3 Instantaneous Peak Combustion Pressure Timing"
+    },
+    {
+      "spn": 10024,
+      "name": "Engine Cylinder 3 Instantaneous Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 10025,
+      "name": "Engine Cylinder 3 Indicated Mean Effective Pressure Coefficient of Variance"
+    },
+    {
+      "spn": 1325,
+      "name": "Engine Cylinder 3 Misfire Rate"
+    },
+    {
+      "spn": 10741,
+      "name": "Engine Cylinder 3 Temperature"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 60672,
+  "name": "Network Message",
+  "acronym": "N.xx",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-31",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5592,
+      "name": "Network Message Control Byte"
+    },
+    {
+      "spn": 5593,
+      "name": "NIECU Port"
+    },
+    {
+      "spn": 5594,
+      "name": "To Port"
+    },
+    {
+      "spn": 5595,
+      "name": "From Port"
+    },
+    {
+      "spn": 5596,
+      "name": "Filter Mode"
+    },
+    {
+      "spn": 5597,
+      "name": "NIECU Parameter Number"
+    },
+    {
+      "spn": 5598,
+      "name": "NIECU Parameter Data"
+    },
+    {
+      "spn": 5599,
+      "name": "PGN (Network Message)"
+    },
+    {
+      "spn": 5600,
+      "name": "Source Address (Network Message)"
+    },
+    {
+      "spn": 5601,
+      "name": "NAME (Network Message)"
+    },
+    {
+      "spn": 5602,
+      "name": "Number of SA/NAME Pairs"
+    }
+  ]
+}

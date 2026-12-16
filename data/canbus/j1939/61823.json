@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61823,
+  "name": "Engine Cylinder 19 Combustion Metrics",
+  "acronym": "EECM19",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10071,
+      "name": "Engine Cylinder 19 Instantaneous Peak Combustion Pressure Timing"
+    },
+    {
+      "spn": 10072,
+      "name": "Engine Cylinder 19 Instantaneous Indicated Mean Effective Pressure"
+    },
+    {
+      "spn": 10073,
+      "name": "Engine Cylinder 19 Indicated Mean Effective Pressure Coefficient of Variance"
+    },
+    {
+      "spn": 1341,
+      "name": "Engine Cylinder 19 Misfire Rate"
+    },
+    {
+      "spn": 10757,
+      "name": "Engine Cylinder 19 Temperature"
+    }
+  ]
+}

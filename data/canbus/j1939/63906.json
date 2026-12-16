@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63906,
+  "name": "Alternate Fuel 6",
+  "acronym": "AF6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23963,
+      "name": "Engine Fuel 2 Injector Metering Rail 1 Pressure  (Extended Range)"
+    },
+    {
+      "spn": 23964,
+      "name": "Engine Fuel 2 Injector Metering Rail 2 Pressure  (Extended Range)"
+    },
+    {
+      "spn": 23965,
+      "name": "Engine Fuel 2 Desired Pump Motor Speed"
+    },
+    {
+      "spn": 23966,
+      "name": "Engine Fuel 2 Pump Motor Enable Command"
+    },
+    {
+      "spn": 23967,
+      "name": "Engine Fuel 2 Pump Bypass Valve Command"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65244,
+  "name": "Idle Operation",
+  "acronym": "IO",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": "variable",
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 236,
+      "name": "Engine Total Idle Fuel Used",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Accumulated fuel used during vehicle operation under idle conditions."
+    },
+    {
+      "spn": 235,
+      "name": "Engine Total Idle Hours",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Accumulated engine operating time under idle conditions."
+    }
+  ]
+}

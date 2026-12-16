@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64340,
+  "name": "High Voltage Energy Storage Pack 4 Configuration",
+  "acronym": "HVESP4CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11480,
+      "name": "HVESP4 Nominal Voltage"
+    },
+    {
+      "spn": 11481,
+      "name": "HVESP4 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 11482,
+      "name": "HVESP4 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 11483,
+      "name": "HVESP4 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 11484,
+      "name": "HVESP4 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 11485,
+      "name": "HVESP4 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 11486,
+      "name": "HVESP4 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 11487,
+      "name": "HVESP4 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 11488,
+      "name": "HVESP4 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15258,
+      "name": "HVESP4 Nominal Rated Capacity"
+    }
+  ]
+}

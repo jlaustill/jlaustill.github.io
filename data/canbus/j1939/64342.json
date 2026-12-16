@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64342,
+  "name": "High Voltage Energy Storage Pack 3 Configuration",
+  "acronym": "HVESP3CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11364,
+      "name": "HVESP3 Nominal Voltage"
+    },
+    {
+      "spn": 11365,
+      "name": "HVESP3 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 11366,
+      "name": "HVESP3 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 11367,
+      "name": "HVESP3 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 11368,
+      "name": "HVESP3 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 11369,
+      "name": "HVESP3 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 11370,
+      "name": "HVESP3 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 11371,
+      "name": "HVESP3 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 11372,
+      "name": "HVESP3 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15259,
+      "name": "HVESP3 Nominal Rated Capacity"
+    }
+  ]
+}

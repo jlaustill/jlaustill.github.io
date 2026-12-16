@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64590,
+  "name": "Aftertreatment 1 SCR Dosing System Information 3",
+  "acronym": "A1SCRDSI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6875,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser 1 Pressure"
+    },
+    {
+      "spn": 7459,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser 2 Absolute Pressure"
+    },
+    {
+      "spn": 7460,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser 2 Temperature"
+    },
+    {
+      "spn": 8152,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser 2 Pressure"
+    },
+    {
+      "spn": 20906,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser 1 Pressure (Extended Range)"
+    }
+  ]
+}

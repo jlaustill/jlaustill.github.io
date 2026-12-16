@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "RESIDUAL_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Autonomous",
+    "1": "Differential enhanced",
+    "2": "Estimated",
+    "3": "Simulator",
+    "4": "Manual"
+  }
+}

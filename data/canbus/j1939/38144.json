@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 38144,
+  "name": "Aftertreatment 2 Diesel Particulate Filter Soot Sensor Calibration",
+  "acronym": "AT2DPFSSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "lengthBytes": 8,
+  "rate": "On powerup and on request",
+  "layout": "known",
+  "note": "The source document gives a default priority of 8, which does not fit the 3-bit priority field (0 to 7).",
+  "signals": [
+    {
+      "spn": 5497,
+      "name": "Aftertreatment 2 Diesel Particulate Filter Soot Mean Calibration Offset",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Calibration offset for the soot mean of the aftertreatment 2 diesel particulate filter soot sensor."
+    },
+    {
+      "spn": 5498,
+      "name": "Aftertreatment 2 Diesel Particulate Filter Soot Standard Deviation Calibration Offset",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Calibration offset for the soot standard deviation of the aftertreatment 2 diesel particulate filter soot sensor."
+    }
+  ]
+}

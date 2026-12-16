@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64325,
+  "name": "Motor/Generator 3 Inverter Status 1",
+  "acronym": "MG3IS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11824,
+      "name": "Motor/Generator 3 Inverter Status 1 CRC"
+    },
+    {
+      "spn": 11825,
+      "name": "Motor/Generator 3 Inverter Status 1 Counter"
+    },
+    {
+      "spn": 11803,
+      "name": "Motor/Generator 3 Net Rotor Torque"
+    },
+    {
+      "spn": 11801,
+      "name": "Motor/Generator 3 Speed"
+    },
+    {
+      "spn": 11826,
+      "name": "Motor/Generator 3 Inverter DC Side Current"
+    },
+    {
+      "spn": 11804,
+      "name": "Motor/Generator 3 Inverter DC Side Voltage"
+    }
+  ]
+}

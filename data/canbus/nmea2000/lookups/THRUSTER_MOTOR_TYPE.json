@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "THRUSTER_MOTOR_TYPE",
+  "kind": "states",
+  "values": {
+    "0": "12VDC",
+    "1": "24VDC",
+    "2": "48VDC",
+    "3": "24VAC",
+    "4": "Hydraulic"
+  }
+}

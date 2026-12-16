@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 25600,
+  "name": "Engine Cylinder Pressure Timing Feedback",
+  "acronym": "ECPTF",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9845,
+      "name": "Configured Engine Cylinder Pressure Timing 1"
+    },
+    {
+      "spn": 9846,
+      "name": "Configured Engine Cylinder Pressure Timing 2"
+    },
+    {
+      "spn": 9847,
+      "name": "Configured Engine Cylinder Pressure Timing 3"
+    },
+    {
+      "spn": 9848,
+      "name": "Configured Engine Cylinder Pressure Timing 4"
+    }
+  ]
+}

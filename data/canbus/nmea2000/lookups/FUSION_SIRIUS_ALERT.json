@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_SIRIUS_ALERT",
+  "kind": "states",
+  "values": {
+    "255": "Unknown",
+    "1": "None",
+    "2": "Antenna",
+    "3": "NoSignal",
+    "4": "Subscription Update"
+  }
+}

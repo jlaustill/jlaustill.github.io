@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64374,
+  "name": "Personnel Detect Status",
+  "acronym": "PDS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10133,
+      "name": "Detection Location 1"
+    },
+    {
+      "spn": 10132,
+      "name": "Detection Zone 1"
+    },
+    {
+      "spn": 10134,
+      "name": "Zone Alarm Status 1"
+    },
+    {
+      "spn": 10136,
+      "name": "Detection Location 2"
+    },
+    {
+      "spn": 10135,
+      "name": "Detection Zone 2"
+    },
+    {
+      "spn": 10137,
+      "name": "Zone Alarm Status 2"
+    },
+    {
+      "spn": 10139,
+      "name": "Detection Location 3"
+    },
+    {
+      "spn": 10138,
+      "name": "Detection Zone 3"
+    },
+    {
+      "spn": 10140,
+      "name": "Zone Alarm Status 3"
+    },
+    {
+      "spn": 10141,
+      "name": "Personnel Detect Sequence Counter"
+    }
+  ]
+}

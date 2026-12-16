@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "PGN_LIST_FUNCTION",
+  "kind": "states",
+  "values": {
+    "0": "Transmit PGN list",
+    "1": "Receive PGN list"
+  }
+}

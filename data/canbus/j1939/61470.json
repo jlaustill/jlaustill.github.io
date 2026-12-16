@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61470,
+  "name": "Generator Control 2",
+  "acronym": "GC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3938,
+      "name": "Generator Governing Bias"
+    },
+    {
+      "spn": 8429,
+      "name": "Engine Self-Induced Derate Inhibit"
+    },
+    {
+      "spn": 8430,
+      "name": "Engine Load Setpoint Request"
+    }
+  ]
+}

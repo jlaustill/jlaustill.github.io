@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63989,
+  "name": "Engine Indicated Mean Effective Pressure Information 3",
+  "acronym": "EIMEPI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23334,
+      "name": "Engine Cylinder 17 Indicated Mean Effective Pressure Power Balance"
+    },
+    {
+      "spn": 23335,
+      "name": "Engine Cylinder 18 Indicated Mean Effective Pressure Power Balance"
+    },
+    {
+      "spn": 23336,
+      "name": "Engine Cylinder 19 Indicated Mean Effective Pressure Power Balance"
+    },
+    {
+      "spn": 23337,
+      "name": "Engine Cylinder 20 Indicated Mean Effective Pressure Power Balance"
+    },
+    {
+      "spn": 23338,
+      "name": "Engine Cylinder 21 Indicated Mean Effective Pressure Power Balance"
+    },
+    {
+      "spn": 23339,
+      "name": "Engine Cylinder 22 Indicated Mean Effective Pressure Power Balance"
+    },
+    {
+      "spn": 23340,
+      "name": "Engine Cylinder 23 Indicated Mean Effective Pressure Power Balance"
+    },
+    {
+      "spn": 23341,
+      "name": "Engine Cylinder 24 Indicated Mean Effective Pressure Power Balance"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129551,
+  "id": "gnssDifferentialCorrectionReceiverSignal",
+  "name": "GNSS Differential Correction Receiver Signal",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 20,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Channel",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Signal Strength",
+      "startBit": 16,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "dB",
+      "signed": true,
+      "min": -21474836.47,
+      "max": 21474836.44,
+      "description": "Signal strength in dB relative to 1 uV/m."
+    },
+    {
+      "name": "Signal SNR",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "dB",
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64
+    },
+    {
+      "name": "Frequency",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 10,
+      "offset": 0,
+      "unit": "Hz",
+      "signed": false,
+      "min": 0,
+      "max": 42949672920
+    },
+    {
+      "name": "Station Type",
+      "startBit": 96,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "GNS"
+    },
+    {
+      "name": "Reference Station ID",
+      "startBit": 100,
+      "bitLength": 12,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4092
+    },
+    {
+      "name": "Differential Signal Bit Rate",
+      "startBit": 112,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 29,
+      "lookup": "SERIAL_BIT_RATE"
+    },
+    {
+      "name": "Differential Signal Detection Mode",
+      "startBit": 117,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "SERIAL_DETECTION_MODE"
+    },
+    {
+      "name": "Used as Correction Source",
+      "startBit": 120,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "YES_NO"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 122,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Differential Source",
+      "startBit": 124,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "DIFFERENTIAL_SOURCE"
+    },
+    {
+      "name": "Time since Last Sat Differential Sync",
+      "startBit": 128,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 655.32,
+      "description": "Age of the differential corrections."
+    },
+    {
+      "name": "Satellite Service ID No.",
+      "startBit": 144,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64098,
+  "name": "Lighting Data 2",
+  "acronym": "LD2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20800,
+      "name": "Tractor Hazard Lights"
+    }
+  ]
+}

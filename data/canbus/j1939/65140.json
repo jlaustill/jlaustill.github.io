@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65140,
+  "name": "Modify Leveling System Control Set Point",
+  "acronym": "LSP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1575,
+      "name": "Modify Leveling System Set Point",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Controls and coordinates the set point of the leveling system. Operating range is -3200 to +3200 mm: negative values are below the current position, positive values are above it, and zero means no change. Special values: 0xFE01 stop modifying the set point, 0xFE03 raise the current set point by 5 mm, 0xFE11 lower the current set point by 5 mm, 0xFE13 search for laser or target, 0xFE15 go to the Park position, 0xFE17 go to the Bench position."
+    },
+    {
+      "spn": 1759,
+      "name": "Blade Height Set Point - High Resolution",
+      "startBit": 16,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": -209.7152,
+      "unit": "m",
+      "min": -209.7152,
+      "max": 211.3929215,
+      "note": "The source document says 100 mm/bit, but the stated range (-209.7152 to 211.3929215 m) only works with 100 nm/bit (0.0000001 m/bit).",
+      "description": "Laser-guided blade set point in high resolution, for more accurate control and unit conversion. Negative values are below grade, positive values are above grade, and zero is on grade."
+    }
+  ]
+}

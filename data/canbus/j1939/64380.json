@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64380,
+  "name": "Wake-Up and Sleep",
+  "acronym": "WAKE",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-81",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8623,
+      "name": "Control Bit Vector"
+    },
+    {
+      "spn": 8624,
+      "name": "Partial Networking Information"
+    }
+  ]
+}

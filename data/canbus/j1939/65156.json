@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65156,
+  "name": "Ignition Timing 3",
+  "acronym": "IT3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1421,
+      "name": "Engine Cylinder #9 Ignition Timing",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -200,
+      "unit": "deg",
+      "min": -200,
+      "max": 301.99,
+      "description": "Ignition timing of the cylinder."
+    },
+    {
+      "spn": 1422,
+      "name": "Engine Cylinder #10 Ignition Timing",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -200,
+      "unit": "deg",
+      "min": -200,
+      "max": 301.99,
+      "description": "Ignition timing of the cylinder."
+    },
+    {
+      "spn": 1423,
+      "name": "Engine Cylinder #11 Ignition Timing",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -200,
+      "unit": "deg",
+      "min": -200,
+      "max": 301.99,
+      "description": "Ignition timing of the cylinder."
+    },
+    {
+      "spn": 1424,
+      "name": "Engine Cylinder #12 Ignition Timing",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -200,
+      "unit": "deg",
+      "min": -200,
+      "max": 301.99,
+      "description": "Ignition timing of the cylinder."
+    }
+  ]
+}

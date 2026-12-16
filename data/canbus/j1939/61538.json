@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61538,
+  "name": "Electronic Transmission Controller #12",
+  "acronym": "ETC12",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6583,
+      "name": "Transmission Hydrostatic Loop 1 Pressure"
+    },
+    {
+      "spn": 6584,
+      "name": "Transmission Hydrostatic Loop 2 Pressure"
+    },
+    {
+      "spn": 6585,
+      "name": "Transmission Directional Output Shaft Speed"
+    },
+    {
+      "spn": 160,
+      "name": "Transmission Intermediate Shaft Speed",
+      "description": "Rotational speed of the first intermediate shaft of the transmission."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64696,
+  "name": "Aftertreatment 2 Service 2",
+  "acronym": "AT2S2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5979,
+      "name": "Aftertreatment 2 Diesel Particulate Filter Time to Next Active Regeneration"
+    },
+    {
+      "spn": 6948,
+      "name": "Aftertreatment 2 SCR System Time Since Last System Cleaning Event"
+    }
+  ]
+}

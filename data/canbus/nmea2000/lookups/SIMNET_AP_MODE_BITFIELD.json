@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_AP_MODE_BITFIELD",
+  "kind": "flags",
+  "values": {
+    "3": "Standby",
+    "4": "Heading",
+    "6": "Nav",
+    "8": "No Drift",
+    "10": "Wind"
+  }
+}

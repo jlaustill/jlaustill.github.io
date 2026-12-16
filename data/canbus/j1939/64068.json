@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64068,
+  "name": "Engine Speed/Load Factor Information 2",
+  "acronym": "LF2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21166,
+      "name": "Trip Average Load Factor"
+    },
+    {
+      "spn": 21167,
+      "name": "Total Average Load Factor"
+    }
+  ]
+}

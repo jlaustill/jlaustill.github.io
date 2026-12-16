@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61571,
+  "name": "Power Converter 2 Isolation Integrity",
+  "acronym": "PC2II",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20633,
+      "name": "Power Converter 2 Isolation Integrity CRC"
+    },
+    {
+      "spn": 20634,
+      "name": "Power Converter 2 Isolation Integrity Counter"
+    },
+    {
+      "spn": 20635,
+      "name": "Power Converter 2 DC Energy Source 1 Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 20636,
+      "name": "Power Converter 2 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 20637,
+      "name": "Power Converter 2 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 20638,
+      "name": "Power Converter 2 High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 20639,
+      "name": "Power Converter 2 High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

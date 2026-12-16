@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61450,
+  "name": "Engine Gas Flow Rate",
+  "acronym": "EGF1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2659,
+      "name": "Engine Exhaust Gas Recirculation 1 (EGR1) Mass Flow Rate",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "kg/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Flow rate of gas through the EGR system, which is the flow of exhaust gas recirculated into the combustion air."
+    },
+    {
+      "spn": 132,
+      "name": "Engine Intake Air Mass Flow Rate",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "kg/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Mass flow rate of fresh air entering the engine air intake, measured before any EGR mixer. It is the flow of fresh air that reaches the engine cylinders to support combustion."
+    },
+    {
+      "spn": 5257,
+      "name": "Engine Exhaust Gas Recirculation 2 (EGR2) Mass Flow Rate",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "kg/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Gas flow rate through the second EGR system (the 2nd EGR system), being the exhaust gas it recirculates into the combustion air."
+    }
+  ]
+}

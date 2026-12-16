@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 14848,
+  "name": "Battery Charger 1 Command 1",
+  "acronym": "BCH1C1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22679,
+      "name": "Charger Command CRC"
+    },
+    {
+      "spn": 22680,
+      "name": "Charger Command Sequence Counter"
+    },
+    {
+      "spn": 22681,
+      "name": "Charger Command Target Voltage"
+    },
+    {
+      "spn": 22682,
+      "name": "Charger Command Target Current"
+    }
+  ]
+}

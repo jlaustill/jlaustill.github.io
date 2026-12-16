@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SEATALK_ALARM_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Alarm condition not met",
+    "1": "Alarm condition met and not silenced",
+    "2": "Alarm condition met and silenced"
+  }
+}

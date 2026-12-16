@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61729,
+  "name": "DC/DC Converter 3 Status 2",
+  "acronym": "DCDC3S2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8973,
+      "name": "DC/DC 3 Low Side Power"
+    },
+    {
+      "spn": 8974,
+      "name": "DC/DC 3 High Side Power"
+    },
+    {
+      "spn": 9589,
+      "name": "DC/DC 3 High Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

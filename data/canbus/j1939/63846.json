@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63846,
+  "name": "Maintenance Information 2",
+  "acronym": "MI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24683,
+      "name": "Engine Spark Plugs Life Remaining"
+    }
+  ]
+}

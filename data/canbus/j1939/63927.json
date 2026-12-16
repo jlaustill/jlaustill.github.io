@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63927,
+  "name": "Well Stimulation Pump System 4",
+  "acronym": "WSP4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23858,
+      "name": "Well Stimulation Pump Oil Pressure"
+    },
+    {
+      "spn": 23859,
+      "name": "Well Stimulation Pump Outlet Oil Pressure"
+    },
+    {
+      "spn": 23860,
+      "name": "Well Stimulation Pump Outlet Oil Temperature"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64724,
+  "name": "XCP Get Slave ID",
+  "acronym": "XCP_ID",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "CAN Calibration Protocol",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

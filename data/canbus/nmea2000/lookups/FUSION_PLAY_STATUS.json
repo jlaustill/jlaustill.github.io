@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_PLAY_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Invalid",
+    "1": "Playing",
+    "2": "Paused",
+    "3": "Stopped",
+    "4": "Skip Forward",
+    "5": "Skip Rewind"
+  }
+}

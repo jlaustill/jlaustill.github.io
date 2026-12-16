@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61710,
+  "name": "Dump Truck Body Information",
+  "acronym": "DTBI1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8312,
+      "name": "Dump Body Roll Angle"
+    },
+    {
+      "spn": 8313,
+      "name": "Dump Body Raise Angle"
+    },
+    {
+      "spn": 8314,
+      "name": "Dump Body Raise Position Relative to Recommended Maximum"
+    },
+    {
+      "spn": 8315,
+      "name": "Dump Body Ejector Blade Position"
+    }
+  ]
+}

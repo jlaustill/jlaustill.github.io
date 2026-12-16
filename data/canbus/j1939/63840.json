@@ -1,0 +1,634 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63840,
+  "name": "OBFCM Fuel 2 Static Data",
+  "acronym": "OBFCMF2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24919,
+      "name": "OBFCM Fuel 2 Bin 55"
+    },
+    {
+      "spn": 24920,
+      "name": "OBFCM Fuel 2 Bin 56"
+    },
+    {
+      "spn": 24921,
+      "name": "OBFCM Fuel 2 Bin 57"
+    },
+    {
+      "spn": 24922,
+      "name": "OBFCM Fuel 2 Bin 58"
+    },
+    {
+      "spn": 24923,
+      "name": "OBFCM Fuel 2 Bin 59"
+    },
+    {
+      "spn": 24924,
+      "name": "OBFCM Fuel 2 Bin 60"
+    },
+    {
+      "spn": 24925,
+      "name": "OBFCM Fuel 2 Bin 61"
+    },
+    {
+      "spn": 24926,
+      "name": "OBFCM Fuel 2 Bin 62"
+    },
+    {
+      "spn": 24927,
+      "name": "OBFCM Fuel 2 Bin 63"
+    },
+    {
+      "spn": 24928,
+      "name": "OBFCM Fuel 2 Bin 64"
+    },
+    {
+      "spn": 24929,
+      "name": "OBFCM Fuel 2 Bin 65"
+    },
+    {
+      "spn": 24930,
+      "name": "OBFCM Fuel 2 Bin 66"
+    },
+    {
+      "spn": 24931,
+      "name": "OBFCM Fuel 2 Bin 67"
+    },
+    {
+      "spn": 24932,
+      "name": "OBFCM Fuel 2 Bin 68"
+    },
+    {
+      "spn": 24933,
+      "name": "OBFCM Fuel 2 Bin 69"
+    },
+    {
+      "spn": 24934,
+      "name": "OBFCM Fuel 2 Bin 70"
+    },
+    {
+      "spn": 24935,
+      "name": "OBFCM Fuel 2 Bin 71"
+    },
+    {
+      "spn": 24936,
+      "name": "OBFCM Fuel 2 Bin 72"
+    },
+    {
+      "spn": 24937,
+      "name": "OBFCM Fuel 2 Bin 73"
+    },
+    {
+      "spn": 24938,
+      "name": "OBFCM Fuel 2 Bin 74"
+    },
+    {
+      "spn": 24939,
+      "name": "OBFCM Fuel 2 Bin 75"
+    },
+    {
+      "spn": 24940,
+      "name": "OBFCM Fuel 2 Bin 76"
+    },
+    {
+      "spn": 24941,
+      "name": "OBFCM Fuel 2 Bin 77"
+    },
+    {
+      "spn": 24942,
+      "name": "OBFCM Fuel 2 Bin 78"
+    },
+    {
+      "spn": 24943,
+      "name": "OBFCM Fuel 2 Bin 79"
+    },
+    {
+      "spn": 24944,
+      "name": "OBFCM Fuel 2 Bin 80"
+    },
+    {
+      "spn": 24945,
+      "name": "OBFCM Fuel 2 Bin 81"
+    },
+    {
+      "spn": 24946,
+      "name": "OBFCM Fuel 2 Bin 82"
+    },
+    {
+      "spn": 24947,
+      "name": "OBFCM Fuel 2 Bin 83"
+    },
+    {
+      "spn": 24948,
+      "name": "OBFCM Fuel 2 Bin 84"
+    },
+    {
+      "spn": 24949,
+      "name": "OBFCM Fuel 2 Bin 85"
+    },
+    {
+      "spn": 24950,
+      "name": "OBFCM Fuel 2 Bin 86"
+    },
+    {
+      "spn": 24951,
+      "name": "OBFCM Fuel 2 Bin 87"
+    },
+    {
+      "spn": 24952,
+      "name": "OBFCM Fuel 2 Bin 88"
+    },
+    {
+      "spn": 24953,
+      "name": "OBFCM Fuel 2 Bin 89"
+    },
+    {
+      "spn": 24954,
+      "name": "OBFCM Fuel 2 Bin 90"
+    },
+    {
+      "spn": 24955,
+      "name": "OBFCM Fuel 2 Bin 91"
+    },
+    {
+      "spn": 24956,
+      "name": "OBFCM Fuel 2 Bin 92"
+    },
+    {
+      "spn": 24957,
+      "name": "OBFCM Fuel 2 Bin 93"
+    },
+    {
+      "spn": 24958,
+      "name": "OBFCM Fuel 2 Bin 94"
+    },
+    {
+      "spn": 24959,
+      "name": "OBFCM Fuel 2 Bin 95"
+    },
+    {
+      "spn": 24960,
+      "name": "OBFCM Fuel 2 Bin 96"
+    },
+    {
+      "spn": 24961,
+      "name": "OBFCM Fuel 2 Bin 97"
+    },
+    {
+      "spn": 24962,
+      "name": "OBFCM Fuel 2 Bin 98"
+    },
+    {
+      "spn": 24963,
+      "name": "OBFCM Fuel 2 Bin 99"
+    },
+    {
+      "spn": 24964,
+      "name": "OBFCM Fuel 2 Bin 100"
+    },
+    {
+      "spn": 24965,
+      "name": "OBFCM Fuel 2 Bin 101"
+    },
+    {
+      "spn": 24966,
+      "name": "OBFCM Fuel 2 Bin 102"
+    },
+    {
+      "spn": 24967,
+      "name": "OBFCM Fuel 2 Bin 103"
+    },
+    {
+      "spn": 24968,
+      "name": "OBFCM Fuel 2 Bin 104"
+    },
+    {
+      "spn": 24969,
+      "name": "OBFCM Fuel 2 Bin 105"
+    },
+    {
+      "spn": 24970,
+      "name": "OBFCM Fuel 2 Bin 106"
+    },
+    {
+      "spn": 24971,
+      "name": "OBFCM Fuel 2 Bin 107"
+    },
+    {
+      "spn": 24972,
+      "name": "OBFCM Fuel 2 Bin 108"
+    },
+    {
+      "spn": 24973,
+      "name": "OBFCM Fuel 2 Bin 109"
+    },
+    {
+      "spn": 24974,
+      "name": "OBFCM Fuel 2 Bin 110"
+    },
+    {
+      "spn": 24975,
+      "name": "OBFCM Fuel 2 Bin 111"
+    },
+    {
+      "spn": 24976,
+      "name": "OBFCM Fuel 2 Bin 112"
+    },
+    {
+      "spn": 24977,
+      "name": "OBFCM Fuel 2 Bin 113"
+    },
+    {
+      "spn": 24978,
+      "name": "OBFCM Fuel 2 Bin 114"
+    },
+    {
+      "spn": 24979,
+      "name": "OBFCM Fuel 2 Bin 115"
+    },
+    {
+      "spn": 24980,
+      "name": "OBFCM Fuel 2 Bin 116"
+    },
+    {
+      "spn": 24981,
+      "name": "OBFCM Fuel 2 Bin 117"
+    },
+    {
+      "spn": 24982,
+      "name": "OBFCM Fuel 2 Bin 118"
+    },
+    {
+      "spn": 24983,
+      "name": "OBFCM Fuel 2 Bin 119"
+    },
+    {
+      "spn": 24984,
+      "name": "OBFCM Fuel 2 Bin 120"
+    },
+    {
+      "spn": 24985,
+      "name": "OBFCM Fuel 2 Bin 121"
+    },
+    {
+      "spn": 24986,
+      "name": "OBFCM Fuel 2 Bin 122"
+    },
+    {
+      "spn": 24987,
+      "name": "OBFCM Fuel 2 Bin 123"
+    },
+    {
+      "spn": 24988,
+      "name": "OBFCM Fuel 2 Bin 124"
+    },
+    {
+      "spn": 24989,
+      "name": "OBFCM Fuel 2 Bin 125"
+    },
+    {
+      "spn": 24990,
+      "name": "OBFCM Fuel 2 Bin 126"
+    },
+    {
+      "spn": 24991,
+      "name": "OBFCM Fuel 2 Bin 127"
+    },
+    {
+      "spn": 24992,
+      "name": "OBFCM Fuel 2 Bin 128"
+    },
+    {
+      "spn": 24993,
+      "name": "OBFCM Fuel 2 Bin 129"
+    },
+    {
+      "spn": 24994,
+      "name": "OBFCM Fuel 2 Bin 130"
+    },
+    {
+      "spn": 24995,
+      "name": "OBFCM Fuel 2 Bin 131"
+    },
+    {
+      "spn": 24996,
+      "name": "OBFCM Fuel 2 Bin 132"
+    },
+    {
+      "spn": 24997,
+      "name": "OBFCM Fuel 2 Bin 133"
+    },
+    {
+      "spn": 24998,
+      "name": "OBFCM Fuel 2 Bin 134"
+    },
+    {
+      "spn": 24999,
+      "name": "OBFCM Fuel 2 Bin 135"
+    },
+    {
+      "spn": 25000,
+      "name": "OBFCM Fuel 2 Bin 136"
+    },
+    {
+      "spn": 25001,
+      "name": "OBFCM Fuel 2 Bin 137"
+    },
+    {
+      "spn": 25002,
+      "name": "OBFCM Fuel 2 Bin 138"
+    },
+    {
+      "spn": 25003,
+      "name": "OBFCM Fuel 2 Bin 139"
+    },
+    {
+      "spn": 25004,
+      "name": "OBFCM Fuel 2 Bin 140"
+    },
+    {
+      "spn": 25005,
+      "name": "OBFCM Fuel 2 Bin 141"
+    },
+    {
+      "spn": 25006,
+      "name": "OBFCM Fuel 2 Bin 142"
+    },
+    {
+      "spn": 25007,
+      "name": "OBFCM Fuel 2 Bin 143"
+    },
+    {
+      "spn": 25008,
+      "name": "OBFCM Fuel 2 Bin 144"
+    },
+    {
+      "spn": 25009,
+      "name": "OBFCM Fuel 2 Bin 145"
+    },
+    {
+      "spn": 25010,
+      "name": "OBFCM Fuel 2 Bin 146"
+    },
+    {
+      "spn": 25011,
+      "name": "OBFCM Fuel 2 Bin 147"
+    },
+    {
+      "spn": 25012,
+      "name": "OBFCM Fuel 2 Bin 148"
+    },
+    {
+      "spn": 25013,
+      "name": "OBFCM Fuel 2 Bin 149"
+    },
+    {
+      "spn": 25014,
+      "name": "OBFCM Fuel 2 Bin 150"
+    },
+    {
+      "spn": 25015,
+      "name": "OBFCM Fuel 2 Bin 151"
+    },
+    {
+      "spn": 25016,
+      "name": "OBFCM Fuel 2 Bin 152"
+    },
+    {
+      "spn": 25017,
+      "name": "OBFCM Fuel 2 Bin 153"
+    },
+    {
+      "spn": 25018,
+      "name": "OBFCM Fuel 2 Bin 154"
+    },
+    {
+      "spn": 25019,
+      "name": "OBFCM Fuel 2 Bin 155"
+    },
+    {
+      "spn": 24865,
+      "name": "OBFCM Fuel 2 Bin 1"
+    },
+    {
+      "spn": 24866,
+      "name": "OBFCM Fuel 2 Bin 2"
+    },
+    {
+      "spn": 24867,
+      "name": "OBFCM Fuel 2 Bin 3"
+    },
+    {
+      "spn": 24868,
+      "name": "OBFCM Fuel 2 Bin 4"
+    },
+    {
+      "spn": 24869,
+      "name": "OBFCM Fuel 2 Bin 5"
+    },
+    {
+      "spn": 24870,
+      "name": "OBFCM Fuel 2 Bin 6"
+    },
+    {
+      "spn": 24871,
+      "name": "OBFCM Fuel 2 Bin 7"
+    },
+    {
+      "spn": 24872,
+      "name": "OBFCM Fuel 2 Bin 8"
+    },
+    {
+      "spn": 24873,
+      "name": "OBFCM Fuel 2 Bin 9"
+    },
+    {
+      "spn": 24874,
+      "name": "OBFCM Fuel 2 Bin 10"
+    },
+    {
+      "spn": 24875,
+      "name": "OBFCM Fuel 2 Bin 11"
+    },
+    {
+      "spn": 24876,
+      "name": "OBFCM Fuel 2 Bin 12"
+    },
+    {
+      "spn": 24877,
+      "name": "OBFCM Fuel 2 Bin 13"
+    },
+    {
+      "spn": 24878,
+      "name": "OBFCM Fuel 2 Bin 14"
+    },
+    {
+      "spn": 24879,
+      "name": "OBFCM Fuel 2 Bin 15"
+    },
+    {
+      "spn": 24880,
+      "name": "OBFCM Fuel 2 Bin 16"
+    },
+    {
+      "spn": 24881,
+      "name": "OBFCM Fuel 2 Bin 17"
+    },
+    {
+      "spn": 24882,
+      "name": "OBFCM Fuel 2 Bin 18"
+    },
+    {
+      "spn": 24883,
+      "name": "OBFCM Fuel 2 Bin 19"
+    },
+    {
+      "spn": 24884,
+      "name": "OBFCM Fuel 2 Bin 20"
+    },
+    {
+      "spn": 24885,
+      "name": "OBFCM Fuel 2 Bin 21"
+    },
+    {
+      "spn": 24886,
+      "name": "OBFCM Fuel 2 Bin 22"
+    },
+    {
+      "spn": 24887,
+      "name": "OBFCM Fuel 2 Bin 23"
+    },
+    {
+      "spn": 24888,
+      "name": "OBFCM Fuel 2 Bin 24"
+    },
+    {
+      "spn": 24889,
+      "name": "OBFCM Fuel 2 Bin 25"
+    },
+    {
+      "spn": 24890,
+      "name": "OBFCM Fuel 2 Bin 26"
+    },
+    {
+      "spn": 24891,
+      "name": "OBFCM Fuel 2 Bin 27"
+    },
+    {
+      "spn": 24892,
+      "name": "OBFCM Fuel 2 Bin 28"
+    },
+    {
+      "spn": 24893,
+      "name": "OBFCM Fuel 2 Bin 29"
+    },
+    {
+      "spn": 24894,
+      "name": "OBFCM Fuel 2 Bin 30"
+    },
+    {
+      "spn": 24895,
+      "name": "OBFCM Fuel 2 Bin 31"
+    },
+    {
+      "spn": 24896,
+      "name": "OBFCM Fuel 2 Bin 32"
+    },
+    {
+      "spn": 24897,
+      "name": "OBFCM Fuel 2 Bin 33"
+    },
+    {
+      "spn": 24898,
+      "name": "OBFCM Fuel 2 Bin 34"
+    },
+    {
+      "spn": 24899,
+      "name": "OBFCM Fuel 2 Bin 35"
+    },
+    {
+      "spn": 24900,
+      "name": "OBFCM Fuel 2 Bin 36"
+    },
+    {
+      "spn": 24901,
+      "name": "OBFCM Fuel 2 Bin 37"
+    },
+    {
+      "spn": 24902,
+      "name": "OBFCM Fuel 2 Bin 38"
+    },
+    {
+      "spn": 24903,
+      "name": "OBFCM Fuel 2 Bin 39"
+    },
+    {
+      "spn": 24904,
+      "name": "OBFCM Fuel 2 Bin 40"
+    },
+    {
+      "spn": 24905,
+      "name": "OBFCM Fuel 2 Bin 41"
+    },
+    {
+      "spn": 24906,
+      "name": "OBFCM Fuel 2 Bin 42"
+    },
+    {
+      "spn": 24907,
+      "name": "OBFCM Fuel 2 Bin 43"
+    },
+    {
+      "spn": 24908,
+      "name": "OBFCM Fuel 2 Bin 44"
+    },
+    {
+      "spn": 24909,
+      "name": "OBFCM Fuel 2 Bin 45"
+    },
+    {
+      "spn": 24910,
+      "name": "OBFCM Fuel 2 Bin 46"
+    },
+    {
+      "spn": 24911,
+      "name": "OBFCM Fuel 2 Bin 47"
+    },
+    {
+      "spn": 24912,
+      "name": "OBFCM Fuel 2 Bin 48"
+    },
+    {
+      "spn": 24913,
+      "name": "OBFCM Fuel 2 Bin 49"
+    },
+    {
+      "spn": 24914,
+      "name": "OBFCM Fuel 2 Bin 50"
+    },
+    {
+      "spn": 24915,
+      "name": "OBFCM Fuel 2 Bin 51"
+    },
+    {
+      "spn": 24916,
+      "name": "OBFCM Fuel 2 Bin 52"
+    },
+    {
+      "spn": 24917,
+      "name": "OBFCM Fuel 2 Bin 53"
+    },
+    {
+      "spn": 24918,
+      "name": "OBFCM Fuel 2 Bin 54"
+    }
+  ]
+}

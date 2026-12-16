@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61508,
+  "name": "Engine Cylinder 11 Combustion Information",
+  "acronym": "ECCI11",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6436,
+      "name": "Engine Cylinder 11 Heat Release"
+    },
+    {
+      "spn": 6437,
+      "name": "Engine Cylinder 11 Peak Pressure"
+    },
+    {
+      "spn": 6438,
+      "name": "Engine Cylinder 11 Synchronous Knock Level"
+    },
+    {
+      "spn": 6439,
+      "name": "Engine Cylinder 11 Pressure Sensor Preliminary FMI"
+    },
+    {
+      "spn": 7619,
+      "name": "Engine Cylinder 11 Low Frequency Knock Level"
+    },
+    {
+      "spn": 7639,
+      "name": "Engine Cylinder 11 Maximum Pressure Increase Rate"
+    }
+  ]
+}

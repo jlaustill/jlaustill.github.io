@@ -1,0 +1,122 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65095,
+  "name": "Maintain Power",
+  "acronym": "MP",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1868,
+      "name": "Maintain Acuator Power",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No further requirement for PWR",
+        "1": "Requirement for 2 s more for PWR",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Request to the tractor ECU to keep PWR power on for the next 2 s."
+    },
+    {
+      "spn": 1867,
+      "name": "Maintain ECU Power",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No further requirement for ECU_PWR",
+        "1": "Requirement for 2 s more of ECU_PWR",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Request to the tractor ECU to keep ECU_PWR power on for the next 2 s."
+    },
+    {
+      "spn": 7447,
+      "name": "Implement in-work state",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Implement is not in work state",
+        "1": "Implement is in work state",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "Signals that an implement is coupled to a tractor or power unit and currently in the work state."
+    },
+    {
+      "spn": 1871,
+      "name": "Implement ready-to-work state",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Implement is not ready for field work",
+        "1": "Implement is ready for field work",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "Signals that an implement is coupled to a tractor or power unit and ready to work."
+    },
+    {
+      "spn": 1870,
+      "name": "Implement Park state",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Implement may not be disconnected",
+        "1": "Implement may be disconnected",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "Indicates the implement state in which the implement may be disconnected from a tractor or power unit."
+    },
+    {
+      "spn": 1869,
+      "name": "Implement Transport state",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Implement may not be transported",
+        "1": "Implement may be transported",
+        "2": "Error indication",
+        "3": "Not available"
+      },
+      "description": "Transport state of an implement coupled to a tractor or power unit."
+    }
+  ]
+}

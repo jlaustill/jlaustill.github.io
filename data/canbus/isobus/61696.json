@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61696,
+  "name": "Secondary or Front Hitch Roll and Pitch command",
+  "acronym": "SHRPC",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 7796,
+      "name": "Front hitch roll command",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.002,
+      "offset": -64,
+      "unit": "deg",
+      "min": -64,
+      "max": 64.51,
+      "description": "Roll angle command for the front three-point hitch, in degrees, where 0 means level with the rear axle of the tractor. Seen facing the direction of travel, anticlockwise rotation is negative and clockwise rotation is positive."
+    },
+    {
+      "spn": 7797,
+      "name": "Front hitch roll sensitivity command",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Command for the sensitivity of the front hitch roll control, as a percentage of maximum gain. 0 % is minimal gain in the control loop and 100 % is maximum gain. Values near 0 may produce no reaction from the control loop."
+    },
+    {
+      "spn": 7798,
+      "name": "Front hitch pitch command",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.002,
+      "offset": -64,
+      "unit": "deg",
+      "min": -64,
+      "max": 64.51,
+      "description": "Command for the pitch angle of the front three-point hitch, in degrees from vertical alignment of the upper and lower attachment points. Anti-clockwise, viewed from the left side of the tractor, is positive."
+    },
+    {
+      "spn": 7799,
+      "name": "Front hitch pitch sensitivity command",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Command for the sensitivity of the front hitch pitch control, as a percentage of maximum gain. 0 % is minimal gain in the control loop and 100 % is maximum gain. Values near 0 may produce no reaction from the control loop."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 128776,
+  "id": "windlassControlStatus",
+  "name": "Windlass Control Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Windlass ID",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Windlass Direction Control",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "WINDLASS_DIRECTION"
+    },
+    {
+      "name": "Anchor Docking Control",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Speed Control Type",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "SPEED_TYPE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Speed Control",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "0 = off. Single speed: 1 to 100 = on. Dual speed: 1 to 49 = slow, 50 to 100 = fast. Proportional: 10 to 100."
+    },
+    {
+      "name": "Power Enable",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Mechanical Lock",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Deck and Anchor Wash",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Anchor Light",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Command Timeout",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "duration",
+      "scale": 0.005,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 1.26,
+      "description": "When the timeout elapses, the thruster stops operating and returns to static mode."
+    },
+    {
+      "name": "Windlass Control Events",
+      "startBit": 48,
+      "bitLength": 4,
+      "kind": "flags",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "lookup": "WINDLASS_CONTROL"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 52,
+      "bitLength": 12,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

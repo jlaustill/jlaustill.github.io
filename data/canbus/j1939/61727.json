@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61727,
+  "name": "DC/DC Converter 3 Voltage and Current",
+  "acronym": "DCDC3VC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8966,
+      "name": "DC/DC 3 Low Side Voltage"
+    },
+    {
+      "spn": 8967,
+      "name": "DC/DC 3 Low Side Current"
+    },
+    {
+      "spn": 8968,
+      "name": "DC/DC 3 High Side Voltage"
+    },
+    {
+      "spn": 8969,
+      "name": "DC/DC 3 High Side Current"
+    }
+  ]
+}

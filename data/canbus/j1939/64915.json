@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64915,
+  "name": "Generator Control 1",
+  "acronym": "GC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3542,
+      "name": "Requested Engine Control Mode"
+    },
+    {
+      "spn": 3567,
+      "name": "Generator Control Not In Automatic Start State"
+    },
+    {
+      "spn": 3568,
+      "name": "Generator Not Ready to Automatically Parallel State"
+    },
+    {
+      "spn": 4078,
+      "name": "Generator Alternator Efficiency"
+    },
+    {
+      "spn": 4079,
+      "name": "Generator Governing Speed Command"
+    },
+    {
+      "spn": 4080,
+      "name": "Generator Frequency Selection"
+    },
+    {
+      "spn": 5567,
+      "name": "Engine Speed Governor Gain Adjust",
+      "description": "Adjusts several gains at the same time to give engine stability across a wider range of applications. -32128 is least responsive, 0 is normal, and +32127 is most responsive."
+    },
+    {
+      "spn": 5568,
+      "name": "Engine Speed Governor Droop",
+      "description": "Speed droop adjustment, in percent, relative to the rated speed setpoint. Engine speed droop = 100 times (engine speed at no load minus engine speed at full rated load), divided by engine speed at full rated load. Engine speed decreases as load is added, which allows inexpensive load sharing between multiple engines."
+    }
+  ]
+}

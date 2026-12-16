@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64714,
+  "name": "Engine Exhaust Gas Recirculation 2 Actuator",
+  "acronym": "EEGR2A",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5773,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 1 Preliminary FMI"
+    },
+    {
+      "spn": 5774,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 1 Temperature Status"
+    },
+    {
+      "spn": 5775,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 1 Temperature"
+    },
+    {
+      "spn": 5776,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 1 Desired Position"
+    },
+    {
+      "spn": 5777,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 2 Preliminary FMI"
+    },
+    {
+      "spn": 5778,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 2 Temperature Status"
+    },
+    {
+      "spn": 5779,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 2 Temperature"
+    },
+    {
+      "spn": 5780,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 2 Desired Position"
+    },
+    {
+      "spn": 5781,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 1 Operation Status"
+    },
+    {
+      "spn": 5782,
+      "name": "Engine Exhaust Gas Recirculation 2 Actuator 2 Operation Status"
+    }
+  ]
+}

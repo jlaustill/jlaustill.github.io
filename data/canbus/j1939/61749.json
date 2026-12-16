@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61749,
+  "name": "Engine Pre-Chamber Fuel Valve Duration Command 3",
+  "acronym": "EPCVDC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9599,
+      "name": "Engine Pre-Chamber Fuel Valve 9 Duration"
+    },
+    {
+      "spn": 9600,
+      "name": "Engine Pre-Chamber Fuel Valve 10 Duration"
+    },
+    {
+      "spn": 9601,
+      "name": "Engine Pre-Chamber Fuel Valve 11 Duration"
+    },
+    {
+      "spn": 9602,
+      "name": "Engine Pre-Chamber Fuel Valve 12 Duration"
+    }
+  ]
+}

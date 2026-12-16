@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63961,
+  "name": "Cab Illumination Data",
+  "acronym": "CID",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3976,
+      "name": "Cab Dome Light 1"
+    },
+    {
+      "spn": 3977,
+      "name": "Cab Dome Light 2"
+    }
+  ]
+}

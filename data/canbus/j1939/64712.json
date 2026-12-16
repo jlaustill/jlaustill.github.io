@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64712,
+  "name": "Electronic Engine Controller 13",
+  "acronym": "EEC13",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5794,
+      "name": "Feedback Engine Fueling State"
+    },
+    {
+      "spn": 5795,
+      "name": "Engine Fueling Inhibit Allowed"
+    },
+    {
+      "spn": 5866,
+      "name": "Engine Fueling Inhibit Prevented Reason"
+    },
+    {
+      "spn": 6307,
+      "name": "Source Address of Controlling Device for Fueling State"
+    },
+    {
+      "spn": 6791,
+      "name": "Engine Dual Fuel Mode"
+    },
+    {
+      "spn": 8145,
+      "name": "Engine Fueling Inhibit Prevented Reason Extension"
+    },
+    {
+      "spn": 6333,
+      "name": "Engine Gas Substitution Fuel Percentage"
+    },
+    {
+      "spn": 6896,
+      "name": "Engine Fueling Inhibit Request Count"
+    },
+    {
+      "spn": 6897,
+      "name": "Engine Fueling Desired Request Count"
+    },
+    {
+      "spn": 9174,
+      "name": "Engine Protection Derate Override Status"
+    },
+    {
+      "spn": 12857,
+      "name": "Remaining Engine Motoring Time"
+    },
+    {
+      "spn": 10297,
+      "name": "Engine Performance Bias Level"
+    },
+    {
+      "spn": 12858,
+      "name": "Minimum Engine Motoring Speed"
+    }
+  ]
+}

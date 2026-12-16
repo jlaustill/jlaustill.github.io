@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61935,
+  "name": "Motor/Generator 3 Inverter Status 2",
+  "acronym": "MG3IS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11874,
+      "name": "Motor/Generator 3 Inverter Status 2 CRC"
+    },
+    {
+      "spn": 11875,
+      "name": "Motor/Generator 3 Inverter Status 2 Counter"
+    },
+    {
+      "spn": 11876,
+      "name": "Motor/Generator 3 Available Maximum Torque"
+    },
+    {
+      "spn": 11877,
+      "name": "Motor/Generator 3 Available Minimum Torque"
+    }
+  ]
+}

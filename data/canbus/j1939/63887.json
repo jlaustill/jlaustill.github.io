@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63887,
+  "name": "ER DC/DC Converter 2 Operating Status",
+  "acronym": "ERDCDC2OS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24088,
+      "name": "ER DC/DC 2 Status CRC"
+    },
+    {
+      "spn": 24089,
+      "name": "ER DC/DC 2 Status Counter"
+    },
+    {
+      "spn": 24090,
+      "name": "ER DC/DC 2 Operational Status"
+    },
+    {
+      "spn": 24091,
+      "name": "ER DC/DC 2 HVIL Status"
+    },
+    {
+      "spn": 24092,
+      "name": "ER DC/DC 2 Loadshed Request"
+    },
+    {
+      "spn": 24093,
+      "name": "ER DC/DC 2 Power Limit due to Primary Side Current Minimum"
+    },
+    {
+      "spn": 24094,
+      "name": "ER DC/DC 2 Power Limit due to Primary Side Current Maximum"
+    },
+    {
+      "spn": 24095,
+      "name": "ER DC/DC 2 Power Limit due to Secondary Side Current Minimum"
+    },
+    {
+      "spn": 24096,
+      "name": "ER DC/DC 2 Power Limit due to Secondary Side Current Maximum"
+    },
+    {
+      "spn": 24097,
+      "name": "ER DC/DC 2 Power Limit due to Primary Side Voltage Minimum"
+    },
+    {
+      "spn": 24098,
+      "name": "ER DC/DC 2 Power Limit due to Primary Side Voltage Maximum"
+    },
+    {
+      "spn": 24099,
+      "name": "ER DC/DC 2 Power Limit due to Secondary Side Voltage Minimum"
+    },
+    {
+      "spn": 24100,
+      "name": "ER DC/DC 2 Power Limit due to Secondary Side Voltage Maximum"
+    },
+    {
+      "spn": 24101,
+      "name": "ER DC/DC 2 Power Limit due to Converter Temperature"
+    },
+    {
+      "spn": 24102,
+      "name": "ER DC/DC 2 Power Limit due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 24103,
+      "name": "ER DC/DC 2 Power Limit due to Power Electronics Temperature"
+    },
+    {
+      "spn": 24104,
+      "name": "ER DC/DC 2 Power Limit due to Undefined Reason"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64460,
+  "name": "Well Stimulation Pump Hours",
+  "acronym": "WSPH",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8882,
+      "name": "Well Stimulation Pump Maintenance Interval Hours"
+    },
+    {
+      "spn": 8883,
+      "name": "Well Stimulation Pump Valve Operation Hours"
+    },
+    {
+      "spn": 8884,
+      "name": "Well Stimulation Pump Packing Operation Hours"
+    },
+    {
+      "spn": 8885,
+      "name": "Well Stimulation Pump Valve Seat Operation Hours"
+    }
+  ]
+}

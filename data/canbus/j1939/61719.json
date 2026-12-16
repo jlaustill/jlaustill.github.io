@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61719,
+  "name": "DC/DC Converter 1 Status 2",
+  "acronym": "DCDC1S2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8820,
+      "name": "DC/DC 1 Low Side Power"
+    },
+    {
+      "spn": 8821,
+      "name": "DC/DC 1 High Side Power"
+    },
+    {
+      "spn": 9587,
+      "name": "DC/DC 1 High Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

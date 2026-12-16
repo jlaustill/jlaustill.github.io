@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 15872,
+  "name": "Fuel Cell System Control Command",
+  "acronym": "FCSCC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23150,
+      "name": "Fuel Cell System Control Mode Command"
+    },
+    {
+      "spn": 23151,
+      "name": "Fuel Cell System Net Output Command"
+    },
+    {
+      "spn": 23152,
+      "name": "Fuel Cell System Purge Water Command"
+    },
+    {
+      "spn": 23147,
+      "name": "Fuel Cell System Control Command CRC"
+    },
+    {
+      "spn": 23148,
+      "name": "Fuel Cell System Control Command Counter"
+    },
+    {
+      "spn": 23149,
+      "name": "Fuel Cell System State Command"
+    }
+  ]
+}

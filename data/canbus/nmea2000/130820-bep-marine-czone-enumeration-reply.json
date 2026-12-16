@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130820,
+  "id": "bepMarineCzoneEnumerationReply",
+  "name": "BEP Marine: CZone Enumeration Reply",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 222,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 295,
+      "matchLabel": "BEP Marine 2"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Query Type",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Echo of the Query Type byte from the PGN 65299 that triggered this reply."
+    },
+    {
+      "name": "Index",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Echo of the Index field from the triggering PGN 65299, an (instance, sub-instance) pair."
+    },
+    {
+      "name": "Label",
+      "startBit": 40,
+      "bitLength": 1736,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "Variable-length label, up to 217 bytes. Whether the encoding is ASCII or UTF-8 is not yet confirmed."
+    }
+  ],
+  "explanation": "Reply to PGN 65299 (CZone enumeration query). A device that holds a circuit or instance matching a 65299 query sends back the query's Query Type and Index, then appends a label string. The same PGN pair serves at least 'System Name Query/Reply' and 'Circuit Label Enumeration/Response', and Query Type tells the sub-protocols apart. The label is transmitted with a trailing NUL byte. Whether the encoding is ASCII or UTF-8 is not yet confirmed. The plotter matches replies to queries with an internal counter that is part of its per-request state. Whether that counter is also echoed on the wire is not yet established."
+}

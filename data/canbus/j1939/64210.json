@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64210,
+  "name": "Turbocharger Information 9",
+  "acronym": "TCI9",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12889,
+      "name": "Engine Turbocharger 3 Oil Temperature"
+    },
+    {
+      "spn": 12890,
+      "name": "Engine Turbocharger 4 Oil Temperature"
+    },
+    {
+      "spn": 12891,
+      "name": "Engine Turbocharger 5 Oil Temperature"
+    },
+    {
+      "spn": 12892,
+      "name": "Engine Turbocharger 6 Oil Temperature"
+    }
+  ]
+}

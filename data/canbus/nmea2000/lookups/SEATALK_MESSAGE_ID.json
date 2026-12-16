@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SEATALK_MESSAGE_ID",
+  "kind": "states",
+  "values": {
+    "240": "Seatalk 1 Encoded",
+    "140": "Display",
+    "108": "Pilot Configuration"
+  }
+}

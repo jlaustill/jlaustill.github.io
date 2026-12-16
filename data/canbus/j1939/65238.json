@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65238,
+  "name": "Hybrid or EV System Inputs 1",
+  "acronym": "HSI1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7548,
+      "name": "Hybrid or EV System Protection Override Switch"
+    },
+    {
+      "spn": 7549,
+      "name": "Hybrid or EV System Propulsion Coolant Level Switch"
+    },
+    {
+      "spn": 7550,
+      "name": "Hybrid or EV System Power Electronics Coolant Level Switch"
+    },
+    {
+      "spn": 7551,
+      "name": "Hybrid or EV System Off-Board Charger Connection Status"
+    },
+    {
+      "spn": 7552,
+      "name": "Hybrid or EV System Regenerative Braking Disable Switch"
+    },
+    {
+      "spn": 7553,
+      "name": "Hybrid or EV System Brake Pedal Regenerative Braking Disable Switch"
+    },
+    {
+      "spn": 7554,
+      "name": "Hybrid or EV System Propulsion Disable Switch"
+    },
+    {
+      "spn": 7555,
+      "name": "Hybrid or EV System Shutdown Switch"
+    },
+    {
+      "spn": 7556,
+      "name": "Hybrid or EV System Coasting Regenerative Braking Level Selector"
+    },
+    {
+      "spn": 8475,
+      "name": "Power Electronics Coolant Fill Switch"
+    },
+    {
+      "spn": 8476,
+      "name": "Propulsion Motor Coolant Fill Switch"
+    },
+    {
+      "spn": 20877,
+      "name": "HVESS Thermal Management Maintenance Switch"
+    },
+    {
+      "spn": 23743,
+      "name": "Hybrid or EV Operator Stopping Mode Request"
+    },
+    {
+      "spn": 22270,
+      "name": "HSI1 Embedded Integrity Support"
+    },
+    {
+      "spn": 22271,
+      "name": "HSI1 Counter"
+    },
+    {
+      "spn": 22272,
+      "name": "HSI1 CRC"
+    }
+  ]
+}

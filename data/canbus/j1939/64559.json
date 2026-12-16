@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64559,
+  "name": "Fire Suppression Agent Status",
+  "acronym": "FSAS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7347,
+      "name": "Fire Suppression Water Tank Level"
+    },
+    {
+      "spn": 7348,
+      "name": "Fire Suppression Class-A Foam Tank Level"
+    },
+    {
+      "spn": 7349,
+      "name": "Fire Suppression Class-B Foam Tank Level"
+    },
+    {
+      "spn": 7350,
+      "name": "Fire Suppression Compressed Air Foam System Air Pressure"
+    }
+  ]
+}

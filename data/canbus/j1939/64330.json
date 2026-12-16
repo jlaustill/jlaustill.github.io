@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64330,
+  "name": "Motor/Generator 3 Inverter Active Power Limits",
+  "acronym": "MG3IAPL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11889,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Undefined Reason"
+    },
+    {
+      "spn": 11890,
+      "name": "Motor/Generator 3 Inverter Power Limited due to DC Side Current Maximum"
+    },
+    {
+      "spn": 11891,
+      "name": "Motor/Generator 3 Inverter Power Limited due to DC Side Current Minimum"
+    },
+    {
+      "spn": 11892,
+      "name": "Motor/Generator 3 Inverter Power Limited due to DC Side Voltage Maximum"
+    },
+    {
+      "spn": 11893,
+      "name": "Motor/Generator 3 Inverter Power Limited due to DC Side Voltage Minimum"
+    },
+    {
+      "spn": 11894,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Mechanical Power Maximum"
+    },
+    {
+      "spn": 11895,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Mechanical Power Minimum"
+    },
+    {
+      "spn": 11896,
+      "name": "Motor/Generator 3 Inverter Power Limited due to DC Side Power Maximum"
+    },
+    {
+      "spn": 11897,
+      "name": "Motor/Generator 3 Inverter Power Limited due to DC Side Power Minimum"
+    },
+    {
+      "spn": 11898,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Torque Maximum"
+    },
+    {
+      "spn": 11899,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Torque Minimum"
+    },
+    {
+      "spn": 11900,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Speed Maximum"
+    },
+    {
+      "spn": 11901,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Speed Minimum"
+    },
+    {
+      "spn": 11902,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Inverter Temperature"
+    },
+    {
+      "spn": 11903,
+      "name": "Motor/Generator 3 Inverter Power Limited due to Motor Temperature"
+    },
+    {
+      "spn": 13049,
+      "name": "Motor/Generator 3 Inverter Power Limited Due to Fault Condition"
+    },
+    {
+      "spn": 13050,
+      "name": "Motor/Generator 3 Inverter Power Limited Due to Active Torque Rate Limit"
+    },
+    {
+      "spn": 13051,
+      "name": "Motor/Generator 3 Inverter Power Limited Due to Active Speed Rate Limit"
+    },
+    {
+      "spn": 13052,
+      "name": "Motor/Generator 3 Inverter Torque Limited Due to Machine Characteristics"
+    }
+  ]
+}

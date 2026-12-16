@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64242,
+  "name": "PSA Times Stored 100 Hours",
+  "acronym": "PSATS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12794,
+      "name": "Hybrid Stored 100 Hour Recent Propulsion System Active Time"
+    },
+    {
+      "spn": 12795,
+      "name": "Hybrid Stored 100 Hour Idle Propulsion System Active Time"
+    },
+    {
+      "spn": 12796,
+      "name": "Hybrid Stored 100 Hour Urban Propulsion System Active Time"
+    }
+  ]
+}

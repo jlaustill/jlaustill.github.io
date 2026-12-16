@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62323,
+  "name": "Fuel Cell System Maximum Power Information",
+  "acronym": "FCSMXPI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23167,
+      "name": "Fuel Cell System Maximum Power Information CRC"
+    },
+    {
+      "spn": 23168,
+      "name": "Fuel Cell System Maximum Power Information Counter"
+    },
+    {
+      "spn": 23169,
+      "name": "Fuel Cell System Actual Maximum Available Net Power"
+    },
+    {
+      "spn": 23170,
+      "name": "Fuel Cell System Internal Maximum Available Net Power"
+    },
+    {
+      "spn": 23171,
+      "name": "Fuel Cell System Actual Maximum Available Net Power Source Address"
+    }
+  ]
+}

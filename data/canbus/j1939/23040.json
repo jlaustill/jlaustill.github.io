@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 23040,
+  "name": "Motor/Generator 1 Inverter Isolation Integrity Request",
+  "acronym": "MG1IIR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10768,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 10769,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 10770,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 10771,
+      "name": "Motor/Generator 1 Inverter High-Voltage Bus Low Side Resistor Connect Request"
+    }
+  ]
+}

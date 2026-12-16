@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64083,
+  "name": "Genset Enclosure Ventilation",
+  "acronym": "GEV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20831,
+      "name": "Genset Enclosure Intake Air Temperature"
+    },
+    {
+      "spn": 20832,
+      "name": "Genset Enclosure Outlet Air Temperature"
+    },
+    {
+      "spn": 20833,
+      "name": "Genset Enclosure Fan Requested Percent Speed"
+    },
+    {
+      "spn": 21156,
+      "name": "Genset Enclosure Fan Status"
+    }
+  ]
+}

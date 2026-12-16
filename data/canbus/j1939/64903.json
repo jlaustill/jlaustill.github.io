@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64903,
+  "name": "Engine Fluid Level/Pressure 6",
+  "acronym": "EFL/P6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3628,
+      "name": "Engine Intake Valve Actuation Oil Pressure for Cylinder #5",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Oil gage pressure inside the hydraulic accumulator that powers the intake valve of engine cylinder 5."
+    },
+    {
+      "spn": 3629,
+      "name": "Engine Intake Valve Actuation Oil Pressure for Cylinder #6",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Oil gage pressure inside the hydraulic accumulator that powers the intake valve of engine cylinder 6."
+    },
+    {
+      "spn": 3630,
+      "name": "Engine Intake Valve Actuation Oil Pressure for Cylinder #7",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Oil gage pressure inside the hydraulic accumulator that powers the intake valve of engine cylinder 7."
+    },
+    {
+      "spn": 3631,
+      "name": "Engine Intake Valve Actuation Oil Pressure for Cylinder #8",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Oil gage pressure inside the hydraulic accumulator that powers the intake valve of engine cylinder 8."
+    }
+  ]
+}

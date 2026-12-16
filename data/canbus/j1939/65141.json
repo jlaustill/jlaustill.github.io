@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65141,
+  "name": "Laser Leveling System Vertical Deviation",
+  "acronym": "LVD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1574,
+      "name": "Laser Strike Vertical Deviation",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Calculated distance from the laser strike position to the current reference point of the land leveling system."
+    },
+    {
+      "spn": 2576,
+      "name": "Laser Receiver Type",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Identifies which type of Laser Receiver sent the message: Linear Laser Receiver (value 1), 1 Meter Survey Receiver (value 2), 2 Meter Survey Receiver (value 3), 2.5 Meter Survey Receiver (value 4). Values 0 and 5 to 250 are Reserved."
+    },
+    {
+      "spn": 2793,
+      "name": "Laser Strike Data Latency",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 51.2,
+      "offset": 0,
+      "unit": "us",
+      "min": 0,
+      "max": 3.289856,
+      "description": "Time from a laser strike to transmission of the CAN message. Only survey receiver type devices report it. Byte 3 (SPN 2576) of PGN 65141 identifies the laser receiver type."
+    },
+    {
+      "spn": 2794,
+      "name": "Absolute Laser Strike Position",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Location of the laser strike on a survey type laser receiver."
+    }
+  ]
+}

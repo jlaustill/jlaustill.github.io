@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64768,
+  "name": "Engine Fluid Level/Pressure 10",
+  "acronym": "EFL/P10",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 5,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5252,
+      "name": "Engine Exhaust Gas Recirculation 2 Differential Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "kPa",
+      "description": "Differential pressure across the Exhaust Gas Recirculation 2 (EGR2) system."
+    },
+    {
+      "spn": 5253,
+      "name": "Engine Exhaust Gas Recirculation 2 Intake Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "EGR2 intake gauge pressure, measured after the EGR2 cooler and before the EGR2 valve."
+    },
+    {
+      "spn": 5254,
+      "name": "Engine Exhaust Gas Recirculation 2 Outlet Absolute Pressure",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Absolute pressure directly after the EGR2 valve."
+    },
+    {
+      "spn": 5429,
+      "name": "Engine Exhaust Gas Recirculation 2 Intake Absolute Pressure",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "EGR intake absolute pressure, measured before EGR valve 2."
+    }
+  ]
+}

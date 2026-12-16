@@ -1,0 +1,181 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65280,
+  "id": "bepMarineCzoneCircuitControl",
+  "name": "BEP Marine: CZone Circuit Control",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 295,
+      "matchLabel": "BEP Marine 2"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Circuit ID",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Low 16 bits of the 32-bit circuit ID stored in the .zcf file."
+    },
+    {
+      "name": "Field B",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Purpose unknown. Observed as 0x0000 in all known traffic."
+    },
+    {
+      "name": "Level Or Value",
+      "startBit": 48,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "0x1 for ON, 0x2 for OFF. Possibly a control mode."
+    },
+    {
+      "name": "Unknown A",
+      "startBit": 52,
+      "bitLength": 1,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "Command Active",
+      "startBit": 53,
+      "bitLength": 1,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "description": "The receiver ignores the frame if this value is zero."
+    },
+    {
+      "name": "Unknown B",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Unknown C",
+      "startBit": 56,
+      "bitLength": 1,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "Unknown D",
+      "startBit": 57,
+      "bitLength": 2,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2
+    },
+    {
+      "name": "Unknown E",
+      "startBit": 59,
+      "bitLength": 1,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "Unknown F",
+      "startBit": 60,
+      "bitLength": 1,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1
+    },
+    {
+      "name": "Reserved",
+      "startBit": 61,
+      "bitLength": 3,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "explanation": "CZone circuit control command from a plotter or other commander to CZone modules. The plotter broadcasts it, and every module independently tests the 16-bit Circuit ID against its own circuits. Observed on the wire: byte 6 is 0xF1 for ON commands and 0xF2 for OFF commands. Level Or Value is 1 for ON and 2 for OFF, while Command Active and several flag bits are asserted. The seven Unknown bits in bytes 6-7 are not yet mapped to specific actions. Possible candidates are dim direction, momentary versus latched, transient versus persistent, dim ramp-rate select, and source priority."
+}

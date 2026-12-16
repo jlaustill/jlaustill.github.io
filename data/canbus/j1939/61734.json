@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61734,
+  "name": "DC/DC Converter 4 Status 2",
+  "acronym": "DCDC4S2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9028,
+      "name": "DC/DC 4 Low Side Power"
+    },
+    {
+      "spn": 9029,
+      "name": "DC/DC 4 High Side Power"
+    },
+    {
+      "spn": 9590,
+      "name": "DC/DC 4 High Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64692,
+  "name": "Switched Power Output Status",
+  "acronym": "SPOS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6057,
+      "name": "Switched Output #11"
+    },
+    {
+      "spn": 6058,
+      "name": "Switched Output #10"
+    },
+    {
+      "spn": 6059,
+      "name": "Switched Output #9"
+    },
+    {
+      "spn": 6060,
+      "name": "Switched Output #16"
+    },
+    {
+      "spn": 6061,
+      "name": "Switched Output #15"
+    },
+    {
+      "spn": 6062,
+      "name": "Switched Output #14"
+    },
+    {
+      "spn": 6063,
+      "name": "Switched Output #13"
+    },
+    {
+      "spn": 6064,
+      "name": "Switched Output #20"
+    },
+    {
+      "spn": 6065,
+      "name": "Switched Output #19"
+    },
+    {
+      "spn": 6066,
+      "name": "Switched Output #18"
+    },
+    {
+      "spn": 6067,
+      "name": "Switched Output #17"
+    },
+    {
+      "spn": 6068,
+      "name": "Switched Output #24"
+    },
+    {
+      "spn": 6069,
+      "name": "Switched Output #23"
+    },
+    {
+      "spn": 6070,
+      "name": "Switched Output #22"
+    },
+    {
+      "spn": 6071,
+      "name": "Switched Output #21"
+    },
+    {
+      "spn": 6072,
+      "name": "Switched Output #28"
+    },
+    {
+      "spn": 6073,
+      "name": "Switched Output #27"
+    },
+    {
+      "spn": 6074,
+      "name": "Switched Output #26"
+    },
+    {
+      "spn": 6075,
+      "name": "Switched Output #25"
+    },
+    {
+      "spn": 6076,
+      "name": "Switched Output #32"
+    },
+    {
+      "spn": 6077,
+      "name": "Switched Output #31"
+    },
+    {
+      "spn": 6078,
+      "name": "Switched Output #30"
+    },
+    {
+      "spn": 6079,
+      "name": "Switched Output #29"
+    },
+    {
+      "spn": 6048,
+      "name": "Switched Output #4"
+    },
+    {
+      "spn": 6049,
+      "name": "Switched Output #3"
+    },
+    {
+      "spn": 6050,
+      "name": "Switched Output #2"
+    },
+    {
+      "spn": 6051,
+      "name": "Switched Output #1"
+    },
+    {
+      "spn": 6052,
+      "name": "Switched Output #8"
+    },
+    {
+      "spn": 6053,
+      "name": "Switched Output #7"
+    },
+    {
+      "spn": 6054,
+      "name": "Switched Output #6"
+    },
+    {
+      "spn": 6055,
+      "name": "Switched Output #5"
+    },
+    {
+      "spn": 6056,
+      "name": "Switched Output #12"
+    }
+  ]
+}

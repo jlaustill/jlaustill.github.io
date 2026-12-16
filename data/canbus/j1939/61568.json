@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61568,
+  "name": "Power Converter 1 Rate Limits Active 1",
+  "acronym": "PC1IRLA1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20597,
+      "name": "Power Converter 1 Rate Limits Active 1 CRC"
+    },
+    {
+      "spn": 20598,
+      "name": "Power Converter 1 Rate Limits Active 1 Counter"
+    },
+    {
+      "spn": 20599,
+      "name": "Power Converter 1 Rate Limits Active Absolute Current Rate Limit"
+    }
+  ]
+}

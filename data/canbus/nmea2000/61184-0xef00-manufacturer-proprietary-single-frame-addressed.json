@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61184,
+  "id": "0xef00ManufacturerProprietarySingleFrameAddressed",
+  "name": "0xEF00: Manufacturer Proprietary single-frame addressed",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE"
+    },
+    {
+      "name": "Data",
+      "startBit": 16,
+      "bitLength": 48,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "fallback": true,
+  "explanation": "Manufacturer proprietary single-frame PDU1 (addressed) PGN 0xEF00 (61184). When analysis shows this entry, the PGN has not yet been reverse engineered."
+}

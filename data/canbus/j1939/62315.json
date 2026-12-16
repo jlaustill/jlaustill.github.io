@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62315,
+  "name": "Electrified Accessory Propulsion Motor Oil Pump Status 2",
+  "acronym": "EAPMOPS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22659,
+      "name": "Propulsion Motor Oil Pump Voltage"
+    },
+    {
+      "spn": 22660,
+      "name": "Propulsion Motor Oil Pump Current"
+    },
+    {
+      "spn": 22661,
+      "name": "Propulsion Motor Oil Pump HVIL Status"
+    },
+    {
+      "spn": 23478,
+      "name": "Propulsion Motor Oil Pump Percent Speed Status"
+    },
+    {
+      "spn": 23479,
+      "name": "Propulsion Motor Oil Pump Percent Speed"
+    }
+  ]
+}

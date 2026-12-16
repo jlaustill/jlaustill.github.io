@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64136,
+  "name": "High Voltage Energy Storage Pack 13 History",
+  "acronym": "HVESP13HIST",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15679,
+      "name": "HVESP13 State of Health"
+    },
+    {
+      "spn": 15680,
+      "name": "HVESP13 Contactor Open Under Load Count"
+    },
+    {
+      "spn": 15681,
+      "name": "HVESP13 Total Energy Throughput"
+    },
+    {
+      "spn": 15682,
+      "name": "HVESP13 Total Accumulated Charge"
+    },
+    {
+      "spn": 15683,
+      "name": "HVESP13 Total Lifetime Energy Input"
+    },
+    {
+      "spn": 15684,
+      "name": "HVESP13 Total Lifetime Energy Output"
+    }
+  ]
+}

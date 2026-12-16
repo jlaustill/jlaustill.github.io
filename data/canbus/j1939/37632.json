@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 37632,
+  "name": "NAME Management Message",
+  "acronym": "NM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-81",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5668,
+      "name": "Commanded ECU Instance"
+    },
+    {
+      "spn": 5669,
+      "name": "Commanded Function Instance"
+    },
+    {
+      "spn": 5670,
+      "name": "Commanded Function"
+    },
+    {
+      "spn": 5671,
+      "name": "Commanded Vehicle System"
+    },
+    {
+      "spn": 5672,
+      "name": "Commanded Vehicle System Instance"
+    },
+    {
+      "spn": 5673,
+      "name": "Commanded Industry Group"
+    },
+    {
+      "spn": 5674,
+      "name": "Commanded Arbitrary Address Capable"
+    },
+    {
+      "spn": 5657,
+      "name": "NAME Checksum / Error Code"
+    },
+    {
+      "spn": 5658,
+      "name": "Manufacturer Code Qualifier Flag"
+    },
+    {
+      "spn": 5659,
+      "name": "ECU Instance Qualifier Flag"
+    },
+    {
+      "spn": 5660,
+      "name": "Function Instance Qualifier Flag"
+    },
+    {
+      "spn": 5661,
+      "name": "Function Qualifier Flag"
+    },
+    {
+      "spn": 5662,
+      "name": "Vehicle System Qualifier Flag"
+    },
+    {
+      "spn": 5663,
+      "name": "Vehicle System Instance Qualifier Flag"
+    },
+    {
+      "spn": 5664,
+      "name": "Industry Group Qualifier Flag"
+    },
+    {
+      "spn": 5665,
+      "name": "Arbitrary Address Capable Qualifier Flag"
+    },
+    {
+      "spn": 5666,
+      "name": "NM Control Mode Indicator"
+    },
+    {
+      "spn": 5667,
+      "name": "Commanded Manufacturer Code"
+    }
+  ]
+}

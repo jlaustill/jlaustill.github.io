@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61962,
+  "name": "Motor/Generator 4 Inverter Control",
+  "acronym": "MG4IC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11926,
+      "name": "Motor/Generator 4 Inverter Control CRC"
+    },
+    {
+      "spn": 11927,
+      "name": "Motor/Generator 4 Inverter Control Counter"
+    },
+    {
+      "spn": 11928,
+      "name": "Motor/Generator 4 Inverter Control Limits Request Override Mode"
+    },
+    {
+      "spn": 11929,
+      "name": "Motor/Generator 4 Inverter Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 11930,
+      "name": "Motor/Generator 4 Inverter Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 24338,
+      "name": "Motor/Generator 4 Rotor Position Sensing Request"
+    },
+    {
+      "spn": 11931,
+      "name": "Motor/Generator 4 Inverter Control Setpoint Mode Request"
+    },
+    {
+      "spn": 11932,
+      "name": "Motor/Generator 4 Inverter Control Setpoint Request"
+    }
+  ]
+}

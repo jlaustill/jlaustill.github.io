@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64164,
+  "name": "Automated Driving System Control 2",
+  "acronym": "ADSC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15248,
+      "name": "ADS Vehicle Speed Control Command"
+    },
+    {
+      "spn": 20869,
+      "name": "ADS Vehicle Speed Control Command Priority"
+    },
+    {
+      "spn": 22261,
+      "name": "ADSC2 Embedded Integrity Support"
+    },
+    {
+      "spn": 22262,
+      "name": "ADSC2 Counter"
+    },
+    {
+      "spn": 22263,
+      "name": "ADSC2 CRC"
+    }
+  ]
+}

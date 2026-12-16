@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63966,
+  "name": "High Voltage Energy Storage System Thermal Management System Chiller 3",
+  "acronym": "HVESSTCH3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23409,
+      "name": "HVESS Thermal Management System Chiller 3 Compressor Discharge Absolute Pressure"
+    },
+    {
+      "spn": 23410,
+      "name": "HVESS Thermal Management System Chiller 3 Compressor Suction Absolute Pressure"
+    },
+    {
+      "spn": 23411,
+      "name": "HVESS Thermal Management System Chiller 3 Outlet Coolant Temperature"
+    },
+    {
+      "spn": 23412,
+      "name": "HVESS Thermal Management System Chiller 3 Cooling Valve Position"
+    }
+  ]
+}

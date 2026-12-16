@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63914,
+  "name": "Aftertreatment System Information 17",
+  "acronym": "ASI17",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23945,
+      "name": "Aftertreatment 2 SCR Malfunction Time"
+    },
+    {
+      "spn": 23946,
+      "name": "Aftertreatment 2 SCR Malfunction Count"
+    }
+  ]
+}

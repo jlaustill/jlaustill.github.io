@@ -1,0 +1,78 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64512,
+  "name": "Trailer Wheel Brake Wear Life Remaining Information",
+  "acronym": "TWBW",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22754,
+      "name": "Brake Wear Life Remaining, Trailer Axle #1, Left Wheel"
+    },
+    {
+      "spn": 22755,
+      "name": "Brake Wear Life Remaining, Trailer Axle #1, Right Wheel"
+    },
+    {
+      "spn": 22756,
+      "name": "Brake Wear Life Remaining, Trailer Axle #2, Left Wheel"
+    },
+    {
+      "spn": 22757,
+      "name": "Brake Wear Life Remaining, Trailer Axle #2, Right Wheel"
+    },
+    {
+      "spn": 22758,
+      "name": "Brake Wear Life Remaining, Trailer Axle #3, Left Wheel"
+    },
+    {
+      "spn": 22759,
+      "name": "Brake Wear Life Remaining, Trailer Axle #3, Right Wheel"
+    },
+    {
+      "spn": 22760,
+      "name": "Brake Wear Life Remaining, Trailer Axle #4, Left Wheel"
+    },
+    {
+      "spn": 22761,
+      "name": "Brake Wear Life Remaining, Trailer Axle #4, Right Wheel"
+    },
+    {
+      "spn": 22762,
+      "name": "Brake Wear Life Remaining, Trailer Axle #5, Left Wheel"
+    },
+    {
+      "spn": 22763,
+      "name": "Brake Wear Life Remaining, Trailer Axle #5, Right Wheel"
+    },
+    {
+      "spn": 22764,
+      "name": "Brake Wear Life Remaining, Trailer Axle #6, Left Wheel"
+    },
+    {
+      "spn": 22765,
+      "name": "Brake Wear Life Remaining, Trailer Axle #6, Right Wheel"
+    },
+    {
+      "spn": 22766,
+      "name": "Brake Wear Life Remaining, Trailer Axle #7, Left Wheel"
+    },
+    {
+      "spn": 22767,
+      "name": "Brake Wear Life Remaining, Trailer Axle #7, Right Wheel"
+    },
+    {
+      "spn": 22768,
+      "name": "Brake Wear Life Remaining, Trailer Axle #8, Left Wheel"
+    },
+    {
+      "spn": 22769,
+      "name": "Brake Wear Life Remaining, Trailer Axle #8, Right Wheel"
+    }
+  ]
+}

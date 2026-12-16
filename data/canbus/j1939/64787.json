@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64787,
+  "name": "Magnet System Configuration Information",
+  "acronym": "MSCI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4998,
+      "name": "Magnet Boost Time",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 62.5,
+      "description": "Boost time: the time after the magnet circuit is activated during which a relatively high current goes to the magnet for picking up material. After it expires, a lower operating current holds the material."
+    },
+    {
+      "spn": 4999,
+      "name": "Magnet Rated Power",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kW",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Rated power the magnet can accept while holding material. The magnet can see more power for short periods, for example when the magnet circuit is first activated to pick up material."
+    }
+  ]
+}

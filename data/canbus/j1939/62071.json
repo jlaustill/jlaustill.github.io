@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62071,
+  "name": "High Voltage Energy Storage Pack 13 Data 7",
+  "acronym": "HVESP13D7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15618,
+      "name": "HVESP13 Discharge Energy Capacity"
+    },
+    {
+      "spn": 15619,
+      "name": "HVESP13 Charge Energy Capacity"
+    },
+    {
+      "spn": 15620,
+      "name": "HVESP13 Maximum Charge Voltage Limit"
+    }
+  ]
+}

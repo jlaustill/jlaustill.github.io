@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 60416,
+  "id": "isoTransportProtocolConnectionManagementAbort",
+  "name": "ISO Transport Protocol, Connection Management - Abort",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Group Function Code",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 255,
+      "lookup": "ISO_COMMAND",
+      "match": 255,
+      "matchLabel": "Abort"
+    },
+    {
+      "name": "Reason",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Reserved",
+      "startBit": 16,
+      "bitLength": 24,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "PGN",
+      "startBit": 40,
+      "bitLength": 24,
+      "kind": "pgn",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 262143
+    }
+  ],
+  "explanation": "Group function PGN that ISO 11783 defines as part of the Transport Protocol, the method for sending messages of 9 or more data bytes. It announces an abort of a long message that spans multiple frames."
+}

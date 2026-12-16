@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64130,
+  "name": "Transformer Temperatures",
+  "acronym": "TFMRT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20731,
+      "name": "Transformer 1 Phase U Temperature"
+    },
+    {
+      "spn": 20732,
+      "name": "Transformer 1 Phase V Temperature"
+    },
+    {
+      "spn": 20733,
+      "name": "Transformer 1 Phase W Temperature"
+    },
+    {
+      "spn": 20734,
+      "name": "Transformer 2 Phase U Temperature"
+    },
+    {
+      "spn": 20735,
+      "name": "Transformer 2 Phase V Temperature"
+    },
+    {
+      "spn": 20736,
+      "name": "Transformer 2 Phase W Temperature"
+    }
+  ]
+}

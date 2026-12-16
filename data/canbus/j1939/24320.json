@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 24320,
+  "name": "Motor/Generator 1 Inverter Limits Request Mechanical",
+  "acronym": "MG1ILRM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10188,
+      "name": "Motor/Generator 1 Inverter Limits Request Mechanical CRC"
+    },
+    {
+      "spn": 10189,
+      "name": "Motor/Generator 1 Inverter Limits Request Mechanical Counter"
+    },
+    {
+      "spn": 10190,
+      "name": "Motor/Generator 1 Inverter Limits Request Torque Maximum"
+    },
+    {
+      "spn": 10191,
+      "name": "Motor/Generator 1 Inverter Limits Request Torque Minimum"
+    },
+    {
+      "spn": 10192,
+      "name": "Motor/Generator 1 Inverter Limits Request Speed Maximum"
+    },
+    {
+      "spn": 10193,
+      "name": "Motor/Generator 1 Inverter Limits Request Speed Minimum"
+    }
+  ]
+}

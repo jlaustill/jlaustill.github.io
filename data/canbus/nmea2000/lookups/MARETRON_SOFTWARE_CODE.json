@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "MARETRON_SOFTWARE_CODE",
+  "kind": "states",
+  "values": {
+    "1": "Version 1"
+  }
+}

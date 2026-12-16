@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65267,
+  "name": "Vehicle Position",
+  "acronym": "VP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "5s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 584,
+      "name": "Latitude",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": -210,
+      "unit": "deg",
+      "min": -210,
+      "max": 211.1008122,
+      "description": "Latitude of the vehicle."
+    },
+    {
+      "spn": 585,
+      "name": "Longitude",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": -210,
+      "unit": "deg",
+      "min": -210,
+      "max": 211.1008122,
+      "description": "Longitude of the vehicle."
+    }
+  ]
+}

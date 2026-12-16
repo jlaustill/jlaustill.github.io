@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64654,
+  "name": "Control Function Functionalities",
+  "acronym": "CFF",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-12",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21849,
+      "name": "Number of functionalities",
+      "description": "Number of functionalities in the control function functionalities message."
+    },
+    {
+      "spn": 21850,
+      "name": "Functionality",
+      "description": "Functionalities supported by a control function on the ISO 11783 network."
+    },
+    {
+      "spn": 21851,
+      "name": "Functionality Generation",
+      "description": "Generation of a functionality provided by a control function on the ISO 11783 network."
+    },
+    {
+      "spn": 21852,
+      "name": "Number of Options Bytes",
+      "description": "Number of option bytes that follow, reporting the options a control function supports for a functionality on the ISO 11783 network. Trailing option bytes that are zero are omitted and not counted. If the functionality has no options, the value is 0."
+    },
+    {
+      "spn": 21853,
+      "name": "Functionality Option",
+      "description": "Option bytes for a functionality."
+    }
+  ]
+}

@@ -15,6 +15,7 @@ const KfaTranslator = lazy(() => import('./pages/kfa/KfaTranslator'));
 const KfaRaven = lazy(() => import('./pages/kfa/examples/KfaRaven'));
 const EconSpectrum = lazy(() => import('./pages/econ-spectrum/EconSpectrum'));
 const RunwayPage = lazy(() => import('./pages/runway/RunwayPage'));
+const CanbusReference = lazy(() => import('./pages/canbus/CanbusReference'));
 
 const lazyFallback = (
   <Box sx={{ display: 'flex', justifyContent: 'center', py: 8 }}>
@@ -96,6 +97,17 @@ const App = () => {
               <PageMeta {...getRouteMeta('/runway')} />
               <Suspense fallback={lazyFallback}>
                 <RunwayPage />
+              </Suspense>
+            </>
+          }
+        />
+        <Route
+          path="/canbus"
+          element={
+            <>
+              <PageMeta {...getRouteMeta('/canbus')} />
+              <Suspense fallback={lazyFallback}>
+                <CanbusReference />
               </Suspense>
             </>
           }

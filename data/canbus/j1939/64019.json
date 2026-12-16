@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64019,
+  "name": "Cold Start Emissions Reduction Strategy Current Operating Cycle Data",
+  "acronym": "CSERSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22227,
+      "name": "Current Cycle Catalyst Heat Energy Until FTP Cold Start Tracking Time"
+    },
+    {
+      "spn": 22228,
+      "name": "Current Cycle Catalyst Heat Energy Until FTP Engine Output Energy"
+    },
+    {
+      "spn": 22229,
+      "name": "Current Cycle Catalyst Heat Energy Until Catalyst Cold Start Tracking Temperature Threshold"
+    },
+    {
+      "spn": 22230,
+      "name": "Current Cycle Engine Output Energy Until FTP Cold Start Tracking Time"
+    },
+    {
+      "spn": 22231,
+      "name": "Current Cycle Engine Output Energy Until Catalyst Cold Start Tracking Temperature Threshold"
+    },
+    {
+      "spn": 22232,
+      "name": "Current Cycle EGR Mass Until FTP Cold Start Tracking Time"
+    },
+    {
+      "spn": 22233,
+      "name": "Current Cycle EGR Mass Until FTP Engine Output Energy"
+    },
+    {
+      "spn": 22234,
+      "name": "Current Cycle EGR Mass Until Cold Start Tracking Catalyst Temperature Threshold"
+    },
+    {
+      "spn": 22235,
+      "name": "Current Cycle Time Until FTP Engine Output Energy"
+    },
+    {
+      "spn": 22236,
+      "name": "Current Cycle Time Until Catalyst Cold Start Tracking Temperature Threshold"
+    }
+  ]
+}

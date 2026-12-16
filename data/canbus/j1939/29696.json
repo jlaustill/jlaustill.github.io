@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 29696,
+  "name": "Electrified Accessory Propulsion Motor Coolant Fan 2 Command",
+  "acronym": "EAPMCF2C",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8051,
+      "name": "Propulsion Motor Coolant Fan 2 Enable Command"
+    },
+    {
+      "spn": 8052,
+      "name": "Propulsion Motor Coolant Fan 2 Power Hold"
+    },
+    {
+      "spn": 8053,
+      "name": "Propulsion Motor Coolant Fan 2 Speed Command"
+    },
+    {
+      "spn": 8054,
+      "name": "Propulsion Motor Coolant Fan 2 Percent Speed Command"
+    },
+    {
+      "spn": 23514,
+      "name": "Electrified Accessory Propulsion Motor Coolant Fan 2 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23515,
+      "name": "Electrified Accessory Propulsion Motor Coolant Fan 2 Command Counter"
+    },
+    {
+      "spn": 23516,
+      "name": "Electrified Accessory Propulsion Motor Coolant Fan 2 Command CRC"
+    }
+  ]
+}

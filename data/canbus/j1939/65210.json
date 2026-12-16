@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65210,
+  "name": "Trip Distance Information",
+  "acronym": "TDI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 12,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 998,
+      "name": "Trip Distance on VSL",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Total distance since the last trip reset, counting only the time the engine torque mode is road speed governing."
+    },
+    {
+      "spn": 999,
+      "name": "Trip Gear Down Distance",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Cumulative distance driven in the gear one below top gear, since the last trip reset. Distance counts only after the vehicle stays in that gear longer than a calibrated minimum time (typically the transmission shift time)."
+    },
+    {
+      "spn": 1000,
+      "name": "Trip Distance in Top Gear",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Cumulative distance driven in top gear, since the last trip reset. Distance counts only after the vehicle stays in top gear for a calibrated minimum time."
+    }
+  ]
+}

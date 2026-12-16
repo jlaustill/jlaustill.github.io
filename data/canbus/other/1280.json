@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 1280,
+  "name": "CANopen Application Message #1/1",
+  "acronym": "CAM11",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "CiA 510",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

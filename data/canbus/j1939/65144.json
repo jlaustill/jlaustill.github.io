@@ -1,0 +1,228 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65144,
+  "name": "Tire Pressure Control Unit Mode and Status",
+  "acronym": "TP1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 39,
+      "name": "Tire Pressure Check Interval",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "min",
+      "min": 0,
+      "max": 250,
+      "description": "Interval at which the system checks tire pressures (for example 5, 10 or 15 minutes). A value of 0 means continuous (real time) pressure readings."
+    },
+    {
+      "spn": 1466,
+      "name": "Steer Channel Mode",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Maintain",
+        "1": "Inflate",
+        "2": "Deflate",
+        "3": "Confirm",
+        "4": "Inflate pending",
+        "5": "Deflate pending",
+        "6": "Pressure check",
+        "7-13": "Reserved",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Functional mode of the steer channel of the tire pressure control system. Inflate pending means the system will inflate once conditions allow. Deflate pending means the system will deflate once conditions allow."
+    },
+    {
+      "spn": 1467,
+      "name": "Trailer/tag Channel Mode",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Maintain",
+        "1": "Inflate",
+        "2": "Deflate",
+        "3": "Confirm",
+        "4": "Inflate pending",
+        "5": "Deflate pending",
+        "6": "Pressure check",
+        "7-13": "Reserved",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Functional mode of the trailer/tag channel of the tire pressure control system. Inflate pending means the system will inflate once conditions allow. Deflate pending means the system will deflate once conditions allow."
+    },
+    {
+      "spn": 1468,
+      "name": "Drive Channel Mode",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Maintain",
+        "1": "Inflate",
+        "2": "Deflate",
+        "3": "Confirm",
+        "4": "Inflate pending",
+        "5": "Deflate pending",
+        "6": "Pressure check",
+        "7-13": "Reserved",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Functional mode of the trailer/tag channel of the tire pressure control system. Inflate pending means the system will inflate once conditions allow. Deflate pending means the system will deflate once conditions allow.",
+      "note": "The source text says trailer/tag channel although the signal is named Drive Channel Mode; the state table matches the other channel modes, so it was kept as is."
+    },
+    {
+      "spn": 1469,
+      "name": "PCU Drive Solenoid Status",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current state of the drive solenoid in the pneumatic control unit (PCU) of a tire pressure control system."
+    },
+    {
+      "spn": 1470,
+      "name": "PCU Steer Solenoid Status",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current state of the steer solenoid in the pneumatic control unit (PCU) of a tire pressure control system."
+    },
+    {
+      "spn": 1471,
+      "name": "Tire Pressure Supply Switch Status",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current state of an open/closed switch that detects whether enough pressure is available for the system to operate."
+    },
+    {
+      "spn": 1472,
+      "name": "PCU Deflate Solenoid Status",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current state of the deflate solenoid in the pneumatic control unit (PCU) of a tire pressure control system."
+    },
+    {
+      "spn": 1473,
+      "name": "PCU Control Solenoid Status",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current state of the control solenoid in the pneumatic control unit (PCU) of a tire pressure control system."
+    },
+    {
+      "spn": 1474,
+      "name": "PCU Supply Solenoid Status",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current state of the supply solenoid in the pneumatic control unit (PCU) of a tire pressure control system."
+    },
+    {
+      "spn": 1475,
+      "name": "PCU Trailer, Tag or Push Solenoid Status",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Current state of the trailer, tag, or push solenoid in the pneumatic control unit (PCU) of a tire pressure control system."
+    }
+  ]
+}

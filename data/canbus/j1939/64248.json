@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64248,
+  "name": "Engine Maximum Net Torque Map",
+  "acronym": "ENGMXT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22711,
+      "name": "Engine Maximum Net Torque Map Number of Points"
+    },
+    {
+      "spn": 22712,
+      "name": "Engine Maximum Net Torque Map Instance"
+    },
+    {
+      "spn": 22713,
+      "name": "Engine Maximum Net Torque Map Active Instance"
+    },
+    {
+      "spn": 22774,
+      "name": "Engine Maximum Net Torque Map Total Count"
+    },
+    {
+      "spn": 22714,
+      "name": "Engine Maximum Net Torque Map Active Derate"
+    },
+    {
+      "spn": 22715,
+      "name": "Engine Reference Net Torque"
+    },
+    {
+      "spn": 22716,
+      "name": "Engine Maximum Net Torque Map Speed Value"
+    },
+    {
+      "spn": 22717,
+      "name": "Engine Maximum Net Torque Map Torque Value"
+    }
+  ]
+}

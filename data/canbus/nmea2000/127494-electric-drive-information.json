@@ -1,0 +1,171 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 127494,
+  "id": "electricDriveInformation",
+  "name": "Electric Drive Information",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 28,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Inverter/Motor Identifier",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Motor Type",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13
+    },
+    {
+      "name": "Reserved",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Motor Voltage Rating",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Maximum Continuous Motor Power",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "W",
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    },
+    {
+      "name": "Maximum Boost Motor Power",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "W",
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    },
+    {
+      "name": "Maximum Motor Temperature Rating",
+      "startBit": 96,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "K",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Rated Motor Speed",
+      "startBit": 112,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.25,
+      "offset": 0,
+      "unit": "rpm",
+      "signed": false,
+      "min": 0,
+      "max": 16383
+    },
+    {
+      "name": "Maximum Controller Temperature Rating",
+      "startBit": 128,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "K",
+      "signed": false,
+      "min": 0,
+      "max": 655.32
+    },
+    {
+      "name": "Motor Shaft Torque Rating",
+      "startBit": 144,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Motor DC-Voltage Derating Threshold",
+      "startBit": 160,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Motor DC-Voltage Cut Off Threshold",
+      "startBit": 176,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "V",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2
+    },
+    {
+      "name": "Drive/Motor Hours",
+      "startBit": 192,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    }
+  ],
+  "explanation": "Specifications and ratings of an electric motor."
+}

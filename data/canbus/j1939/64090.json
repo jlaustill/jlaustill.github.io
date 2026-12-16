@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64090,
+  "name": "Genset External Coolant System",
+  "acronym": "GECS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20859,
+      "name": "Heating Circuit Supply Outlet Coolant Temperature"
+    },
+    {
+      "spn": 20860,
+      "name": "Heating Circuit Return Coolant Temperature"
+    },
+    {
+      "spn": 20861,
+      "name": "Desired Heating Circuit Thermostat Opening"
+    },
+    {
+      "spn": 20862,
+      "name": "Heating Circuit Thermostat Opening"
+    },
+    {
+      "spn": 20863,
+      "name": "Heating Circuit Differential Pressure Switch Status"
+    },
+    {
+      "spn": 20864,
+      "name": "Heating Circuit Pump Control"
+    }
+  ]
+}

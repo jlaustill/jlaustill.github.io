@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62281,
+  "name": "Fuel Cell Compartment Information",
+  "acronym": "FCCI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21336,
+      "name": "Fuel Cell Enclosure 1 Hydrogen Concentration"
+    },
+    {
+      "spn": 21337,
+      "name": "Fuel Cell Enclosure 2 Hydrogen Concentration"
+    },
+    {
+      "spn": 21338,
+      "name": "Fuel Cell Compartment Hydrogen Concentration"
+    }
+  ]
+}

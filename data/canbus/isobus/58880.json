@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 58880,
+  "name": "Virtual Terminal-to-Node",
+  "acronym": "VT12",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-6",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

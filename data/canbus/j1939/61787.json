@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61787,
+  "name": "Engine Cylinder 3 Combustion Timing",
+  "acronym": "ECCT3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9945,
+      "name": "Engine Cylinder 3 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9946,
+      "name": "Engine Cylinder 3 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9947,
+      "name": "Engine Cylinder 3 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9948,
+      "name": "Engine Cylinder 3 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

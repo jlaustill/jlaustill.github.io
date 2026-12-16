@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "RODE_TYPE",
+  "kind": "states",
+  "values": {
+    "0": "Chain presently detected",
+    "1": "Rope presently detected"
+  }
+}

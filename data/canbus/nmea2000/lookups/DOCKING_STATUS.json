@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "DOCKING_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Not docked",
+    "1": "Fully docked"
+  }
+}

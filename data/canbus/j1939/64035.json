@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64035,
+  "name": "Motor/Generator Location (obsolete, use PGN 64018)",
+  "acronym": "MGL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22627,
+      "name": "Number of Axle Instances Being Reported (obsolete, use SPN 22253)"
+    },
+    {
+      "spn": 22628,
+      "name": "Axle Instance (obsolete, use SPN 22254)"
+    },
+    {
+      "spn": 22629,
+      "name": "Motor/Generator Location (obsolete, use SPN 22255)"
+    },
+    {
+      "spn": 22630,
+      "name": "Motor/Generator Identification (obsolete, use SPN 22256)"
+    },
+    {
+      "spn": 22631,
+      "name": "Motor/Generator Rotation (obsolete, use SPN 22257)"
+    },
+    {
+      "spn": 22632,
+      "name": "Vehicle Segment (obsolete, use SPN 22258)"
+    },
+    {
+      "spn": 22633,
+      "name": "Trailer Type (obsolete, use SPN 22259)"
+    }
+  ]
+}

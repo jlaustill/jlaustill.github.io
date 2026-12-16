@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64468,
+  "name": "Well Stimulation Pump System Configuration",
+  "acronym": "WSPC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8652,
+      "name": "Well Stimulation Pump Plunger Diameter"
+    },
+    {
+      "spn": 8653,
+      "name": "Well Stimulation Pump Stroke Length"
+    },
+    {
+      "spn": 8654,
+      "name": "Well Stimulation Pump Gear Ratio"
+    },
+    {
+      "spn": 8655,
+      "name": "Well Stimulation Pump Rated Speed"
+    }
+  ]
+}

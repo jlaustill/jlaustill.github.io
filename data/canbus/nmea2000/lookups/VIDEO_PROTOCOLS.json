@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "VIDEO_PROTOCOLS",
+  "kind": "states",
+  "values": {
+    "0": "PAL",
+    "1": "NTSC"
+  }
+}

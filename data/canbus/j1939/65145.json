@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65145,
+  "name": "Tire Pressure Control Unit Target Pressures",
+  "acronym": "TP2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 141,
+      "name": "Trailer, Tag Or Push Channel Tire Pressure Target",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Target gage pressure set by the tire pressure control system for the trailer, tag or push group of tires."
+    },
+    {
+      "spn": 142,
+      "name": "Drive Channel Tire Pressure Target",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Target gage pressure set by the tire pressure control system for the drive group of tires."
+    },
+    {
+      "spn": 143,
+      "name": "Steer Channel Tire Pressure Target",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Target gage pressure set by the tire pressure control system for the steer group of tires."
+    }
+  ]
+}

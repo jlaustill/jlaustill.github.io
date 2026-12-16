@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65273,
+  "name": "Axle Information",
+  "acronym": "AI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 75,
+      "name": "Steering Axle Temperature",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the lubricant in the steering axle."
+    },
+    {
+      "spn": 930,
+      "name": "Drive Axle Location",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Selects the device, among several similar ones such as tires or fuel tanks, that the information describes. The low 4 bits give a position number counted left to right, facing the vehicle's normal direction of travel (forward). The high 4 bits give a position number counted front to back along the vehicle. A value of 0xFF means not available. Output devices are advised to increase each position number by 1 (giving 1 to 15 instead of 0 to 14) when presenting it to drivers and service technicians. Examples: for tire pressure, location 0x00 is the left front tire. Location 0x23 is the right outside rear tire on a tractor with 3 axles and dual axle per side (3rd axle, 4th tire).",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 579,
+      "name": "Drive Axle Lift Air Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Gage pressure of the air in the system that uses compressed air to provide force between axle and frame."
+    },
+    {
+      "spn": 578,
+      "name": "Drive Axle Temperature",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the axle lubricant in the drive axle."
+    },
+    {
+      "spn": 2613,
+      "name": "Drive Axle Lube Pressure",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Lubricant pressure of the drive axle. Drive Axle Location (SPN 930) determines which axle it applies to."
+    },
+    {
+      "spn": 2614,
+      "name": "Steering Axle Lube Pressure",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Lubricant pressure of the steering axle."
+    }
+  ]
+}

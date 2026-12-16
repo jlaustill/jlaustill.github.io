@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64409,
+  "name": "DC/AC Accessory Inverter 1 Temperatures",
+  "acronym": "DCAC_AI1_T",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9204,
+      "name": "DC/AC Accessory Inverter 1 Controller Temperature"
+    },
+    {
+      "spn": 9205,
+      "name": "DC/AC Accessory Inverter 1 Inverter Electronic Filter Temperature"
+    },
+    {
+      "spn": 9206,
+      "name": "DC/AC Accessory Inverter 1 Power Electronics Temperature"
+    },
+    {
+      "spn": 9207,
+      "name": "DC/AC Accessory Inverter 1 Coolant  In Temperature"
+    },
+    {
+      "spn": 9208,
+      "name": "DC/AC Accessory Inverter 1 Coolant Out Temperature"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130579,
+  "id": "systemConfiguration",
+  "name": "System Configuration",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "FieldLengths",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Power",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "YES_NO"
+    },
+    {
+      "name": "Default Settings",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "ENTERTAINMENT_DEFAULT_SETTINGS"
+    },
+    {
+      "name": "Tuner regions",
+      "startBit": 4,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "ENTERTAINMENT_REGIONS"
+    },
+    {
+      "name": "Max favorites",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Video protocols",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "VIDEO_PROTOCOLS"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 20,
+      "bitLength": 44,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64998,
+  "name": "Hydraulic Braking System",
+  "acronym": "HBS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 2580,
+      "name": "Hydraulic Brake Pressure Circuit 1",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 100,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 25,
+      "description": "Gauge hydraulic pressure in circuit 1 of the hydraulic brake system."
+    },
+    {
+      "spn": 2581,
+      "name": "Hydraulic Brake Pressure Circuit 2",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 100,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 25,
+      "description": "Gauge hydraulic pressure in circuit 2 of the hydraulic brake system."
+    },
+    {
+      "spn": 2584,
+      "name": "Hydraulic Brake Pressure Warning State Circuit 1",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Pressure level sufficient",
+        "1": "Pressure level below warning level",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Hydraulic brake pressure of circuit 1: indicates whether it is below the warning level."
+    },
+    {
+      "spn": 2585,
+      "name": "Hydraulic Brake Pressure Warning State Circuit 2",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Pressure level sufficient",
+        "1": "Pressure level below warning level",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Hydraulic brake pressure of circuit 2: indicates whether it is below the warning level."
+    },
+    {
+      "spn": 2582,
+      "name": "Hydraulic Brake Pressure Supply State Circuit 1",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Supply is not reliable",
+        "1": "Supply is reliable",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Shows whether the hydraulic brake pressure supply of circuit 1 is reliable, meaning it can support continued braking."
+    },
+    {
+      "spn": 2583,
+      "name": "Hydraulic Brake Pressure Supply State Circuit 2",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Supply is not reliable",
+        "1": "Supply is reliable",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Shows whether the hydraulic brake pressure supply of circuit 2 is reliable, meaning it can support continued braking."
+    },
+    {
+      "spn": 2930,
+      "name": "Hydraulic Brake System Audible Warning Command",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Audible warning off",
+        "1": "Audible warning on",
+        "2": "Reserved",
+        "3": "Don't care"
+      },
+      "description": "Command for an audible warning from the hydraulic braking system."
+    },
+    {
+      "spn": 2931,
+      "name": "Hydraulic Brake Fluid Level Switch",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fluid level is not sufficient",
+        "1": "Fluid level is sufficient",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Whether the hydraulic fluid level in the reservoir(s) is sufficient."
+    }
+  ]
+}

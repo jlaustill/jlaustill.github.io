@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64527,
+  "name": "Secondary or Front Hitch Roll and Pitch Sensitivity",
+  "acronym": "SHRPS",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 7800,
+      "name": "Front hitch roll sensitivity",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Current sensitivity of the front hitch roll control, as a percentage of maximum gain. 0 % is minimal gain in the control loop and 100 % is maximum gain. Values near 0 may produce no reaction from the control loop."
+    },
+    {
+      "spn": 7801,
+      "name": "Front hitch pitch sensitivity",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Current sensitivity of the front hitch pitch control, as a percentage of maximum gain. 0 % is minimal gain in the control loop and 100 % is maximum gain. Values near 0 may produce no reaction from the control loop."
+    }
+  ]
+}

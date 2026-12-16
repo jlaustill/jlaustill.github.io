@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64141,
+  "name": "High Voltage Energy Storage Pack 15 Configuration",
+  "acronym": "HVESP15CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15969,
+      "name": "HVESP15 Nominal Voltage"
+    },
+    {
+      "spn": 15970,
+      "name": "HVESP15 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 15971,
+      "name": "HVESP15 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 15972,
+      "name": "HVESP15 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 15973,
+      "name": "HVESP15 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 15974,
+      "name": "HVESP15 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 15975,
+      "name": "HVESP15 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 15976,
+      "name": "HVESP15 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 15977,
+      "name": "HVESP15 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15978,
+      "name": "HVESP15 Nominal Rated Capacity"
+    }
+  ]
+}

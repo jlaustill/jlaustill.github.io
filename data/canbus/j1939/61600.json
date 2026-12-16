@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61600,
+  "name": "High Voltage Energy Storage System Data 7",
+  "acronym": "HVESSD7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8205,
+      "name": "HVESS Discharge Energy Capacity"
+    },
+    {
+      "spn": 8206,
+      "name": "HVESS Charge Energy Capacity"
+    },
+    {
+      "spn": 8090,
+      "name": "HVESS Maximum Charge Voltage Limit"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63834,
+  "name": "Engine Crankcase Ventilation Heater Information 3",
+  "acronym": "ECVHI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 25426,
+      "name": "Engine Crankcase Ventilation Temperature"
+    },
+    {
+      "spn": 25427,
+      "name": "Engine Crankcase Ventilation Fuel 2 Concentration"
+    }
+  ]
+}

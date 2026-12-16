@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64301,
+  "name": "Turbocharger Information 8",
+  "acronym": "TCI8",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12313,
+      "name": "Engine Turbocharger 5 Speed"
+    },
+    {
+      "spn": 12314,
+      "name": "Engine Turbocharger 6 Speed"
+    },
+    {
+      "spn": 12315,
+      "name": "Engine Turbocharger 5 Compressor Intake Pressure"
+    },
+    {
+      "spn": 12316,
+      "name": "Engine Turbocharger 6 Compressor Intake Pressure"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64261,
+  "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bins",
+  "acronym": "NTEEEA",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12627,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 1 (Total)"
+    },
+    {
+      "spn": 12628,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 2"
+    },
+    {
+      "spn": 12629,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 3"
+    },
+    {
+      "spn": 12630,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 4"
+    },
+    {
+      "spn": 12631,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 5"
+    },
+    {
+      "spn": 12632,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 6"
+    },
+    {
+      "spn": 12633,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 7"
+    },
+    {
+      "spn": 12634,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 8"
+    },
+    {
+      "spn": 12635,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 9"
+    },
+    {
+      "spn": 12636,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 10"
+    },
+    {
+      "spn": 12637,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 11"
+    },
+    {
+      "spn": 12638,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 12"
+    },
+    {
+      "spn": 12639,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 13"
+    },
+    {
+      "spn": 12640,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 14"
+    },
+    {
+      "spn": 12641,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12642,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12729,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Output Energy Bin 17 (MIL On Bin)"
+    }
+  ]
+}

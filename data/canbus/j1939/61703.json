@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61703,
+  "name": "Well Stimulation Pump System 2",
+  "acronym": "WSP2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8156,
+      "name": "Well Stimulation Pump Gear Box Oil Pressure"
+    },
+    {
+      "spn": 8157,
+      "name": "Well Stimulation Pump Gear Box Oil Temperature"
+    },
+    {
+      "spn": 8158,
+      "name": "Well Stimulation Pump Speed"
+    },
+    {
+      "spn": 12812,
+      "name": "Well Stimulation Pump Gear Box Outlet Oil Temperature"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SPEED_TYPE",
+  "kind": "states",
+  "values": {
+    "0": "Single speed",
+    "1": "Dual speed",
+    "2": "Proportional speed"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64631,
+  "name": "Body Application Unit 8",
+  "acronym": "BAU8",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "DIN 4630",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62205,
+  "name": "High Voltage Energy Storage Pack 22 Status 1",
+  "acronym": "HVESP22S1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16879,
+      "name": "HVESP22 High-Voltage Bus (Positive) Contactor State"
+    },
+    {
+      "spn": 16880,
+      "name": "HVESP22 High-Voltage Bus (Negative) Contactor State"
+    },
+    {
+      "spn": 16881,
+      "name": "HVESP22 High-Voltage Bus Disconnect Forewarning"
+    },
+    {
+      "spn": 16882,
+      "name": "HVESP22 High-Voltage Bus Pre-Charge Relay State"
+    },
+    {
+      "spn": 16883,
+      "name": "HVESP22 Center of Pack Contactor State"
+    },
+    {
+      "spn": 16884,
+      "name": "HVESP22 High-Voltage Bus Active Isolation Test Status"
+    },
+    {
+      "spn": 16885,
+      "name": "HVESP22 High-Voltage Bus Passive Isolation Test Status"
+    },
+    {
+      "spn": 16886,
+      "name": "HVESP22 HVIL Status"
+    },
+    {
+      "spn": 16887,
+      "name": "HVESP22 Inertia Switch Status"
+    },
+    {
+      "spn": 16888,
+      "name": "HVESP22 State of Charge Status"
+    },
+    {
+      "spn": 16889,
+      "name": "HVESP22 Cell Balance Status"
+    },
+    {
+      "spn": 16890,
+      "name": "HVESP22 Cell Balancing Active"
+    },
+    {
+      "spn": 16891,
+      "name": "HVESP22 Internal Charger Status"
+    },
+    {
+      "spn": 16892,
+      "name": "HVESP22 High-Voltage Bus Connection Status"
+    },
+    {
+      "spn": 16893,
+      "name": "HVESP22 Operational Status"
+    },
+    {
+      "spn": 16894,
+      "name": "HVESP22 Status 1 Counter"
+    },
+    {
+      "spn": 16895,
+      "name": "HVESP22 Status 1 CRC"
+    }
+  ]
+}

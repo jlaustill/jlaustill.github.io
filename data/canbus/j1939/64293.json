@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64293,
+  "name": "Motor/Generator 4 Inverter Limits Request DC Side",
+  "acronym": "MG4ILRDC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11973,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side CRC"
+    },
+    {
+      "spn": 11974,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side Counter"
+    },
+    {
+      "spn": 11975,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side Voltage Maximum"
+    },
+    {
+      "spn": 11976,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side Voltage Minimum"
+    },
+    {
+      "spn": 11977,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side Current Maximum"
+    },
+    {
+      "spn": 11978,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side Current Minimum"
+    }
+  ]
+}

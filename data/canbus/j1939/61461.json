@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61461,
+  "name": "Requested Generator Total AC Reactive Power",
+  "acronym": "RGTACRP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3383,
+      "name": "Requested Generator Total AC Reactive Power"
+    },
+    {
+      "spn": 3384,
+      "name": "Requested Generator Overall Power Factor"
+    },
+    {
+      "spn": 3385,
+      "name": "Requested Generator Overall Power Factor Lagging"
+    }
+  ]
+}

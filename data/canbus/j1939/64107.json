@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64107,
+  "name": "Power Converter 2 Limits Request Electrical",
+  "acronym": "PC2ILRM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20513,
+      "name": "Power Converter 2 Limits Request Electrical CRC"
+    },
+    {
+      "spn": 20514,
+      "name": "Power Converter 2 Limits Request Electrical Counter"
+    },
+    {
+      "spn": 20515,
+      "name": "Power Converter 2 Limits Request Current Maximum"
+    },
+    {
+      "spn": 20516,
+      "name": "Power Converter 2 Limits Request Current Minimum"
+    },
+    {
+      "spn": 20517,
+      "name": "Power Converter 2 Limits Request Frequency Maximum"
+    },
+    {
+      "spn": 20518,
+      "name": "Power Converter 2 Limits Request Frequency Minimum"
+    }
+  ]
+}

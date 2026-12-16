@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64167,
+  "name": "Dual Fuel Mode 1",
+  "acronym": "DFM1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15224,
+      "name": "Blended Dual Fuel Mode Total Diesel Fuel Used"
+    },
+    {
+      "spn": 15225,
+      "name": "Blended Dual Fuel Mode Total Diesel Fuel Percent Displaced"
+    },
+    {
+      "spn": 15226,
+      "name": "Blended Dual Fuel Mode Percent Time Active"
+    },
+    {
+      "spn": 15227,
+      "name": "Blended Dual Fuel Mode Diesel Fuel Percent Displaced"
+    },
+    {
+      "spn": 15228,
+      "name": "Blended Dual Fuel Mode Estimated Instantaneous Diesel Savings Rate Percentage"
+    }
+  ]
+}

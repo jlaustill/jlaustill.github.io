@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "BANDG_DECIMALS",
+  "kind": "states",
+  "values": {
+    "0": "0",
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "254": "Auto"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61481,
+  "name": "Slope Sensor Information 2",
+  "acronym": "SSI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "10 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4976,
+      "name": "Pitch Angle Extended Range",
+      "startBit": 0,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 3.0517578125e-05,
+      "offset": -250,
+      "unit": "deg",
+      "min": -250,
+      "max": 250.9999,
+      "description": "Vehicle pitch angle: the angle of the vehicle x-axis relative to the ground plane (rotation about the vehicle Y-axis). A climb gives a positive value. The parameter uses a Z-Down axis system, and the sign follows the right-hand rule as specified in SAE J670. In a Z-Down system, positive X points forward, positive Y to the right, and positive Z down. SPN 3318 gives an alternate range and resolution."
+    },
+    {
+      "spn": 4977,
+      "name": "Roll Angle Extended Range",
+      "startBit": 24,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 3.0517578125e-05,
+      "offset": -250,
+      "unit": "deg",
+      "min": -250,
+      "max": 250.9999,
+      "description": "Vehicle roll angle: the angle of the vehicle y-axis relative to the ground plane (rotation about the X-axis). A roll to the right gives a positive value. The value is the same in Z-Down and Z-Up axis systems, because both have positive X pointing forward. The sign follows the right-hand rule as specified in SAE J670. SPN 3319 gives an alternate range and resolution."
+    },
+    {
+      "spn": 4978,
+      "name": "Pitch Angle Extended Range Compensation",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "On",
+        "1": "Off",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Compensated mode of the pitch measurement. Compensation combines several sensors to improve the pitch output."
+    },
+    {
+      "spn": 4979,
+      "name": "Pitch Angle Extended Range Figure of Merit",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fully functional",
+        "1": "Degraded",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Merit value indicating the quality of the pitch angle measurement. Fully functional means the data is within sensor specification. Degraded means the data is suspect because of environmental conditions."
+    },
+    {
+      "spn": 4980,
+      "name": "Roll Angle Extended Range Compensation",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "On",
+        "1": "Off",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Compensated mode of the roll angle measurement. Compensation combines several sensors to improve the roll angle output."
+    },
+    {
+      "spn": 4981,
+      "name": "Roll Angle Extended Range Figure of Merit",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Fully functional",
+        "1": "Degraded",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Merit value indicating the quality of the roll angle measurement. Fully functional means the data is within sensor specification. Degraded means the data is suspect because of environmental conditions."
+    },
+    {
+      "spn": 4982,
+      "name": "Roll and Pitch Extended Range Measurement Latency",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "ms",
+      "min": 0,
+      "max": 125,
+      "description": "Delay between the start of sensor processing and the CAN transmission."
+    }
+  ]
+}

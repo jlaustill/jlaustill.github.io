@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64894,
+  "name": "Adaptive Front-Lighting System Status",
+  "acronym": "AFSS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3691,
+      "name": "Left Headlamp Dynamic Bending Light",
+      "startBit": 0,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Deactivated",
+        "1": "Working properly",
+        "2": "Fail safe position",
+        "3": "Failure",
+        "4-6": "Reserved",
+        "7": "Not available"
+      },
+      "description": "Whether the dynamic bending light of the left headlamp works properly. Deactivated means there is no problem but the bending light is off for some reason, for example daylight. Fail safe position means the light is damaged but its current position does not affect oncoming traffic. Failure means it does not work and its position may affect oncoming traffic."
+    },
+    {
+      "spn": 3692,
+      "name": "Right Headlamp Dynamic Bending Light",
+      "startBit": 3,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Deactivated",
+        "1": "Working properly",
+        "2": "Fail safe position",
+        "3": "Failure",
+        "4-6": "Reserved",
+        "7": "Not available"
+      },
+      "description": "Whether the dynamic bending light of the left headlamp works properly. Deactivated means there is no problem but the bending light is off for some reason, for example daylight. Fail safe position means the light is damaged but its current position does not affect oncoming traffic. Failure means it does not work and its position may affect oncoming traffic.",
+      "note": "The source text says left headlamp, the same as the preceding signal, so it may be a copy of that text. The table was kept as given."
+    },
+    {
+      "spn": 3693,
+      "name": "Left Headlamp Light Distribution",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Town",
+        "1": "Country",
+        "2": "Motorway",
+        "3": "High beam",
+        "4": "Adverse weather",
+        "5": "Fail safe position",
+        "6": "Failure",
+        "7": "Single distribution only",
+        "8-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Light distribution that the AFS system sets for the left headlamp. Town uses a symmetrical cut-off line (class V). Country is similar to the SAE low beam pattern (class C). Motorway improves viewing distance and lights the second lane when there is no oncoming traffic (class E). High beam needs no additional spot. Adverse weather reduces glare to oncoming traffic from wet roads (class W). Fail safe position means the module is damaged but does not affect oncoming traffic, and failure means it is damaged and may affect it. Code 7 means the headlamp has no AFS distributions and only one distribution."
+    },
+    {
+      "spn": 3694,
+      "name": "Right Headlamp Light Distribution",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Town",
+        "1": "Country",
+        "2": "Motorway",
+        "3": "High beam",
+        "4": "Adverse weather",
+        "5": "Fail safe position",
+        "6": "Failure",
+        "7": "Single distribution only",
+        "8-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Light distribution that the AFS system sets for the right headlamp. Town uses a symmetrical cut-off line (class V). Country is similar to the SAE low beam pattern (class C). Motorway improves viewing distance and lights the second lane when there is no oncoming traffic (class E). High beam needs no additional spot. Adverse weather reduces glare to oncoming traffic from wet roads (class W). Fail safe position means the module is damaged but does not affect oncoming traffic, and failure means it is damaged and may affect it. Code 7 means the headlamp has no AFS distributions and only one distribution."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64204,
+  "name": "Collision Avoidance System 3",
+  "acronym": "CXD3",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "ISO 21815-2",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

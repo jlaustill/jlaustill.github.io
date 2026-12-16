@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61786,
+  "name": "Engine Cylinder 2 Combustion Timing",
+  "acronym": "ECCT2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9941,
+      "name": "Engine Cylinder 2 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9942,
+      "name": "Engine Cylinder 2 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9943,
+      "name": "Engine Cylinder 2 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9944,
+      "name": "Engine Cylinder 2 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

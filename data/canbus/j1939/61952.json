@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61952,
+  "name": "Motor/Generator 6 Inverter Limits Active Power",
+  "acronym": "MG6ILAP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12187,
+      "name": "Motor/Generator 6 Inverter Limits Active Power CRC"
+    },
+    {
+      "spn": 12188,
+      "name": "Motor/Generator 6 Inverter Limits Active Power Counter"
+    },
+    {
+      "spn": 12189,
+      "name": "Motor/Generator 6 Inverter Limits Active Mechanical Power Maximum"
+    },
+    {
+      "spn": 12190,
+      "name": "Motor/Generator 6 Inverter Limits Active Mechanical Power Minimum"
+    },
+    {
+      "spn": 12191,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side Power Maximum"
+    },
+    {
+      "spn": 12192,
+      "name": "Motor/Generator 6 Inverter Limits Active DC Side Power Minimum"
+    }
+  ]
+}

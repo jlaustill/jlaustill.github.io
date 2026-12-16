@@ -1,0 +1,159 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130571,
+  "id": "libraryDataGroup",
+  "name": "Library Data Group",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Source",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_SOURCE"
+    },
+    {
+      "name": "Number",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Source number per type."
+    },
+    {
+      "name": "Type",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_TYPE"
+    },
+    {
+      "name": "Zone",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_ZONE"
+    },
+    {
+      "name": "Group ID",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292,
+      "description": "Unique group ID."
+    },
+    {
+      "name": "ID offset",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "First ID in this PGN."
+    },
+    {
+      "name": "ID count",
+      "startBit": 80,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Number of IDs in this PGN."
+    },
+    {
+      "name": "Total ID count",
+      "startBit": 96,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "description": "Total IDs in the group."
+    },
+    {
+      "name": "ID type",
+      "startBit": 112,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_ID_TYPE"
+    },
+    {
+      "name": "ID",
+      "startBit": 120,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    },
+    {
+      "name": "Name",
+      "startBit": 152,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Artist",
+      "kind": "text",
+      "offset": 0
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 9,
+      "size": 3,
+      "countField": 7
+    }
+  ]
+}

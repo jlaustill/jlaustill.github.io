@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62306,
+  "name": "High Voltage Energy Storage Pack 12 Data 12",
+  "acronym": "HVESP12D12",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22600,
+      "name": "HVESP12 Available Discharge Power (Extended Range)"
+    },
+    {
+      "spn": 22601,
+      "name": "HVESP12 Available Charge Power (Extended Range)"
+    },
+    {
+      "spn": 22602,
+      "name": "HVESP12 Voltage Level (Extended Range)"
+    },
+    {
+      "spn": 22603,
+      "name": "HVESP12 Current (Extended Range)"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61567,
+  "name": "Power Converter 1 Status 2",
+  "acronym": "PC1IS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20593,
+      "name": "Power Converter 1 Status 2 CRC"
+    },
+    {
+      "spn": 20594,
+      "name": "Power Converter 1 Status 2 Counter"
+    },
+    {
+      "spn": 20595,
+      "name": "Power Converter 1 Available Maximum Current"
+    },
+    {
+      "spn": 20596,
+      "name": "Power Converter 1 Available Minimum Current"
+    }
+  ]
+}

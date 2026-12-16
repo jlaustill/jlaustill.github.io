@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_TIME_FORMAT",
+  "kind": "states",
+  "values": {
+    "1": "MM/dd/yyyy",
+    "2": "dd/MM/yyyy"
+  }
+}

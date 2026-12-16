@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61731,
+  "name": "DC/DC Converter 4 Operating Status",
+  "acronym": "DCDC4OS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9005,
+      "name": "DC/DC 4 Operational Status"
+    },
+    {
+      "spn": 9006,
+      "name": "DC/DC 4 HVIL Status"
+    },
+    {
+      "spn": 9007,
+      "name": "DC/DC 4 Loadshed Request"
+    },
+    {
+      "spn": 9008,
+      "name": "DC/DC 4 Power Limit due to High Side Current"
+    },
+    {
+      "spn": 9009,
+      "name": "DC/DC 4 Power Limit due to Low Side Current"
+    },
+    {
+      "spn": 9010,
+      "name": "DC/DC 4 Power Limit due to High Side Voltage Minimum"
+    },
+    {
+      "spn": 9011,
+      "name": "DC/DC 4 Power Limit due to High Side Voltage Maximum"
+    },
+    {
+      "spn": 9012,
+      "name": "DC/DC 4 Power Limit due to Low Side Voltage Minimum"
+    },
+    {
+      "spn": 9013,
+      "name": "DC/DC 4 Power Limit due to Low Side Voltage Maximum"
+    },
+    {
+      "spn": 9014,
+      "name": "DC/DC 4 Power Limit due to Converter Temperature"
+    },
+    {
+      "spn": 9015,
+      "name": "DC/DC 4 Power Limit due to Electronic Filter Temperature"
+    },
+    {
+      "spn": 9016,
+      "name": "DC/DC 4 Power Limit due to Power Electronics Temperature"
+    },
+    {
+      "spn": 9017,
+      "name": "DC/DC 4 Power Limit due to SLI Battery Terminal Voltage"
+    },
+    {
+      "spn": 9018,
+      "name": "DC/DC 4 Power Limit due to SLI Battery Terminal Current"
+    },
+    {
+      "spn": 9019,
+      "name": "DC/DC 4 Power Limit due to SLI Battery Terminal Temperature"
+    },
+    {
+      "spn": 9020,
+      "name": "DC/DC 4 Power Limit due to Undefined Reason"
+    },
+    {
+      "spn": 8627,
+      "name": "DC/DC 4 Operating Status Counter"
+    },
+    {
+      "spn": 8628,
+      "name": "DC/DC 4 Operating Status CRC"
+    }
+  ]
+}

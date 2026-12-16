@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64605,
+  "name": "High Voltage Energy Storage System Configuration",
+  "acronym": "HVESSCFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8115,
+      "name": "HVESS Nominal Voltage"
+    },
+    {
+      "spn": 8116,
+      "name": "HVESS Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 8117,
+      "name": "HVESS Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 8118,
+      "name": "HVESS Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 8119,
+      "name": "HVESS Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 8120,
+      "name": "HVESS Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 8208,
+      "name": "HVESS Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 8209,
+      "name": "HVESS Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 8210,
+      "name": "HVESS Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 12904,
+      "name": "HVESS Number of HVESPs Configured"
+    },
+    {
+      "spn": 15262,
+      "name": "HVESS Nominal Rated Capacity"
+    }
+  ]
+}

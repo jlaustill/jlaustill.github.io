@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64111,
+  "name": "Power Converter 1 Limits Request Power",
+  "acronym": "PC1IRP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20537,
+      "name": "Power Converter 1 Limits Request Power CRC"
+    },
+    {
+      "spn": 20538,
+      "name": "Power Converter 1 Limits Request Power Counter"
+    },
+    {
+      "spn": 20539,
+      "name": "Power Converter 1 Limits Request Electrical Power Maximum"
+    },
+    {
+      "spn": 20540,
+      "name": "Power Converter 1 Limits Request Electrical Power Minimum"
+    },
+    {
+      "spn": 20541,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 Power Maximum"
+    },
+    {
+      "spn": 20542,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 Power Minimum"
+    }
+  ]
+}

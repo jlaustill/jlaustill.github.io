@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64464,
+  "name": "DC/DC Converter 1 Configuration 1",
+  "acronym": "DCDC1CFG1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8824,
+      "name": "DC/DC 1 High Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 8825,
+      "name": "DC/DC 1 High Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8826,
+      "name": "DC/DC 1 High Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8827,
+      "name": "DC/DC 1 Low Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 8828,
+      "name": "DC/DC 1 Low Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8829,
+      "name": "DC/DC 1 Low Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8830,
+      "name": "DC/DC 1 SLI Battery Terminal Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 8831,
+      "name": "DC/DC 1 SLI Battery Terminal Charge Current Maximum Limit Setting"
+    },
+    {
+      "spn": 8832,
+      "name": "DC/DC 1 SLI Battery Temperature Maximum Limit Setting"
+    },
+    {
+      "spn": 9519,
+      "name": "DC/DC 1 Low Side Voltage Buck Default Setting"
+    },
+    {
+      "spn": 23780,
+      "name": "DC/DC 1 Low Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 23781,
+      "name": "DC/DC 1 High Side Current Minimum Limit Setting"
+    }
+  ]
+}

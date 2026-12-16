@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62209,
+  "name": "High Voltage Energy Storage Pack 22 Data 8",
+  "acronym": "HVESP22D8",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16939,
+      "name": "HVESP22 Highest Cell Voltage Module Number"
+    },
+    {
+      "spn": 16940,
+      "name": "HVESP22 Highest Cell Voltage Cell Number"
+    },
+    {
+      "spn": 16941,
+      "name": "HVESP22 Lowest Cell Voltage Module Number"
+    },
+    {
+      "spn": 16942,
+      "name": "HVESP22 Lowest Cell Voltage Cell Number"
+    },
+    {
+      "spn": 16943,
+      "name": "HVESP22 Average Cell Voltage"
+    }
+  ]
+}

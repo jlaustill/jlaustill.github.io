@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64693,
+  "name": "Fused Power Output Status",
+  "acronym": "FPOS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6016,
+      "name": "Fused Output #4"
+    },
+    {
+      "spn": 6017,
+      "name": "Fused Output #3"
+    },
+    {
+      "spn": 6018,
+      "name": "Fused Output #2"
+    },
+    {
+      "spn": 6019,
+      "name": "Fused Output #1"
+    },
+    {
+      "spn": 6020,
+      "name": "Fused Output #8"
+    },
+    {
+      "spn": 6021,
+      "name": "Fused Output #7"
+    },
+    {
+      "spn": 6022,
+      "name": "Fused Output #6"
+    },
+    {
+      "spn": 6023,
+      "name": "Fused Output #5"
+    },
+    {
+      "spn": 6024,
+      "name": "Fused Output #12"
+    },
+    {
+      "spn": 6025,
+      "name": "Fused Output #11"
+    },
+    {
+      "spn": 6026,
+      "name": "Fused Output #10"
+    },
+    {
+      "spn": 6027,
+      "name": "Fused Output #9"
+    },
+    {
+      "spn": 6028,
+      "name": "Fused Output #16"
+    },
+    {
+      "spn": 6029,
+      "name": "Fused Output #15"
+    },
+    {
+      "spn": 6030,
+      "name": "Fused Output #14"
+    },
+    {
+      "spn": 6031,
+      "name": "Fused Output #13"
+    },
+    {
+      "spn": 6032,
+      "name": "Fused Output #20"
+    },
+    {
+      "spn": 6033,
+      "name": "Fused Output #19"
+    },
+    {
+      "spn": 6034,
+      "name": "Fused Output #18"
+    },
+    {
+      "spn": 6035,
+      "name": "Fused Output #17"
+    },
+    {
+      "spn": 6036,
+      "name": "Fused Output #24"
+    },
+    {
+      "spn": 6037,
+      "name": "Fused Output #23"
+    },
+    {
+      "spn": 6038,
+      "name": "Fused Output #22"
+    },
+    {
+      "spn": 6039,
+      "name": "Fused Output #21"
+    },
+    {
+      "spn": 6040,
+      "name": "Fused Output #28"
+    },
+    {
+      "spn": 6041,
+      "name": "Fused Output #27"
+    },
+    {
+      "spn": 6042,
+      "name": "Fused Output #26"
+    },
+    {
+      "spn": 6043,
+      "name": "Fused Output #25"
+    },
+    {
+      "spn": 6044,
+      "name": "Fused Output #32"
+    },
+    {
+      "spn": 6045,
+      "name": "Fused Output #31"
+    },
+    {
+      "spn": 6046,
+      "name": "Fused Output #30"
+    },
+    {
+      "spn": 6047,
+      "name": "Fused Output #29"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63992,
+  "name": "Fuel Cell System Coolant Fan 2 Command",
+  "acronym": "FCSCF2C",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23245,
+      "name": "Fuel Cell System Coolant Fan 2 Enable Command"
+    },
+    {
+      "spn": 23246,
+      "name": "Fuel Cell System Coolant Fan 2 Power Hold"
+    },
+    {
+      "spn": 23247,
+      "name": "Fuel Cell System Coolant Fan 2 Speed Command"
+    },
+    {
+      "spn": 23248,
+      "name": "Fuel Cell System Coolant Fan 2 Percent Speed Command"
+    },
+    {
+      "spn": 23550,
+      "name": "Fuel Cell System Coolant Fan 2 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23551,
+      "name": "Fuel Cell System Coolant Fan 2 Command Counter"
+    },
+    {
+      "spn": 23552,
+      "name": "Fuel Cell System Coolant Fan 2 Command CRC"
+    }
+  ]
+}

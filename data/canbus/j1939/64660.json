@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64660,
+  "name": "Aftertreatment System Abuse Information",
+  "acronym": "ASAI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6476,
+      "name": "Aftertreatment Diesel Exhaust Fluid Doser Cooldown Interrupt Count"
+    },
+    {
+      "spn": 6477,
+      "name": "Aftertreatment Diesel Exhaust Fluid Doser Purge Interrupt Count"
+    },
+    {
+      "spn": 6478,
+      "name": "Aftertreatment Diesel Exhaust Fluid Doser Cooldown Complete This Cycle"
+    },
+    {
+      "spn": 6479,
+      "name": "Aftertreatment Diesel Exhaust Fluid Doser Cooldown Complete Last Cycle"
+    },
+    {
+      "spn": 6480,
+      "name": "Aftertreatment Diesel Exhaust Fluid Doser Purge Complete This Cycle"
+    },
+    {
+      "spn": 6481,
+      "name": "Aftertreatment Diesel Exhaust Fluid Doser Purge Complete Last Cycle"
+    },
+    {
+      "spn": 6482,
+      "name": "After-run Complete This Cycle"
+    }
+  ]
+}

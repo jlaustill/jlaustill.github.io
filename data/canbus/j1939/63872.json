@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63872,
+  "name": "ER DC/DC Converter 3 Power and Chassis Voltage",
+  "acronym": "ERDCDC3PCV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24174,
+      "name": "ER DC/DC 3 Primary Side Power"
+    },
+    {
+      "spn": 24175,
+      "name": "ER DC/DC 3 Secondary Side Power"
+    },
+    {
+      "spn": 24176,
+      "name": "ER DC/DC 3 Primary Side Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 24177,
+      "name": "ER DC/DC 3 Secondary Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

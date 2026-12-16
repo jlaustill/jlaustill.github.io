@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63847,
+  "name": "Alternate Fuel 7",
+  "acronym": "AF7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24316,
+      "name": "Engine Fuel 2 Delivery Pressure"
+    },
+    {
+      "spn": 24317,
+      "name": "Engine Fuel 2 Filter Differential Pressure"
+    },
+    {
+      "spn": 24318,
+      "name": "Engine Fuel 2 Delivery Absolute Pressure"
+    },
+    {
+      "spn": 24319,
+      "name": "Engine Filtered Fuel 2 Delivery Pressure"
+    },
+    {
+      "spn": 24320,
+      "name": "Engine Filtered Fuel 2 Delivery Absolute Pressure"
+    },
+    {
+      "spn": 24321,
+      "name": "Engine Fuel 2 Relative Dielectricity 1"
+    },
+    {
+      "spn": 24322,
+      "name": "Engine Fuel 2 Relative Dielectricity 2"
+    },
+    {
+      "spn": 25429,
+      "name": "Engine Fuel 2 Relative Dielectricity 3"
+    }
+  ]
+}

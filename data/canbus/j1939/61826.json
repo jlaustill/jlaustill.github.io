@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61826,
+  "name": "Motor/Generator 1 Inverter Limits Active Power",
+  "acronym": "MG1ILAP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10182,
+      "name": "Motor/Generator 1 Inverter Limits Active Power CRC"
+    },
+    {
+      "spn": 10183,
+      "name": "Motor/Generator 1 Inverter Limits Active Power Counter"
+    },
+    {
+      "spn": 10184,
+      "name": "Motor/Generator 1 Inverter Limits Active Mechanical Power Maximum"
+    },
+    {
+      "spn": 10185,
+      "name": "Motor/Generator 1 Inverter Limits Active Mechanical Power Minimum"
+    },
+    {
+      "spn": 10186,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side Power Maximum"
+    },
+    {
+      "spn": 10187,
+      "name": "Motor/Generator 1 Inverter Limits Active DC Side Power Minimum"
+    }
+  ]
+}

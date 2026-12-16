@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61690,
+  "name": "Electronic Transmission Controller 13",
+  "acronym": "ETC13",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7779,
+      "name": "Maximum Forward Transmission Output Shaft Speed"
+    },
+    {
+      "spn": 7780,
+      "name": "Maximum Reverse Transmission Output Shaft Speed"
+    },
+    {
+      "spn": 8613,
+      "name": "Source Address of Active or Pending Transmission Requested Gear"
+    },
+    {
+      "spn": 12939,
+      "name": "Transmission Mode 11 Indicator"
+    },
+    {
+      "spn": 12940,
+      "name": "Transmission Mode 12 Indicator"
+    },
+    {
+      "spn": 12941,
+      "name": "Transmission Mode 13 Indicator"
+    },
+    {
+      "spn": 12942,
+      "name": "Transmission Mode 14 Indicator"
+    },
+    {
+      "spn": 12943,
+      "name": "Transmission Mode 15 Indicator"
+    },
+    {
+      "spn": 12944,
+      "name": "Transmission Mode 16 Indicator"
+    },
+    {
+      "spn": 12945,
+      "name": "Transmission Mode 17 Indicator"
+    },
+    {
+      "spn": 12946,
+      "name": "Transmission Mode 18 Indicator"
+    },
+    {
+      "spn": 12947,
+      "name": "Transmission Mode 19 Indicator"
+    },
+    {
+      "spn": 12948,
+      "name": "Transmission Mode 20 Indicator"
+    }
+  ]
+}

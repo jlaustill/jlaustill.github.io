@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64531,
+  "name": "Door Latch Status",
+  "acronym": "DLS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7723,
+      "name": "Left Front Cab Door Latch Position"
+    },
+    {
+      "spn": 7724,
+      "name": "Right Front Cab Door Latch Position"
+    },
+    {
+      "spn": 7725,
+      "name": "Left Rear Cab Door Latch Position"
+    },
+    {
+      "spn": 7726,
+      "name": "Right Rear Cab Door Latch Position"
+    }
+  ]
+}

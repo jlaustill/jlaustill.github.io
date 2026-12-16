@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64958,
+  "name": "Transit Route",
+  "acronym": "TR1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": "variable",
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3078,
+      "name": "Agency",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 255,
+      "description": "Identity of the agency involved in this transaction."
+    },
+    {
+      "spn": 3071,
+      "name": "Number of bytes in the Transit Assigned Route Identity",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "byte",
+      "min": 0,
+      "max": 250,
+      "description": "Length in bytes of the Transit Assigned Route Identity data in SPN 3074."
+    },
+    {
+      "spn": 3072,
+      "name": "Number of bytes in the Transit Assigned Run Identity",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "byte",
+      "min": 0,
+      "max": 250,
+      "description": "Length in bytes of the Transit Assigned Run Identity data in SPN 3075."
+    },
+    {
+      "spn": 3073,
+      "name": "Number of bytes in the Transit Assigned Block Identity",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "byte",
+      "min": 0,
+      "max": 250,
+      "description": "Length in bytes of the Transit Assigned Block Identity data in SPN 3076."
+    }
+  ]
+}

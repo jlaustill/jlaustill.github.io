@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130850,
+  "id": "simnetAlarm",
+  "name": "Simnet: Alarm",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "fast",
+  "lengthBytes": 12,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 1857,
+      "matchLabel": "Simrad"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Address",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "NMEA 2000 address of the commanded device."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Proprietary ID",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 255,
+      "lookup": "SIMNET_EVENT_COMMAND",
+      "match": 1,
+      "matchLabel": "Alarm"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Alarm",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532,
+      "lookup": "SIMNET_ALARM"
+    },
+    {
+      "name": "Message ID",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "F",
+      "startBit": 80,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "G",
+      "startBit": 88,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    }
+  ],
+  "explanation": "A PGN 130856 'Simnet: Alarm Text' message may follow, giving a text explanation of the alarm."
+}

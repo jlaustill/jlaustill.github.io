@@ -1,0 +1,186 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61484,
+  "name": "Magnet Status Information 2",
+  "acronym": "MSI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 2,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5008,
+      "name": "Magnet Forward Current",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "A",
+      "min": 0,
+      "max": 64255,
+      "description": "Forward current the generator supplies to the electric magnet to create the magnetic field that lifts material."
+    },
+    {
+      "spn": 5009,
+      "name": "Magnet Reverse Current",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "A",
+      "min": 0,
+      "max": 250,
+      "description": "Reverse current supplied to the electric magnet to collapse the field of the forward current as fast as possible, so the magnet releases material quickly."
+    },
+    {
+      "spn": 5010,
+      "name": "Material Lift Switch",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Don't Lift",
+        "1": "Lift",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that enables the lift function of the material handler machine. When activated, the magnet is energized to pick up material."
+    },
+    {
+      "spn": 5011,
+      "name": "Material Drop Switch",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Don't Drop",
+        "1": "Drop",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that enables the drop function of the material handler machine."
+    },
+    {
+      "spn": 5012,
+      "name": "Generator Current Boost Active Status",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the generator current boost relay, which raises the generator output current for picking up material. When the relay is on, the generator produces the maximum current for picking up material. When it is off, the generator produces normal current for holding material."
+    },
+    {
+      "spn": 5013,
+      "name": "Material Lift Active Status",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the material lift relay. When on, the generator produces forward current so the machine can pick up material."
+    },
+    {
+      "spn": 5014,
+      "name": "Material Drop Active Status",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the material drop relay. When on, the generator produces reverse current so the machine can release material."
+    },
+    {
+      "spn": 5402,
+      "name": "Lift Relay Control",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off, Disable Lift Relay Request",
+        "1": "On, Enable Lift Relay Request",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command to engage or disengage the lift relay that controls a steady-state magnet."
+    },
+    {
+      "spn": 5403,
+      "name": "Drop Relay Control",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off, Disable Drop Relay Request",
+        "1": "On, Enable Drop Relay Request",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command to engage or disengage the drop relay that controls a steady-state magnet."
+    },
+    {
+      "spn": 5551,
+      "name": "Magnet Generator Control",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off, Disable Generator",
+        "1": "On, Enable Generator",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Command to enable or disable the generator that controls a magnet."
+    }
+  ]
+}

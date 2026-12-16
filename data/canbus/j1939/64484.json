@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64484,
+  "name": "Fuel Information 7 (Gaseous)",
+  "acronym": "GFI7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23496,
+      "name": "Liquid In Gaseous Fuel Supply Filter"
+    },
+    {
+      "spn": 8420,
+      "name": "Fuel Storage Compartment 1 Temperature 1"
+    },
+    {
+      "spn": 8421,
+      "name": "Fuel Storage Compartment 1 Temperature 2"
+    },
+    {
+      "spn": 8422,
+      "name": "Fuel Storage Compartment 2 Temperature 1"
+    },
+    {
+      "spn": 8423,
+      "name": "Fuel Storage Compartment 2 Temperature 2"
+    },
+    {
+      "spn": 8424,
+      "name": "Fuel Storage Compartment 3 Temperature 1"
+    },
+    {
+      "spn": 8425,
+      "name": "Fuel Storage Compartment 3 Temperature 2"
+    },
+    {
+      "spn": 8415,
+      "name": "Driver Side Fuel Receptacle 1 Cover Status"
+    },
+    {
+      "spn": 8416,
+      "name": "Driver Side Fuel Receptacle 2 Cover Status"
+    },
+    {
+      "spn": 8417,
+      "name": "Passenger Side Fuel Receptacle 1 Cover Status"
+    },
+    {
+      "spn": 8418,
+      "name": "Passenger Side Fuel Receptacle 2 Cover Status"
+    },
+    {
+      "spn": 8419,
+      "name": "Front Fuel Receptacle Cover Status"
+    }
+  ]
+}

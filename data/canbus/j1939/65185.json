@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65185,
+  "name": "Exhaust Port Temperature 3",
+  "acronym": "EPT3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1145,
+      "name": "Engine Exhaust Gas Port 9 Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature at the cylinder exhaust port of the engine."
+    },
+    {
+      "spn": 1146,
+      "name": "Engine Exhaust Gas Port 10 Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature at the cylinder exhaust port of the engine."
+    },
+    {
+      "spn": 1147,
+      "name": "Engine Exhaust Gas Port 11 Temperature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature at the cylinder exhaust port of the engine."
+    },
+    {
+      "spn": 1148,
+      "name": "Engine Exhaust Gas Port 12 Temperature",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature at the cylinder exhaust port of the engine."
+    }
+  ]
+}

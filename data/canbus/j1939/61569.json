@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61569,
+  "name": "Power Converter 2 Status 2",
+  "acronym": "PC2IS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20600,
+      "name": "Power Converter 2 Status 2 CRC"
+    },
+    {
+      "spn": 20601,
+      "name": "Power Converter 2 Status 2 Counter"
+    },
+    {
+      "spn": 20602,
+      "name": "Power Converter 2 Available Maximum Current"
+    },
+    {
+      "spn": 20603,
+      "name": "Power Converter 2 Available Minimum Current"
+    }
+  ]
+}

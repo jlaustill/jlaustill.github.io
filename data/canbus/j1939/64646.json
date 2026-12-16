@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64646,
+  "name": "Fuel Cell Auxiliary Heater Information",
+  "acronym": "FCHTR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21317,
+      "name": "Fuel Cell Auxiliary Heater Mode"
+    },
+    {
+      "spn": 21318,
+      "name": "Fuel Cell Auxiliary Heater Output Power Percent"
+    },
+    {
+      "spn": 21319,
+      "name": "Fuel Cell Auxiliary Heater Output Coolant Temperature"
+    },
+    {
+      "spn": 21320,
+      "name": "Fuel Cell Auxiliary Heater Input Current level"
+    },
+    {
+      "spn": 21321,
+      "name": "Fuel Cell Auxiliary Heater Input Voltage level"
+    }
+  ]
+}

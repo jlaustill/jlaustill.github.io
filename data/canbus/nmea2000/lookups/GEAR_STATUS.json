@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "GEAR_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Forward",
+    "1": "Neutral",
+    "2": "Reverse"
+  }
+}

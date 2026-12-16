@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65152,
+  "name": "Combustion Time 6",
+  "acronym": "CT6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1464,
+      "name": "Engine Desired Combustion Time",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "ms",
+      "min": 0,
+      "max": 642.55,
+      "description": "Desired combustion time, taken from lookup maps based on engine load and speed."
+    },
+    {
+      "spn": 1465,
+      "name": "Engine Average Combustion Time",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "ms",
+      "min": 0,
+      "max": 642.55,
+      "description": "Average combustion time over all cylinders of the engine."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61739,
+  "name": "DC/AC Accessory Inverter 4 Status 2",
+  "acronym": "DCAC_AI4_S2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9296,
+      "name": "DC/AC Accessory Inverter 4 DC Side Power"
+    },
+    {
+      "spn": 9297,
+      "name": "DC/AC Accessory Inverter 4 DC Side Voltage"
+    },
+    {
+      "spn": 9298,
+      "name": "DC/AC Accessory Inverter 4 DC Side Current"
+    },
+    {
+      "spn": 9585,
+      "name": "DC/AC Accessory Inverter 4 DC Side Negative to Chassis Ground Voltage"
+    }
+  ]
+}

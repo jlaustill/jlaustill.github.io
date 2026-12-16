@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 23808,
+  "name": "Motor/Generator 2 Inverter Limits Request DC Side",
+  "acronym": "MG2ILRDC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10270,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side CRC"
+    },
+    {
+      "spn": 10271,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side Counter"
+    },
+    {
+      "spn": 10272,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side Voltage Maximum"
+    },
+    {
+      "spn": 10273,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side Voltage Minimum"
+    },
+    {
+      "spn": 10274,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side Current Maximum"
+    },
+    {
+      "spn": 10275,
+      "name": "Motor/Generator 2 Inverter Limits Request DC Side Current Minimum"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "FUSION_REPEAT_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Off",
+    "1": "One/track",
+    "2": "All/album"
+  }
+}

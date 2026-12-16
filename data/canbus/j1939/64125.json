@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64125,
+  "name": "Power Converter 2 Phase Voltage",
+  "acronym": "PC2PV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20712,
+      "name": "Power Converter 2 Phase U Voltage"
+    },
+    {
+      "spn": 20713,
+      "name": "Power Converter 2 Phase V Voltage"
+    },
+    {
+      "spn": 20714,
+      "name": "Power Converter 2 Phase W Voltage"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "DGNSS_MODE",
+  "kind": "states",
+  "values": {
+    "0": "None",
+    "1": "SBAS if available",
+    "3": "SBAS"
+  }
+}

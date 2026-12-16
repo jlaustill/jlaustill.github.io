@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61466,
+  "name": "Engine Throttle / Fuel Actuator Control Command",
+  "acronym": "TFAC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "Preferably every 50 ms, or engine speed dependent if the application requires it",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3464,
+      "name": "Engine Throttle Actuator 1 Control Command",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Control command to throttle actuator 1, normalized to percent, where 0% is fully closed and 100% is fully open. This actuator typically regulates the air or air and fuel mix to the engine. Position numbering follows the standard convention: left/front is #1 and right/rear is #2 (SPN 3465)."
+    },
+    {
+      "spn": 3465,
+      "name": "Engine Throttle Actuator 2 Control Command",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Control command to throttle actuator 2, normalized to percent, where 0% is fully closed and 100% is fully open. This actuator typically regulates the air or air and fuel mix to the engine. Position numbering follows the standard convention: left/front is #1 (SPN 3464) and right/rear is #2."
+    },
+    {
+      "spn": 633,
+      "name": "Engine Fuel Actuator 1 Control Command",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Control command to fuel actuator 1, in percent, where 0% is fully closed and 100% is fully open. This actuator typically regulates the flow of low pressure natural gas that mixes into the air flow before entering the engine. Position numbering follows the standard convention: left/front is #1 and right/rear is #2 (SPN 1244)."
+    },
+    {
+      "spn": 1244,
+      "name": "Engine Fuel Actuator 2 Control Command",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Control command to fuel actuator 2, normalized to percent, where 0% is fully closed and 100% is fully open. This actuator typically regulates the flow of low-pressure natural gas that mixes into the air flow before it enters the engine. By the standard position convention, left/front is #1 (SPN 633) and right/rear is #2."
+    }
+  ]
+}

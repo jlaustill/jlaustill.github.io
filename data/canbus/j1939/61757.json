@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61757,
+  "name": "Active Steering System Controls 1",
+  "acronym": "ASSC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9753,
+      "name": "Lane Keeping Assist Status Right Side"
+    },
+    {
+      "spn": 9754,
+      "name": "Lane Keeping Assist Status Left Side"
+    },
+    {
+      "spn": 9755,
+      "name": "Lane Keeping Assist Indication Enable Status"
+    },
+    {
+      "spn": 9756,
+      "name": "Lane Keeping Assist System State"
+    },
+    {
+      "spn": 9757,
+      "name": "Active Steering Driver Preference"
+    },
+    {
+      "spn": 12855,
+      "name": "Hands Off Detection Status"
+    },
+    {
+      "spn": 12854,
+      "name": "Hands Off Detection Availability"
+    },
+    {
+      "spn": 9758,
+      "name": "Lane Centering Indication Enable State"
+    },
+    {
+      "spn": 9759,
+      "name": "Lane Centering System Status"
+    }
+  ]
+}

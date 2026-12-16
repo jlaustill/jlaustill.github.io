@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61732,
+  "name": "DC/DC Converter 4 Voltage and Current",
+  "acronym": "DCDC4VC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9021,
+      "name": "DC/DC 4 Low Side Voltage"
+    },
+    {
+      "spn": 9022,
+      "name": "DC/DC 4 Low Side Current"
+    },
+    {
+      "spn": 9023,
+      "name": "DC/DC 4 High Side Voltage"
+    },
+    {
+      "spn": 9024,
+      "name": "DC/DC 4 High Side Current"
+    }
+  ]
+}

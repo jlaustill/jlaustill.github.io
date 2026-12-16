@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64182,
+  "name": "EVSE DC Charging Limits 2",
+  "acronym": "EVSEDCLIM2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13163,
+      "name": "EVSE DC Charging Voltage Minimum"
+    },
+    {
+      "spn": 13164,
+      "name": "EVSE DC Charging Current Minimum"
+    },
+    {
+      "spn": 13165,
+      "name": "EVSE Peak Current Ripple"
+    },
+    {
+      "spn": 13166,
+      "name": "EVSE Current Regulation Tolerance"
+    }
+  ]
+}

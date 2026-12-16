@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64960,
+  "name": "Passenger Counter",
+  "acronym": "TR7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3043,
+      "name": "Type of Passenger Count",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Type of passenger counting system installed in the vehicle, reported to transit link devices. Some systems give real-time boarding and exiting data that other devices accumulate. Others give a current on-board total linked to door status, fare collection status, or some other signal marking the end of boarding or exiting and a stable underway total. Codes: absolute passenger count (0), boarding passenger (1), exiting passenger (2), boarding passenger on the second passenger stream (3), exiting passenger on the second passenger stream (4), reserved for future assignment (5 to 250), reserved (251 to 253), error indicator (254), not available (255).",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 3047,
+      "name": "Patron Count",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 250,
+      "description": "Number of passengers on a transit vehicle. If the passenger count type (SPN 3043) is 0, the value is the patrons aboard once the door has closed. When the type is 1 to 4, it is the incremental count of passengers added since the previous data transmission."
+    },
+    {
+      "spn": 3044,
+      "name": "Silent Alarm Status",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error condition",
+        "3": "Not available"
+      },
+      "description": "Status of the silent alarm push button."
+    },
+    {
+      "spn": 3045,
+      "name": "Vehicle Use Status",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Normal use",
+        "1": "Unauthorized use",
+        "2": "Error condition",
+        "3": "Not available"
+      },
+      "description": "Indicates proper or unauthorized use of the vehicle. Before using the vehicle use status PID to raise an unauthorized use alarm, an administrative control device (or any device issuing that PID) should check the run switch status (SPN 3046) and any other locally defined authorization criteria, such as driver log-ons."
+    },
+    {
+      "spn": 3046,
+      "name": "Transit Run Status",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error condition",
+        "3": "Not available"
+      },
+      "description": "Status of the vehicle run switch."
+    }
+  ]
+}

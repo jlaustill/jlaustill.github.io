@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61893,
+  "name": "High Voltage Energy Storage Pack 4 Data 7",
+  "acronym": "HVESP4D7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11438,
+      "name": "HVESP4 Discharge Energy Capacity"
+    },
+    {
+      "spn": 11439,
+      "name": "HVESP4 Charge Energy Capacity"
+    },
+    {
+      "spn": 11440,
+      "name": "HVESP4 Maximum Charge Voltage Limit"
+    }
+  ]
+}

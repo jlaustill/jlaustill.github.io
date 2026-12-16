@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64877,
+  "name": "Aftertreatment 1 Air Control 2",
+  "acronym": "AT1AC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 msec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3830,
+      "name": "Aftertreatment 1 Secondary Air Differential Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "kPa",
+      "description": "Secondary air differential pressure for aftertreatment 1. Secondary air is air supplied to the exhaust system (per SAE J2403)."
+    },
+    {
+      "spn": 3831,
+      "name": "Aftertreatment 1 Secondary Air Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Secondary air temperature for aftertreatment 1. Secondary air is air supplied to the exhaust system (per SAE J2403)."
+    },
+    {
+      "spn": 3832,
+      "name": "Aftertreatment 1 Secondary Air Mass Flow",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.2,
+      "offset": 0,
+      "unit": "kg/h",
+      "min": 0,
+      "max": 12851,
+      "description": "Secondary air mass flow for aftertreatment 1. Secondary air is air supplied to the exhaust system (per SAE J2403)."
+    },
+    {
+      "spn": 3837,
+      "name": "Aftertreatment 1 Secondary Air Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Pressure of the secondary air for aftertreatment 1. Secondary air is air supplied to the exhaust system (per SAE J2403). SPN 5589 gives the absolute pressure."
+    }
+  ]
+}

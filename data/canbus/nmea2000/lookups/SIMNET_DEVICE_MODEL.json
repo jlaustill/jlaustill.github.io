@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_DEVICE_MODEL",
+  "kind": "states",
+  "values": {
+    "0": "AC",
+    "1": "Other device",
+    "100": "NAC"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64195,
+  "name": "Air Supply Pressure 3",
+  "acronym": "AIR3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13073,
+      "name": "Air Dryer Cartridge Life Remaining"
+    },
+    {
+      "spn": 13132,
+      "name": "Air Suspension Supply Pressure 2"
+    }
+  ]
+}

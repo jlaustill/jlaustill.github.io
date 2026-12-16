@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64175,
+  "name": "High Voltage Energy Storage Pack 8 Configuration",
+  "acronym": "HVESP8CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14314,
+      "name": "HVESP8 Nominal Voltage"
+    },
+    {
+      "spn": 14315,
+      "name": "HVESP8 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 14316,
+      "name": "HVESP8 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 14317,
+      "name": "HVESP8 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 14318,
+      "name": "HVESP8 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 14319,
+      "name": "HVESP8 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 14320,
+      "name": "HVESP8 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 14321,
+      "name": "HVESP8 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 14322,
+      "name": "HVESP8 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 15254,
+      "name": "HVESP8 Nominal Rated Capacity"
+    }
+  ]
+}

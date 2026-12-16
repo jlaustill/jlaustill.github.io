@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 7680,
+  "name": "Alternator Control",
+  "acronym": "ALTC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7589,
+      "name": "Alternator Setpoint Voltage Command"
+    },
+    {
+      "spn": 7590,
+      "name": "Alternator Excitation Maximum Current Limit"
+    },
+    {
+      "spn": 7591,
+      "name": "Alternator Torque Ramp Time Command"
+    },
+    {
+      "spn": 7592,
+      "name": "Alternator Torque Ramp Maximum Speed Command"
+    }
+  ]
+}

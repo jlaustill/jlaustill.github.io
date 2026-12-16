@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61576,
+  "name": "Wireless Charger Alignment Quality Status",
+  "acronym": "WCAQS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22729,
+      "name": "Wireless Charger Alignment Y Quality"
+    },
+    {
+      "spn": 22730,
+      "name": "Wireless Charger Alignment Z Quality"
+    },
+    {
+      "spn": 22731,
+      "name": "Wireless Charger Alignment Overall Quality"
+    },
+    {
+      "spn": 22728,
+      "name": "Wireless Charger Alignment X Quality"
+    }
+  ]
+}

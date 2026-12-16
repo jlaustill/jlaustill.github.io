@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61672,
+  "name": "Engine Throttle / Fuel Actuator Control Command 2",
+  "acronym": "TFAC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21164,
+      "name": "Engine Fuel Actuator 1 Motor Current Disable"
+    },
+    {
+      "spn": 21165,
+      "name": "Engine Fuel Actuator 2 Motor Current Disable"
+    },
+    {
+      "spn": 7593,
+      "name": "Engine Fuel Actuator 3 Control Command"
+    },
+    {
+      "spn": 7594,
+      "name": "Engine Fuel Actuator 4 Control Command"
+    }
+  ]
+}

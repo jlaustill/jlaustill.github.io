@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61966,
+  "name": "Motor/Generator 6 Inverter Control",
+  "acronym": "MG6IC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12162,
+      "name": "Motor/Generator 6 Inverter Control CRC"
+    },
+    {
+      "spn": 12163,
+      "name": "Motor/Generator 6 Inverter Control Counter"
+    },
+    {
+      "spn": 12164,
+      "name": "Motor/Generator 6 Inverter Control Limits Request Override Mode"
+    },
+    {
+      "spn": 12165,
+      "name": "Motor/Generator 6 Inverter Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 12166,
+      "name": "Motor/Generator 6 Inverter Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 24340,
+      "name": "Motor/Generator 6 Rotor Position Sensing Request"
+    },
+    {
+      "spn": 12167,
+      "name": "Motor/Generator 6 Inverter Control Setpoint Mode Request"
+    },
+    {
+      "spn": 12168,
+      "name": "Motor/Generator 6 Inverter Control Setpoint Request"
+    }
+  ]
+}

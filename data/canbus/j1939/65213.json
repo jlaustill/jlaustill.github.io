@@ -1,0 +1,98 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65213,
+  "name": "Fan Drive 1",
+  "acronym": "FD1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 975,
+      "name": "Estimated Percent Fan Speed",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Estimated fan speed as a ratio of the current fan drive speed to the fully engaged fan drive speed (maximum fan speed). A two-state fan (off/on) reports 0% and 100%. A three-state fan (off/intermediate/on) reports 0%, 50%, and 100%. A variable speed fan reports 0% to 100%. A multiple fan system reports 0% to 100% as the percent of cooling capacity provided. The intermediate speed of a three-state fan differs between fan drives, so 50% only indicates that the fan drive is required to run at its intermediate speed."
+    },
+    {
+      "spn": 977,
+      "name": "Fan Drive State",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Operating state or mode of the fan drive at present. Fan off: the fan clutch is released and the fan is inactive. Engine system, general: the fan runs because of an engine system with no more specific definition. Excessive engine air, engine oil, engine coolant, transmission oil or hydraulic oil temperature: the fan is active because of that high temperature. Reverse operation: the fan turns opposite to its normal direction. Manual control: the fan is active as the operator requests. Transmission retarder, A/C system and Timer: the fan is active because that function requires it (Timer being a timing function, A/C system the air conditioning system). Engine brake: the fan is active to assist engine braking. Default operation: the fan is active because an error condition resulted in default operation.",
+      "states": {
+        "0": "Fan off",
+        "1": "Engine system-General",
+        "2": "Excessive engine air temperature",
+        "3": "Excessive engine oil temperature",
+        "4": "Excessive engine coolant temperature",
+        "5": "Excessive transmission oil temperature",
+        "6": "Excessive hydraulic oil temperature",
+        "7": "Default Operation",
+        "8": "Reverse Operation",
+        "9": "Manual control",
+        "10": "Transmission retarder",
+        "11": "A/C system",
+        "12": "Timer",
+        "13": "Engine brake",
+        "14": "Other",
+        "15": "Not available"
+      }
+    },
+    {
+      "spn": 1639,
+      "name": "Fan Speed",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Speed of the fan of the engine coolant system."
+    },
+    {
+      "spn": 4211,
+      "name": "Hydraulic Fan Motor Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 32127.5,
+      "description": "Hydraulic pressure that drives the fan system, sensed before the hydraulic fan motor."
+    },
+    {
+      "spn": 4212,
+      "name": "Fan Drive Bypass Command Status",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Fan drive bypass state, as commanded by the ECU. To maintain fan drive pressure, the bypass routes pump pressure away from the hydraulic motor. 0% means no bypass (none of the fan drive pressure is diverted). 100% means full bypass (the maximum fan drive pressure is diverted from the fan motor)."
+    }
+  ]
+}

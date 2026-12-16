@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "AIS_COMMUNICATION_STATE",
+  "kind": "states",
+  "values": {
+    "0": "SOTDMA",
+    "1": "ITDMA"
+  }
+}

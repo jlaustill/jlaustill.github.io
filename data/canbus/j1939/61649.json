@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61649,
+  "name": "Engine Cylinder Head Bypass Actuator 1",
+  "acronym": "ECBA1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7088,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Preliminary FMI"
+    },
+    {
+      "spn": 7089,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Temperature Status"
+    },
+    {
+      "spn": 7090,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Temperature"
+    },
+    {
+      "spn": 7091,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Desired Position"
+    },
+    {
+      "spn": 7092,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Position"
+    },
+    {
+      "spn": 7093,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Operation Status"
+    }
+  ]
+}

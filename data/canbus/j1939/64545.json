@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64545,
+  "name": "High Voltage Energy Storage System Module Status 3",
+  "acronym": "HVESSMS3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22883,
+      "name": "HVESS Module 65 Operational Status"
+    },
+    {
+      "spn": 22884,
+      "name": "HVESS Module 66 Operational Status"
+    },
+    {
+      "spn": 22885,
+      "name": "HVESS Module 67 Operational Status"
+    },
+    {
+      "spn": 22886,
+      "name": "HVESS Module 68 Operational Status"
+    },
+    {
+      "spn": 22887,
+      "name": "HVESS Module 69 Operational Status"
+    },
+    {
+      "spn": 22888,
+      "name": "HVESS Module 70 Operational Status"
+    },
+    {
+      "spn": 22889,
+      "name": "HVESS Module 71 Operational Status"
+    },
+    {
+      "spn": 22890,
+      "name": "HVESS Module 72 Operational Status"
+    },
+    {
+      "spn": 22891,
+      "name": "HVESS Module 73 Operational Status"
+    },
+    {
+      "spn": 22892,
+      "name": "HVESS Module 74 Operational Status"
+    },
+    {
+      "spn": 22893,
+      "name": "HVESS Module 75 Operational Status"
+    },
+    {
+      "spn": 22894,
+      "name": "HVESS Module 76 Operational Status"
+    },
+    {
+      "spn": 22895,
+      "name": "HVESS Module 77 Operational Status"
+    },
+    {
+      "spn": 22896,
+      "name": "HVESS Module 78 Operational Status"
+    },
+    {
+      "spn": 22897,
+      "name": "HVESS Module 79 Operational Status"
+    },
+    {
+      "spn": 22898,
+      "name": "HVESS Module 80 Operational Status"
+    },
+    {
+      "spn": 22899,
+      "name": "HVESS Module 81 Operational Status"
+    },
+    {
+      "spn": 22900,
+      "name": "HVESS Module 82 Operational Status"
+    },
+    {
+      "spn": 22901,
+      "name": "HVESS Module 83 Operational Status"
+    },
+    {
+      "spn": 22902,
+      "name": "HVESS Module 84 Operational Status"
+    },
+    {
+      "spn": 22903,
+      "name": "HVESS Module 85 Operational Status"
+    },
+    {
+      "spn": 22904,
+      "name": "HVESS Module 86 Operational Status"
+    },
+    {
+      "spn": 22905,
+      "name": "HVESS Module 87 Operational Status"
+    },
+    {
+      "spn": 22906,
+      "name": "HVESS Module 88 Operational Status"
+    },
+    {
+      "spn": 22907,
+      "name": "HVESS Module 89 Operational Status"
+    },
+    {
+      "spn": 22908,
+      "name": "HVESS Module 90 Operational Status"
+    },
+    {
+      "spn": 22909,
+      "name": "HVESS Module 91 Operational Status"
+    },
+    {
+      "spn": 22910,
+      "name": "HVESS Module 92 Operational Status"
+    },
+    {
+      "spn": 22911,
+      "name": "HVESS Module 93 Operational Status"
+    },
+    {
+      "spn": 22912,
+      "name": "HVESS Module 94 Operational Status"
+    },
+    {
+      "spn": 22913,
+      "name": "HVESS Module 95 Operational Status"
+    },
+    {
+      "spn": 22914,
+      "name": "HVESS Module 96 Operational Status"
+    }
+  ]
+}

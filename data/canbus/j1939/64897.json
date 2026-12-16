@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64897,
+  "name": "EGR Cooler Bypass",
+  "acronym": "EGRBV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 5,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3672,
+      "name": "EGR1 Cooler Bypass Actuator Postion",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the EGR cooler bypass actuator as a percentage open. 0% is fully closed (no gas flows through the bypass) and 100% is fully open."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64691,
+  "name": "Fused Power Output Current",
+  "acronym": "FPOC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6080,
+      "name": "Fused Output #1 Current"
+    },
+    {
+      "spn": 6081,
+      "name": "Fused Output #2 Current"
+    },
+    {
+      "spn": 6082,
+      "name": "Fused Output #3 Current"
+    },
+    {
+      "spn": 6083,
+      "name": "Fused Output #4 Current"
+    },
+    {
+      "spn": 6084,
+      "name": "Fused Output #5 Current"
+    },
+    {
+      "spn": 6085,
+      "name": "Fused Output #6 Current"
+    },
+    {
+      "spn": 6086,
+      "name": "Fused Output #7 Current"
+    },
+    {
+      "spn": 6087,
+      "name": "Fused Output #8 Current"
+    },
+    {
+      "spn": 6088,
+      "name": "Fused Output #9 Current"
+    },
+    {
+      "spn": 6089,
+      "name": "Fused Output #10 Current"
+    },
+    {
+      "spn": 6090,
+      "name": "Fused Output #11 Current"
+    },
+    {
+      "spn": 6091,
+      "name": "Fused Output #12 Current"
+    },
+    {
+      "spn": 6092,
+      "name": "Fused Output #13 Current"
+    },
+    {
+      "spn": 6093,
+      "name": "Fused Output #14 Current"
+    },
+    {
+      "spn": 6094,
+      "name": "Fused Output #15 Current"
+    },
+    {
+      "spn": 6095,
+      "name": "Fused Output #16 Current"
+    },
+    {
+      "spn": 6096,
+      "name": "Fused Output #17 Current"
+    },
+    {
+      "spn": 6097,
+      "name": "Fused Output #18 Current"
+    },
+    {
+      "spn": 6098,
+      "name": "Fused Output #19 Current"
+    },
+    {
+      "spn": 6099,
+      "name": "Fused Output #20 Current"
+    },
+    {
+      "spn": 6100,
+      "name": "Fused Output #21 Current"
+    },
+    {
+      "spn": 6101,
+      "name": "Fused Output #22 Current"
+    },
+    {
+      "spn": 6102,
+      "name": "Fused Output #23 Current"
+    },
+    {
+      "spn": 6103,
+      "name": "Fused Output #24 Current"
+    },
+    {
+      "spn": 6104,
+      "name": "Fused Output #25 Current"
+    },
+    {
+      "spn": 6105,
+      "name": "Fused Output #26 Current"
+    },
+    {
+      "spn": 6106,
+      "name": "Fused Output #27 Current"
+    },
+    {
+      "spn": 6107,
+      "name": "Fused Output #28 Current"
+    },
+    {
+      "spn": 6108,
+      "name": "Fused Output #29 Current"
+    },
+    {
+      "spn": 6109,
+      "name": "Fused Output #30 Current"
+    },
+    {
+      "spn": 6110,
+      "name": "Fused Output #31 Current"
+    },
+    {
+      "spn": 6111,
+      "name": "Fused Output #32 Current"
+    }
+  ]
+}

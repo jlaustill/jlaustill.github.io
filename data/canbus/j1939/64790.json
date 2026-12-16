@@ -1,0 +1,204 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64790,
+  "name": "Occupant Classification System Information",
+  "acronym": "OCSI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 5,
+  "lengthBytes": 8,
+  "rate": "Every 5 s and on change of PGN 64791, at most every 250 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4963,
+      "name": "Driver Occupant Classification System Status",
+      "startBit": 0,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "empty",
+        "1": "child",
+        "2": "small adult",
+        "3": "adult",
+        "4": "large adult",
+        "5": "Reserved",
+        "6": "Error - Classification of occupant cannot be determined",
+        "7": "Not available"
+      },
+      "description": "State of the occupant classification system for the driver seat."
+    },
+    {
+      "spn": 4964,
+      "name": "Passenger Occupant Classification System Status",
+      "startBit": 3,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Empty",
+        "1": "Child",
+        "2": "Small adult",
+        "3": "Adult",
+        "4": "Reserved or large adult",
+        "5": "Error - classification of occupant cannot be determined",
+        "7": "Not available"
+      },
+      "description": "State of the occupant classification system for the passenger seat.",
+      "note": "The source document lists code 4 as both reserved and large adult, and defines no meaning for code 6."
+    },
+    {
+      "spn": 4965,
+      "name": "Occupant Classification System 3 Status",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 3."
+    },
+    {
+      "spn": 4966,
+      "name": "Occupant Classification System 4 Status",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 4."
+    },
+    {
+      "spn": 4967,
+      "name": "Occupant Classification System 5 Status",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 5."
+    },
+    {
+      "spn": 4968,
+      "name": "Occupant Classification System 6 Status",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 6."
+    },
+    {
+      "spn": 4969,
+      "name": "Occupant Classification System 7 Status",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 7."
+    },
+    {
+      "spn": 4970,
+      "name": "Occupant Classification System 8 Status",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 8."
+    },
+    {
+      "spn": 4971,
+      "name": "Occupant Classification System 9 Status",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 9."
+    },
+    {
+      "spn": 4972,
+      "name": "Occupant Classification System 10 Status",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "empty",
+        "1": "occupied",
+        "2": "Error - Classification cannot be determined",
+        "3": "Not available"
+      },
+      "description": "State of the occupant classification system for seat position 10."
+    }
+  ]
+}

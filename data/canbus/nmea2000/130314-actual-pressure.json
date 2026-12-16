@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130314,
+  "id": "actualPressure",
+  "name": "Actual Pressure",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 5,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 2000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Instance",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Source",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "PRESSURE_SOURCE"
+    },
+    {
+      "name": "Pressure",
+      "startBit": 24,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "Pa",
+      "signed": true,
+      "min": -214748364.7,
+      "max": 214748364.4
+    },
+    {
+      "name": "Reserved",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63934,
+  "name": "Transmission Configuration 3",
+  "acronym": "TCFG3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23745,
+      "name": "Transmission Mode 1 Configuration"
+    },
+    {
+      "spn": 23746,
+      "name": "Transmission Mode 2 Configuration"
+    },
+    {
+      "spn": 23747,
+      "name": "Transmission Mode 3 Configuration"
+    },
+    {
+      "spn": 23748,
+      "name": "Transmission Mode 4 Configuration"
+    },
+    {
+      "spn": 23749,
+      "name": "Transmission Mode 5 Configuration"
+    },
+    {
+      "spn": 23750,
+      "name": "Transmission Mode 6 Configuration"
+    },
+    {
+      "spn": 23751,
+      "name": "Transmission Mode 7 Configuration"
+    },
+    {
+      "spn": 23752,
+      "name": "Transmission Mode 8 Configuration"
+    },
+    {
+      "spn": 23753,
+      "name": "Transmission Mode 9 Configuration"
+    },
+    {
+      "spn": 23754,
+      "name": "Transmission Mode 10 Configuration"
+    },
+    {
+      "spn": 23755,
+      "name": "Transmission Mode 11 Configuration"
+    },
+    {
+      "spn": 23756,
+      "name": "Transmission Mode 12 Configuration"
+    },
+    {
+      "spn": 23757,
+      "name": "Transmission Mode 13 Configuration"
+    },
+    {
+      "spn": 23758,
+      "name": "Transmission Mode 14 Configuration"
+    },
+    {
+      "spn": 23759,
+      "name": "Transmission Mode 15 Configuration"
+    },
+    {
+      "spn": 23760,
+      "name": "Transmission Mode 16 Configuration"
+    },
+    {
+      "spn": 23761,
+      "name": "Transmission Mode 17 Configuration"
+    },
+    {
+      "spn": 23762,
+      "name": "Transmission Mode 18 Configuration"
+    },
+    {
+      "spn": 23763,
+      "name": "Transmission Mode 19 Configuration"
+    },
+    {
+      "spn": 23764,
+      "name": "Transmission Mode 20 Configuration"
+    }
+  ]
+}

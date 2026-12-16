@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64131,
+  "name": "Electrified Accessory Engine Coolant Pump Status",
+  "acronym": "EAECPS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20178,
+      "name": "Engine Coolant Electric Pump Enable Status"
+    },
+    {
+      "spn": 20177,
+      "name": "Engine Coolant Electric Pump Controller Status Reason"
+    },
+    {
+      "spn": 20176,
+      "name": "Engine Coolant Electric Pump Controller Command Status"
+    },
+    {
+      "spn": 20179,
+      "name": "Engine Coolant Electric Pump Motor Speed"
+    },
+    {
+      "spn": 20180,
+      "name": "Engine Coolant Electric Pump Control Temperature"
+    },
+    {
+      "spn": 20181,
+      "name": "Engine Coolant Electric Pump Power"
+    },
+    {
+      "spn": 20182,
+      "name": "Engine Coolant Electric Pump Service Indicator"
+    },
+    {
+      "spn": 20183,
+      "name": "Engine Coolant Electric Pump Operating Status"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64382,
+  "name": "Electrified Accessory Generator Coolant Fan Status 1",
+  "acronym": "EAGCFS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9820,
+      "name": "Generator Coolant Fan Motor Speed Status"
+    },
+    {
+      "spn": 9821,
+      "name": "Generator Coolant Fan Controller Status Reason Code"
+    },
+    {
+      "spn": 9822,
+      "name": "Generator Coolant Fan Controller Command Status"
+    },
+    {
+      "spn": 9823,
+      "name": "Generator Coolant Fan Motor Speed"
+    },
+    {
+      "spn": 9824,
+      "name": "Generator Coolant Fan Control Temperature"
+    },
+    {
+      "spn": 9825,
+      "name": "Generator Coolant Fan Power"
+    },
+    {
+      "spn": 9826,
+      "name": "Generator Coolant Fan Service Indicator"
+    },
+    {
+      "spn": 9827,
+      "name": "Generator Coolant Fan Operating Status"
+    }
+  ]
+}

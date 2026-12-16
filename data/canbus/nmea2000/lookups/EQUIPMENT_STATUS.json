@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "EQUIPMENT_STATUS",
+  "kind": "states",
+  "values": {
+    "0": "Operational",
+    "1": "Fault"
+  }
+}

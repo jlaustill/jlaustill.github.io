@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129302,
+  "id": "bearingAndDistanceBetweenTwoMarks",
+  "name": "Bearing and Distance between two Marks",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 17,
+  "complete": false,
+  "missing": [
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Bearing Reference",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "DIRECTION_REFERENCE"
+    },
+    {
+      "name": "Calculation Type",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "BEARING_MODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Bearing, Origin to Destination",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "rad",
+      "signed": false,
+      "min": 0,
+      "max": 6.2831852
+    },
+    {
+      "name": "Distance",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 42949672.92
+    },
+    {
+      "name": "Origin Mark Type",
+      "startBit": 64,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "MARK_TYPE"
+    },
+    {
+      "name": "Destination Mark Type",
+      "startBit": 68,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "MARK_TYPE"
+    },
+    {
+      "name": "Origin Mark ID",
+      "startBit": 72,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    },
+    {
+      "name": "Destination Mark ID",
+      "startBit": 104,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63936,
+  "name": "Fuel Cell System Voltage Limit Command",
+  "acronym": "FCSVLC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23729,
+      "name": "FCSVLC CRC"
+    },
+    {
+      "spn": 23730,
+      "name": "FCSVLC Counter"
+    },
+    {
+      "spn": 23731,
+      "name": "Fuel Cell System Nominal Voltage Command"
+    },
+    {
+      "spn": 23732,
+      "name": "Fuel Cell System Minimum Operating Voltage Command"
+    },
+    {
+      "spn": 23733,
+      "name": "Fuel Cell System Maximum Operating Voltage Command"
+    }
+  ]
+}

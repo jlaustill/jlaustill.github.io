@@ -1,0 +1,208 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129798,
+  "id": "aisSarAircraftPositionReport",
+  "name": "AIS SAR Aircraft Position Report",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 4,
+  "transport": "fast",
+  "lengthBytes": 27,
+  "complete": false,
+  "missing": [
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Message ID",
+      "startBit": 0,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 61,
+      "lookup": "AIS_MESSAGE_ID"
+    },
+    {
+      "name": "Repeat Indicator",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 3,
+      "lookup": "REPEAT_INDICATOR"
+    },
+    {
+      "name": "User ID",
+      "startBit": 8,
+      "bitLength": 32,
+      "kind": "mmsi",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 2000000,
+      "max": 999999999
+    },
+    {
+      "name": "Longitude",
+      "startBit": 40,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -180,
+      "max": 180
+    },
+    {
+      "name": "Latitude",
+      "startBit": 72,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-07,
+      "offset": 0,
+      "unit": "deg",
+      "signed": true,
+      "min": -90,
+      "max": 90
+    },
+    {
+      "name": "Position Accuracy",
+      "startBit": 104,
+      "bitLength": 1,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "lookup": "POSITION_ACCURACY"
+    },
+    {
+      "name": "RAIM",
+      "startBit": 105,
+      "bitLength": 1,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "lookup": "RAIM_FLAG"
+    },
+    {
+      "name": "Time Stamp",
+      "startBit": 106,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 63,
+      "lookup": "TIME_STAMP"
+    },
+    {
+      "name": "COG",
+      "startBit": 112,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "rad",
+      "signed": false,
+      "min": 0,
+      "max": 6.2831852
+    },
+    {
+      "name": "SOG",
+      "startBit": 128,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": false,
+      "min": 0,
+      "max": 6553.2,
+      "description": "Speed. The resolution originally matched boat SOG (0.01 m/s), but that does not allow speeds over 180 km/h, so an addendum changed the resolution to 0.1 m/s."
+    },
+    {
+      "name": "Communication State",
+      "startBit": 144,
+      "bitLength": 19,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "Information for the TDMA slot allocation algorithm, and synchronization information."
+    },
+    {
+      "name": "AIS Transceiver information",
+      "startBit": 163,
+      "bitLength": 5,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 29,
+      "lookup": "AIS_TRANSCEIVER"
+    },
+    {
+      "name": "Altitude",
+      "startBit": 168,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -21474836.47,
+      "max": 21474836.44
+    },
+    {
+      "name": "Reserved for Regional Applications",
+      "startBit": 200,
+      "bitLength": 8,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "DTE",
+      "startBit": 208,
+      "bitLength": 1,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 1,
+      "lookup": "AVAILABLE"
+    },
+    {
+      "name": "Spare",
+      "startBit": 209,
+      "bitLength": 5,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Reserved",
+      "startBit": 214,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

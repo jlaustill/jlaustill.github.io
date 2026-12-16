@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65160,
+  "name": "Ignition Transformer Secondary Output 1",
+  "acronym": "ISO1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1393,
+      "name": "Engine Cylinder #1 Ignition Transformer Secondary Output",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    },
+    {
+      "spn": 1394,
+      "name": "Engine Cylinder #2 Ignition Transformer Secondary Output",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    },
+    {
+      "spn": 1395,
+      "name": "Engine Cylinder #3 Ignition Transformer Secondary Output",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    },
+    {
+      "spn": 1396,
+      "name": "Engine Cylinder #4 Ignition Transformer Secondary Output",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    },
+    {
+      "spn": 1397,
+      "name": "Engine Cylinder #5 Ignition Transformer Secondary Output",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    },
+    {
+      "spn": 1398,
+      "name": "Engine Cylinder #6 Ignition Transformer Secondary Output",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    },
+    {
+      "spn": 1399,
+      "name": "Engine Cylinder #7 Ignition Transformer Secondary Output",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    },
+    {
+      "spn": 1400,
+      "name": "Engine Cylinder #8 Ignition Transformer Secondary Output",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Relative intensity of the secondary output voltage of the ignition transformer."
+    }
+  ]
+}

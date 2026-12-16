@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64232,
+  "name": "Object Detection Message #2/17",
+  "acronym": "ODM217",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "ISO 11992-3",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

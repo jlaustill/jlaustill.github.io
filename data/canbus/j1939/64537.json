@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64537,
+  "name": "Payload System Totals 1",
+  "acronym": "PLST1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7699,
+      "name": "Total Delivered Payload Weight"
+    },
+    {
+      "spn": 7700,
+      "name": "Total Haul Cycle Count"
+    }
+  ]
+}

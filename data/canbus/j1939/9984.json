@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 9984,
+  "name": "Motor/Generator 2 Inverter Control",
+  "acronym": "MG2IC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10223,
+      "name": "Motor/Generator 2 Inverter Control CRC"
+    },
+    {
+      "spn": 10224,
+      "name": "Motor/Generator 2 Inverter Control Counter"
+    },
+    {
+      "spn": 10225,
+      "name": "Motor/Generator 2 Inverter Control Limits Request Override Mode"
+    },
+    {
+      "spn": 10226,
+      "name": "Motor/Generator 2 Inverter Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 10227,
+      "name": "Motor/Generator 2 Inverter Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 24336,
+      "name": "Motor/Generator 2 Rotor Position Sensing Request"
+    },
+    {
+      "spn": 10228,
+      "name": "Motor/Generator 2 Inverter Control Setpoint Mode Request"
+    },
+    {
+      "spn": 10229,
+      "name": "Motor/Generator 2 Inverter Control Setpoint Request"
+    }
+  ]
+}

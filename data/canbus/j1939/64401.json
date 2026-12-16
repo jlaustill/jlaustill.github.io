@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64401,
+  "name": "DC/DC Converter 3 Voltage",
+  "acronym": "DCDC3V",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9562,
+      "name": "DC/DC 3 Controller Input Ignition Voltage"
+    },
+    {
+      "spn": 9563,
+      "name": "DC/DC 3 Controller Input Unswitched SLI Voltage"
+    }
+  ]
+}

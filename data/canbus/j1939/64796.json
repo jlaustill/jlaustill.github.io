@@ -1,0 +1,91 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64796,
+  "name": "Diesel Particulate Filter 1 Soot",
+  "acronym": "DPF1S",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1 sec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4781,
+      "name": "Diesel Particulate Filter 1 Soot Mass",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "g",
+      "min": 0,
+      "max": 1000,
+      "description": "Soot mass in diesel particulate filter 1."
+    },
+    {
+      "spn": 4782,
+      "name": "Diesel Particulate Filter 1 Soot Density",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.08,
+      "offset": 0,
+      "unit": "g/L",
+      "min": 0,
+      "max": 20,
+      "description": "Soot density in diesel particulate filter 1."
+    },
+    {
+      "spn": 4783,
+      "name": "Diesel Particulate Filter 1 Mean Soot Signal",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Mean output signal level of the soot sensor of diesel particulate filter 1."
+    },
+    {
+      "spn": 4784,
+      "name": "Diesel Particulate Filter 1 Median Soot Signal",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Median output signal level of the soot sensor of diesel particulate filter 1."
+    },
+    {
+      "spn": 4785,
+      "name": "Diesel Particulate Filter 1 Soot Sensor Preliminary FMI",
+      "startBit": 48,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI detected in the soot sensor signal of diesel particulate filter 1, as determined by the manufacturer's sensor control software. FMI 31 is sent when there is no failure. With several failures, the most severe is sent."
+    },
+    {
+      "spn": 5569,
+      "name": "Diesel Particulate Filter 1 Soot Sensor ECU Internal Temperature",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Internal temperature of the ECU of diesel particulate filter 1 soot sensor."
+    }
+  ]
+}

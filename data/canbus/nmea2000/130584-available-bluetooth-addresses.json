@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130584,
+  "id": "availableBluetoothAddresses",
+  "name": "Available Bluetooth addresses",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": false,
+  "missing": [
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "First address",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "First address in this PGN."
+    },
+    {
+      "name": "Address count",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Total address count",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Bluetooth address",
+      "startBit": 24,
+      "bitLength": 48,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Status",
+      "startBit": 72,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "BLUETOOTH_STATUS"
+    },
+    {
+      "name": "Device name",
+      "startBit": 80,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Signal strength",
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "signed": false,
+      "min": 0,
+      "max": 252
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 4,
+      "size": 4,
+      "countField": 2
+    }
+  ]
+}

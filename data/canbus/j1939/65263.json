@@ -1,0 +1,105 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65263,
+  "name": "Engine Fluid Level/Pressure 1",
+  "acronym": "EFL/P1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "0.5 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 94,
+      "name": "Engine Fuel Delivery Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Gage pressure of the fuel delivered from the supply pump to the injection pump. SPN 5578 gives Fuel Delivery Absolute Pressure."
+    },
+    {
+      "spn": 22,
+      "name": "Engine Extended Crankcase Blow-by Pressure",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 12.5,
+      "description": "Differential crankcase blow-by pressure, measured through a tube with a venturi. SPN 1264 is obsolete and must not be used."
+    },
+    {
+      "spn": 98,
+      "name": "Engine Oil Level",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Ratio of the current engine sump oil volume to the maximum required volume."
+    },
+    {
+      "spn": 100,
+      "name": "Engine Oil Pressure",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Gage pressure of the oil in the engine lubrication system, as supplied by the oil pump."
+    },
+    {
+      "spn": 101,
+      "name": "Engine Crankcase Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "kPa",
+      "description": "Gage pressure inside the engine crankcase."
+    },
+    {
+      "spn": 109,
+      "name": "Engine Coolant Pressure",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Gage pressure of the liquid in the engine cooling system."
+    },
+    {
+      "spn": 111,
+      "name": "Engine Coolant Level",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Ratio of the liquid volume in the engine cooling system to the total cooling system volume. It is typically measured in the coolant expansion tank."
+    }
+  ]
+}

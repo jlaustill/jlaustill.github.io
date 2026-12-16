@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64088,
+  "name": "Engine Exhaust Gas Heat Exchanger",
+  "acronym": "EEGHE",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20850,
+      "name": "Engine Exhaust Heat Exchanger Outlet Temperature"
+    },
+    {
+      "spn": 20851,
+      "name": "Engine Exhaust Heat Exchanger Bypass Actuator 1 Desired Position"
+    },
+    {
+      "spn": 20852,
+      "name": "Engine Exhaust Heat Exchanger Bypass Actuator 1 Position"
+    }
+  ]
+}

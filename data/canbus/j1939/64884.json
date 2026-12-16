@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64884,
+  "name": "Engine Spark Voltage 4",
+  "acronym": "ESV4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1306,
+      "name": "Engine Spark Plug 13",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 64255,
+      "description": "Measured voltage of the spark event on cylinder #13."
+    },
+    {
+      "spn": 1307,
+      "name": "Engine Spark Plug 14",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 64255,
+      "description": "Measured voltage of the spark event on cylinder #14."
+    },
+    {
+      "spn": 1308,
+      "name": "Engine Spark Plug 15",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 64255,
+      "description": "Measured voltage of the spark event on cylinder #15."
+    },
+    {
+      "spn": 1309,
+      "name": "Engine Spark Plug 16",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "V",
+      "min": 0,
+      "max": 64255,
+      "description": "Measured voltage of the spark event on cylinder #16."
+    }
+  ]
+}

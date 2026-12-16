@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 14592,
+  "name": "External ACC Acceleration Request",
+  "acronym": "XAR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22128,
+      "name": "External ACC Acceleration Request CRC"
+    },
+    {
+      "spn": 22129,
+      "name": "External ACC Acceleration Request Counter"
+    },
+    {
+      "spn": 22126,
+      "name": "External ACC Acceleration Request"
+    },
+    {
+      "spn": 22127,
+      "name": "External ACC Acceleration Request Control Mode"
+    },
+    {
+      "spn": 22622,
+      "name": "In Message Integrity Data Supported"
+    }
+  ]
+}

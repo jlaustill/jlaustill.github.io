@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63974,
+  "name": "Operator Inducement Vehicle Speed Information 2",
+  "acronym": "OIVSI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23383,
+      "name": "Operator Inducement Vehicle Speed Derate SPN"
+    },
+    {
+      "spn": 23384,
+      "name": "Operator Inducement Vehicle Speed Derate FMI"
+    },
+    {
+      "spn": 23385,
+      "name": "Operator Inducement Vehicle Speed Derate Reason Code"
+    }
+  ]
+}

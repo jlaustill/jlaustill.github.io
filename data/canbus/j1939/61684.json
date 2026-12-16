@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61684,
+  "name": "Genset Reactive Power and Supporting Functions",
+  "acronym": "GRPASF",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22738,
+      "name": "Demanded Power Factor"
+    },
+    {
+      "spn": 22739,
+      "name": "Demanded Voltage"
+    },
+    {
+      "spn": 22740,
+      "name": "Simulated Mains Frequency Offset"
+    },
+    {
+      "spn": 22741,
+      "name": "Simulated Mains Frequency Status"
+    },
+    {
+      "spn": 22742,
+      "name": "Test Function for the Protection Status"
+    },
+    {
+      "spn": 22218,
+      "name": "Generator Undervoltage and Overvoltage Protection Test Function Status"
+    },
+    {
+      "spn": 22219,
+      "name": "Generator Utility Decoupling Protection Test Function Status"
+    },
+    {
+      "spn": 22220,
+      "name": "Generator Fault Ride Through Status"
+    },
+    {
+      "spn": 22221,
+      "name": "Generator Reactive Power Under Excitation Limit Status"
+    },
+    {
+      "spn": 22222,
+      "name": "Generator Reactive Power Over Excitation Limit Status"
+    }
+  ]
+}

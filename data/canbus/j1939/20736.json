@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 20736,
+  "name": "Weekly Data Transfer",
+  "acronym": "WDT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12978,
+      "name": "Weekly Message Instance"
+    },
+    {
+      "spn": 12979,
+      "name": "Weekly Message Instances Remaining"
+    },
+    {
+      "spn": 12980,
+      "name": "Weekly Data Manufacturer ID"
+    },
+    {
+      "spn": 12981,
+      "name": "Weekly Data Set ID"
+    },
+    {
+      "spn": 12982,
+      "name": "Weekly Data"
+    }
+  ]
+}

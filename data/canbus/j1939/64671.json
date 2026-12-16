@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64671,
+  "name": "Dash Display 2",
+  "acronym": "DD2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6321,
+      "name": "Engine Oil Filter Differential Pressure (Extended Range)"
+    },
+    {
+      "spn": 6642,
+      "name": "Engine Fuel 2 Tank 1 Level"
+    },
+    {
+      "spn": 6643,
+      "name": "Engine Fuel 2 Tank 2 Level"
+    },
+    {
+      "spn": 6644,
+      "name": "Engine Fuel 2 Tank 3 Level"
+    },
+    {
+      "spn": 6645,
+      "name": "Engine Fuel 2 Tank 4 Level"
+    },
+    {
+      "spn": 6846,
+      "name": "Display Remain Powered"
+    },
+    {
+      "spn": 8856,
+      "name": "Engine Oil Level High / Low"
+    }
+  ]
+}

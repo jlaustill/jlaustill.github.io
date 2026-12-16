@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64207,
+  "name": "EVCC Diagnostic Data 1",
+  "acronym": "EVCCD1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12927,
+      "name": "EVCC Control Pilot maximum voltage"
+    },
+    {
+      "spn": 12928,
+      "name": "EVCC Control Pilot minimum voltage"
+    },
+    {
+      "spn": 12929,
+      "name": "EVCC Control Pilot PWM frequency"
+    },
+    {
+      "spn": 12930,
+      "name": "EVCC Control Pilot Duty Cycle"
+    },
+    {
+      "spn": 12931,
+      "name": "EVCC Control Pilot State"
+    },
+    {
+      "spn": 12932,
+      "name": "EVCC Control Pilot Sub-State"
+    },
+    {
+      "spn": 12933,
+      "name": "EVCC Proximity circuit voltage"
+    },
+    {
+      "spn": 12934,
+      "name": "EVCC Inlet connector temperature"
+    },
+    {
+      "spn": 12935,
+      "name": "EVCC Compatibility Code"
+    }
+  ]
+}

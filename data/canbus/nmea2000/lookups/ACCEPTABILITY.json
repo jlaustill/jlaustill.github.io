@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ACCEPTABILITY",
+  "kind": "states",
+  "values": {
+    "0": "Bad level",
+    "1": "Bad frequency",
+    "2": "Being qualified",
+    "3": "Good"
+  }
+}

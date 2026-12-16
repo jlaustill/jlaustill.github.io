@@ -1,0 +1,89 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130578,
+  "id": "vesselSpeedComponents",
+  "name": "Vessel Speed Components",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "fast",
+  "lengthBytes": 12,
+  "rateMs": 250,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Longitudinal Speed, Water-referenced",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -32.767,
+      "max": 32.764
+    },
+    {
+      "name": "Transverse Speed, Water-referenced",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -32.767,
+      "max": 32.764
+    },
+    {
+      "name": "Longitudinal Speed, Ground-referenced",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -32.767,
+      "max": 32.764
+    },
+    {
+      "name": "Transverse Speed, Ground-referenced",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -32.767,
+      "max": 32.764
+    },
+    {
+      "name": "Stern Speed, Water-referenced",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -32.767,
+      "max": 32.764
+    },
+    {
+      "name": "Stern Speed, Ground-referenced",
+      "startBit": 80,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m/s",
+      "signed": true,
+      "min": -32.767,
+      "max": 32.764
+    }
+  ]
+}

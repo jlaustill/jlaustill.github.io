@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64333,
+  "name": "Maintenance Information 1",
+  "acronym": "MI1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11737,
+      "name": "Engine Air Filter 1 Life Remaining"
+    },
+    {
+      "spn": 11738,
+      "name": "Engine Air Filter 2 Life Remaining"
+    },
+    {
+      "spn": 11739,
+      "name": "Engine Air Filter 3 Life Remaining"
+    },
+    {
+      "spn": 11740,
+      "name": "Engine Air Filter 4 Life Remaining"
+    },
+    {
+      "spn": 11741,
+      "name": "Engine Fuel Filter Life Remaining"
+    },
+    {
+      "spn": 11742,
+      "name": "Engine Fuel Filter (Suction Side) Life Remaining"
+    },
+    {
+      "spn": 11743,
+      "name": "Engine Oil Filter Life Remaining"
+    },
+    {
+      "spn": 11744,
+      "name": "Transmission OIl Filter Life Remaining"
+    }
+  ]
+}

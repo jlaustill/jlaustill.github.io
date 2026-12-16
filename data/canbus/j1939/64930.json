@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64930,
+  "name": "Fuel Information 3 (Gaseous)",
+  "acronym": "GFI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3466,
+      "name": "Engine Fuel Valve 2 Intake Absolute Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Absolute gas pressure on the intake side of the second fuel system control valve. Position numbering follows the standard convention: left/front is #1 (SPN 1390) and right/rear is #2."
+    },
+    {
+      "spn": 3467,
+      "name": "Engine Gas 2 Mass Flow Rate",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "kg/h",
+      "min": 0,
+      "max": 3212.75,
+      "description": "Mass flow rate of gas delivered to the engine through its second fuel control system. Position numbering follows the standard convention: left/front is #1 (SPN 1241) and right/rear is #2."
+    },
+    {
+      "spn": 3468,
+      "name": "Engine Fuel Temperature 2",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature 2 of the fuel (or gas). SPN 174 is fuel temperature 1."
+    },
+    {
+      "spn": 3469,
+      "name": "Engine Fuel Valve 2 Outlet Absolute Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Absolute gas pressure on the outlet side of the second fuel system control valve. SPN 2980 is the same measurement for the first or only fuel system control valve."
+    }
+  ]
+}

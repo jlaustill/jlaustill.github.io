@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64561,
+  "name": "Aftertreatment System Information 1",
+  "acronym": "ASI1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7332,
+      "name": "Aftertreatment Thermal Management Status"
+    },
+    {
+      "spn": 7440,
+      "name": "Aftertreatment Active Regeneration Inhibited Due to Low Exhaust Pressure"
+    },
+    {
+      "spn": 7502,
+      "name": "Aftertreatment Engine Speed Increase request"
+    },
+    {
+      "spn": 7503,
+      "name": "Aftertreatment Engine Load Request"
+    },
+    {
+      "spn": 7441,
+      "name": "Aftertreatment Ambient Air Temperature"
+    },
+    {
+      "spn": 7588,
+      "name": "Aftertreatment Diesel Exhaust Fluid Heater Circuit Breaker"
+    },
+    {
+      "spn": 7899,
+      "name": "Diesel Exhaust Fluid Quality Malfunction Evaluation Period Active"
+    },
+    {
+      "spn": 9176,
+      "name": "Aftertreatment SCR Dosing Mode Status"
+    },
+    {
+      "spn": 7606,
+      "name": "Aftertreatment Diesel Exhaust Fluid Tank Volume"
+    },
+    {
+      "spn": 7607,
+      "name": "Aftertreatment Diesel Exhaust Fluid Tank Temperature"
+    },
+    {
+      "spn": 10156,
+      "name": "DPF Active Regeneration Time Remaining"
+    },
+    {
+      "spn": 23772,
+      "name": "Engine Exhaust System Hydrocarbon Desorb Mode Status"
+    },
+    {
+      "spn": 23773,
+      "name": "Aftertreatment 1 Hydrocarbon Load Level Status"
+    }
+  ]
+}

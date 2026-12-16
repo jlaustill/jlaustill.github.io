@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64941,
+  "name": "Request For Complete Configurable Message Set",
+  "acronym": "RCMS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-74",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3329,
+      "name": "Message Selection Control"
+    },
+    {
+      "spn": 3330,
+      "name": "PGN of Configurable Message Desired"
+    }
+  ]
+}

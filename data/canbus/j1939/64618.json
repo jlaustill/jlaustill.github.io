@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64618,
+  "name": "System Identification",
+  "acronym": "SYSTEMID",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23065,
+      "name": "System Instance"
+    },
+    {
+      "spn": 23066,
+      "name": "Connected System Count"
+    },
+    {
+      "spn": 23067,
+      "name": "System ID Type"
+    },
+    {
+      "spn": 23068,
+      "name": "System ID Data"
+    }
+  ]
+}

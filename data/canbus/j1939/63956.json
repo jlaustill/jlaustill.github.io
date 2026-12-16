@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63956,
+  "name": "Wheel Brake Lining Remaining Information 3",
+  "acronym": "EBC7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23653,
+      "name": "Brake Lining Remaining, Rear Axle #8, Left Wheel"
+    },
+    {
+      "spn": 23654,
+      "name": "Brake Lining Remaining, Rear Axle #8, Right Wheel"
+    },
+    {
+      "spn": 23655,
+      "name": "Brake Lining Remaining, Rear Axle #9, Left Wheel"
+    },
+    {
+      "spn": 23656,
+      "name": "Brake Lining Remaining, Rear Axle #9, Right Wheel"
+    },
+    {
+      "spn": 23657,
+      "name": "Brake Lining Remaining, Rear Axle #10, Left Wheel"
+    },
+    {
+      "spn": 23658,
+      "name": "Brake Lining Remaining, Rear Axle #10, Right Wheel"
+    }
+  ]
+}

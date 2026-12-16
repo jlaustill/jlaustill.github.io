@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64465,
+  "name": "DC/DC Converter 1 SLI Battery Limits",
+  "acronym": "DCDC1SBL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8817,
+      "name": "DC/DC 1 SLI Battery Terminal Voltage Maximum Limit Request"
+    },
+    {
+      "spn": 8818,
+      "name": "DC/DC 1 SLI Battery Terminal Charge Current Maximum Limit Request"
+    },
+    {
+      "spn": 8819,
+      "name": "DC/DC 1 SLI Battery Temperature Maximum Limit Request"
+    }
+  ]
+}

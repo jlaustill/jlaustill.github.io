@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "message.schema.json",
+  "title": "CAN message",
+  "description": "One CAN message (a J1939/ISOBUS parameter group or an NMEA 2000 message) and the signals it carries.",
+  "type": "object",
+  "required": ["pgn", "name", "standards", "layout"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "pgn": { "type": "integer", "minimum": 0, "maximum": 262143, "description": "Parameter group number." },
+    "id": { "type": "string", "description": "NMEA 2000 only: canboat's identifier, unique among messages that share a PGN." },
+    "name": { "type": "string", "minLength": 1 },
+    "acronym": { "type": "string" },
+    "standards": { "type": "array", "items": { "enum": ["J1939", "ISOBUS", "NMEA 2000", "Other"] }, "uniqueItems": true, "minItems": 1, "description": "The standard that defines the message. Other: a standard that shares the bus, named in definedIn." },
+    "definedIn": { "type": "string", "description": "Name of the standard that defines the message, e.g. J1939-71 or ISO 11783-7." },
+    "priority": { "type": "integer", "minimum": 0, "maximum": 7 },
+    "lengthBytes": { "oneOf": [{ "type": "integer", "minimum": 0 }, { "const": "variable" }] },
+    "rate": { "type": "string", "description": "Transmission rate as text, e.g. \"100 ms\" or \"On request\"." },
+    "rateMs": { "type": "integer", "minimum": 0 },
+    "transport": { "type": "string", "description": "NMEA 2000: single (one frame), fast (fast packet), iso (ISO transport) or mixed." },
+    "complete": { "type": "boolean", "description": "NMEA 2000: canboat considers the definition complete." },
+    "missing": { "type": "array", "items": { "type": "string" }, "description": "NMEA 2000: which parts of the definition canboat has not confirmed." },
+    "fallback": { "type": "boolean", "description": "NMEA 2000: catch-all used when no more specific message matches." },
+    "layout": {
+      "enum": ["known", "unknown", "multiplexed"],
+      "description": "known: every signal has a position. unknown: only names are public so far. multiplexed: positions depend on a selector value; see note."
+    },
+    "explanation": { "type": "string" },
+    "note": { "type": "string" },
+    "repeatingFields": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["startField", "size"],
+        "additionalProperties": false,
+        "properties": {
+          "startField": { "type": "integer", "minimum": 1 },
+          "size": { "type": "integer", "minimum": 1 },
+          "countField": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "signals": { "type": "array", "items": { "$ref": "#/definitions/signal" } }
+  },
+  "definitions": {
+    "signal": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "spn": { "type": "integer", "minimum": 0, "description": "Suspect parameter number (J1939 and ISOBUS)." },
+        "name": { "type": "string", "minLength": 1 },
+        "startBit": { "type": "integer", "minimum": 0, "description": "0-based bit offset from the start of the data, little-endian. Byte 1 bit 1 is 0." },
+        "bitLength": { "type": "integer", "minimum": 1 },
+        "kind": { "type": "string", "description": "scaled, states, flags, ascii, binary, reserved, text, ... (NMEA 2000 adds canboat field types)." },
+        "scale": { "type": "number", "description": "Engineering value = raw x scale + offset." },
+        "offset": { "type": "number" },
+        "unit": { "type": "string" },
+        "signed": { "type": "boolean" },
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "states": {
+          "type": "object",
+          "description": "Raw value (decimal, or a from-to range) to meaning.",
+          "propertyNames": { "pattern": "^[0-9]+(-[0-9]+)?$" },
+          "additionalProperties": { "type": "string" }
+        },
+        "lookup": { "type": "string", "description": "NMEA 2000: name of a shared table in nmea2000/lookups/." },
+        "lookupDependsOn": { "type": "string", "description": "NMEA 2000: the field whose value selects the inner table of an indirect lookup." },
+        "match": { "type": "integer", "description": "NMEA 2000: the value this field must hold for this message variant." },
+        "matchLabel": { "type": ["string", "number"] },
+        "description": { "type": "string" },
+        "note": { "type": "string" },
+        "verify": { "type": "string", "description": "A check found a problem with this signal; confirm it before relying on it." }
+      }
+    }
+  }
+}

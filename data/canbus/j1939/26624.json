@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 26624,
+  "name": "On Board Programming 1",
+  "acronym": "OBP1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9766,
+      "name": "On Board Programming Target ECU Address"
+    },
+    {
+      "spn": 9767,
+      "name": "On Board Programming Status"
+    },
+    {
+      "spn": 22933,
+      "name": "OBP Software Update Deferrals Remaining"
+    },
+    {
+      "spn": 9768,
+      "name": "OBP Interlock - Overall Status"
+    },
+    {
+      "spn": 9769,
+      "name": "OBP Interlock - Engine Speed"
+    },
+    {
+      "spn": 9770,
+      "name": "OBP Interlock - Key Switch Position"
+    },
+    {
+      "spn": 9771,
+      "name": "OBP Interlock - Park Brake"
+    },
+    {
+      "spn": 9772,
+      "name": "OBP Interlock - Power Supply Insufficient"
+    },
+    {
+      "spn": 9773,
+      "name": "OBP Interlock - Target Not Ready"
+    },
+    {
+      "spn": 9775,
+      "name": "OBP Key Switch Request"
+    },
+    {
+      "spn": 9774,
+      "name": "On Board Programming Progress"
+    },
+    {
+      "spn": 22934,
+      "name": "OBP Power-Off Software Update Status"
+    }
+  ]
+}

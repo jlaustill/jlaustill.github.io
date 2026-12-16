@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63909,
+  "name": "Engine Exhaust Particulate Control System Info 2",
+  "acronym": "EEPCSI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23955,
+      "name": "Aftertreatment 2 Exhaust Particulate Control System Diagnostic Time"
+    },
+    {
+      "spn": 23956,
+      "name": "Aftertreatment 2 Exhaust Particulate Control System Diagnostic Count"
+    }
+  ]
+}

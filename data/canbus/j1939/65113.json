@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65113,
+  "name": "Air Suspension Control 3",
+  "acronym": "ASC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1721,
+      "name": "Relative Level Front Axle Left",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Height of the left side of the front axle relative to normal level 1. SPN 1734 (Nominal Level Front Axle) explains normal level 1."
+    },
+    {
+      "spn": 1722,
+      "name": "Relative Level Front Axle Right",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Height of the right side of the front axle relative to normal level 1. SPN 1734 (Nominal Level Front Axle) explains normal level 1."
+    },
+    {
+      "spn": 1724,
+      "name": "Relative Level Rear Axle Left",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Height of the left side of the rear axle relative to normal level 1. SPN 1734 (Nominal Level Front Axle) explains normal level 1."
+    },
+    {
+      "spn": 1723,
+      "name": "Relative Level Rear Axle Right",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": -3200,
+      "unit": "mm",
+      "min": -3200,
+      "max": 3225.5,
+      "description": "Height of the left side of the rear axle relative to normal level 1. SPN 1734 (Nominal Level Front Axle) explains normal level 1."
+    }
+  ]
+}

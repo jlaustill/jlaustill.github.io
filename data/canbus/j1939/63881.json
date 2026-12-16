@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63881,
+  "name": "ER DC/DC Converter 2 Power Limit Settings",
+  "acronym": "ERDCDC2PLS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24123,
+      "name": "ER DC/DC 2 Primary Side Power Minimum Limit Setting"
+    },
+    {
+      "spn": 24124,
+      "name": "ER DC/DC 2 Primary Side Power Maximum Limit Setting"
+    },
+    {
+      "spn": 24125,
+      "name": "ER DC/DC 2 Secondary Side Power Minimum Limit Setting"
+    },
+    {
+      "spn": 24126,
+      "name": "ER DC/DC 2 Secondary Side Power Maximum Limit Setting"
+    }
+  ]
+}

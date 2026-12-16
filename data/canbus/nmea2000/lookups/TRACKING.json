@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "TRACKING",
+  "kind": "states",
+  "values": {
+    "0": "Cancelled",
+    "1": "Acquiring",
+    "2": "Tracking",
+    "3": "Lost"
+  }
+}

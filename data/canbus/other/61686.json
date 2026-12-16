@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61686,
+  "name": "Advanced Driver Assistance Systems Interface Specification 1",
+  "acronym": "ADASIS1",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "ADASIS",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63963,
+  "name": "EVSE Status 2",
+  "acronym": "EVSES2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23501,
+      "name": "EVSE Temp Sensor Type"
+    },
+    {
+      "spn": 23502,
+      "name": "EVSE Connector Temperature Status"
+    },
+    {
+      "spn": 23503,
+      "name": "EV Charging Inlet Connector Temperature"
+    },
+    {
+      "spn": 23504,
+      "name": "EV Charging Inlet Connector Temperature Sensor Resistance"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130572,
+  "id": "libraryDataSearch",
+  "name": "Library Data Search",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Source",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_SOURCE"
+    },
+    {
+      "name": "Number",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Source number per type."
+    },
+    {
+      "name": "Group ID",
+      "startBit": 16,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4294967292,
+      "description": "Unique group ID."
+    },
+    {
+      "name": "Group type 1",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_GROUP"
+    },
+    {
+      "name": "Group name 1",
+      "startBit": 56,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Group type 2",
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_GROUP"
+    },
+    {
+      "name": "Group name 2",
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Group type 3",
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_GROUP"
+    },
+    {
+      "name": "Group name 3",
+      "kind": "text",
+      "offset": 0
+    }
+  ]
+}

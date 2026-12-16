@@ -1,0 +1,278 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65132,
+  "name": "Tachograph",
+  "acronym": "TCO1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "50 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1612,
+      "name": "Driver 1 working state",
+      "startBit": 0,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Rest - sleeping",
+        "1": "Driver available – short break",
+        "2": "Work – loading, unloading, working in an office",
+        "3": "Drive – behind wheel",
+        "4-5": "Reserved",
+        "6": "Error",
+        "7": "Not available"
+      },
+      "description": "Work state of the driver."
+    },
+    {
+      "spn": 1613,
+      "name": "Driver 2 working state",
+      "startBit": 3,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Rest - sleeping",
+        "1": "Driver available – short break",
+        "2": "Work – loading, unloading, working in an office",
+        "3": "Drive – behind wheel",
+        "4-5": "Reserved",
+        "6": "Error",
+        "7": "Not available"
+      },
+      "description": "Work state of the driver."
+    },
+    {
+      "spn": 1611,
+      "name": "Vehicle motion",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Vehicle motion not detected",
+        "1": "Vehicle motion detected",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the vehicle is detected to be in motion."
+    },
+    {
+      "spn": 1617,
+      "name": "Driver 1 Time Related States",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No limits reached",
+        "1": "15 min before 4.5 h",
+        "2": "4.5 h reached",
+        "3": "15 min before 9 h",
+        "4": "9 h reached",
+        "5": "15 min before 16 h",
+        "6": "16 h reached",
+        "7-12": "Reserved",
+        "13": "Other",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Whether the driver is approaching or exceeding working time limits or other limits. The limits are numbered 1 to 6 in the order listed. The 16 hour limit applies when the driver has not had an 8 hour rest during the last 24 hours."
+    },
+    {
+      "spn": 1615,
+      "name": "Driver card, driver 1",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Driver card not present",
+        "1": "Driver card present",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether a driver card is present."
+    },
+    {
+      "spn": 1614,
+      "name": "Vehicle Overspeed",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No overspeed",
+        "1": "Overspeed",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the vehicle exceeds the legal speed limit set in the tachograph."
+    },
+    {
+      "spn": 1618,
+      "name": "Driver 2 Time Related States",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "No limits reached",
+        "1": "15 min before 4.5 h",
+        "2": "4.5 h reached",
+        "3": "15 min before 9 h",
+        "4": "9 h reached",
+        "5": "15 min before 16 h",
+        "6": "16 h reached",
+        "7-12": "Reserved",
+        "13": "Other",
+        "14": "Error",
+        "15": "Not available"
+      },
+      "description": "Whether the driver is approaching or exceeding working time limits or other limits. The limits are numbered 1 to 6 in the order listed. The 16 hour limit applies when the driver has not had an 8 hour rest during the last 24 hours."
+    },
+    {
+      "spn": 1616,
+      "name": "Driver card, driver 2",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Driver card not present",
+        "1": "Driver card present",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether a driver card is present."
+    },
+    {
+      "spn": 1622,
+      "name": "System event",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No tachograph event",
+        "1": "Tachograph event",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Flags that a tachograph event has occurred. Events can include time adjustment, insertion of a driver card during driving, illegal removal of a driver card, driving without a driver card, incorrect data on the driver card, interruption of the speed sensor, and power supply interruption."
+    },
+    {
+      "spn": 1621,
+      "name": "Handling information",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No handling information",
+        "1": "Handling information",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether handling information is present, such as \"no printer paper\" or \"no driver card\"."
+    },
+    {
+      "spn": 1620,
+      "name": "Tachograph performance",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Normal performance",
+        "1": "Performance analysis",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Tachograph performance, covering printer analysis, mass storage analysis, speed sensor analysis, instrument analysis and electronic or mechanical analysis."
+    },
+    {
+      "spn": 1619,
+      "name": "Direction indicator",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Forward",
+        "1": "Reverse",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Direction of the vehicle."
+    },
+    {
+      "spn": 1623,
+      "name": "Tachograph output shaft speed",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Calculated speed of the transmission output shaft."
+    },
+    {
+      "spn": 1624,
+      "name": "Tachograph vehicle speed",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "Vehicle speed as registered by the tachograph."
+    }
+  ]
+}

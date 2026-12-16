@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64422,
+  "name": "DC/AC Accessory Inverter 3 Configuration 1",
+  "acronym": "DCAC_AI3_CFG1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9285,
+      "name": "DC/AC Accessory Inverter 3 DC Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 9286,
+      "name": "DC/AC Accessory Inverter 3 DC Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9287,
+      "name": "DC/AC Accessory Inverter 3 AC Side RMS Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9288,
+      "name": "DC/AC Accessory Inverter 3 AC Side RMS Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9543,
+      "name": "DC/AC Accessory Inverter 3 DC Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9544,
+      "name": "DC/AC Accessory Inverter 3 DC Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 9545,
+      "name": "DC/AC Accessory Inverter 3 AC Side Default Frequency Command Setting"
+    }
+  ]
+}

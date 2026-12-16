@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WP_NAVIGATION_METHOD",
+  "kind": "states",
+  "values": {
+    "0": "Great Circle",
+    "1": "Rhumb Line"
+  }
+}

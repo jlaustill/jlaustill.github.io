@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64089,
+  "name": "Genset Enclosure Ventilation Louver",
+  "acronym": "GEVL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20853,
+      "name": "Genset Enclosure Ventilation Louver Actuator 1 Desired Position"
+    },
+    {
+      "spn": 20854,
+      "name": "Genset Enclosure Ventilation Louver Actuator 1 Position"
+    },
+    {
+      "spn": 20855,
+      "name": "Genset Enclosure Ventilation Louver Actuator 2 Desired Position"
+    },
+    {
+      "spn": 20856,
+      "name": "Genset Enclosure Ventilation Louver Actuator 2 Position"
+    },
+    {
+      "spn": 20857,
+      "name": "Genset Enclosure Ventilation Recirculation Louver Actuator Desired Position"
+    },
+    {
+      "spn": 20858,
+      "name": "Genset Enclosure Ventilation Recirculation Louver Actuator Position"
+    }
+  ]
+}

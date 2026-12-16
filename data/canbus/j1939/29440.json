@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 29440,
+  "name": "Electrified Accessory Propulsion Motor Coolant Fan 3 Command",
+  "acronym": "EAPMCF3C",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8063,
+      "name": "Propulsion Motor Coolant Fan 3 Enable Command"
+    },
+    {
+      "spn": 8064,
+      "name": "Propulsion Motor Coolant Fan 3 Power Hold"
+    },
+    {
+      "spn": 8065,
+      "name": "Propulsion Motor Coolant Fan 3 Speed Command"
+    },
+    {
+      "spn": 8066,
+      "name": "Propulsion Motor Coolant Fan 3 Percent Speed Command"
+    },
+    {
+      "spn": 23511,
+      "name": "Electrified Accessory Propulsion Motor Coolant Fan 3 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23512,
+      "name": "Electrified Accessory Propulsion Motor Coolant Fan 3 Command Counter"
+    },
+    {
+      "spn": 23513,
+      "name": "Electrified Accessory Propulsion Motor Coolant Fan 3 Command CRC"
+    }
+  ]
+}

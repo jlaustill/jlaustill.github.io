@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64179,
+  "name": "AUTOSAR Time Synchronization",
+  "acronym": "CanTSyn",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "AUTOSAR",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

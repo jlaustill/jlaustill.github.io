@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61564,
+  "name": "Power Converter 2 Limits Active Electrical",
+  "acronym": "PC2ILAM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20579,
+      "name": "Power Converter 2 Limits Active Electrical CRC"
+    },
+    {
+      "spn": 20580,
+      "name": "Power Converter 2 Limits Active Electrical Counter"
+    },
+    {
+      "spn": 20581,
+      "name": "Power Converter 2 Limits Active Current Maximum"
+    },
+    {
+      "spn": 20582,
+      "name": "Power Converter 2 Limits Active Current Minimum"
+    },
+    {
+      "spn": 20583,
+      "name": "Power Converter 2 Limits Active Frequency Maximum"
+    },
+    {
+      "spn": 20584,
+      "name": "Power Converter 2 Limits Active Frequency Minimum"
+    }
+  ]
+}

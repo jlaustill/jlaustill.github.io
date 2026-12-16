@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64257,
+  "name": "Green House Gas Lifetime Active Technology Tracking",
+  "acronym": "GHGTTL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12691,
+      "name": "GHG Tracking Lifetime Active Technology Index"
+    },
+    {
+      "spn": 12692,
+      "name": "GHG Tracking Lifetime Active Technology Time"
+    },
+    {
+      "spn": 12693,
+      "name": "GHG Tracking Lifetime Active Technology Vehicle Distance"
+    }
+  ]
+}

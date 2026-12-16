@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61693,
+  "name": "Aftertreatment 1 SCR Dosing System Information 4",
+  "acronym": "A1SCRDSI4",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7786,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Actual Quantity of Integrator (High Resolution)"
+    }
+  ]
+}

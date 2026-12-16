@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64587,
+  "name": "Electronic Engine Controller 17",
+  "acronym": "EEC17",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6893,
+      "name": "PEMS Engine Fuel Mass Flow Rate"
+    },
+    {
+      "spn": 6894,
+      "name": "Vehicle Fuel Rate"
+    },
+    {
+      "spn": 6895,
+      "name": "Engine Exhaust Flow Rate"
+    },
+    {
+      "spn": 7333,
+      "name": "Cylinder Fuel Rate"
+    }
+  ]
+}

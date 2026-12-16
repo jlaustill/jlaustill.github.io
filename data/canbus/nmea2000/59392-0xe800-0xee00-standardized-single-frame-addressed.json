@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 59392,
+  "id": "0xe8000xee00StandardizedSingleFrameAddressed",
+  "name": "0xE800-0xEE00: Standardized single-frame addressed",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Data",
+      "startBit": 0,
+      "bitLength": 64,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "fallback": true,
+  "explanation": "Standardized single-frame PDU1 (addressed) PGNs in the range 0xE800 to 0xEE00 (59392 to 60928). When analysis shows this entry, the PGN has not yet been reverse engineered."
+}

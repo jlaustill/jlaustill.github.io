@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 22528,
+  "name": "Hoist Command Information",
+  "acronym": "HCI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11729,
+      "name": "Hoist Command"
+    },
+    {
+      "spn": 11730,
+      "name": "Hoist Detent Status"
+    }
+  ]
+}

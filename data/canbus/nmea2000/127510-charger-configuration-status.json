@@ -1,0 +1,143 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 127510,
+  "id": "chargerConfigurationStatus",
+  "name": "Charger Configuration Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 8,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Instance",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Battery Instance",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Charger Enable/Disable",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 18,
+      "bitLength": 6,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Charge Current Limit",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Charging Algorithm",
+      "startBit": 32,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "CHARGING_ALGORITHM"
+    },
+    {
+      "name": "Charger Mode",
+      "startBit": 36,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "CHARGER_MODE"
+    },
+    {
+      "name": "Estimated Temperature",
+      "startBit": 40,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "DEVICE_TEMP_STATE",
+      "description": "Value the charger uses to steer its charging algorithm when no battery temperature sensor is present."
+    },
+    {
+      "name": "Equalize One Time Enable/Disable",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Over Charge Enable/Disable",
+      "startBit": 46,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "OFF_ON"
+    },
+    {
+      "name": "Equalize Time",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "duration",
+      "scale": 60,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 3931920
+    }
+  ]
+}

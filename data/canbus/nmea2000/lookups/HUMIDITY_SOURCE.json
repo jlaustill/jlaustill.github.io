@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "HUMIDITY_SOURCE",
+  "kind": "states",
+  "values": {
+    "0": "Inside",
+    "1": "Outside"
+  }
+}

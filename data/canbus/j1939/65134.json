@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65134,
+  "name": "High Resolution Wheel Speed",
+  "acronym": "HRW",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 2,
+  "lengthBytes": 8,
+  "rate": "20 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1592,
+      "name": "Front Axle, Left Wheel Speed",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "High-resolution speed of the left wheel on the front axle."
+    },
+    {
+      "spn": 1593,
+      "name": "Front axle, right wheel speed",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "High-resolution speed of the right wheel on the front axle."
+    },
+    {
+      "spn": 1594,
+      "name": "Rear axle, left wheel speed",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "High-resolution speed of the left wheel on the rear axle."
+    },
+    {
+      "spn": 1595,
+      "name": "Rear axle, right wheel speed",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250.996,
+      "description": "High-resolution speed of the right wheel on the rear axle."
+    }
+  ]
+}

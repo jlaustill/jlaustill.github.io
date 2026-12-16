@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64304,
+  "name": "Motor/Generator 6 Inverter Status 1",
+  "acronym": "MG6IS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12178,
+      "name": "Motor/Generator 6 Inverter Status 1 CRC"
+    },
+    {
+      "spn": 12179,
+      "name": "Motor/Generator 6 Inverter Status 1 Counter"
+    },
+    {
+      "spn": 12157,
+      "name": "Motor/Generator 6 Net Rotor Torque"
+    },
+    {
+      "spn": 12155,
+      "name": "Motor/Generator 6 Speed"
+    },
+    {
+      "spn": 12180,
+      "name": "Motor/Generator 6 Inverter DC Side Current"
+    },
+    {
+      "spn": 12158,
+      "name": "Motor/Generator 6 Inverter DC Side Voltage"
+    }
+  ]
+}

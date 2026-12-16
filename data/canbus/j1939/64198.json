@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64198,
+  "name": "Electronic Retarder Controller 3",
+  "acronym": "ERC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12988,
+      "name": "Retarder Road Speed Decelerate Switch"
+    },
+    {
+      "spn": 12989,
+      "name": "Retarder Road Speed Accelerate Switch"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64314,
+  "name": "Motor/Generator 5 Inverter Motor Temperature",
+  "acronym": "MG5IMT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12038,
+      "name": "Motor/Generator 5 Temperature 1"
+    },
+    {
+      "spn": 12107,
+      "name": "Motor/Generator 5 Temperature 2"
+    },
+    {
+      "spn": 12108,
+      "name": "Motor/Generator 5 Temperature 3"
+    },
+    {
+      "spn": 12109,
+      "name": "Motor/Generator 5 Temperature 4"
+    }
+  ]
+}

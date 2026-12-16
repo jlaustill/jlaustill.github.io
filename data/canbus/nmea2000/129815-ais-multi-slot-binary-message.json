@@ -1,0 +1,11 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129815,
+  "name": "AIS Multi Slot Binary Message",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "definedIn": "NMEA 2000",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

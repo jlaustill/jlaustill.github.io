@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130313,
+  "id": "humidity",
+  "name": "Humidity",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 5,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 2000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Instance",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Source",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "HUMIDITY_SOURCE"
+    },
+    {
+      "name": "Actual Humidity",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": 0,
+      "unit": "%",
+      "signed": true,
+      "min": -131.068,
+      "max": 131.056
+    },
+    {
+      "name": "Set Humidity",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.004,
+      "offset": 0,
+      "unit": "%",
+      "signed": true,
+      "min": -131.068,
+      "max": 131.056
+    },
+    {
+      "name": "Reserved",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

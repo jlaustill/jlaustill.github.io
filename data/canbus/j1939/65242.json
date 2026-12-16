@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65242,
+  "name": "Software Identification",
+  "acronym": "SOFT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": "variable",
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 965,
+      "name": "Number of Software Identification Fields",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "step",
+      "min": 0,
+      "max": 250,
+      "description": "Number of software identification designators in the software identification parameter group."
+    }
+  ]
+}

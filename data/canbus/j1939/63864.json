@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63864,
+  "name": "ER DC/DC Converter 3 Power Limits Request",
+  "acronym": "ERDCDC3PLR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24205,
+      "name": "ER DC/DC 3 Primary Side Power Minimum Limit Request"
+    },
+    {
+      "spn": 24206,
+      "name": "ER DC/DC 3 Primary Side Power Maximum Limit Request"
+    },
+    {
+      "spn": 24207,
+      "name": "ER DC/DC 3 Secondary Side Power Minimum Limit Request"
+    },
+    {
+      "spn": 24208,
+      "name": "ER DC/DC 3 Secondary Side Power Maximum Limit Request"
+    }
+  ]
+}

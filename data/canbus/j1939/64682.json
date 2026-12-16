@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64682,
+  "name": "Engine Spark Minimum Voltage 6",
+  "acronym": "ESVMIN6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6242,
+      "name": "Engine Spark Plug 21 Minimum Voltage"
+    },
+    {
+      "spn": 6243,
+      "name": "Engine Spark Plug 22 Minimum Voltage"
+    },
+    {
+      "spn": 6244,
+      "name": "Engine Spark Plug 23 Minimum Voltage"
+    },
+    {
+      "spn": 6245,
+      "name": "Engine Spark Plug 24 Minimum Voltage"
+    }
+  ]
+}

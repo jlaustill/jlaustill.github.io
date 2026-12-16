@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62308,
+  "name": "Tracked Vehicle Data",
+  "acronym": "TVD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22625,
+      "name": "Left Transmission Output Shaft Directional Speed"
+    },
+    {
+      "spn": 22626,
+      "name": "Right Transmission Output Shaft Directional Speed"
+    }
+  ]
+}

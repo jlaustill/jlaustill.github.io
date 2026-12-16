@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64910,
+  "name": "Generator Total AC Reactive Energy",
+  "acronym": "GTACER",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3593,
+      "name": "Generator Total kVAr Hours Export"
+    },
+    {
+      "spn": 3594,
+      "name": "Generator Total kVAr Hours Import"
+    }
+  ]
+}

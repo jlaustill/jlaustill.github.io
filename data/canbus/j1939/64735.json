@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64735,
+  "name": "Engine Fluid Level/Pressure 12",
+  "acronym": "EFL/P12",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5578,
+      "name": "Engine Fuel Delivery Absolute Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Absolute pressure of the fuel as delivered from the supply pump to the injection pump. SPN 94 gives Fuel Delivery Pressure (gage)."
+    },
+    {
+      "spn": 5579,
+      "name": "Engine Filtered Fuel Delivery Pressure",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Gage pressure of the fuel as delivered from the supply pump to the injection pump, after the pressure side fuel filter. SPN 5580 gives the absolute pressure at the same point."
+    },
+    {
+      "spn": 5580,
+      "name": "Engine Filtered Fuel Delivery Absolute Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Absolute pressure of the fuel as delivered from the supply pump to the injection pump, after the pressure side fuel filter. SPN 5579 gives the gage pressure at the same point."
+    },
+    {
+      "spn": 5584,
+      "name": "Engine Fuel Filter Estimated Useful Life",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Estimated percentage of the engine fuel filter's useful life that has been used. It is not a calculation of the physical restriction of the filter. A new filter typically reads 0%. An end-of-life filter that should be replaced typically reads 100%. The filter can operate past 100%."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64288,
+  "name": "Motor/Generator 5 Inverter Limits Request DC Side",
+  "acronym": "MG5ILRDC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12091,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side CRC"
+    },
+    {
+      "spn": 12092,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side Counter"
+    },
+    {
+      "spn": 12093,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side Voltage Maximum"
+    },
+    {
+      "spn": 12094,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side Voltage Minimum"
+    },
+    {
+      "spn": 12095,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side Current Maximum"
+    },
+    {
+      "spn": 12096,
+      "name": "Motor/Generator 5 Inverter Limits Request DC Side Current Minimum"
+    }
+  ]
+}

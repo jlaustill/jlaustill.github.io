@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65172,
+  "name": "Engine Auxiliary Coolant",
+  "acronym": "EAC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "0.5 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1203,
+      "name": "Engine Auxiliary Coolant Pressure",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 4,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 1000,
+      "description": "Gage pressure of the coolant in the intercooler located after the turbocharger."
+    },
+    {
+      "spn": 1212,
+      "name": "Engine Auxiliary Coolant Temperature",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the coolant in the intercooler located after the turbocharger."
+    },
+    {
+      "spn": 2435,
+      "name": "Sea Water Pump Outlet Pressure",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 2,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 500,
+      "description": "Gauge pressure of the liquid at the outlet of the sea water pump in a sea water cooling system."
+    }
+  ]
+}

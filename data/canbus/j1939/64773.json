@@ -1,0 +1,250 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64773,
+  "name": "Direct Lamp Control Data 1",
+  "acronym": "DLCD1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5093,
+      "name": "Engine Protect Lamp Data",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Protect Lamp."
+    },
+    {
+      "spn": 5094,
+      "name": "Engine Amber Warning Lamp Data",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Amber Warning Lamp."
+    },
+    {
+      "spn": 5095,
+      "name": "Engine Red Stop Lamp Data",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Red Stop Lamp."
+    },
+    {
+      "spn": 5096,
+      "name": "OBD Malfunction Indicator Lamp Data",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the OBD Malfunction Indicator Lamp."
+    },
+    {
+      "spn": 5097,
+      "name": "Engine Brake Active Lamp Data",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Brake Active Lamp."
+    },
+    {
+      "spn": 5098,
+      "name": "Compression Brake Enable Switch Indicator Lamp Data",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Compression Brake Enable Switch Indicator Lamp."
+    },
+    {
+      "spn": 5099,
+      "name": "Engine Oil Pressure Low Lamp Data",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Oil Pressure Low Lamp."
+    },
+    {
+      "spn": 5100,
+      "name": "Engine Coolant Temperature High Lamp Data",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Coolant Temperature High Lamp."
+    },
+    {
+      "spn": 5101,
+      "name": "Engine Coolant Level Low Lamp Data",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Coolant Level Low Lamp."
+    },
+    {
+      "spn": 5102,
+      "name": "Engine Idle Management Active Lamp Data",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Idle Management Active Lamp."
+    },
+    {
+      "spn": 5103,
+      "name": "Engine Air Filter Restriction Lamp Data",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the Engine Air Filter Restriction Lamp."
+    },
+    {
+      "spn": 5470,
+      "name": "Engine Fuel Filter Restricted Lamp Data",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactivated (Off)",
+        "1": "Lamp activated (On)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the engine fuel filter restricted lamp."
+    },
+    {
+      "spn": 5416,
+      "name": "Engine Wait To Start Lamp Data",
+      "startBit": 62,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lamp deactived (off)",
+        "1": "Lamp actived (on)",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured data from the engine wait to start lamp. SPN 1081 gives the command."
+    }
+  ]
+}

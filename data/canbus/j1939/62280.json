@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62280,
+  "name": "Genset Reactive Power",
+  "acronym": "GRP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21277,
+      "name": "Reactive Power Active Setpoint Source"
+    },
+    {
+      "spn": 21279,
+      "name": "Reactive Power Active Limit Source"
+    },
+    {
+      "spn": 21278,
+      "name": "Reactive Power Setpoint"
+    },
+    {
+      "spn": 21281,
+      "name": "Utility Synchronization Delay Time"
+    },
+    {
+      "spn": 21280,
+      "name": "Utility Synchronization Status"
+    },
+    {
+      "spn": 22732,
+      "name": "Utility Operator Reactive Power Setpoint Source"
+    },
+    {
+      "spn": 22733,
+      "name": "Reactive Power Mode Selection Digital Input 1 Status"
+    },
+    {
+      "spn": 22734,
+      "name": "Reactive Power Mode Selection Digital Input 2 Status"
+    },
+    {
+      "spn": 22735,
+      "name": "Reactive Power Mode Selection Digital Input 3 Status"
+    },
+    {
+      "spn": 22736,
+      "name": "Reactive Power Mode Selection Digital Input 4 Status"
+    },
+    {
+      "spn": 22737,
+      "name": "Reactive Power Control at Low Load Status"
+    },
+    {
+      "spn": 23907,
+      "name": "Reactive Power Remote Input Compensation Status"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WINDLASS_OPERATION",
+  "kind": "flags",
+  "values": {
+    "0": "System error",
+    "1": "Sensor error",
+    "2": "No windlass motion detected",
+    "3": "Retrieval docking distance reached",
+    "4": "End of rode reached"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129539,
+  "id": "gnssDops",
+  "name": "GNSS DOPs",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Desired Mode",
+      "startBit": 8,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "GNSS_MODE"
+    },
+    {
+      "name": "Actual Mode",
+      "startBit": 11,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "GNSS_MODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "HDOP",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64,
+      "description": "Horizontal dilution of precision."
+    },
+    {
+      "name": "VDOP",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64,
+      "description": "Vertical dilution of precision."
+    },
+    {
+      "name": "TDOP",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64,
+      "description": "Time dilution of precision."
+    }
+  ]
+}

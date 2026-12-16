@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130582,
+  "id": "zoneVolume",
+  "name": "Zone Volume",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "FieldLengths",
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Zone ID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_ZONE"
+    },
+    {
+      "name": "Volume",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Volume change",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "ENTERTAINMENT_VOLUME_CONTROL",
+      "description": "Write only."
+    },
+    {
+      "name": "Mute",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "YES_NO"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Channel",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "ENTERTAINMENT_CHANNEL"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

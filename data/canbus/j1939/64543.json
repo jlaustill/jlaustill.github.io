@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64543,
+  "name": "Vehicle Electrical Power 17",
+  "acronym": "VEP17",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22750,
+      "name": "SLI Battery Pack 1 Battery 1 discharge current limit"
+    },
+    {
+      "spn": 22751,
+      "name": "SLI Battery Pack 1 Battery 2 discharge current limit"
+    },
+    {
+      "spn": 22752,
+      "name": "SLI Battery Pack 1 Battery 3 discharge current limit"
+    },
+    {
+      "spn": 22753,
+      "name": "SLI Battery Pack 1 Battery 4 discharge current limit"
+    }
+  ]
+}

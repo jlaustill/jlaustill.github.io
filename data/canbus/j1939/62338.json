@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62338,
+  "name": "Fuel Cell System Hydrogen Pressure",
+  "acronym": "FCSHP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23852,
+      "name": "FCSHP CRC"
+    },
+    {
+      "spn": 23853,
+      "name": "FCSHP Counter"
+    },
+    {
+      "spn": 23854,
+      "name": "Fuel Cell System Hydrogen Inlet Pressure"
+    }
+  ]
+}

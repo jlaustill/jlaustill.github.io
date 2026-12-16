@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130833,
+  "id": "bGUserAndRemoteRename",
+  "name": "B&G: User and Remote rename",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 30,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 381,
+      "matchLabel": "B & G"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Data Type",
+      "startBit": 16,
+      "bitLength": 12,
+      "kind": "dynamic_field_key",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 4092
+    },
+    {
+      "name": "Length",
+      "startBit": 28,
+      "bitLength": 4,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "description": "Length of field 8."
+    },
+    {
+      "name": "Reserved",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Decimals",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 254,
+      "lookup": "BANDG_DECIMALS"
+    },
+    {
+      "name": "Short name",
+      "startBit": 48,
+      "bitLength": 64,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Long name",
+      "startBit": 112,
+      "bitLength": 128,
+      "kind": "text",
+      "offset": 0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SIMNET_DIRECTION",
+  "kind": "states",
+  "values": {
+    "2": "Port",
+    "3": "Starboard",
+    "4": "Left rudder (port)",
+    "5": "Right rudder (starboard)"
+  }
+}

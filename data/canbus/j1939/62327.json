@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62327,
+  "name": "Fuel Cell System Operating State",
+  "acronym": "FCSOS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23192,
+      "name": "Fuel Cell System Operating State CRC"
+    },
+    {
+      "spn": 23193,
+      "name": "Fuel Cell System Operating State Counter"
+    },
+    {
+      "spn": 23194,
+      "name": "Fuel Cell System Cold Start Active Status"
+    },
+    {
+      "spn": 23195,
+      "name": "Fuel Cell System Control Mode"
+    },
+    {
+      "spn": 23196,
+      "name": "Fuel Cell System Operation State"
+    },
+    {
+      "spn": 23197,
+      "name": "Fuel Cell System Fault Level"
+    },
+    {
+      "spn": 23734,
+      "name": "Fuel Cell System HVIL status"
+    },
+    {
+      "spn": 23889,
+      "name": "Fuel Cell System Faulted Shutdown Type"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63870,
+  "name": "ER DC/DC Converter 3 Voltage Limit Settings",
+  "acronym": "ERDCDC3VLS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24180,
+      "name": "ER DC/DC 3 Primary Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 24181,
+      "name": "ER DC/DC 3 Primary Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 24182,
+      "name": "ER DC/DC 3 Secondary Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 24183,
+      "name": "ER DC/DC 3 Secondary Side Voltage Maximum Limit Setting"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61742,
+  "name": "DC/AC Accessory Inverter 5 Command",
+  "acronym": "DCAC_AI5_CMD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9321,
+      "name": "DC/AC Accessory Inverter 5 Device Maximum Frequency"
+    },
+    {
+      "spn": 9322,
+      "name": "DC/AC Accessory Inverter 5 Device Minimum Frequency"
+    },
+    {
+      "spn": 9323,
+      "name": "DC/AC Accessory Inverter 5 Device Rated Frequency"
+    },
+    {
+      "spn": 9324,
+      "name": "DC/AC Accessory Inverter 5 Device Rated RMS Voltage"
+    },
+    {
+      "spn": 9325,
+      "name": "DC/AC Accessory Inverter 5 Device Frequency Rate of Change Limit"
+    },
+    {
+      "spn": 9326,
+      "name": "DC/AC Accessory Inverter 5 Frequency Command"
+    },
+    {
+      "spn": 9327,
+      "name": "DC/AC Accessory Inverter 5 Device 1 Status"
+    },
+    {
+      "spn": 9328,
+      "name": "DC/AC Accessory Inverter 5 Device 2 Status"
+    },
+    {
+      "spn": 9329,
+      "name": "DC/AC Accessory Inverter 5 Operational Command"
+    },
+    {
+      "spn": 9552,
+      "name": "DC/AC Accessory Inverter 5 AC Side Motor Starting RMS Voltage Request"
+    }
+  ]
+}

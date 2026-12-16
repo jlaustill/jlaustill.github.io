@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61730,
+  "name": "DC/DC Converter 4 Control",
+  "acronym": "DCDC4C",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9002,
+      "name": "DC/DC 4 Operational Command"
+    },
+    {
+      "spn": 8625,
+      "name": "DC/DC 4 Control Counter"
+    },
+    {
+      "spn": 9003,
+      "name": "DC/DC 4 Low Side Voltage Buck Setpoint"
+    },
+    {
+      "spn": 9004,
+      "name": "DC/DC 4 High Side Voltage Boost Setpoint"
+    },
+    {
+      "spn": 9518,
+      "name": "DC/DC 4 Low Side Voltage Buck Default Setpoint"
+    },
+    {
+      "spn": 8626,
+      "name": "DC/DC 4 Control CRC"
+    }
+  ]
+}

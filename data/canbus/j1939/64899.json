@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64899,
+  "name": "Transfer Case Information",
+  "acronym": "TCI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 1 s and on change of state, at most every 100 ms. Legacy definition for systems implemented before July 2010: every 1 s or on change",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3645,
+      "name": "Transfer case status",
+      "startBit": 0,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "2 wheel high",
+        "1": "4 wheel high",
+        "2": "Neutral",
+        "3": "2 wheel low",
+        "4": "4 wheel low",
+        "5": "Shift in progress",
+        "6": "Error",
+        "7": "Not available"
+      },
+      "description": "Feedback from the transfer case controller, used by instrument clusters, tachographs, PTOs, and similar devices. High is the normal or on highway range and low is the off highway range. Code 5 also covers a gear that is not confirmed."
+    }
+  ]
+}

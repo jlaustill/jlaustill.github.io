@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64530,
+  "name": "Cab Door Control 1",
+  "acronym": "CDC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7728,
+      "name": "Remote Cab Door Lock Request"
+    },
+    {
+      "spn": 7729,
+      "name": "Left Front Window Position Command"
+    },
+    {
+      "spn": 7730,
+      "name": "Right Front Window Position Command"
+    },
+    {
+      "spn": 12317,
+      "name": "Mirror Folding Switch"
+    },
+    {
+      "spn": 7731,
+      "name": "Left Rear Window Position Command"
+    },
+    {
+      "spn": 7732,
+      "name": "Right Rear Window Position Command"
+    },
+    {
+      "spn": 12318,
+      "name": "Mirror Auto Panning Enable"
+    },
+    {
+      "spn": 7733,
+      "name": "Mirror Left 1 Horizontal Command"
+    },
+    {
+      "spn": 7734,
+      "name": "Mirror Left 1 Vertical Command"
+    },
+    {
+      "spn": 7735,
+      "name": "Mirror Right 1 Horizontal Command"
+    },
+    {
+      "spn": 7736,
+      "name": "Mirror Right 1 Vertical Command"
+    },
+    {
+      "spn": 7737,
+      "name": "Mirror Left 2 Horizontal Command"
+    },
+    {
+      "spn": 7738,
+      "name": "Mirror Left 2 Vertical Command"
+    },
+    {
+      "spn": 7739,
+      "name": "Mirror Right 2 Horizontal Command"
+    },
+    {
+      "spn": 7740,
+      "name": "Mirror Right 2 Vertical Command"
+    },
+    {
+      "spn": 7741,
+      "name": "Mirror Left 1 Heat Command"
+    },
+    {
+      "spn": 7742,
+      "name": "Mirror Right 1 Heat Command"
+    },
+    {
+      "spn": 7743,
+      "name": "Mirror Left 2 Heat Command"
+    },
+    {
+      "spn": 7744,
+      "name": "Mirror Right 2 Heat Command"
+    },
+    {
+      "spn": 7727,
+      "name": "Cab Doors Lock Actuation Command"
+    }
+  ]
+}

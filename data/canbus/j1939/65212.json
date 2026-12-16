@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65212,
+  "name": "Compression/Service Brake Information",
+  "acronym": "CBI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 16,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 990,
+      "name": "Total Compression Brake Distance",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Cumulative distance driven with the compression brakes active over the life of the engine."
+    },
+    {
+      "spn": 991,
+      "name": "Trip Compression Brake Distance",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Cumulative distance driven with the compression brakes active since the last trip reset."
+    },
+    {
+      "spn": 992,
+      "name": "Trip Service Brake Distance",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Cumulative distance driven with the service brakes active since the last trip reset."
+    },
+    {
+      "spn": 993,
+      "name": "Trip Service Brake Applications",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "brake appl",
+      "min": 0,
+      "max": 4227858431,
+      "description": "Number of service brake applications since the last trip reset. Applications shorter than 0.5 s are not counted. An application longer than 0.5 s counts as one event, however long it lasts. The definition and resolution are the same whether the tractor, the trailer, or both apply the brakes."
+    }
+  ]
+}

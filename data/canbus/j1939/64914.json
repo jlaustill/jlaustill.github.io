@@ -1,0 +1,283 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64914,
+  "name": "Engine Operating Information",
+  "acronym": "EOI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "250 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3543,
+      "name": "Engine Operating State",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "description": "Current state, or mode, of engine operation (a status parameter). Stopped: the ECM has power, the engine is not turning, and it is ready to start. Pre-Start: the engine is not running, and subsystem controls prepare it for cranking and starting. That can include priming, prelubrication, preheating, interlocks or other start permissives. These subsystems run their own state-based control and report status to the engine state control logic. Starting: subsystem controls act to try to start the engine. Warm-Up: the engine runs at reduced speed and/or load so it can reach operating temperature. Running: the engine is turning and ready to deliver power. Cool-down: the engine runs at reduced speed and/or load so it cools before being stopped. Stopping: subsystem controls act to try to stop the engine. Post-Run: the engine is not turning, subsystem controls take action to prevent engine damage and extend component life, and the engine is not ready to start.",
+      "states": {
+        "0": "Engine Stopped",
+        "1": "Pre-Start",
+        "2": "Starting",
+        "3": "Warm-Up",
+        "4": "Running",
+        "5": "Cool-down",
+        "6": "Engine Stopping",
+        "7": "Post-Run",
+        "8-13": "Available for SAE assignment",
+        "14": "Reserved",
+        "15": "Not available"
+      }
+    },
+    {
+      "spn": 4082,
+      "name": "Fuel Pump Primer Control",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Deactivate",
+        "1": "Activate",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Command that switches a priming system on the fuel transfer system on or off. The priming system clears air from the fuel lines and can help supply fuel to a second pump at low speeds."
+    },
+    {
+      "spn": 3544,
+      "name": "Time Remaining in Engine Operating State",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 64255,
+      "description": "Time left in the current engine operating state, which is the state given by the SPN \"Engine Operating State\" (SPN 3543). For states where remaining time does not apply, the value is 65535 ($FFFF)."
+    },
+    {
+      "spn": 3608,
+      "name": "Engine Fuel Shutoff Vent Control",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Closed (vent closed)",
+        "1": "Open (vent open)",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      },
+      "description": "Control setting for a fuel shutoff vent. In a dual fuel shutoff system, the vent line typically sits between the two shutoffs and vents outside to atmosphere. The vent typically actuates opposite to the fuel shutoff control. With the shutoffs closed, the vent is open and releases any leftover or leaking gas from the shutoffs. With the shutoffs open, the vent is closed and all gas passes to the engine."
+    },
+    {
+      "spn": 632,
+      "name": "Engine Fuel Shutoff 1 Control",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Control setting for fuel shutoff 1. The second instance is SPN 2807. In a single fuel shutoff system, this is the commanded position of the shutoff. In a dual fuel shutoff system, it is the commanded position of the upstream shutoff. The shutoff is open when fuel (gas) is wanted at the engine and closed otherwise. Besides the desired action of fuel shutoff 1 and its driver status, this SPN can report through FMIs whether the feedback position of fuel shutoff 1 (if available) matches the commanded position.",
+      "states": {
+        "0": "Open (fuel supplied to engine)",
+        "1": "Closed (no fuel supplied to engine)",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      }
+    },
+    {
+      "spn": 2807,
+      "name": "Engine Fuel Shutoff 2 Control",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Control setting for fuel shutoff 2. The first instance is SPN 632. In a dual fuel shutoff system, this SPN is the commanded position of the downstream fuel shutoff. The shutoff is open when fuel (gas) is wanted at the engine and closed otherwise. Besides the desired action of fuel shutoff 2 and its driver status, FMIs on this SPN can report whether the feedback position of fuel shutoff 2 (if available) matches the commanded position.",
+      "states": {
+        "0": "Open (fuel supplied to engine)",
+        "1": "Closed (no fuel supplied to engine)",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      }
+    },
+    {
+      "spn": 3601,
+      "name": "Engine Fuel Shutoff Valve Leak Test Control",
+      "startBit": 30,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Control setting for the fuel shutoff valve proving system test. This system typically works only with a dual fuel shutoff system. A small pump pressurizes the chamber between the two closed fuel shutoffs. The test passes if the pressure then stays above a threshold, which shows both shutoffs seal completely. A low pressure shows a leak past one or both shutoffs. Besides the commanded action and its driver status, this SPN can report a failed test through FMIs.",
+      "states": {
+        "0": "Off (reset / no test in process)",
+        "1": "On (test in process / test complete)",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      }
+    },
+    {
+      "spn": 3589,
+      "name": "Engine Oil Priming Pump Control",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Control that activates a pump that lubricates the engine, particularly before the initial engine startup."
+    },
+    {
+      "spn": 3602,
+      "name": "Engine Oil Pre-heater Control",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Control setting for an electrically actuated oil pre-heating device. Besides the commanded action and its driver status, this SPN can report unsuccessful attempts to pre-heat the oil adequately through FMIs.",
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      }
+    },
+    {
+      "spn": 3603,
+      "name": "Engine Electrical System Power Conservation Control",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Control setting that cuts power to various devices while the engine is not in use. It keeps the engine in standby: the main control ECM stays powered and communicates with outside devices, while actuators and certain other ECMs are de-powered. Off means no power conservation and all systems are supplied. On means power conservation is active and certain systems have their supply withheld."
+    },
+    {
+      "spn": 3604,
+      "name": "Engine Block / Coolant Pre-heater Control",
+      "startBit": 38,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Control setting for an electrically actuated pre-heater of the engine block or coolant."
+    },
+    {
+      "spn": 3605,
+      "name": "Engine Coolant Circulating Pump Control",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      },
+      "description": "Control setting for an electrically actuated engine coolant circulating pump."
+    },
+    {
+      "spn": 3606,
+      "name": "Engine Controlled Shutdown Request",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off (No Shutdown Requested)",
+        "1": "On (Shutdown Requested)",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      },
+      "description": "Signal from the engine control system to a user or external system requesting a controlled shutdown. Engine protection diagnostics raise it when a condition warrants a shutdown soon but is not severe enough for an immediate one. It gives notice so the engine can be unloaded and cooled down before stopping."
+    },
+    {
+      "spn": 3607,
+      "name": "Engine Emergency (Immediate) Shutdown Indication",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off (No Shutdown Requested)",
+        "1": "On (Shutdown Requested)",
+        "2": "Reserved",
+        "3": "Don't care / take no action"
+      },
+      "description": "Signal from the engine control system to a user or external system that the engine is being shut down immediately. Engine protection diagnostics raise it when a condition requires an immediate shutdown. It gives notice that the shutdown has occurred."
+    },
+    {
+      "spn": 3644,
+      "name": "Engine Derate Request",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Derate request from the engine control system to an external system, asking the external device to reduce the load it applies to the engine. 0% means no derate is requested and 100% means full derate. Any non-zero value is a request for a derate at that percentage of full load. The engine control system identifies problems and decides how much derate is needed. Customer applications can use it to stay aware of, and control, the engine derate."
+    }
+  ]
+}

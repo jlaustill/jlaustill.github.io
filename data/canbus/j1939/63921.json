@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63921,
+  "name": "Aftertreatment System Information 10",
+  "acronym": "ASI10",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23931,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Quality Malfunction Time"
+    },
+    {
+      "spn": 23932,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Quality Malfunction Count"
+    }
+  ]
+}

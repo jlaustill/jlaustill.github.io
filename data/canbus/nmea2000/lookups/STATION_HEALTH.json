@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "STATION_HEALTH",
+  "kind": "states",
+  "values": {
+    "0": "Not Working",
+    "1": "Unmonitored",
+    "2": "Healthy Operational",
+    "3": "Healthy Test Mode",
+    "4": "Test Mode"
+  }
+}

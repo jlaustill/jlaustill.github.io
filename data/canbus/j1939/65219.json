@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65219,
+  "name": "Electronic Transmission Controller 5",
+  "acronym": "ETC5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 778,
+      "name": "Transmission High Range Sense Switch",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the switch that represents high range."
+    },
+    {
+      "spn": 779,
+      "name": "Transmission Low Range Sense Switch",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the switch that represents low range."
+    },
+    {
+      "spn": 767,
+      "name": "Transmission Reverse Direction Switch",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the switch that indicates reverse direction."
+    },
+    {
+      "spn": 604,
+      "name": "Transmission Neutral Switch",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the switch that indicates neutral."
+    },
+    {
+      "spn": 903,
+      "name": "Transmission Forward Direction Switch",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Status of the switch that indicates forward direction."
+    }
+  ]
+}

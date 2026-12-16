@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63912,
+  "name": "Aftertreatment System Information 19",
+  "acronym": "ASI19",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23949,
+      "name": "Aftertreatment 2 SCR Intake High Temperature Time"
+    },
+    {
+      "spn": 23950,
+      "name": "Aftertreatment 2 SCR Intake High Temperature Count"
+    }
+  ]
+}

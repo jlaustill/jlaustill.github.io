@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SEATALK_SHARED",
+  "kind": "states",
+  "values": {
+    "1": "Shared",
+    "2": "Not Shared"
+  }
+}

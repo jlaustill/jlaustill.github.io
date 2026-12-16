@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130918,
+  "id": "seatalkRouteInformation",
+  "name": "SeaTalk: Route Information",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 7,
+  "transport": "fast",
+  "lengthBytes": 47,
+  "rateMs": 1000,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 1851,
+      "matchLabel": "Raymarine"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Current Waypoint Sequence",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Current Waypoint Name",
+      "startBit": 32,
+      "bitLength": 128,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Next Waypoint Sequence",
+      "startBit": 160,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Next Waypoint Name",
+      "startBit": 176,
+      "bitLength": 128,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Unknown",
+      "startBit": 304,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Distance, Position to Next Waypoint",
+      "startBit": 312,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "m",
+      "signed": false,
+      "min": 0,
+      "max": 4294967292
+    },
+    {
+      "name": "Bearing, Position to Next Waypoint, True",
+      "startBit": 344,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "rad",
+      "signed": false,
+      "min": 0,
+      "max": 6.2831852
+    },
+    {
+      "name": "Bearing, Current Waypoint to Next Waypoint, True",
+      "startBit": 360,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "rad",
+      "signed": false,
+      "min": 0,
+      "max": 6.2831852
+    }
+  ]
+}

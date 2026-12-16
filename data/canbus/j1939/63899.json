@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63899,
+  "name": "ER DC/DC Converter 1 Voltage and Current",
+  "acronym": "ERDCDC1VC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24040,
+      "name": "ER DC/DC 1 Primary Side Voltage"
+    },
+    {
+      "spn": 24041,
+      "name": "ER DC/DC 1 Secondary Side Voltage"
+    },
+    {
+      "spn": 24042,
+      "name": "ER DC/DC 1 Primary Side Current"
+    },
+    {
+      "spn": 24043,
+      "name": "ER DC/DC 1 Secondary Side Current"
+    }
+  ]
+}

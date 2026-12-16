@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64114,
+  "name": "Power Converter 2 Active Power Limits",
+  "acronym": "PC2IAPL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20615,
+      "name": "Power Converter 2 Power Limited due to Undefined Reason"
+    },
+    {
+      "spn": 20616,
+      "name": "Power Converter 2 Power Limited due to DC Energy Source 1 Current Maximum"
+    },
+    {
+      "spn": 20617,
+      "name": "Power Converter 2 Power Limited due to DC Energy Source 1 Current Minimum"
+    },
+    {
+      "spn": 20618,
+      "name": "Power Converter 2 Power Limited due to DC Energy Source 1 Voltage Maximum"
+    },
+    {
+      "spn": 20619,
+      "name": "Power Converter 2 Power Limited due to DC Energy Source 1 Voltage Minimum"
+    },
+    {
+      "spn": 20620,
+      "name": "Power Converter 2 Power Limited due to Electrical Power Maximum"
+    },
+    {
+      "spn": 20621,
+      "name": "Power Converter 2 Power Limited due to Electrical Power Minimum"
+    },
+    {
+      "spn": 20622,
+      "name": "Power Converter 2 Power Limited due to DC Energy Source 1 Power Maximum"
+    },
+    {
+      "spn": 20623,
+      "name": "Power Converter 2 Power Limited due to DC Energy Source 1 Power Minimum"
+    },
+    {
+      "spn": 20624,
+      "name": "Power Converter 2 Power Limited due to Current Maximum"
+    },
+    {
+      "spn": 20625,
+      "name": "Power Converter 2 Power Limited due to Current Minimum"
+    },
+    {
+      "spn": 20626,
+      "name": "Power Converter 2 Power Limited due to Frequency Maximum"
+    },
+    {
+      "spn": 20627,
+      "name": "Power Converter 2 Power Limited due to Frequency Minimum"
+    },
+    {
+      "spn": 20628,
+      "name": "Power Converter 2 Power Limited due to Inverter Temperature"
+    },
+    {
+      "spn": 20629,
+      "name": "Power Converter 2 Power Limited due to Temperature"
+    },
+    {
+      "spn": 20630,
+      "name": "Power Converter 2 Power Limited Due to Fault Condition"
+    },
+    {
+      "spn": 20631,
+      "name": "Power Converter 2 Power Limited Due to Active Current Rate Limit"
+    },
+    {
+      "spn": 20632,
+      "name": "Power Converter 2 Current Limited Due to Machine Characteristics"
+    }
+  ]
+}

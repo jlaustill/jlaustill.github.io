@@ -1,0 +1,70 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64051,
+  "name": "Multi-Color Indicator Lamp Command",
+  "acronym": "MCILC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22318,
+      "name": "Multi-Color Indicator Lamp Sequence Counter"
+    },
+    {
+      "spn": 22320,
+      "name": "Multi-Color Indicator Lamp Time Slot 1"
+    },
+    {
+      "spn": 22319,
+      "name": "Multi-Color Indicator Lamp Time Slot 2"
+    },
+    {
+      "spn": 22322,
+      "name": "Multi-Color Indicator Lamp Time Slot 3"
+    },
+    {
+      "spn": 22321,
+      "name": "Multi-Color Indicator Lamp Time Slot 4"
+    },
+    {
+      "spn": 22324,
+      "name": "Multi-Color Indicator Lamp Time Slot 5"
+    },
+    {
+      "spn": 22323,
+      "name": "Multi-Color Indicator Lamp Time Slot 6"
+    },
+    {
+      "spn": 22326,
+      "name": "Multi-Color Indicator Lamp Time Slot 7"
+    },
+    {
+      "spn": 22325,
+      "name": "Multi-Color Indicator Lamp Time Slot 8"
+    },
+    {
+      "spn": 22328,
+      "name": "Multi-Color Indicator Lamp Time Slot 9"
+    },
+    {
+      "spn": 22327,
+      "name": "Multi-Color Indicator Lamp Time Slot 10"
+    },
+    {
+      "spn": 22329,
+      "name": "Multi-Color Indicator Lamp Brightness"
+    },
+    {
+      "spn": 22330,
+      "name": "Multi-Color Indicator Lamp Synchronization"
+    },
+    {
+      "spn": 22331,
+      "name": "Multi-Color Indicator Lamp Frequency"
+    }
+  ]
+}

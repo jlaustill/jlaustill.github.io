@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61798,
+  "name": "Engine Cylinder 14 Combustion Timing",
+  "acronym": "ECCT14",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9989,
+      "name": "Engine Cylinder 14 Instantaneous Start of Combustion Timing"
+    },
+    {
+      "spn": 9990,
+      "name": "Engine Cylinder 14 Instantaneous Center of Combustion Timing"
+    },
+    {
+      "spn": 9991,
+      "name": "Engine Cylinder 14 Instantaneous Combustion Timing, Point 1"
+    },
+    {
+      "spn": 9992,
+      "name": "Engine Cylinder 14 Instantaneous Combustion Timing, Point 2"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64765,
+  "name": "Electronic Engine Controller 9",
+  "acronym": "EEC9",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "100 msec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5262,
+      "name": "Engine Exhaust Gas Recirculation 2 Valve Position",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Position of the EGR2 valve, in percent of full travel. At 0% the valve is closed and no exhaust gas enters the air stream. At 100% the valve is fully open."
+    },
+    {
+      "spn": 5263,
+      "name": "Engine Exhaust Gas Recirculation 2 Valve 2 Position",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Position of the EGR 2 valve, the second exhaust gas recirculation valve, in percent of full travel. At 0% the valve is closed and no exhaust gas enters the air stream. At 100% the valve is fully open."
+    },
+    {
+      "spn": 5313,
+      "name": "Commanded Engine Fuel Rail Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "MPa",
+      "min": 0,
+      "max": 251,
+      "description": "Commanded set point for the engine fuel rail pressure."
+    },
+    {
+      "spn": 5314,
+      "name": "Commanded Engine Fuel Injection Control Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.00390625,
+      "offset": 0,
+      "unit": "MPa",
+      "min": 0,
+      "max": 251,
+      "description": "Commanded set point for the engine fuel injection control pressure."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65173,
+  "name": "Rebuild Information",
+  "acronym": "RBI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1193,
+      "name": "Engine Operation Time Since Rebuild",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Engine operating time since the last engine rebuild."
+    }
+  ]
+}

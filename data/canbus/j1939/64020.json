@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64020,
+  "name": "Cold Start Emissions Reduction Strategy Average Data",
+  "acronym": "CSERSA",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22237,
+      "name": "Average Catalyst Heat Energy Until FTP Cold Start Tracking Time"
+    },
+    {
+      "spn": 22238,
+      "name": "Average Catalyst Heat Energy Until FTP Engine Output Energy"
+    },
+    {
+      "spn": 22239,
+      "name": "Average Catalyst Heat Energy Until Catalyst Cold Start Tracking Temperature Threshold"
+    },
+    {
+      "spn": 22240,
+      "name": "Average Engine Output Energy Until FTP Cold Start Tracking Time"
+    },
+    {
+      "spn": 22241,
+      "name": "Average Engine Output Energy Until Cold Start Tracking Catalyst Temperature Threshold"
+    },
+    {
+      "spn": 22242,
+      "name": "Average EGR Mass at FTP Cold Start Tracking Time"
+    },
+    {
+      "spn": 22243,
+      "name": "Average EGR Mass at FTP Engine Output Energy"
+    },
+    {
+      "spn": 22244,
+      "name": "Average EGR Mass until FTP Cold Start Tracking Catalyst Temperature"
+    },
+    {
+      "spn": 22245,
+      "name": "Average Time Until FTP Engine Output Energy"
+    },
+    {
+      "spn": 22246,
+      "name": "Average Time Until Catalyst Cold Start Tracking Temperature"
+    }
+  ]
+}

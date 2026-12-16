@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64907,
+  "name": "Aftertreatment 2 Gas Parameters",
+  "acronym": "AT2GP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3611,
+      "name": "Diesel Particulate Filter Intake Pressure 2",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Diesel particulate filter intake gage pressure 2 (bank 2)."
+    },
+    {
+      "spn": 3612,
+      "name": "Diesel Particulate Filter Outlet Pressure 2",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Diesel particulate filter outlet gage pressure 2 (bank 2)."
+    }
+  ]
+}

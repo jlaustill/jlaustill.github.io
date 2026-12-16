@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61955,
+  "name": "Motor/Generator 6 Inverter Low Voltage",
+  "acronym": "MG6ILV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12160,
+      "name": "Motor/Generator 6 Inverter Switched Ignition Voltage"
+    },
+    {
+      "spn": 12161,
+      "name": "Motor/Generator 6 Inverter Unswitched SLI Voltage"
+    }
+  ]
+}

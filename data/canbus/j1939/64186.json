@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64186,
+  "name": "EVSE 1 Contactor Status 1",
+  "acronym": "EVSE1CS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13179,
+      "name": "Hybrid or EV DC Contactor Input Voltage"
+    },
+    {
+      "spn": 13180,
+      "name": "Hybrid or EV DC Charging Bus Voltage"
+    },
+    {
+      "spn": 13181,
+      "name": "Hybrid or EV DC Inlet Contactor 1 State"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64392,
+  "name": "Marine Control Information 3",
+  "acronym": "MCI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9665,
+      "name": "Station Throttle Position Match"
+    },
+    {
+      "spn": 9666,
+      "name": "Station Gear Position Match"
+    },
+    {
+      "spn": 9667,
+      "name": "Operator Station Active Button Status"
+    },
+    {
+      "spn": 9668,
+      "name": "Trolling Mode Button Status"
+    },
+    {
+      "spn": 9669,
+      "name": "Engine Throttle Lever Synchronization Button Status"
+    },
+    {
+      "spn": 9670,
+      "name": "Gear Lockout Button Status"
+    },
+    {
+      "spn": 9671,
+      "name": "Slow Vessel Mode Button Status"
+    },
+    {
+      "spn": 9672,
+      "name": "Operator Station Active Lamp Status"
+    },
+    {
+      "spn": 9673,
+      "name": "Trolling Mode Lamp Status"
+    },
+    {
+      "spn": 9674,
+      "name": "Engine Throttle Lever Synchronization Lamp Status"
+    },
+    {
+      "spn": 9675,
+      "name": "Gear Lockout Lamp Status"
+    },
+    {
+      "spn": 9690,
+      "name": "Slow Vessel Mode Lamp Status"
+    },
+    {
+      "spn": 12303,
+      "name": "Marine Heavy Sea Mode Enable"
+    }
+  ]
+}

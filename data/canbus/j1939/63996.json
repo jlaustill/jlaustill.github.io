@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63996,
+  "name": "Fuel Cell System Coolant Fan 4 Command",
+  "acronym": "FCSCF4C",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23279,
+      "name": "Fuel Cell System Coolant Fan 4 Enable Command"
+    },
+    {
+      "spn": 23280,
+      "name": "Fuel Cell System Coolant Fan 4 Power Hold"
+    },
+    {
+      "spn": 23281,
+      "name": "Fuel Cell System Coolant Fan 4 Speed Command"
+    },
+    {
+      "spn": 23282,
+      "name": "Fuel Cell System Coolant Fan 4 Percent Speed Command"
+    },
+    {
+      "spn": 23556,
+      "name": "Fuel Cell System Coolant Fan 4 Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23557,
+      "name": "Fuel Cell System Coolant Fan 4 Command Counter"
+    },
+    {
+      "spn": 23558,
+      "name": "Fuel Cell System Coolant Fan 4 Command CRC"
+    }
+  ]
+}

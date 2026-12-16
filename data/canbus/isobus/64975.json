@@ -1,0 +1,19 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64975,
+  "name": "Working Set Master Message  (Obsolete - See PGN 65089)",
+  "acronym": "WSM",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2409,
+      "name": "Number of Members in Working Set",
+      "description": "A working set is identified by the NAME of its working set master, which is tied to the source address (SA) of the message carrying this parameter. A member, identified by its NAME rather than by CF, can belong to only one working set at a time."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64880,
+  "name": "Door ramp control",
+  "acronym": "DRC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 1 s while active and on any change of state, at most every 100 ms. Systems implemented before July 2010 (legacy definition): every 1 s when active and on any change of state",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3810,
+      "name": "Retract Status of ramp 1",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp retracted",
+        "1": "ramp extended",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Retract status of the ramp at doorway 1, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3811,
+      "name": "Enable status of ramp 1",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp disabled",
+        "1": "ramp enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of the ramp at doorway 1, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3812,
+      "name": "Movement status of ramp 1",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp not being moved",
+        "1": "ramp being moved",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Movement status of the ramp at doorway 1, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3813,
+      "name": "Retract Status of ramp 2",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp retracted",
+        "1": "ramp extended",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Retract status of the ramp at doorway 2, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3814,
+      "name": "Enable status of ramp 2",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp disabled",
+        "1": "ramp enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of the ramp at doorway 2, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3815,
+      "name": "Movement status of ramp 2",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp not being moved",
+        "1": "ramp being moved",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Movement status of the ramp at doorway 2, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3816,
+      "name": "Retract Status of ramp 3",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp retracted",
+        "1": "ramp extended",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Retract status of the ramp at doorway 3, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3817,
+      "name": "Enable status of ramp 3",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp disabled",
+        "1": "ramp enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of the ramp at doorway 3, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 3818,
+      "name": "Movement status of ramp 3",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp not being moved",
+        "1": "ramp being moved",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Movement status of the ramp at doorway 3, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 4454,
+      "name": "Retract Status of ramp 4",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp retracted",
+        "1": "ramp extended",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Retract status of the ramp at doorway 4, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 4455,
+      "name": "Enable status of ramp 4",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp disabled",
+        "1": "ramp enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of the ramp at doorway 4, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 4456,
+      "name": "Movement status of ramp 4",
+      "startBit": 28,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp not being moved",
+        "1": "ramp being moved",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Movement status of the ramp at doorway 4, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 4457,
+      "name": "Retract Status of ramp 5",
+      "startBit": 32,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp retracted",
+        "1": "ramp extended",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Retract status of the ramp at doorway 5, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 4458,
+      "name": "Enable status of ramp 5",
+      "startBit": 34,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp disabled",
+        "1": "ramp enabled",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Enable status of the ramp at doorway 5, counted from front to back on the vehicle."
+    },
+    {
+      "spn": 4459,
+      "name": "Movement status of ramp 5",
+      "startBit": 36,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ramp not being moved",
+        "1": "ramp being moved",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Movement status of the ramp at doorway 5, counted from front to back on the vehicle."
+    }
+  ]
+}

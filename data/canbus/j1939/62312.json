@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62312,
+  "name": "Electrified Accessory Power Electronics Coolant Fan 3 Status 2",
+  "acronym": "EAPECF3S2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22650,
+      "name": "Power Electronics Coolant Fan 3 Voltage"
+    },
+    {
+      "spn": 22651,
+      "name": "Power Electronics Coolant Fan 3 Current"
+    },
+    {
+      "spn": 22652,
+      "name": "Power Electronics Coolant Fan 3 HVIL Status"
+    },
+    {
+      "spn": 23472,
+      "name": "Power Electronics Coolant Fan 3 Percent Speed Status"
+    },
+    {
+      "spn": 23473,
+      "name": "Power Electronics Coolant Fan 3 Percent Speed"
+    }
+  ]
+}

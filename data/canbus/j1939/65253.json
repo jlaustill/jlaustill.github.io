@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65253,
+  "name": "Engine Hours, Revolutions",
+  "acronym": "HOURS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 247,
+      "name": "Engine Total Hours of Operation",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Accumulated operating time of the engine."
+    },
+    {
+      "spn": 249,
+      "name": "Engine Total Revolutions",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1000,
+      "offset": 0,
+      "unit": "r",
+      "min": 0,
+      "max": 4211081215000,
+      "description": "Accumulated number of engine crankshaft revolutions during operation."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64393,
+  "name": "Engine Fluid Level/Pressure 13",
+  "acronym": "EFL/P13",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9653,
+      "name": "Engine Oil Pressure 2"
+    },
+    {
+      "spn": 20169,
+      "name": "Engine Charge Air Cooler 2 Outlet Pressure"
+    },
+    {
+      "spn": 5926,
+      "name": "Engine Charge Air Cooler 1 Differential Pressure"
+    },
+    {
+      "spn": 20170,
+      "name": "Engine Charge Air Cooler 2 Differential Pressure"
+    },
+    {
+      "spn": 21146,
+      "name": "Engine Crankcase Breather Oil Separator Outlet Pressure"
+    },
+    {
+      "spn": 22722,
+      "name": "Engine Oil Level 1 State"
+    },
+    {
+      "spn": 22723,
+      "name": "Engine Oil Level 2 State"
+    }
+  ]
+}

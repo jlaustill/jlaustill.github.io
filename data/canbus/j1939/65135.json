@@ -1,0 +1,184 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65135,
+  "name": "Adaptive Cruise Control 1",
+  "acronym": "ACC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "Every 100 ms or on state change, at most every 20 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1586,
+      "name": "Speed of forward vehicle",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Absolute velocity of the preceding vehicle, which stays within 250 m, in the same lane and travels in the same direction."
+    },
+    {
+      "spn": 1587,
+      "name": "Distance to forward vehicle",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "m",
+      "min": 0,
+      "max": 250,
+      "description": "Distance to the preceding vehicle, which stays within 250 m, in the same lane and travels in the same direction."
+    },
+    {
+      "spn": 1588,
+      "name": "Adaptive Cruise Control Set Speed",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "km/h",
+      "min": 0,
+      "max": 250,
+      "description": "Desired (chosen) speed of the adaptive cruise control system."
+    },
+    {
+      "spn": 1590,
+      "name": "Adaptive Cruise Control Mode",
+      "startBit": 24,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "description": "Current state or mode of operation of the Adaptive Cruise Control (ACC) device. The states describe independent system states, so, for example, distance control active and overtake mode cannot be expressed at once. While active, ACC must not switch itself off, because the driver expects it to work. When an error occurs, ACC must signal it so that the driver knows to switch ACC off. Off (standby): ACC is enabled in calibration or configuration and no fault prevents operation. Speed control active: ACC is on but currently sends no control messages; no target is ahead, and ordinary cruise control holds the speed the driver set. Distance control active: ACC is on and sends control messages to keep the proper following interval. Overtake mode: ACC is on but temporarily disabled while the driver overrides cruise control manually with the accelerator pedal or the cruise control \"accel\" switch. Hold mode: ACC has lost its previous target vehicle and limits speed to the speed held at the moment of loss. Using the usual cruise buttons (Resume/Inc/Dec) exits hold mode and returns to normal cruise functionality. If a new target is detected, distance control active (010b) is entered again unless existing conditions prohibit it. Finish mode: ACC is on with no target ahead and sends control messages that return the vehicle to the driver's set speed, which happens when the tracked target moves out of the way. Disabled or error condition: ACC is in an error state and cannot operate.",
+      "states": {
+        "0": "Off (standby)",
+        "1": "Speed control active",
+        "2": "Distance control active",
+        "3": "Overtake mode",
+        "4": "Hold mode",
+        "5": "Finish mode",
+        "6": "Disabled or error",
+        "7": "Not available or not valid"
+      }
+    },
+    {
+      "spn": 1589,
+      "name": "Adaptive cruise control set distance mode",
+      "startBit": 27,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "ACC Distance mode #1 (largest distance)",
+        "1": "ACC Distance mode #2",
+        "2": "ACC Distance mode #3",
+        "3": "ACC Distance mode #4",
+        "4": "ACC Distance mode #5 (shortest distance)",
+        "5": "Conventional cruise control mode",
+        "6": "Error condition",
+        "7": "Not available/not valid"
+      },
+      "description": "Selected following-distance mode of adaptive cruise control."
+    },
+    {
+      "spn": 1591,
+      "name": "Road curvature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "1/km",
+      "min": -250,
+      "max": 251.992,
+      "description": "Estimated current road curvature, for use by the adaptive cruise control system. Curvature is the inverse of the radius, so it is zero for a straight road. Positive values mean left curves."
+    },
+    {
+      "spn": 1798,
+      "name": "ACC Target Detected",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No targets detected",
+        "1": "Target detected",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Tells the driver that the ACC system has detected a target."
+    },
+    {
+      "spn": 1797,
+      "name": "ACC System Shutoff Warning",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ACC SSOW Not Active",
+        "1": "ACC SSOW Active",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Warns the driver that the system is deactivating for a reason other than a driver action, for example an attempt to control vehicle speed below or above the limits of ACC. It may be used to activate warning sounds or indicators."
+    },
+    {
+      "spn": 1796,
+      "name": "ACC Distance Alert Signal",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "ACC DAS Not Active",
+        "1": "ACC DAS Active",
+        "2": "Reserved",
+        "3": "Take no action"
+      },
+      "description": "Tells the operator that the ACC system cannot maintain the distance to the target, for example when the target stops rapidly. It may be used to activate warning sounds or indicators."
+    },
+    {
+      "spn": 5022,
+      "name": "Forward Collision Warning",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No warning",
+        "1": "Collision is imminent",
+        "2": "Error indicator",
+        "3": "Not available"
+      },
+      "description": "Indicates that a collision is imminent and the driver must react strongly, by hard braking or an avoidance maneuver, to prevent it."
+    }
+  ]
+}

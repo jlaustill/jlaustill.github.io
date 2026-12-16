@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64516,
+  "name": "Vehicle Electrical Power 13",
+  "acronym": "VEP13",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7924,
+      "name": "SLI Battery Pack 1 Battery 4 Net Current"
+    },
+    {
+      "spn": 7925,
+      "name": "SLI Battery Pack 1 Battery 4 Temperature"
+    },
+    {
+      "spn": 7926,
+      "name": "SLI Battery Pack 1 Battery 4 Voltage"
+    }
+  ]
+}

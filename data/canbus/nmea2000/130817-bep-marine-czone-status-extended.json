@@ -1,0 +1,90 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130817,
+  "id": "bepMarineCzoneStatusExtended",
+  "name": "BEP Marine: CZone Status Extended",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 28,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE",
+      "match": 295,
+      "matchLabel": "BEP Marine 2"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE",
+      "match": 4,
+      "matchLabel": "Marine Industry"
+    },
+    {
+      "name": "Page",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Observed value is 0x01. Possibly a status-page selector."
+    },
+    {
+      "name": "Dipswitch",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Records",
+      "startBit": 32,
+      "bitLength": 192,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0,
+      "description": "N records of 3 bytes each, where N = (payload_length - 4) / 3, capped at 8."
+    }
+  ],
+  "explanation": "Periodic extended-status frame from a CZone module, sent about every 2 s. Real CZone modules use it to report per-circuit measurements, for example breaker current. The YDAB-01 sends only a stub form, to show that the module is present. Each per-circuit record is 3 bytes. Byte 0 is the circuit ID (8 bits). Byte 1 is the low part of the value. In byte 2, bits 0 to 1 are the high part of the value (10-bit magnitude in total), bit 2 is the sign (set means positive), bit 3 is a per-frame flag (meaningful only with 6 or more records), and bits 4 to 7 are unknown. The value is most likely current in 0.1 A units, but this is unverified."
+}

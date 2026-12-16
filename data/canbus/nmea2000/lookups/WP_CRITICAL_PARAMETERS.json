@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "WP_CRITICAL_PARAMETERS",
+  "kind": "flags",
+  "values": {
+    "0": "Navigation Method",
+    "1": "XTE Limit"
+  }
+}

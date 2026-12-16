@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62069,
+  "name": "High Voltage Energy Storage Pack 13 Data 6",
+  "acronym": "HVESP13D6",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15595,
+      "name": "HVESP13 Bus Voltage"
+    },
+    {
+      "spn": 15596,
+      "name": "HVESP13 Ignition Voltage"
+    },
+    {
+      "spn": 15597,
+      "name": "HVESP13 Intake Coolant Temperature"
+    },
+    {
+      "spn": 15598,
+      "name": "HVESP13 Outlet Coolant Temperature"
+    },
+    {
+      "spn": 15599,
+      "name": "HVESP13 Electronics Temperature"
+    },
+    {
+      "spn": 15600,
+      "name": "HVESP13 Temperature"
+    }
+  ]
+}

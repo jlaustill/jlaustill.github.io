@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61946,
+  "name": "Motor/Generator 5 Inverter Limits Active Mechanical",
+  "acronym": "MG5ILAM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12081,
+      "name": "Motor/Generator 5 Inverter Limits Active Mechanical CRC"
+    },
+    {
+      "spn": 12082,
+      "name": "Motor/Generator 5 Inverter Limits Active Mechanical Counter"
+    },
+    {
+      "spn": 12083,
+      "name": "Motor/Generator 5 Inverter Limits Active Torque Maximum"
+    },
+    {
+      "spn": 12084,
+      "name": "Motor/Generator 5 Inverter Limits Active Torque Minimum"
+    },
+    {
+      "spn": 12085,
+      "name": "Motor/Generator 5 Inverter Limits Active Speed Maximum"
+    },
+    {
+      "spn": 12086,
+      "name": "Motor/Generator 5 Inverter Limits Active Speed Minimum"
+    }
+  ]
+}

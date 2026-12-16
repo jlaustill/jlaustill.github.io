@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64720,
+  "name": "Engine Particulate Sensor Information",
+  "acronym": "EPSI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5835,
+      "name": "Aftertreatment 1 Particulate Sensor"
+    },
+    {
+      "spn": 5836,
+      "name": "Aftertreatment 2 Particulate Sensor"
+    },
+    {
+      "spn": 7393,
+      "name": "Aftertreatment 1 Particulate Sensor Current"
+    }
+  ]
+}

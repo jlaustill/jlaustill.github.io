@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 128780,
+  "id": "linearActuatorControlStatus",
+  "name": "Linear Actuator Control/Status",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Actuator Identifier",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Commanded Device Position",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Device Position",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Maximum Device Travel",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Direction of Travel",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Reserved",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "explanation": "An actuator here is any device that drives something between two end stops, for example tilting an outboard engine up or down. In this PGN, 'Device' means the object being moved. A controller with several actuators uses the Actuator Identifier field to name the target actuator, and all later data fields apply only to that actuator. The PGN supports manufacturer-calibrated systems and retrofit systems where an installer cannot practically enter the Maximum Travel distance of the device."
+}

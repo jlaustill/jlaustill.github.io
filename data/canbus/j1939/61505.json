@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61505,
+  "name": "Engine Cylinder 8 Combustion Information",
+  "acronym": "ECCI8",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6424,
+      "name": "Engine Cylinder 8 Heat Release"
+    },
+    {
+      "spn": 6425,
+      "name": "Engine Cylinder 8 Peak Pressure"
+    },
+    {
+      "spn": 6426,
+      "name": "Engine Cylinder 8 Synchronous Knock Level"
+    },
+    {
+      "spn": 6427,
+      "name": "Engine Cylinder 8 Pressure Sensor Preliminary FMI"
+    },
+    {
+      "spn": 7616,
+      "name": "Engine Cylinder 8 Low Frequency Knock Level"
+    },
+    {
+      "spn": 7636,
+      "name": "Engine Cylinder 8 Maximum Pressure Increase Rate"
+    }
+  ]
+}

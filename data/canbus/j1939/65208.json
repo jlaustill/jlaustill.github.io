@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65208,
+  "name": "Trip Fuel Information (Gaseous)",
+  "acronym": "GTFI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 22,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1007,
+      "name": "Trip Drive Fuel Used (Gaseous)",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while engine speed is above zero, vehicle speed is at least 2 km/h, and neither the PTO nor the remote PTO governor controls engine power output. For gaseous-fueled engines. SPN 1001 gives an alternate resolution."
+    },
+    {
+      "spn": 1008,
+      "name": "Trip PTO Governor Moving Fuel Used (Gaseous)",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while the PTO or remote PTO governor is in the hold state, engine speed is above zero, and vehicle speed is at least 2 km/h. For gaseous-fueled engines. SPN 1002 gives an alternate resolution."
+    },
+    {
+      "spn": 1009,
+      "name": "Trip PTO Governor Non-moving Fuel Used (Gaseous)",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while the PTO or remote PTO governor is in the hold state, engine speed is above zero, and vehicle speed is below 2 km/h. For gaseous-fueled engines. SPN 1003 gives an alternate resolution."
+    },
+    {
+      "spn": 1010,
+      "name": "Trip Vehicle Idle Fuel Used (Gaseous)",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while neither the PTO nor the remote PTO governor is active, engine speed is above zero, and vehicle speed is below 2 km/h. For gaseous-fueled engines. SPN 1004 gives an alternate resolution. Fuel used in fast idle (vehicle speed below 2 km/h with engine speed above 700 rpm) is counted here as trip vehicle idle fuel. Fuel used in any situation that fits no defined category is counted as trip drive fuel used."
+    },
+    {
+      "spn": 1011,
+      "name": "Trip Cruise Fuel Used (Gaseous)",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "kg",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel consumed since the last trip reset while the engine is in the cruise hold state. When cruise control and the vehicle speed limiter (VSL) command the same amount of fuel, cruise control counts as the active torque mode and the fuel is added to the trip cruise fuel used parameter. When the accelerator pedal commands more fuel than cruise control (accelerator override torque mode), cruise control is not the active torque mode and the fuel is not added to it. For gaseous-fueled engines. SPN 1005 gives an alternate resolution."
+    },
+    {
+      "spn": 1012,
+      "name": "Trip Drive Fuel Economy (Gaseous)",
+      "startBit": 160,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.001953125,
+      "offset": 0,
+      "unit": "km/kg",
+      "min": 0,
+      "max": 125.5,
+      "description": "Trip drive fuel economy since the last trip reset: the distance traveled in the drive state divided by trip drive fuel used (SPN 1007). The drive state means engine speed above zero, vehicle speed at least 2 km/h, and neither the PTO nor the remote PTO governor controlling engine power output. For gaseous-fueled engines. SPN 1006 gives an alternate resolution."
+    }
+  ]
+}

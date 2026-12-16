@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64388,
+  "name": "Operator Status",
+  "acronym": "OPSTAT",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5141,
+      "name": "Operator Status Sequence Counter",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "State of the Manual Disconnect hardwired input to the LVD. Manual Disconnect overrides the normal LVD behavior and disconnects all LVD outputs. It ranks below the Manual Connect hardwired input and above all LVD Set Operating Mode messages.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 9711,
+      "name": "Operator Presence state",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Operator Not Present",
+        "1": "Operator Present",
+        "2": "Error indication",
+        "3": "Not available or Not Installed"
+      },
+      "description": "Current state of the operator presence detection system. Recipients of the operator status can use it to decide the appropriate system functionality."
+    },
+    {
+      "spn": 9712,
+      "name": "Operator Awareness state",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Operator Not Aware",
+        "1": "Operator Aware",
+        "2": "Error indication",
+        "3": "Not available or Not Installed"
+      },
+      "description": "Current state of the operator awareness detection system. Recipients of the operator status can use it to decide the appropriate system functionality."
+    },
+    {
+      "spn": 9713,
+      "name": "Operator Presence and Awareness Status Checksum",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Checksum for the operator status message: a CRC over its first 56 data bits, using the CRC-8-CCIT polynomial (0x07/0xE0/0x83). It lets a receiver verify that the data was not corrupted before transmission on the CAN bus. A message that fails the check counts as an operator status sequence error, and the receiver treats the presence and awareness states as if it had received value 2 ('error indicator'). A receiver in this error state returns to the operational state only after 8 correct operator status messages arrive in a row.",
+      "verify": "a value table is expected but was not found"
+    }
+  ]
+}

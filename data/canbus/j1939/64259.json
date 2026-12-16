@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64259,
+  "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bins",
+  "acronym": "NTEHEA",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12659,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 1 (Total)"
+    },
+    {
+      "spn": 12660,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 2"
+    },
+    {
+      "spn": 12661,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 3"
+    },
+    {
+      "spn": 12662,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 4"
+    },
+    {
+      "spn": 12663,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 5"
+    },
+    {
+      "spn": 12664,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 6"
+    },
+    {
+      "spn": 12665,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 7"
+    },
+    {
+      "spn": 12666,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 8"
+    },
+    {
+      "spn": 12667,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 9"
+    },
+    {
+      "spn": 12668,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 10"
+    },
+    {
+      "spn": 12669,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 11"
+    },
+    {
+      "spn": 12670,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 12"
+    },
+    {
+      "spn": 12671,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 13"
+    },
+    {
+      "spn": 12672,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 14"
+    },
+    {
+      "spn": 12673,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 15 (NTE BIN)"
+    },
+    {
+      "spn": 12674,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 16 (Regen Bin)"
+    },
+    {
+      "spn": 12714,
+      "name": "NOx Tracking Engine Activity Lifetime Engine Run Time Bin 17 (MIL On Bin)"
+    }
+  ]
+}

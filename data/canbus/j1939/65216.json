@@ -1,0 +1,93 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65216,
+  "name": "Service Information",
+  "acronym": "SERV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 911,
+      "name": "Service Component Identification",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "ID",
+      "min": 0,
+      "max": 250,
+      "description": "Identification of the component that needs service."
+    },
+    {
+      "spn": 914,
+      "name": "Service Distance",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": -160635,
+      "unit": "km",
+      "min": -160635,
+      "max": 160640,
+      "description": "Distance the vehicle can travel before the next service inspection is due. A negative value means the inspection date has passed. The service component identification (SPN 911-913, 1379, and 1584) identifies the component that needs service."
+    },
+    {
+      "spn": 912,
+      "name": "Service Component Identification",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "ID",
+      "min": 0,
+      "max": 250,
+      "description": "Identification of the component that needs service."
+    },
+    {
+      "spn": 915,
+      "name": "Service Delay/Calendar Time Based",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "week",
+      "min": -125,
+      "max": 125,
+      "description": "Time in weeks until the next vehicle service inspection is due. A negative value means the inspection date has passed. The service component identification (SPN 911-913, 1379, and 1584) identifies the component that needs service."
+    },
+    {
+      "spn": 913,
+      "name": "Service Component Identification",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "ID",
+      "min": 0,
+      "max": 250,
+      "description": "Identification of the component that needs service."
+    },
+    {
+      "spn": 916,
+      "name": "Service Delay/Operational Time Based",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -32127,
+      "unit": "hr",
+      "min": -32127,
+      "max": 32128,
+      "description": "Vehicle operational time until the next vehicle service inspection is due. A negative value means the inspection date has passed. The service component identification (SPN 911-913, 1379, and 1584) identifies the component that needs service."
+    }
+  ]
+}

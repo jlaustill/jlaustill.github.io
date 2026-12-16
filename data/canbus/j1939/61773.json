@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61773,
+  "name": "Engine Cylinder 9 Combustion Pressures",
+  "acronym": "ECCP9",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9885,
+      "name": "Engine Cylinder 9 Timing 1 Pressure"
+    },
+    {
+      "spn": 9886,
+      "name": "Engine Cylinder 9 Timing 2 Pressure"
+    },
+    {
+      "spn": 9887,
+      "name": "Engine Cylinder 9 Timing 3 Pressure"
+    },
+    {
+      "spn": 9888,
+      "name": "Engine Cylinder 9 Timing 4 Pressure"
+    }
+  ]
+}

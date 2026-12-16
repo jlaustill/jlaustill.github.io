@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64919,
+  "name": "Fuel Information 3 (Liquid)",
+  "acronym": "LFI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2775,
+      "name": "Engine Fuel Supply Temperature"
+    },
+    {
+      "spn": 2776,
+      "name": "Engine Fuel Return Temperature"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65126,
+  "name": "Battery Main Switch Information",
+  "acronym": "BM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1681,
+      "name": "Battery Main Switch Hold State",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Battery main switch not held",
+        "1": "Battery main switch held",
+        "2": "Reserved",
+        "3": "Don't care/take no action"
+      },
+      "description": "Whether the battery main switch is held because of an external request. The held state means the battery main switch is about to switch off."
+    }
+  ]
+}

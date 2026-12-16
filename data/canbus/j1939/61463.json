@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61463,
+  "name": "Engine Knock Level #1",
+  "acronym": "KL1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 3,
+  "lengthBytes": 8,
+  "rate": "Engine speed dependent while knock is present, otherwise every 5 s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1352,
+      "name": "Engine Cylinder 1 Knock Level",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 1 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1353,
+      "name": "Engine Cylinder 2 Knock Level",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 2 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1354,
+      "name": "Engine Cylinder 3 Knock Level",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 3 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1355,
+      "name": "Engine Cylinder 4 Knock Level",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 4 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1356,
+      "name": "Engine Cylinder 5 Knock Level",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 5 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1357,
+      "name": "Engine Cylinder 6 Knock Level",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 6 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1358,
+      "name": "Engine Cylinder 7 Knock Level",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 7 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    },
+    {
+      "spn": 1359,
+      "name": "Engine Cylinder 8 Knock Level",
+      "startBit": 56,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Knock level for engine cylinder 8 on a relative scale. 0% is the lowest knock level, higher values mean more knock, and 100% is the most severe knock level allowed or measurable for the engine."
+    }
+  ]
+}

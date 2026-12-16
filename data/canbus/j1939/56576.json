@@ -1,0 +1,83 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 56576,
+  "name": "Anti-theft Request",
+  "acronym": "ATR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "Interrupt driven, and also sent when the sending interfacing device powers up",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1199,
+      "name": "Anti-theft Encryption Indicator States",
+      "startBit": 1,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Whether a random number seed is being requested or an encrypted password is being given to the component. Encryption_Seed_Request: the component is asked to provide a random number seed. Encrypted_Code_Present: an encrypted password is being given to the component. Not_Available: neither a random number nor an encrypted password is being requested or given.",
+      "states": {
+        "0": "Encryption_Seed_Request",
+        "1": "Encrypted_Code_Present",
+        "2": "Not defined",
+        "3": "Not_Available"
+      }
+    },
+    {
+      "spn": 1200,
+      "name": "Anti-theft Desired Exit Mode States",
+      "startBit": 3,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Trigger the component uses to decide when to change to the Locked state. Lock_Upon_Operator_Request: the end user must manually enter a password to lock the engine. Lock_When_Key_Off: the component locks automatically when the end user turns off the engine, with no manual password entry. Not_Available: the option cannot be selected or changed by the operator with the current tool.",
+      "states": {
+        "0": "Lock_Upon_Operator_Request",
+        "1": "Lock_When_Key_Off",
+        "2": "Not defined",
+        "3": "Not_Available"
+      }
+    },
+    {
+      "spn": 1201,
+      "name": "Anti-theft Command States",
+      "startBit": 5,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "description": "Identifies the request sent to the component. Add_Password: add a password to the list of valid codes stored in the component; refused if the component already holds its maximum number of passwords, and Login must come first. Delete_Password: delete the password the end user logged in with (SPN 1197 gives limitations). Change_Password: change the password the end user logged in with to a new one the end user specifies; Login must come first. Lock_or_Unlock: switch the component from Locked to Unlocked or from Unlocked to Locked. Check_Status: check whether the component is Locked or Unlocked. Login: validate the end user before commands such as Add_Password and Change_Password.",
+      "states": {
+        "0": "Add_Password",
+        "1": "Delete_Password",
+        "2": "Change_Password",
+        "3": "Lock_or_Unlock",
+        "4": "Check_Status",
+        "5": "Login",
+        "6-7": "Not defined"
+      }
+    },
+    {
+      "spn": 1202,
+      "name": "Anti-theft Password Representation",
+      "startBit": 8,
+      "bitLength": 56,
+      "kind": "ascii",
+      "min": 0,
+      "max": 255,
+      "description": "Seven-byte numeric code (the encrypted password or key), generated from the encryption algorithm, the password the end user supplies, and the random number seed from the component. It is sent as a number over the full range 0 to 0xFFFFFFFFFFFFFF, most significant byte first, which departs from the standard byte order."
+    }
+  ]
+}

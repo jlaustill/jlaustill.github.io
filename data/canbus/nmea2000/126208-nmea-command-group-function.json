@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126208,
+  "id": "nmeaCommandGroupFunction",
+  "name": "NMEA - Command group function",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Function Code",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "GROUP_FUNCTION",
+      "match": 1,
+      "matchLabel": "Command"
+    },
+    {
+      "name": "PGN",
+      "startBit": 8,
+      "bitLength": 24,
+      "kind": "pgn",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 262143,
+      "description": "PGN that is being commanded."
+    },
+    {
+      "name": "Priority",
+      "startBit": 32,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "PRIORITY"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 36,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Number of Parameters",
+      "startBit": 40,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Number of parameter pairs that follow."
+    },
+    {
+      "name": "Parameter",
+      "startBit": 48,
+      "bitLength": 8,
+      "kind": "field_index",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "description": "Index of the parameter."
+    },
+    {
+      "name": "Value",
+      "startBit": 56,
+      "kind": "variable",
+      "offset": 0,
+      "description": "Value of the parameter."
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 6,
+      "size": 2,
+      "countField": 5
+    }
+  ],
+  "explanation": "Command variation of this group function PGN. It tells the receiver to change its internal state for the supplied parameters. The receiver replies with an Acknowledge."
+}

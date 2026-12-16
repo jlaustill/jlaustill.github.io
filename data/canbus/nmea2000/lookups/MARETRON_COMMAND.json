@@ -1,0 +1,8 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "MARETRON_COMMAND",
+  "kind": "states",
+  "values": {
+    "80": "Deviation calibration"
+  }
+}

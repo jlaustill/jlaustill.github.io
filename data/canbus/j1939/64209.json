@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64209,
+  "name": "Engine Average Information 2",
+  "acronym": "EAI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12894,
+      "name": "Engine Cylinder Temperature Average"
+    },
+    {
+      "spn": 12895,
+      "name": "Engine Cylinder Bank 1 Temperature Average"
+    },
+    {
+      "spn": 12896,
+      "name": "Engine Cylinder Bank 2 Temperature Average"
+    }
+  ]
+}

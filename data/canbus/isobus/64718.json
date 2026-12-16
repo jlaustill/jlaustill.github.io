@@ -1,0 +1,88 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64718,
+  "name": "Drive Strategy command",
+  "acronym": "DSC",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5733,
+      "name": "Drive strategy priority 1 request",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Request to change the highest priority in the tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow a request for a mode with no standard mapping, so the implement can synchronize to it. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables combined wheel/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD reserved; 0xFE error or reserved; 0xFF not available or don't care.",
+      "note": "Source text lists 0x02 as \"combined wheel/PTO speed ratio control\" here, but as \"wheel speed/PTO speed ratio control\" in the status parameters. 0xFD is \"Reserved\" here but \"Requested mode not supported\" in the status parameters.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5734,
+      "name": "Drive strategy priority 2 request",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Request to change the second highest priority in the tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow a request for a mode with no standard mapping, so the implement can synchronize to it. Data length is 8 bits. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables combined wheel/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD reserved; 0xFE error or reserved; 0xFF not available or don't care.",
+      "note": "Same wording differences from the status parameters as the highest priority request.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5735,
+      "name": "Drive strategy priority 3 request",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Request to change the third highest priority in the tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow a request for a mode with no standard mapping, so the implement can synchronize to it. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables combined wheel/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD reserved; 0xFE error or reserved; 0xFF not available or don't care.",
+      "note": "Same wording differences from the status parameters as the highest priority request.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5736,
+      "name": "Drive strategy priority 4 request",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Request to change the lowest priority in the tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow a request for a mode with no standard mapping, so the implement can synchronize to it. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables combined wheel/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD reserved; 0xFE error or reserved; 0xFF not available or don't care.",
+      "note": "Same wording differences from the status parameters as the highest priority request.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5737,
+      "name": "Restore operator drive strategy setting request",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No request",
+        "1": "Restore operator setting",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Request for the drive strategy subsystem to restore the drive strategy settings to their state before automation ended. Code 0 is sent when the implement does not want the setting restored."
+    }
+  ]
+}

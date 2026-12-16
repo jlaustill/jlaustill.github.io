@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64126,
+  "name": "Power Converter Power Module Switch Temperatures",
+  "acronym": "SIPST",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20715,
+      "name": "Power Converter 1 Phase U Power Module Switch Temperature"
+    },
+    {
+      "spn": 20716,
+      "name": "Power Converter 1 Phase V Power Module Switch Temperature"
+    },
+    {
+      "spn": 20717,
+      "name": "Power Converter 1 Phase W Power Module Switch Temperature"
+    },
+    {
+      "spn": 20718,
+      "name": "Power Converter 2 Phase U Power Module Switch Temperature"
+    },
+    {
+      "spn": 20719,
+      "name": "Power Converter 2 Phase V Power Module Switch Temperature"
+    },
+    {
+      "spn": 20720,
+      "name": "Power Converter 2 Phase W Power Module Switch Temperature"
+    }
+  ]
+}

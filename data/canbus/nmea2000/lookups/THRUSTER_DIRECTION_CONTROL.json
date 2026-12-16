@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "THRUSTER_DIRECTION_CONTROL",
+  "kind": "states",
+  "values": {
+    "0": "Off",
+    "1": "Ready",
+    "2": "To Port",
+    "3": "To Starboard"
+  }
+}

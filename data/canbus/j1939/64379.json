@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64379,
+  "name": "Engine Cylinder Pressure Gamma 5",
+  "acronym": "ECPG5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10115,
+      "name": "Engine Cylinder 20 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10116,
+      "name": "Engine Cylinder 20 Expansion Gamma Ratio"
+    },
+    {
+      "spn": 10109,
+      "name": "Engine Cylinder 17 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10110,
+      "name": "Engine Cylinder 17 Expansion Gamma Ratio"
+    },
+    {
+      "spn": 10111,
+      "name": "Engine Cylinder 18 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10112,
+      "name": "Engine Cylinder 18 Expansion Gamma Ratio"
+    },
+    {
+      "spn": 10113,
+      "name": "Engine Cylinder 19 Compression Gamma Ratio"
+    },
+    {
+      "spn": 10114,
+      "name": "Engine Cylinder 19 Expansion Gamma Ratio"
+    }
+  ]
+}

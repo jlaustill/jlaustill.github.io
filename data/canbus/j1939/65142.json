@@ -1,0 +1,107 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65142,
+  "name": "Laser Leveling System Vertical Position Display Data",
+  "acronym": "LVDD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 4,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1573,
+      "name": "LED Display Data #1",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Instructs display devices on presenting the current vertical position. Values below 128 decimal are bit-mapped, and any combination of them is valid. For example, sending the \"High Fine LED on\" value turns the High Fine LED on. Sending a value in which the \"High Fine LED on\" and \"On-Grade LED on\" bits are both \"1\" lights both the High Fine LED and the On-Grade LED. Bit-mapped values: High Coarse LED on (00000010), High Fine LED on (00000100), On-grade LED on (00001000), Low Fine LED on (00010000), Low Coarse LED on (00100000). Values of 128 decimal and above are discrete states. A bit-wise combination of discrete states is invalid unless the result matches a defined state. For example, adding the \"Low Coarse\" and \"Low Medium\" states gives the \"Low Medium\" state, which is valid, while adding \"Low Medium\" and \"Low Fine\" gives a value with no defined state, which is invalid. Discrete states: Low Coarse (10000000), Low Medium/Coarse (10000001), Low Medium (10000010), Low Medium/Fine (10000011), Low Fine (10000100), On Grade (10010000), High Fine (10010001), High Medium/Fine (10010010), High Medium (10010011), High Medium/Coarse (10010100), High Coarse (10010101), No data, i.e. no laser strikes (10011111), Error (11111110), Not Available (11111111). Values from 10100000 to 11111101 binary have no definition and are reserved for future use.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 1805,
+      "name": "LED Display Mode Control",
+      "startBit": 8,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Center on-grade mode 1",
+        "1": "Offset on-grade",
+        "2": "Center on-grade mode 2",
+        "3-14": "Reserved",
+        "15": "Not available or not applicable"
+      },
+      "description": "Display mode that is selected. Center on-grade mode 1 uses 5 channels and mode 2 uses 7 channels."
+    },
+    {
+      "spn": 1806,
+      "name": "LED Display Deadband Control",
+      "startBit": 12,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "+/- 4.5 mm (0.015 feet, 0.18 inches)",
+        "1": "+/- 12 mm (0.040 feet, 0.45 inches)",
+        "2": "+/- 24 mm (0.080 feet, 0.96 inches)",
+        "3": "+/- 5 mm (0.017 feet, 0.2 inches)",
+        "4": "+/- 1 mm (0.003 feet, 0.04 inches)",
+        "5-14": "Reserved",
+        "15": "Not Available or Not applicable"
+      },
+      "description": "Display deadband that is selected."
+    },
+    {
+      "spn": 2578,
+      "name": "LED Pattern Control",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "5 Channel",
+        "1": "Offset",
+        "2": "7 Channel",
+        "3-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Sets the LED pattern control mode on laser leveling systems."
+    },
+    {
+      "spn": 2577,
+      "name": "Display Deadbands",
+      "startBit": 20,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Narrow",
+        "1": "Standard",
+        "2": "Wide",
+        "3-14": "Reserved",
+        "15": "Not available"
+      },
+      "description": "Sets the display deadbands mode. The deadband is plus or minus 4.5 mm for narrow, 12 mm for standard and 24 mm for wide."
+    }
+  ]
+}

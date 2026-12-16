@@ -1,0 +1,108 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64942,
+  "name": "Fifth Wheel Smart Systems 2",
+  "acronym": "FWSS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3307,
+      "name": "Fifth Wheel Error Status",
+      "startBit": 0,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 15,
+      "states": {
+        "0": "Improper couple",
+        "1": "Locks closed, no kingpin at startup",
+        "2": "Kingpin, locks open at startup",
+        "3-4": "Not used",
+        "5": "Coupling sequence error",
+        "6": "Coupling sequence error, kingpin",
+        "7": "Coupling timing error",
+        "8": "Kingpin missing over 5 s",
+        "9": "Kingpin, lock open (handle pulled)",
+        "10-14": "Not used",
+        "15": "Not available"
+      },
+      "description": "Fifth wheel error state, which gives information when the coupling status is incomplete or bad."
+    },
+    {
+      "spn": 3312,
+      "name": "Fifth Wheel Lock Ready to Couple Indicator",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Lock not open, not ready to couple",
+        "1": "Lock open, ready to couple",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Operator indication that the fifth wheel lock is open and ready to couple."
+    },
+    {
+      "spn": 3313,
+      "name": "Fifth Wheel Lock Couple Status Indicator",
+      "startBit": 6,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Incomplete or bad couple",
+        "1": "Successful couple",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Operator indication of the result of a coupling operation. For incomplete couples, the fifth wheel error status SPN gives more detail. Code 0 means the truck should not be moved."
+    },
+    {
+      "spn": 3311,
+      "name": "Fifth Wheel Slider Position",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 10,
+      "offset": 0,
+      "unit": "mm",
+      "min": 0,
+      "max": 2500,
+      "description": "Slider position. Zero is the fully back position, the farthest toward the rear of the vehicle."
+    },
+    {
+      "spn": 3316,
+      "name": "Fifth Wheel Slider Lock Indicator",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Not Locked",
+        "1": "Locked",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Operator indication that the fifth wheel slider is in position and locked."
+    }
+  ]
+}

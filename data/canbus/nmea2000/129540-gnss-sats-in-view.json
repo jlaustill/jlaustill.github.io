@@ -1,0 +1,145 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129540,
+  "id": "gnssSatsInView",
+  "name": "GNSS Sats in View",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": "variable",
+  "rateMs": 1000,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Range Residual Mode",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "RANGE_RESIDUAL_MODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 10,
+      "bitLength": 6,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Sats in View",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "PRN",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Elevation",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "rad",
+      "signed": true,
+      "min": -3.1415926,
+      "max": 3.1415926
+    },
+    {
+      "name": "Azimuth",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "rad",
+      "signed": false,
+      "min": 0,
+      "max": 6.2831852
+    },
+    {
+      "name": "SNR",
+      "startBit": 64,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "dB",
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64
+    },
+    {
+      "name": "Range residuals",
+      "startBit": 80,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1e-05,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -21474.83647,
+      "max": 21474.83644
+    },
+    {
+      "name": "Status",
+      "startBit": 112,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "SATELLITE_STATUS"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 116,
+      "bitLength": 4,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "repeatingFields": [
+    {
+      "startField": 5,
+      "size": 7,
+      "countField": 4
+    }
+  ]
+}

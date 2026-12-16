@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 34816,
+  "name": "Radio Beacon Request",
+  "acronym": "RBR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5754,
+      "name": "Unique Beacon Message Identifier Number"
+    },
+    {
+      "spn": 5755,
+      "name": "Radio Beacon Direction"
+    },
+    {
+      "spn": 5756,
+      "name": "Transmitter ID 2"
+    },
+    {
+      "spn": 5757,
+      "name": "Wireless Signal Strength 2"
+    }
+  ]
+}

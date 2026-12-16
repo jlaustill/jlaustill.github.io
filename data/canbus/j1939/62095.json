@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62095,
+  "name": "High Voltage Energy Storage Pack 15 Data 2",
+  "acronym": "HVESP15D2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15864,
+      "name": "HVESP15 Fast Update State of Charge"
+    },
+    {
+      "spn": 15865,
+      "name": "HVESP15 Highest Cell Voltage"
+    },
+    {
+      "spn": 15866,
+      "name": "HVESP15 Lowest Cell Voltage"
+    },
+    {
+      "spn": 15867,
+      "name": "HVESP15 Cell Voltage Differential Status"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63993,
+  "name": "Fuel Cell System Coolant Fan 2 Status 1",
+  "acronym": "FCSCF2S1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23249,
+      "name": "Fuel Cell System Coolant Fan 2 Motor Speed Status"
+    },
+    {
+      "spn": 23250,
+      "name": "Fuel Cell System Coolant Fan 2 Controller Status Reason Code"
+    },
+    {
+      "spn": 23251,
+      "name": "Fuel Cell System Coolant Fan 2 Controller Command Status"
+    },
+    {
+      "spn": 23252,
+      "name": "Fuel Cell System Coolant Fan 2 Motor Speed"
+    },
+    {
+      "spn": 23253,
+      "name": "Fuel Cell System Coolant Fan 2 Control Temperature"
+    },
+    {
+      "spn": 23254,
+      "name": "Fuel Cell System Coolant Fan 2 Power"
+    },
+    {
+      "spn": 23255,
+      "name": "Fuel Cell System Coolant Fan 2 Service Indicator"
+    },
+    {
+      "spn": 23256,
+      "name": "Fuel Cell System Coolant Fan 2 Operating Status"
+    }
+  ]
+}

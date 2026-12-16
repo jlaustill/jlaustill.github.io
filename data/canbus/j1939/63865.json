@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63865,
+  "name": "ER DC/DC Converter 3 Current Limits Request",
+  "acronym": "ERDCDC3CLR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 24201,
+      "name": "ER DC/DC 3 Primary Side Current Minimum Limit Request"
+    },
+    {
+      "spn": 24202,
+      "name": "ER DC/DC 3 Primary Side Current Maximum Limit Request"
+    },
+    {
+      "spn": 24203,
+      "name": "ER DC/DC 3 Secondary Side Current Minimum Limit Request"
+    },
+    {
+      "spn": 24204,
+      "name": "ER DC/DC 3 Secondary Side Current Maximum Limit Request"
+    }
+  ]
+}

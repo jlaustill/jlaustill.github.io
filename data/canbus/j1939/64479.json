@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64479,
+  "name": "Intake/Exhaust Conditions 3",
+  "acronym": "IC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8477,
+      "name": "Engine Mixer 1 Intake Pressure"
+    },
+    {
+      "spn": 8607,
+      "name": "Engine Mixer 2 Intake Pressure"
+    },
+    {
+      "spn": 11731,
+      "name": "Engine Intake Manifold 2 Absolute Pressure (High Resolution)"
+    },
+    {
+      "spn": 12307,
+      "name": "Desired Engine Intake Manifold Pressure High Limit"
+    }
+  ]
+}

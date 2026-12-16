@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64591,
+  "name": "Payload Weight Sensor Information",
+  "acronym": "PWSI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6855,
+      "name": "Payload Weight Sensor 1 Status"
+    },
+    {
+      "spn": 6856,
+      "name": "Payload Weight Sensor 2 Status"
+    },
+    {
+      "spn": 6857,
+      "name": "Payload Weight Sensor 3 Status"
+    },
+    {
+      "spn": 6858,
+      "name": "Payload Weight Sensor 4 Status"
+    },
+    {
+      "spn": 6859,
+      "name": "Payload Weight Sensor 5 Status"
+    },
+    {
+      "spn": 6860,
+      "name": "Payload Weight Sensor 6 Status"
+    },
+    {
+      "spn": 6861,
+      "name": "Payload Weight Sensor 7 Status"
+    },
+    {
+      "spn": 6862,
+      "name": "Payload Weight Sensor 8 Status"
+    }
+  ]
+}

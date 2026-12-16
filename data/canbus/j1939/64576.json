@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64576,
+  "name": "Engine Hydraulic Fuel 2 Pump Status",
+  "acronym": "EHF2PC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7016,
+      "name": "Engine Fuel 2 Pump Hydraulic Flow Control Valve"
+    },
+    {
+      "spn": 7017,
+      "name": "Engine Fuel 2 Pump Hydraulic Swash Plate Angle"
+    },
+    {
+      "spn": 7018,
+      "name": "Engine Fuel 2 Pump Hydraulic Directional Valve"
+    },
+    {
+      "spn": 7019,
+      "name": "Engine Fuel 2 Pump Hydraulic Pressure"
+    }
+  ]
+}

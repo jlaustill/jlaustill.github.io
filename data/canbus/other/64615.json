@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64615,
+  "name": "Inclinometer Slope Lateral (32 bit)",
+  "acronym": "ISLAT32",
+  "standards": [
+    "Other"
+  ],
+  "definedIn": "CiA 410-J",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

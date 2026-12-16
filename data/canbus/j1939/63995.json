@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63995,
+  "name": "Fuel Cell System Coolant Fan 3 Status 1",
+  "acronym": "FCSCF3S1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23266,
+      "name": "Fuel Cell System Coolant Fan 3 Motor Speed Status"
+    },
+    {
+      "spn": 23267,
+      "name": "Fuel Cell System Coolant Fan 3 Controller Status Reason Code"
+    },
+    {
+      "spn": 23268,
+      "name": "Fuel Cell System Coolant Fan 3 Controller Command Status"
+    },
+    {
+      "spn": 23269,
+      "name": "Fuel Cell System Coolant Fan 3 Motor Speed"
+    },
+    {
+      "spn": 23270,
+      "name": "Fuel Cell System Coolant Fan 3 Control Temperature"
+    },
+    {
+      "spn": 23271,
+      "name": "Fuel Cell System Coolant Fan 3 Power"
+    },
+    {
+      "spn": 23272,
+      "name": "Fuel Cell System Coolant Fan 3 Service Indicator"
+    },
+    {
+      "spn": 23273,
+      "name": "Fuel Cell System Coolant Fan 3 Operating Status"
+    }
+  ]
+}

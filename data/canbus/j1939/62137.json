@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62137,
+  "name": "High Voltage Energy Storage Pack 17 Data 11",
+  "acronym": "HVESP17D11",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16244,
+      "name": "HVESP17 Bus Voltage Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 16245,
+      "name": "HVESP17 Voltage Level Negative to Chassis Ground Voltage"
+    },
+    {
+      "spn": 16246,
+      "name": "HVESP17 Actual Charge Rate"
+    }
+  ]
+}

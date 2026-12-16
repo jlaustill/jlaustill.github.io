@@ -1,0 +1,191 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61446,
+  "name": "Electronic Axle Controller 1",
+  "acronym": "EAC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 927,
+      "name": "Location",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Selects the device, among several similar ones such as tires or fuel tanks, that the information describes. The low 4 bits give a position number counted left to right, facing the vehicle's normal direction of travel (forward). The high 4 bits give a position number counted front to back along the vehicle. A value of 0xFF means not available. Output devices are advised to increase each position number by 1 (giving 1 to 15 instead of 0 to 14) when presenting it to drivers and service technicians. Examples: for tire pressure, location 0x00 is the left front tire. Location 0x23 is the right outside rear tire on a tractor with 3 axles and dual axle per side (3rd axle, 4th tire).",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 567,
+      "name": "Differential Lock State - Front Axle 1",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Differential lock disengaged",
+        "1": "Differential lock engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Condition of the front axle 1 differential lock."
+    },
+    {
+      "spn": 568,
+      "name": "Differential Lock State - Front Axle 2",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Differential lock disengaged",
+        "1": "Differential lock engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Condition of the front axle 2 differential lock."
+    },
+    {
+      "spn": 569,
+      "name": "Differential Lock State - Rear Axle 1",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Differential lock disengaged",
+        "1": "Differential lock engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Condition of the rear axle 1 differential lock."
+    },
+    {
+      "spn": 570,
+      "name": "Differential Lock State - Rear Axle 2",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Differential lock disengaged",
+        "1": "Differential lock engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Condition of the rear axle 2 differential lock."
+    },
+    {
+      "spn": 564,
+      "name": "Differential Lock State - Central",
+      "startBit": 16,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Differential lock disengaged",
+        "1": "Differential lock engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Condition of the central differential lock."
+    },
+    {
+      "spn": 565,
+      "name": "Differential Lock State - Central Front",
+      "startBit": 18,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Differential lock disengaged",
+        "1": "Differential lock engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Condition of the central front differential lock."
+    },
+    {
+      "spn": 566,
+      "name": "Differential Lock State - Central Rear",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Differential lock disengaged",
+        "1": "Differential lock engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Condition of the central rear differential lock."
+    },
+    {
+      "spn": 3819,
+      "name": "Front axle group engagement status",
+      "startBit": 24,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "front axle group disengaged",
+        "1": "front axle group engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Engagement status of the front axle group."
+    },
+    {
+      "spn": 3820,
+      "name": "Rear axle group engagement status",
+      "startBit": 26,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "rear axle group disengaged",
+        "1": "rear axle group engaged",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Engagement status of the rear axle group."
+    }
+  ]
+}

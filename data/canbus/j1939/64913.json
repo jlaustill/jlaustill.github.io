@@ -1,0 +1,58 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64913,
+  "name": "AC Switching Device Status",
+  "acronym": "ACS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3545,
+      "name": "Generator Circuit Breaker Status"
+    },
+    {
+      "spn": 3546,
+      "name": "Utility Circuit Breaker Status"
+    },
+    {
+      "spn": 3547,
+      "name": "Automatic Transfer Switch Status"
+    },
+    {
+      "spn": 7840,
+      "name": "Engine Speed Governor Mode"
+    },
+    {
+      "spn": 7841,
+      "name": "Bus Tie Breaker 1"
+    },
+    {
+      "spn": 7842,
+      "name": "Bus Tie Breaker 2"
+    },
+    {
+      "spn": 7843,
+      "name": "Engine Load Group"
+    },
+    {
+      "spn": 9792,
+      "name": "Package Circuit Breaker Status"
+    },
+    {
+      "spn": 9793,
+      "name": "Stationary Inverter Circuit Breaker Status"
+    },
+    {
+      "spn": 21057,
+      "name": "Power Converter 1 Circuit Breaker Status"
+    },
+    {
+      "spn": 21058,
+      "name": "Power Converter 2 Circuit Breaker Status"
+    }
+  ]
+}

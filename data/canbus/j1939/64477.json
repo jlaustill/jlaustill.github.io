@@ -1,0 +1,134 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64477,
+  "name": "Door Control 3",
+  "acronym": "DC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8495,
+      "name": "Lock Status of Door 11"
+    },
+    {
+      "spn": 8496,
+      "name": "Open Status of Door 11"
+    },
+    {
+      "spn": 8497,
+      "name": "Enable Status of Door 11"
+    },
+    {
+      "spn": 8498,
+      "name": "Lock Status of Door 12"
+    },
+    {
+      "spn": 8499,
+      "name": "Open Status of Door 12"
+    },
+    {
+      "spn": 8500,
+      "name": "Enable Status of Door 12"
+    },
+    {
+      "spn": 8501,
+      "name": "Lock Status of Door 13"
+    },
+    {
+      "spn": 8502,
+      "name": "Open Status of Door 13"
+    },
+    {
+      "spn": 8503,
+      "name": "Enable Status of Door 13"
+    },
+    {
+      "spn": 8504,
+      "name": "Lock Status of Door 14"
+    },
+    {
+      "spn": 8505,
+      "name": "Open Status of Door 14"
+    },
+    {
+      "spn": 8506,
+      "name": "Enable Status of Door 14"
+    },
+    {
+      "spn": 8507,
+      "name": "Lock Status of Door 15"
+    },
+    {
+      "spn": 8508,
+      "name": "Open Status of Door 15"
+    },
+    {
+      "spn": 8509,
+      "name": "Enable Status of Door 15"
+    },
+    {
+      "spn": 8510,
+      "name": "Lock Status of Door 16"
+    },
+    {
+      "spn": 8511,
+      "name": "Open Status of Door 16"
+    },
+    {
+      "spn": 8512,
+      "name": "Enable Status of Door 16"
+    },
+    {
+      "spn": 8513,
+      "name": "Lock Status of Door 17"
+    },
+    {
+      "spn": 8514,
+      "name": "Open Status of Door 17"
+    },
+    {
+      "spn": 8515,
+      "name": "Enable Status of Door 17"
+    },
+    {
+      "spn": 8516,
+      "name": "Lock Status of Door 18"
+    },
+    {
+      "spn": 8517,
+      "name": "Open Status of Door 18"
+    },
+    {
+      "spn": 8518,
+      "name": "Enable Status of Door 18"
+    },
+    {
+      "spn": 8519,
+      "name": "Lock Status of Door 19"
+    },
+    {
+      "spn": 8520,
+      "name": "Open Status of Door 19"
+    },
+    {
+      "spn": 8521,
+      "name": "Enable Status of Door 19"
+    },
+    {
+      "spn": 8522,
+      "name": "Lock Status of Door 20"
+    },
+    {
+      "spn": 8523,
+      "name": "Open Status of Door 20"
+    },
+    {
+      "spn": 8524,
+      "name": "Enable Status of Door 20"
+    }
+  ]
+}

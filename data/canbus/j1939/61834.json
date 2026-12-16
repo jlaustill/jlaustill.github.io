@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61834,
+  "name": "Motor/Generator 2 Inverter Low Voltage",
+  "acronym": "MG2ILV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9106,
+      "name": "Motor/Generator 2 Inverter Switched Ignition Voltage"
+    },
+    {
+      "spn": 9118,
+      "name": "Motor/Generator 2 Inverter Unswitched SLI Voltage"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64763,
+  "name": "Engine Manifold Actuator Position",
+  "acronym": "EMAP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 5,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5277,
+      "name": "Engine Exhaust Manifold Bank 1 Flow Balance Valve Actuator Position",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Actual opening of the engine exhaust manifold bank 1 balance valve, as a percentage of its maximum. A reading of 0% is a closed valve; 100% is the maximum opening, meaning full gas flow."
+    },
+    {
+      "spn": 5279,
+      "name": "Engine Exhaust Manifold Bank 2 Flow Balance Valve Actuator Position",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Actual opening of the engine manifold bank 2 balance valve, as a percentage of its maximum. A reading of 0% is a closed valve; 100% is the maximum opening, meaning full gas flow."
+    }
+  ]
+}

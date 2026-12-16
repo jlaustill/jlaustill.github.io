@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64665,
+  "name": "Assembly Unit Identification",
+  "acronym": "AUI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6368,
+      "name": "Number of Assembly Unit Identification Fields"
+    },
+    {
+      "spn": 6369,
+      "name": "Assembly Unit Identification"
+    }
+  ]
+}

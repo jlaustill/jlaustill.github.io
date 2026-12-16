@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61725,
+  "name": "DC/DC Converter 3 Control",
+  "acronym": "DCDC3C",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8947,
+      "name": "DC/DC 3 Operational Command"
+    },
+    {
+      "spn": 7963,
+      "name": "DC/DC 3 Control Counter"
+    },
+    {
+      "spn": 8948,
+      "name": "DC/DC 3 Low Side Voltage Buck Setpoint"
+    },
+    {
+      "spn": 8949,
+      "name": "DC/DC 3 High Side Voltage Boost Setpoint"
+    },
+    {
+      "spn": 9517,
+      "name": "DC/DC 3 Low Side Voltage Buck Default Setpoint"
+    },
+    {
+      "spn": 7964,
+      "name": "DC/DC 3 Control CRC"
+    }
+  ]
+}

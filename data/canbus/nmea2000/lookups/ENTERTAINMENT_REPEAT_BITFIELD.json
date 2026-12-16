@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ENTERTAINMENT_REPEAT_BITFIELD",
+  "kind": "flags",
+  "values": {
+    "0": "Song",
+    "1": "Play queue"
+  }
+}

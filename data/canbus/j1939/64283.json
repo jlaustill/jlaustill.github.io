@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64283,
+  "name": "Motor/Generator 6 Inverter Limits Request DC Side",
+  "acronym": "MG6ILRDC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12209,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side CRC"
+    },
+    {
+      "spn": 12210,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side Counter"
+    },
+    {
+      "spn": 12211,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side Voltage Maximum"
+    },
+    {
+      "spn": 12212,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side Voltage Minimum"
+    },
+    {
+      "spn": 12213,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side Current Maximum"
+    },
+    {
+      "spn": 12214,
+      "name": "Motor/Generator 6 Inverter Limits Request DC Side Current Minimum"
+    }
+  ]
+}

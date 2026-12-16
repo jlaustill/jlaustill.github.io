@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "ALERT_TYPE",
+  "kind": "states",
+  "values": {
+    "1": "Emergency Alarm",
+    "2": "Alarm",
+    "5": "Warning",
+    "8": "Caution"
+  }
+}

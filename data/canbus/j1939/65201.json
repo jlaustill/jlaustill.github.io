@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65201,
+  "name": "ECU History",
+  "acronym": "EH",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1032,
+      "name": "Total ECU Distance",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "km",
+      "min": 0,
+      "max": 526385151.9,
+      "description": "Total distance accumulated over the life of the ECU. The value resets when the ECU is replaced."
+    },
+    {
+      "spn": 1033,
+      "name": "Total ECU Run Time",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time over the life of the ECU, counted from ignition switch ON to ignition switch OFF. The value resets when the ECU is replaced."
+    }
+  ]
+}

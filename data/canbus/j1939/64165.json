@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64165,
+  "name": "Dual Fuel Mode 3",
+  "acronym": "DFM3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15231,
+      "name": "Blended Dual Fuel Mode Estimated Instantaneous Fuel Savings Rate"
+    },
+    {
+      "spn": 21143,
+      "name": "Blended Dual Fuel Mode Operating Status"
+    },
+    {
+      "spn": 21144,
+      "name": "Blended Dual Fuel Mode Status Reason"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 19200,
+  "name": "EV Multi-Connection DC Charging Limits 1",
+  "acronym": "EVMCDCLIM1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22692,
+      "name": "Hybrid or EV Multi-Connection DC Charging Voltage Maximum"
+    },
+    {
+      "spn": 22693,
+      "name": "Hybrid or EV Multi-Connection DC Charging Current Maximum"
+    },
+    {
+      "spn": 22694,
+      "name": "Hybrid or EV Multi-Connection DC Charging Power Maximum"
+    },
+    {
+      "spn": 22695,
+      "name": "Hybrid or EV Multi-Connection requested Energy Transfer Type"
+    }
+  ]
+}

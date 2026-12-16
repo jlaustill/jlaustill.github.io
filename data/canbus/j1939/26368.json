@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 26368,
+  "name": "Electrified Accessory Generator Coolant Fan Command",
+  "acronym": "EAGCFC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9816,
+      "name": "Generator Coolant Fan Enable Command"
+    },
+    {
+      "spn": 9817,
+      "name": "Generator Coolant Fan Power Hold"
+    },
+    {
+      "spn": 9818,
+      "name": "Generator Coolant Fan Speed Command"
+    },
+    {
+      "spn": 9819,
+      "name": "Generator Coolant Fan Percent Speed Command"
+    },
+    {
+      "spn": 23541,
+      "name": "Electrified Accessory Generator Coolant Fan Command Embedded Integrity Support"
+    },
+    {
+      "spn": 23542,
+      "name": "Electrified Accessory Generator Coolant Fan Command Counter"
+    },
+    {
+      "spn": 23543,
+      "name": "Electrified Accessory Generator Coolant Fan Command CRC"
+    }
+  ]
+}

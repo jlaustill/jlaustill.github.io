@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SONICHUB_CONTROL",
+  "kind": "states",
+  "values": {
+    "0": "Set",
+    "128": "Ack"
+  }
+}

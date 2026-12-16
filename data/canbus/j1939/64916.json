@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64916,
+  "name": "Electronic Engine Controller 7",
+  "acronym": "EEC7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 27,
+      "name": "Engine Exhaust Gas Recirculation 1 Valve Position",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Exhaust gas recirculation valve position, in percent of full travel. At zero percent the valve is closed, so no exhaust gas reaches the intake air stream. At one hundred percent the valve is fully open."
+    },
+    {
+      "spn": 3822,
+      "name": "Engine Exhaust Gas Recirculation 1 Valve 2 Position",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Opening position of the second exhaust gas recirculation valve, in percent of full travel. At zero percent the valve is closed, so no exhaust gas flows into the intake air stream. At one hundred percent the valve is fully open."
+    },
+    {
+      "spn": 5444,
+      "name": "Engine Crankcase Breather Oil Separator Speed",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 64255,
+      "description": "Speed of a rotating (centrifugal) crankcase oil separator."
+    },
+    {
+      "spn": 5312,
+      "name": "Commanded Engine Intake Manifold Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "kPa",
+      "description": "Commanded set point for the engine intake manifold pressure."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64092,
+  "name": "EVSE DC Charging Limits 3",
+  "acronym": "EVSEDCLIM3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21064,
+      "name": "EVSE Energy to be Delivered"
+    }
+  ]
+}

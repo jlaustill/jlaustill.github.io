@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61716,
+  "name": "DC/DC Converter 1 Voltage and Current",
+  "acronym": "DCDC1VC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8585,
+      "name": "DC/DC 1 Low Side Voltage"
+    },
+    {
+      "spn": 8586,
+      "name": "DC/DC 1 Low Side Current"
+    },
+    {
+      "spn": 8587,
+      "name": "DC/DC 1 High Side Voltage"
+    },
+    {
+      "spn": 8588,
+      "name": "DC/DC 1 High Side Current"
+    }
+  ]
+}

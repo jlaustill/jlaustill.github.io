@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64184,
+  "name": "EVSE DC Status 1",
+  "acronym": "EVSEDCS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13171,
+      "name": "EVSE DC Charging State"
+    },
+    {
+      "spn": 21087,
+      "name": "EVSE Isolation Status"
+    },
+    {
+      "spn": 13172,
+      "name": "EVSE Present DC Charging Voltage"
+    },
+    {
+      "spn": 13173,
+      "name": "EVSE Present DC Charging Current"
+    },
+    {
+      "spn": 13174,
+      "name": "EVSE Voltage Limit Achieved"
+    },
+    {
+      "spn": 13175,
+      "name": "EVSE Current Limit Achieved"
+    },
+    {
+      "spn": 13176,
+      "name": "EVSE Power Limit Achieved"
+    },
+    {
+      "spn": 21088,
+      "name": "EVSE Processing State"
+    },
+    {
+      "spn": 13177,
+      "name": "EVSE Status"
+    },
+    {
+      "spn": 21089,
+      "name": "EVSE Response Code"
+    }
+  ]
+}

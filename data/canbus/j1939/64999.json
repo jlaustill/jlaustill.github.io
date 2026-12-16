@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64999,
+  "name": "Bus #1/Utility Sync Check Status",
+  "acronym": "BUSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2535,
+      "name": "Bus #1/Utility Dead Bus"
+    },
+    {
+      "spn": 2531,
+      "name": "Bus #1/Utility Phase Match"
+    },
+    {
+      "spn": 2533,
+      "name": "Bus #1/Utility Frequency Match"
+    },
+    {
+      "spn": 2532,
+      "name": "Bus #1/Utility Voltage Match"
+    },
+    {
+      "spn": 2534,
+      "name": "Bus #1/Utility In Sync"
+    },
+    {
+      "spn": 2517,
+      "name": "Bus #1/Utility AC Phase Difference"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 10496,
+  "name": "Motor/Generator 2 Inverter Rate Limits Request 1",
+  "acronym": "MG2IRLR1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10832,
+      "name": "Motor/Generator 2 Inverter Rate Limits Request 1 CRC"
+    },
+    {
+      "spn": 10833,
+      "name": "Motor/Generator 2 Inverter Rate Limits Request 1 Counter"
+    },
+    {
+      "spn": 10834,
+      "name": "Motor/Generator 2 Inverter Rate Limits Request Absolute Speed Rate Limit"
+    },
+    {
+      "spn": 10835,
+      "name": "Motor/Generator 2 Inverter Rate Limits Request Absolute Torque Rate Limit"
+    }
+  ]
+}

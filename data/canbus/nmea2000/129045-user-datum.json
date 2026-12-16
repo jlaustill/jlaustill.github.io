@@ -1,0 +1,139 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129045,
+  "id": "userDatum",
+  "name": "User Datum",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 6,
+  "transport": "fast",
+  "lengthBytes": 40,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Delta X",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -21474836.47,
+      "max": 21474836.44,
+      "description": "Delta shift along the X axis from WGS 84."
+    },
+    {
+      "name": "Delta Y",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -21474836.47,
+      "max": 21474836.44,
+      "description": "Delta shift along the Y axis from WGS 84."
+    },
+    {
+      "name": "Delta Z",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -21474836.47,
+      "max": 21474836.44,
+      "description": "Delta shift along the Z axis from WGS 84."
+    },
+    {
+      "name": "Rotation in X",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "float",
+      "scale": 1,
+      "offset": 0,
+      "unit": "rad",
+      "signed": true,
+      "min": -3.1415926,
+      "max": 3.1415926,
+      "description": "Rotational shift about the X axis from WGS 84. Rotations use the geodetic sign convention: looking along the positive axis toward the origin, counter-clockwise rotations are positive."
+    },
+    {
+      "name": "Rotation in Y",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "float",
+      "scale": 1,
+      "offset": 0,
+      "unit": "rad",
+      "signed": true,
+      "min": -3.1415926,
+      "max": 3.1415926,
+      "description": "Rotational shift about the Y axis from WGS 84. Rotations use the geodetic sign convention: looking along the positive axis toward the origin, counter-clockwise rotations are positive."
+    },
+    {
+      "name": "Rotation in Z",
+      "startBit": 160,
+      "bitLength": 32,
+      "kind": "float",
+      "scale": 1,
+      "offset": 0,
+      "unit": "rad",
+      "signed": true,
+      "min": -3.1415926,
+      "max": 3.1415926,
+      "description": "Rotational shift about the Z axis from WGS 84. Rotations use the geodetic sign convention: looking along the positive axis toward the origin, counter-clockwise rotations are positive."
+    },
+    {
+      "name": "Scale",
+      "startBit": 192,
+      "bitLength": 32,
+      "kind": "float",
+      "scale": 1,
+      "offset": 0,
+      "unit": "ppm",
+      "signed": true,
+      "min": -3.40282346638529e+38,
+      "max": 3.40282346638529e+38
+    },
+    {
+      "name": "Ellipsoid Semi-major Axis",
+      "startBit": 224,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -21474836.47,
+      "max": 21474836.44,
+      "description": "Semi-major axis (a) of the user datum ellipsoid."
+    },
+    {
+      "name": "Ellipsoid Flattening Inverse",
+      "startBit": 256,
+      "bitLength": 32,
+      "kind": "float",
+      "scale": 1,
+      "offset": 0,
+      "signed": true,
+      "min": -3.40282346638529e+38,
+      "max": 3.40282346638529e+38,
+      "description": "Flattening (1/f) of the user datum ellipsoid."
+    },
+    {
+      "name": "Datum Name",
+      "startBit": 288,
+      "bitLength": 32,
+      "kind": "text",
+      "offset": 0,
+      "description": "4-character code from IHO Publication S-60. The first three characters are the datum ID from the IHO tables. The fourth character is the local datum subdivision code."
+    }
+  ]
+}

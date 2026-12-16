@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61491,
+  "name": "Aftertreatment 1 SCR Ammonia Information 2",
+  "acronym": "A1SCRAI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5848,
+      "name": "Aftertreatment 1 SCR Intermediate NH3"
+    },
+    {
+      "spn": 5849,
+      "name": "Aftertreatment 1 SCR Intermediate NH3 Sensor Preliminary FMI"
+    },
+    {
+      "spn": 5850,
+      "name": "Aftertreatment 1 SCR Intermediate NH3 Reading Stable"
+    },
+    {
+      "spn": 5851,
+      "name": "Aftertreatment 1 SCR Intermediate NH3 Sensor Power In Range"
+    },
+    {
+      "spn": 5852,
+      "name": "Aftertreatment 1 SCR Intermediate NH3 Sensor at Temperature"
+    },
+    {
+      "spn": 5853,
+      "name": "Aftertreatment 1 SCR Intermediate NH3 Sensor Heater Preliminary FMI"
+    },
+    {
+      "spn": 5854,
+      "name": "Aftertreatment 1 SCR Intermediate NH3 Sensor Heater Control"
+    }
+  ]
+}

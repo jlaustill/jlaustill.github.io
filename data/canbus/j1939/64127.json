@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64127,
+  "name": "Power Converter 1 Power Module Switch Power Supply Voltage",
+  "acronym": "PC1PSV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20721,
+      "name": "Power Converter 1 Phase U Power Module Switch Power Supply Voltage"
+    },
+    {
+      "spn": 20722,
+      "name": "Power Converter 1 Phase V Power Module Switch Power Supply Voltage"
+    },
+    {
+      "spn": 20723,
+      "name": "Power Converter 1 Phase W Power Module Switch Power Supply Voltage"
+    }
+  ]
+}

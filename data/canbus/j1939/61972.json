@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61972,
+  "name": "High Voltage Energy Storage Pack 7 Status 2",
+  "acronym": "HVESP7S2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 14048,
+      "name": "HVESP7 Discharge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 14049,
+      "name": "HVESP7 Discharge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 14050,
+      "name": "HVESP7 Discharge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 14051,
+      "name": "HVESP7 Discharge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 14052,
+      "name": "HVESP7 Discharge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 14053,
+      "name": "HVESP7 Discharge Power Limit Due to an Undefined Cause"
+    },
+    {
+      "spn": 14054,
+      "name": "HVESP7 Charge Power Limit Due to State of Charge"
+    },
+    {
+      "spn": 14055,
+      "name": "HVESP7 Charge Power Limit Due to Battery Temperature"
+    },
+    {
+      "spn": 14056,
+      "name": "HVESP7 Charge Power Limit Due to Battery Diagnostic Condition"
+    },
+    {
+      "spn": 14057,
+      "name": "HVESP7 Charge Power Limit Due to Battery or Cell Voltage"
+    },
+    {
+      "spn": 14058,
+      "name": "HVESP7 Charge Power Limit Due to Battery Current"
+    },
+    {
+      "spn": 14059,
+      "name": "HVESP7 Charge Power Limit Due to an Undefined Cause"
+    }
+  ]
+}

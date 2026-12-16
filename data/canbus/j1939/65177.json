@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65177,
+  "name": "Turbocharger Information 3",
+  "acronym": "TCI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1176,
+      "name": "Engine Turbocharger 1 Compressor Intake Pressure",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "kPa",
+      "description": "Gage pressure of the air entering the compressor side of the turbocharger."
+    },
+    {
+      "spn": 1177,
+      "name": "Engine Turbocharger 2 Compressor Intake Pressure",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "kPa",
+      "description": "Gage pressure of the air entering the compressor side of the turbocharger."
+    },
+    {
+      "spn": 1178,
+      "name": "Engine Turbocharger 3 Compressor Intake Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "kPa",
+      "description": "Gage pressure of the air entering the compressor side of the turbocharger."
+    },
+    {
+      "spn": 1179,
+      "name": "Engine Turbocharger 4 Compressor Intake Pressure",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0078125,
+      "offset": -250,
+      "unit": "kPa",
+      "description": "Gage pressure of the air entering the compressor side of the turbocharger."
+    }
+  ]
+}

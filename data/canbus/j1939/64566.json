@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64566,
+  "name": "Gaseous Fuel Supply Valve Information",
+  "acronym": "GFSVI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7081,
+      "name": "Engine Gaseous Fuel Supply Shutoff Valve 1 Position"
+    },
+    {
+      "spn": 7082,
+      "name": "Engine Gaseous Fuel Supply Shutoff Valve 2 Position"
+    },
+    {
+      "spn": 7083,
+      "name": "Engine Gaseous Fuel Supply Bleed Valve 1 Position"
+    },
+    {
+      "spn": 7084,
+      "name": "Engine Gaseous Fuel Supply Bleed Valve 2 Position"
+    },
+    {
+      "spn": 7085,
+      "name": "Engine Gaseous Fuel Supply Bleed Valve 3 Position"
+    },
+    {
+      "spn": 7442,
+      "name": "Inert Gas Supply Valve Position"
+    }
+  ]
+}

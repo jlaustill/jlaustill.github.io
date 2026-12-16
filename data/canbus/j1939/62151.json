@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62151,
+  "name": "High Voltage Energy Storage Pack 18 Data 10",
+  "acronym": "HVESP18D10",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16380,
+      "name": "HVESP18 Highest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 16381,
+      "name": "HVESP18 Highest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 16382,
+      "name": "HVESP18 Lowest Cell State of Charge Module Number"
+    },
+    {
+      "spn": 16383,
+      "name": "HVESP18 Lowest Cell State of Charge Cell Number"
+    },
+    {
+      "spn": 16384,
+      "name": "HVESP18 High-Voltage Bus Active Isolation Test Results"
+    },
+    {
+      "spn": 16385,
+      "name": "HVESP18 High-Voltage Bus Passive Isolation Test Results"
+    }
+  ]
+}

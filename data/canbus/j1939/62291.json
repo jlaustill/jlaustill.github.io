@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62291,
+  "name": "High Voltage Energy Storage Pack 4 Data 13",
+  "acronym": "HVESP4D13",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22428,
+      "name": "HVESP4 Maximum Instantaneous Discharge Current Limit (Extended Range)"
+    },
+    {
+      "spn": 22429,
+      "name": "HVESP4 Maximum Instantaneous Charge Current Limit (Extended Range)"
+    },
+    {
+      "spn": 22831,
+      "name": "HVESP4 Nominal Discharge Current Limit"
+    },
+    {
+      "spn": 22832,
+      "name": "HVESP4 Nominal Charge Current Limit"
+    }
+  ]
+}

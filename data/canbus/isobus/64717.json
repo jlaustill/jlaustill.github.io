@@ -1,0 +1,114 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64717,
+  "name": "Drive Strategy Status",
+  "acronym": "DSS",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783-7",
+  "priority": 0,
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5727,
+      "name": "Drive strategy priority 1",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Highest priority entry in the current tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow the tractor to report a mode with no standard mapping, so the implement can synchronize to it. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables wheel speed/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD requested mode not supported; 0xFE error or reserved; 0xFF not available or don't care.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5728,
+      "name": "Drive strategy priority 2",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Second highest priority entry in the current tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow the tractor to report a mode with no standard mapping, so the implement can synchronize to it. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables wheel speed/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD requested mode not supported; 0xFE error or reserved; 0xFF not available or don't care.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5729,
+      "name": "Drive strategy priority 3",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Third highest priority entry in the current tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow the tractor to report a mode with no standard mapping, so the implement can synchronize to it. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables wheel speed/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD requested mode not supported; 0xFE error or reserved; 0xFF not available or don't care.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5730,
+      "name": "Drive strategy priority 4",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Lowest priority entry in the current tractor drive strategy priority structure, which sets how fuel economy trades off against the engine's torque reserve. Manufacturer specific modes allow the tractor to report a mode with no standard mapping, so the implement can synchronize to it. Values: 0x00 enables maximum draft power control; 0x01 enables constant PTO speed control; 0x02 enables wheel speed/PTO speed ratio control; 0x03 enables minimum engine speed control; 0x04 enables engine economy control; 0x05 enables maximum hydraulic power control; 0x06 enables maximum electric power control; 0x07 to 0xEC reserved; 0xED to 0xFC manufacturer specific modes; 0xFD requested mode not supported; 0xFE error or reserved; 0xFF not available or don't care.",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 5731,
+      "name": "Drive strategy request state",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "External Request Accepted. No subsequent operator intervention",
+        "1": "Control override (most recent external request ignored)",
+        "2": "Error indication",
+        "3": "Not available/Not Installed"
+      },
+      "description": "State of the tractor for drive strategy requests that are transient, temporary or one-shot."
+    },
+    {
+      "spn": 5732,
+      "name": "Drive strategy exit/reason code",
+      "startBit": 56,
+      "bitLength": 6,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 63,
+      "states": {
+        "0": "No reason",
+        "1": "Operator presence not detected",
+        "2": "Implement released control",
+        "3": "Operator override",
+        "4": "Operator control not in valid position",
+        "5": "Remote command timeout",
+        "6": "Remote command invalid",
+        "7": "Function not calibrated",
+        "8": "Operator control fault",
+        "9": "Function fault",
+        "10-21": "Reserved",
+        "22": "Gear blocks remote commands",
+        "23-48": "Reserved",
+        "49-61": "Manufacturer specific",
+        "62": "Error",
+        "63": "Not available"
+      },
+      "description": "Reason why the drive strategy subsystem cannot currently accept remote commands, or why it most recently stopped accepting them. Code 0 means no reason and all clear. Code 1 means the required level of operator presence or awareness was not detected. Code 5 is a timeout and code 6 an out of range value. Code 22 covers transmission gears, such as park, that do not allow remote commands. Code 63 means the parameter is not supported."
+    }
+  ]
+}

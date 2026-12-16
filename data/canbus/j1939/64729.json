@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64729,
+  "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot 5",
+  "acronym": "AT1DPF1S5",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5640,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Analysis Frequency 3",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "MHz",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Analysis frequency that belongs to soot signal 3 of the diesel particulate filter 1 soot sensor. See SPN 5634."
+    },
+    {
+      "spn": 5641,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Frequency 3 Soot Signal",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Soot signal attenuation measurement at analysis frequency 3, from the soot sensor of diesel particulate filter 1. See SPN 5634."
+    },
+    {
+      "spn": 5642,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Analysis Frequency 4",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "MHz",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Analysis frequency that belongs to soot signal 4 of the diesel particulate filter 1 soot sensor. See SPN 5635."
+    },
+    {
+      "spn": 5643,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Frequency 4 Soot Signal",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Soot signal attenuation measurement at analysis frequency 4, from the soot sensor of diesel particulate filter 1. See SPN 5635."
+    }
+  ]
+}

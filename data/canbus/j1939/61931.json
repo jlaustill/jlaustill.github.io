@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61931,
+  "name": "Motor/Generator 3 Inverter Limits Active Power",
+  "acronym": "MG3ILAP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11833,
+      "name": "Motor/Generator 3 Inverter Limits Active Power CRC"
+    },
+    {
+      "spn": 11834,
+      "name": "Motor/Generator 3 Inverter Limits Active Power Counter"
+    },
+    {
+      "spn": 11835,
+      "name": "Motor/Generator 3 Inverter Limits Active Mechanical Power Maximum"
+    },
+    {
+      "spn": 11836,
+      "name": "Motor/Generator 3 Inverter Limits Active Mechanical Power Minimum"
+    },
+    {
+      "spn": 11837,
+      "name": "Motor/Generator 3 Inverter Limits Active DC Side Power Maximum"
+    },
+    {
+      "spn": 11838,
+      "name": "Motor/Generator 3 Inverter Limits Active DC Side Power Minimum"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61555,
+  "name": "Power Converter 2 Control 2",
+  "acronym": "PC2IC2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20487,
+      "name": "Power Converter 2 Control 2 CRC"
+    },
+    {
+      "spn": 20488,
+      "name": "Power Converter 2 Control 2 Counter"
+    },
+    {
+      "spn": 20489,
+      "name": "Power Converter 2 PID Control Applicable Mode"
+    },
+    {
+      "spn": 20490,
+      "name": "Power Converter 2 PID Control Normalized Differential Gain"
+    },
+    {
+      "spn": 20491,
+      "name": "Power Converter 2 PID Control Normalized Integral Gain"
+    },
+    {
+      "spn": 20492,
+      "name": "Power Converter 2 PID Control Normalized Proportional Gain"
+    }
+  ]
+}

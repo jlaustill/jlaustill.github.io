@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 25088,
+  "name": "Engine Cylinder Combustion Configuration Feedback",
+  "acronym": "ECCCF",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9935,
+      "name": "Configured Engine Cylinder Mass Fraction Burned Location 1"
+    },
+    {
+      "spn": 9936,
+      "name": "Configured Engine Cylinder Mass Fraction Burned Location 2"
+    }
+  ]
+}

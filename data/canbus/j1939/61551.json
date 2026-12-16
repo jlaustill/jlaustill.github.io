@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61551,
+  "name": "Power Converter 1 Control 1",
+  "acronym": "PC1IC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20465,
+      "name": "Power Converter 1 Control CRC"
+    },
+    {
+      "spn": 20466,
+      "name": "Power Converter 1 Control Counter"
+    },
+    {
+      "spn": 20467,
+      "name": "Power Converter 1 Control Limits Request Override Mode"
+    },
+    {
+      "spn": 20468,
+      "name": "Power Converter 1 Control Limits Request Override Maximum"
+    },
+    {
+      "spn": 20469,
+      "name": "Power Converter 1 Control Limits Request Override Minimum"
+    },
+    {
+      "spn": 20470,
+      "name": "Power Converter 1 Control Setpoint Mode Request"
+    },
+    {
+      "spn": 20471,
+      "name": "Power Converter 1 Control Setpoint Request"
+    }
+  ]
+}

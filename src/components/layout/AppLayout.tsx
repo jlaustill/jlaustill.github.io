@@ -35,6 +35,9 @@ const AppLayout = ({ children }: ILayoutProps) => {
           <Button color="inherit" component={RouterLink} to="/runway">
             Runway
           </Button>
+          <Button color="inherit" component={RouterLink} to="/canbus">
+            CAN Bus
+          </Button>
         </Toolbar>
       </AppBar>
       <Container component="main" sx={{ flex: 1, py: 3 }}>

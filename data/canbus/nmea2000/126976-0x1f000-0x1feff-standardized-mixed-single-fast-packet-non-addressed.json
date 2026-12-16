@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126976,
+  "id": "0x1f0000x1feffStandardizedMixedSingleFastPacketNonAddressed",
+  "name": "0x1F000-0x1FEFF: Standardized mixed single/fast packet non-addressed",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "mixed",
+  "lengthBytes": 223,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Data",
+      "startBit": 0,
+      "bitLength": 1784,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "fallback": true,
+  "explanation": "Standardized PGNs in the PDU2 (non-addressed) range 0x1F000 to 0x1FEFF (126976 to 130815), which mixes single-frame and fast-packet PGNs. Analysis tools show this PGN when it has not yet been reverse engineered."
+}

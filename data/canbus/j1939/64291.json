@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64291,
+  "name": "Motor/Generator 4 Inverter Limits Request Power",
+  "acronym": "MG4IRP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11945,
+      "name": "Motor/Generator 4 Inverter Limits Request Power CRC"
+    },
+    {
+      "spn": 11946,
+      "name": "Motor/Generator 4 Inverter Limits Request Power Counter"
+    },
+    {
+      "spn": 11947,
+      "name": "Motor/Generator 4 Inverter Limits Request Mechanical Power Maximum"
+    },
+    {
+      "spn": 11948,
+      "name": "Motor/Generator 4 Inverter Limits Request Mechanical Power Minimum"
+    },
+    {
+      "spn": 11949,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side Power Maximum"
+    },
+    {
+      "spn": 11950,
+      "name": "Motor/Generator 4 Inverter Limits Request DC Side Power Minimum"
+    }
+  ]
+}

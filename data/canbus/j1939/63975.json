@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63975,
+  "name": "Engine Protection Speed Derate Information",
+  "acronym": "EPSDI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6805,
+      "name": "Engine Protection Speed Derate"
+    },
+    {
+      "spn": 23386,
+      "name": "Engine Protection Speed Derate SPN"
+    },
+    {
+      "spn": 23387,
+      "name": "Engine Protection Speed Derate FMI"
+    },
+    {
+      "spn": 23388,
+      "name": "Engine Protection Speed Derate Reason Code"
+    },
+    {
+      "spn": 25405,
+      "name": "Engine Protection Next Speed Derate"
+    },
+    {
+      "spn": 25406,
+      "name": "Engine Protection Time to Next Speed Derate"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64558,
+  "name": "Engine Turbocharger Control 3",
+  "acronym": "ETCC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7380,
+      "name": "Engine Turbocharger Compressor Blowoff Actuator 1 Motor Current Disable"
+    },
+    {
+      "spn": 7381,
+      "name": "Engine Turbocharger Wastegate Actuator 1 Motor Current Disable"
+    },
+    {
+      "spn": 7382,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Motor Current Disable"
+    },
+    {
+      "spn": 7383,
+      "name": "Engine Throttle Valve 1 Motor Current Disable"
+    },
+    {
+      "spn": 7708,
+      "name": "Engine Turbocharger Compressor Bypass Actuator 1 Motor Current Disable"
+    },
+    {
+      "spn": 7709,
+      "name": "Engine Turbocharger Compressor Bypass Actuator 2 Motor Current Disable"
+    },
+    {
+      "spn": 7710,
+      "name": "Engine Turbocharger Wastegate Actuator 2 Motor Current Disable"
+    }
+  ]
+}

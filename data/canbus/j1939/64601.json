@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64601,
+  "name": "Engine Load Sharing Information",
+  "acronym": "ELS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 6793,
+      "name": "Engine Unload Status"
+    },
+    {
+      "spn": 6794,
+      "name": "Engine Load Share Status"
+    },
+    {
+      "spn": 6718,
+      "name": "Load Share Active Circuit"
+    }
+  ]
+}

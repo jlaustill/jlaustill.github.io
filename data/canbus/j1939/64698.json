@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64698,
+  "name": "Aftertreatment 2 SCR Electronic Control Module Information",
+  "acronym": "A2ECMI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5967,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Control Module 1 Relay Control"
+    },
+    {
+      "spn": 5968,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Control Module 1 Power Supply 1"
+    },
+    {
+      "spn": 6310,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Control Module 1 Power Supply 2"
+    },
+    {
+      "spn": 8483,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Control Module Circuit Breaker"
+    },
+    {
+      "spn": 7532,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Control Module 2 Relay Control"
+    },
+    {
+      "spn": 7533,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Control Module 2 Power Supply 1"
+    },
+    {
+      "spn": 7534,
+      "name": "Aftertreatment 2 Diesel Exhaust Fluid Control Module 2 Power Supply 2"
+    }
+  ]
+}

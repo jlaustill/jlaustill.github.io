@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 2816,
+  "name": "Advanced Emergency Braking System 2",
+  "acronym": "AEBS2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5681,
+      "name": "Driver activation demand for Advanced Emergency Braking System"
+    },
+    {
+      "spn": 5682,
+      "name": "AEBS2 message Counter"
+    },
+    {
+      "spn": 5683,
+      "name": "AEBS2 message checksum"
+    }
+  ]
+}

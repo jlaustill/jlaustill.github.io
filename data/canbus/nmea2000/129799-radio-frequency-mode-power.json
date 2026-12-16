@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129799,
+  "id": "radioFrequencyModePower",
+  "name": "Radio Frequency/Mode/Power",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "fast",
+  "lengthBytes": 19,
+  "complete": true,
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Rx Frequency",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 10,
+      "offset": 0,
+      "unit": "Hz",
+      "signed": false,
+      "min": 0,
+      "max": 42949672920
+    },
+    {
+      "name": "Tx Frequency",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 10,
+      "offset": 0,
+      "unit": "Hz",
+      "signed": false,
+      "min": 0,
+      "max": 42949672920
+    },
+    {
+      "name": "Radio Channel",
+      "startBit": 64,
+      "bitLength": 48,
+      "kind": "text",
+      "offset": 0,
+      "description": "Radio channel encoding. MF/HF telephone channels start with digit 3, followed by the ITU channel number with leading zeros as needed. MF/HF teletype channels start with digit 4. The second and third digits give the frequency band, and the fourth to sixth digits give the ITU channel number, with leading zeros as needed. VHF channels start with digit 9 followed by 0. The next digit is 1 when the ship station's transmit frequency is used as a simplex channel frequency, 2 when the coast station's transmit frequency is used as a simplex channel frequency, and 0 otherwise. The remaining three digits are the VHF channel number, with leading zeros as needed.",
+      "note": "Source has typos ('send' for second, 'bads' for bands, 'cost' for coast), corrected here by reading."
+    },
+    {
+      "name": "Tx Power",
+      "startBit": 112,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "W",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    },
+    {
+      "name": "Mode",
+      "startBit": 128,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252,
+      "lookup": "TELEPHONE_MODE"
+    },
+    {
+      "name": "Channel Bandwidth",
+      "startBit": 136,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "Hz",
+      "signed": false,
+      "min": 0,
+      "max": 65532
+    }
+  ],
+  "explanation": "Radio channel. The field is not numeric. Observed values include 9000L1-L3 and 9000F1-F3, which indicate private channels allowed in some countries."
+}

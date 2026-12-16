@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64935,
+  "name": "Voltage Regulator Operating Mode",
+  "acronym": "VROM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 3375,
+      "name": "Voltage Regulator Load Compensation Mode"
+    },
+    {
+      "spn": 3376,
+      "name": "Voltage Regulator VAr/Power Factor operating mode"
+    },
+    {
+      "spn": 3377,
+      "name": "Voltage Regulator Underfrequency Compensation enabled"
+    },
+    {
+      "spn": 3378,
+      "name": "Voltage Regulator Soft Start State"
+    },
+    {
+      "spn": 3379,
+      "name": "Voltage Regulator Enabled"
+    }
+  ]
+}

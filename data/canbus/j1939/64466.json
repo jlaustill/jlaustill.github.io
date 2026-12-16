@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64466,
+  "name": "Pump Oil Message",
+  "acronym": "POM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8660,
+      "name": "Well Stimulation Pump Oil Viscosity"
+    },
+    {
+      "spn": 8661,
+      "name": "Well Stimulation Pump Oil Density"
+    },
+    {
+      "spn": 8662,
+      "name": "Well Stimulation Pump Oil Relative Dielectricity"
+    },
+    {
+      "spn": 8663,
+      "name": "Well Stimulation Pump Oil Temperature"
+    }
+  ]
+}

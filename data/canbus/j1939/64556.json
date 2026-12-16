@@ -1,0 +1,94 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64556,
+  "name": "Brake Caliper Lining Clearance",
+  "acronym": "BCLC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7396,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 1 Left"
+    },
+    {
+      "spn": 7397,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 1 Right"
+    },
+    {
+      "spn": 7398,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 2 Left"
+    },
+    {
+      "spn": 7399,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 2 Right"
+    },
+    {
+      "spn": 7400,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 3 Left"
+    },
+    {
+      "spn": 7401,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 3 Right"
+    },
+    {
+      "spn": 7402,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 4 Left"
+    },
+    {
+      "spn": 7403,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 4 Right"
+    },
+    {
+      "spn": 7404,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 5 Left"
+    },
+    {
+      "spn": 7405,
+      "name": "Tractor Brake Caliper Lining Clearance Axle 5 Right"
+    },
+    {
+      "spn": 7406,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 1 Left"
+    },
+    {
+      "spn": 7407,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 1 Right"
+    },
+    {
+      "spn": 7408,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 2 Left"
+    },
+    {
+      "spn": 7409,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 2 Right"
+    },
+    {
+      "spn": 7410,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 3 Left"
+    },
+    {
+      "spn": 7411,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 3 Right"
+    },
+    {
+      "spn": 7412,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 4 Left"
+    },
+    {
+      "spn": 7413,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 4 Right"
+    },
+    {
+      "spn": 7414,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 5 Left"
+    },
+    {
+      "spn": 7415,
+      "name": "Trailer Brake Caliper Lining Clearance Axle 5 Right"
+    }
+  ]
+}

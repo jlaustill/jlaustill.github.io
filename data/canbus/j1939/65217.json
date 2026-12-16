@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65217,
+  "name": "High Resolution Vehicle Distance",
+  "acronym": "VDHR",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 917,
+      "name": "High Resolution Total Vehicle Distance",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "m",
+      "min": 0,
+      "max": 21055406,
+      "description": "Accumulated distance the vehicle has traveled during its operation. See SPN 245 for an alternate resolution."
+    },
+    {
+      "spn": 918,
+      "name": "High Resolution Trip Distance",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 5,
+      "offset": 0,
+      "unit": "m",
+      "min": 0,
+      "max": 21055406,
+      "description": "Distance traveled during all or part of a journey. See SPN 244 for an alternate resolution."
+    }
+  ]
+}

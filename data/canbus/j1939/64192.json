@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64192,
+  "name": "Motor/Generator 4 Lifetime Data",
+  "acronym": "MG4LD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13093,
+      "name": "Motor/Generator 4 Total Energy Consumed"
+    },
+    {
+      "spn": 13094,
+      "name": "Motor/Generator 4 Total Energy Generated"
+    },
+    {
+      "spn": 13095,
+      "name": "Motor/Generator 4 Total Charge Consumed"
+    },
+    {
+      "spn": 13096,
+      "name": "Motor/Generator 4 Total Charge Generated"
+    }
+  ]
+}

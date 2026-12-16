@@ -1,0 +1,85 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64838,
+  "name": "Aftertreatment 1 Three Way Catalytic Converter",
+  "acronym": "AT1TWCC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4289,
+      "name": "Aftertreatment 1 Three Way Catalytic Converter Intake Gas Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the exhaust gas entering the Three Way Catalytic Converter in exhaust bank 1."
+    },
+    {
+      "spn": 4290,
+      "name": "Aftertreatment 1 Three Way Catalytic Converter Outlet Gas Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the exhaust gas leaving the Three Way Catalytic Converter in exhaust bank 1."
+    },
+    {
+      "spn": 4291,
+      "name": "Aftertreatment 1 Three Way Catalytic Converter Differential Pressure",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Exhaust differential pressure between the intake and exhaust of the Three Way Catalytic Converter in exhaust bank 1."
+    },
+    {
+      "spn": 4292,
+      "name": "Aftertreatment 1 Three Way Catalytic Converter Intake Gas Temperature Preliminary FMI",
+      "startBit": 48,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's sensor control software detects for the intake gas temperature sensor of the Three Way Catalytic Converter, exhaust bank 1. FMI 31 is sent when no failure exists; with several failures, the most severe one is reported."
+    },
+    {
+      "spn": 4293,
+      "name": "Aftertreatment 1 Three Way Catalytic Converter Outlet Gas Temperature Preliminary FMI",
+      "startBit": 53,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's sensor control software detects for the outlet gas temperature sensor of the Three Way Catalytic Converter, exhaust bank 1. FMI 31 is sent when no failure exists; with several failures, the most severe one is reported."
+    },
+    {
+      "spn": 4294,
+      "name": "Aftertreatment 1 Three Way Catalytic Converter Differential Pressure Preliminary FMI",
+      "startBit": 58,
+      "bitLength": 5,
+      "kind": "binary",
+      "min": 0,
+      "max": 31,
+      "description": "J1939-73 FMI that the manufacturer's sensor control software detects for the differential pressure sensor of the Three Way Catalytic Converter, exhaust bank 1. FMI 31 is sent when no failure exists; with several failures, the most severe one is reported."
+    }
+  ]
+}

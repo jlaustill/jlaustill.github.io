@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63978,
+  "name": "SAE J2012 3-Byte DTC Display",
+  "acronym": "J2012_3B",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23363,
+      "name": "Number of J2012 3-Byte DTCs"
+    },
+    {
+      "spn": 23367,
+      "name": "J2012 3-byte DTC Occurrence Count"
+    },
+    {
+      "spn": 23368,
+      "name": "J2012 3-byte DTC Status"
+    },
+    {
+      "spn": 23364,
+      "name": "J2012 3-byte DTC Base Code"
+    },
+    {
+      "spn": 23365,
+      "name": "J2012 3-byte DTC Delimiter"
+    },
+    {
+      "spn": 23366,
+      "name": "J2012 3-byte DTC Failure Type"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64157,
+  "name": "High Voltage Energy Storage Pack 23 Configuration",
+  "acronym": "HVESP23CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 17105,
+      "name": "HVESP23 Nominal Voltage"
+    },
+    {
+      "spn": 17106,
+      "name": "HVESP23 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 17107,
+      "name": "HVESP23 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 17108,
+      "name": "HVESP23 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 17109,
+      "name": "HVESP23 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 17110,
+      "name": "HVESP23 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 17111,
+      "name": "HVESP23 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 17112,
+      "name": "HVESP23 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 17113,
+      "name": "HVESP23 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 17114,
+      "name": "HVESP23 Nominal Rated Capacity"
+    }
+  ]
+}

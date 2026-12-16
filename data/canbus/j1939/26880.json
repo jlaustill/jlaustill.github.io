@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 26880,
+  "name": "Marine Control Information Configuration 1",
+  "acronym": "MCIC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9661,
+      "name": "Operator Station Location Setting"
+    },
+    {
+      "spn": 9662,
+      "name": "Trolling Mode Setting Command"
+    },
+    {
+      "spn": 9663,
+      "name": "Engine Throttle Synchronization Mode Command"
+    },
+    {
+      "spn": 9664,
+      "name": "Engine Trolling Mode Set Speed"
+    }
+  ]
+}

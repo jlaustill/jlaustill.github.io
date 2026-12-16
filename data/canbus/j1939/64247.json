@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64247,
+  "name": "Aftertreatment 1 Historical Information 3",
+  "acronym": "AT1HI3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12759,
+      "name": "Aftertreatment 1 DPF Regeneration Complete Starting Engine Vehicle Distance 1"
+    },
+    {
+      "spn": 12760,
+      "name": "Aftertreatment 1 DPF Regeneration Complete Ending Engine Vehicle Distance 1"
+    },
+    {
+      "spn": 12761,
+      "name": "Aftertreatment 1 DPF Regeneration Complete Starting Engine Vehicle Distance 2"
+    },
+    {
+      "spn": 12762,
+      "name": "Aftertreatment 1 DPF Regeneration Complete Ending Engine Vehicle Distance 2"
+    },
+    {
+      "spn": 12763,
+      "name": "Aftertreatment 1 DPF Regeneration Complete Starting Engine Vehicle Distance 3"
+    },
+    {
+      "spn": 12764,
+      "name": "Aftertreatment 1 DPF Regeneration Complete Ending Engine Vehicle Distance 3"
+    },
+    {
+      "spn": 12765,
+      "name": "Aftertreatment 1 Total Engine Runtime With No DEF Delivery"
+    },
+    {
+      "spn": 12766,
+      "name": "Aftertreatment 1 Total Time SCR Inlet Temperature Below 200 Celsius"
+    }
+  ]
+}

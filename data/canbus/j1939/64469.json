@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64469,
+  "name": "Aftercooler and Oil Cooler Fluids 2",
+  "acronym": "ACOCF2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8635,
+      "name": "Alternator Bearing Header Intake Pressure"
+    },
+    {
+      "spn": 8636,
+      "name": "Alternator Oil Cooler Discharge Pump Pressure"
+    },
+    {
+      "spn": 8637,
+      "name": "Engine Oil Cooler Discharge Pump Pressure"
+    },
+    {
+      "spn": 8638,
+      "name": "Engine Oil Cooler Intake Temperature"
+    }
+  ]
+}

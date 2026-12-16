@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64441,
+  "name": "DC/DC Converter 4 Configuration 1",
+  "acronym": "DCDC4CFG1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9034,
+      "name": "DC/DC 4 High Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 9035,
+      "name": "DC/DC 4 High Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9036,
+      "name": "DC/DC 4 High Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9037,
+      "name": "DC/DC 4 Low Side Voltage Minimum Limit Setting"
+    },
+    {
+      "spn": 9038,
+      "name": "DC/DC 4 Low Side Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9039,
+      "name": "DC/DC 4 Low Side Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9040,
+      "name": "DC/DC 4 SLI Battery Terminal Voltage Maximum Limit Setting"
+    },
+    {
+      "spn": 9041,
+      "name": "DC/DC 4 SLI Battery Terminal Charge Current Maximum Limit Setting"
+    },
+    {
+      "spn": 9042,
+      "name": "DC/DC 4 SLI Battery Temperature Maximum Limit Setting"
+    },
+    {
+      "spn": 9522,
+      "name": "DC/DC 4 Low Side Voltage Buck Default Setting"
+    },
+    {
+      "spn": 23792,
+      "name": "DC/DC 4 Low Side Current Minimum Limit Setting"
+    },
+    {
+      "spn": 23793,
+      "name": "DC/DC 4 High Side Current Minimum Limit Setting"
+    }
+  ]
+}

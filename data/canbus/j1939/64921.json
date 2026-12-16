@@ -1,0 +1,133 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64921,
+  "name": "Aftertreatment 2 Historical information",
+  "acronym": "AT2HI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": "variable",
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3526,
+      "name": "Aftertreatment 2 Total Fuel Used",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.5,
+      "offset": 0,
+      "unit": "L",
+      "min": 0,
+      "max": 2105540607.5,
+      "description": "Total fuel used by aftertreatment device 2 over the lifetime of the device."
+    },
+    {
+      "spn": 3527,
+      "name": "Aftertreatment 2 Total Regeneration Time",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Total time that aftertreatment device 2 has spent regenerating over the lifetime of the device."
+    },
+    {
+      "spn": 3528,
+      "name": "Aftertreatment 2 Total Disabled Time",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Total time that regeneration of aftertreatment 2 has been manually disabled."
+    },
+    {
+      "spn": 3529,
+      "name": "Aftertreatment 2 Total Number of Active Regenerations",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Lifetime count of active regenerations performed by aftertreatment device 2."
+    },
+    {
+      "spn": 3729,
+      "name": "Aftertreatment 2 Total Passive Regeneration Time",
+      "startBit": 128,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Total time that aftertreatment device 2 has spent in passive regeneration over the lifetime of the device."
+    },
+    {
+      "spn": 3730,
+      "name": "Aftertreatment 2 Total Number of Passive Regenerations",
+      "startBit": 160,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Lifetime count of passive regenerations performed by aftertreatment device 2."
+    },
+    {
+      "spn": 3731,
+      "name": "Aftertreatment 2 Total Number of Active Regeneration Inhibit Requests",
+      "startBit": 192,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Total number of operator requests to inhibit active regeneration on aftertreatment device 2 over the lifetime of the device."
+    },
+    {
+      "spn": 3732,
+      "name": "Aftertreatment 2 Total Number of Active Regeneration Manual Requests",
+      "startBit": 224,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "count",
+      "min": 0,
+      "max": 4294967295,
+      "description": "Total number of operator manual requests for active regeneration on aftertreatment device 2 over the lifetime of the device."
+    },
+    {
+      "spn": 5455,
+      "name": "Aftertreatment 2 Average Time Between Active Regenerations",
+      "startBit": 256,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "s",
+      "min": 0,
+      "max": 4211081215,
+      "description": "Average time between active regenerations of aftertreatment device 2 since the last reset, not counting regenerations forced by manual request."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61777,
+  "name": "Engine Cylinder 13 Combustion Pressures",
+  "acronym": "ECCP13",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9901,
+      "name": "Engine Cylinder 13 Timing 1 Pressure"
+    },
+    {
+      "spn": 9902,
+      "name": "Engine Cylinder 13 Timing 2 Pressure"
+    },
+    {
+      "spn": 9903,
+      "name": "Engine Cylinder 13 Timing 3 Pressure"
+    },
+    {
+      "spn": 9904,
+      "name": "Engine Cylinder 13 Timing 4 Pressure"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64503,
+  "name": "Electrified Accessory Propulsion Motor Coolant Fan 3 Status 1",
+  "acronym": "EAPMCF3S1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8067,
+      "name": "Propulsion Motor Coolant Fan 3 Motor Speed Status"
+    },
+    {
+      "spn": 8068,
+      "name": "Propulsion Motor Coolant Fan 3 Controller Status Reason Code"
+    },
+    {
+      "spn": 8069,
+      "name": "Propulsion Motor Coolant Fan 3 Controller Command Status"
+    },
+    {
+      "spn": 8070,
+      "name": "Propulsion Motor Coolant Fan 3 Motor Speed"
+    },
+    {
+      "spn": 8071,
+      "name": "Propulsion Motor Coolant Fan 3 Control Temperature"
+    },
+    {
+      "spn": 8072,
+      "name": "Propulsion Motor Coolant Fan 3 Power"
+    },
+    {
+      "spn": 8073,
+      "name": "Propulsion Motor Coolant Fan 3 Service Indicator"
+    },
+    {
+      "spn": 8074,
+      "name": "Propulsion Motor Coolant Fan 3 Operating Status"
+    }
+  ]
+}

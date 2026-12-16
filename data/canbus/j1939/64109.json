@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64109,
+  "name": "Power Converter 1 Limits Request DC Energy Source 1",
+  "acronym": "PC1ILRDC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20525,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 CRC"
+    },
+    {
+      "spn": 20526,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 Counter"
+    },
+    {
+      "spn": 20527,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 Voltage Maximum"
+    },
+    {
+      "spn": 20528,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 Voltage Minimum"
+    },
+    {
+      "spn": 20529,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 Current Maximum"
+    },
+    {
+      "spn": 20530,
+      "name": "Power Converter 1 Limits Request DC Energy Source 1 Current Minimum"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64532,
+  "name": "Vehicle Electrical Power 3 (obsolete, use PGN 65106)",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

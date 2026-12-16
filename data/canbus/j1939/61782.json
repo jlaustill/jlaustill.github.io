@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61782,
+  "name": "Engine Cylinder 18 Combustion Pressures",
+  "acronym": "ECCP18",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9921,
+      "name": "Engine Cylinder 18 Timing 1 Pressure"
+    },
+    {
+      "spn": 9922,
+      "name": "Engine Cylinder 18 Timing 2 Pressure"
+    },
+    {
+      "spn": 9923,
+      "name": "Engine Cylinder 18 Timing 3 Pressure"
+    },
+    {
+      "spn": 9924,
+      "name": "Engine Cylinder 18 Timing 4 Pressure"
+    }
+  ]
+}

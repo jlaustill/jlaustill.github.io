@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64153,
+  "name": "High Voltage Energy Storage Pack 21 Configuration",
+  "acronym": "HVESP21CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16821,
+      "name": "HVESP21 Nominal Voltage"
+    },
+    {
+      "spn": 16822,
+      "name": "HVESP21 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 16823,
+      "name": "HVESP21 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 16824,
+      "name": "HVESP21 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 16825,
+      "name": "HVESP21 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 16826,
+      "name": "HVESP21 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 16827,
+      "name": "HVESP21 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 16828,
+      "name": "HVESP21 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 16829,
+      "name": "HVESP21 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 16830,
+      "name": "HVESP21 Nominal Rated Capacity"
+    }
+  ]
+}

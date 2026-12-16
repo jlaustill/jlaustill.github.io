@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64252,
+  "name": "GHG Tracking Lifetime Array Data",
+  "acronym": "GHGTL",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12730,
+      "name": "GHG Tracking Lifetime Engine Run Time"
+    },
+    {
+      "spn": 12731,
+      "name": "GHG Tracking Lifetime Vehicle Distance"
+    },
+    {
+      "spn": 12732,
+      "name": "GHG Tracking Lifetime Vehicle Fuel Consumption"
+    },
+    {
+      "spn": 12733,
+      "name": "GHG Tracking Lifetime Engine Fuel Consumption"
+    },
+    {
+      "spn": 12734,
+      "name": "GHG Tracking Lifetime Engine Output Energy"
+    },
+    {
+      "spn": 12735,
+      "name": "GHG Tracking Lifetime Positive Kinetic Energy Numerator"
+    },
+    {
+      "spn": 12736,
+      "name": "GHG Tracking Lifetime Urban Speed Run Time"
+    },
+    {
+      "spn": 12737,
+      "name": "GHG Tracking Lifetime Idle Run Time"
+    },
+    {
+      "spn": 12738,
+      "name": "GHG Tracking Lifetime Engine Idle Fuel Consumption"
+    },
+    {
+      "spn": 12739,
+      "name": "GHG Tracking Lifetime Engine Power Take Off Run Time"
+    },
+    {
+      "spn": 12740,
+      "name": "GHG Tracking Lifetime Engine Power Take Off Fuel Consumption"
+    },
+    {
+      "spn": 12741,
+      "name": "GHG Tracking Lifetime Automatic Engine Shutdown Technology Activation Count"
+    },
+    {
+      "spn": 12742,
+      "name": "GHG Tracking Lifetime Stop-Start Technology Run Time"
+    }
+  ]
+}

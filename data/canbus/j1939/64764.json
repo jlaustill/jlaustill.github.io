@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64764,
+  "name": "Engine Manifold Actuator Control",
+  "acronym": "EMAC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5276,
+      "name": "Engine Exhaust Manifold Bank 1 Flow Balance Valve Actuator Control",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Commanded opening of the engine exhaust manifold bank 1 balance valve, as a percentage of its maximum. A reading of 0% is a closed valve; 100% is the maximum opening, meaning full gas flow."
+    },
+    {
+      "spn": 5278,
+      "name": "Engine Exhaust Manifold Bank 2 Flow Balance Valve Actuator Control",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0025,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 160.6375,
+      "description": "Commanded opening of the engine exhaust manifold bank 2 balance valve, as a percentage of its maximum. A reading of 0% is a closed valve; 100% is the maximum opening, meaning full gas flow."
+    }
+  ]
+}

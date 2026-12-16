@@ -1,0 +1,50 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64331,
+  "name": "Automated Driving System Status 1",
+  "acronym": "ADSS1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11756,
+      "name": "Source Address of Controlling Device for TSC1 Control Purpose P7"
+    },
+    {
+      "spn": 11757,
+      "name": "TSC1 Control Purpose P7 Readiness Status"
+    },
+    {
+      "spn": 15249,
+      "name": "ADS Vehicle Speed Control Command Readiness Status"
+    },
+    {
+      "spn": 21168,
+      "name": "ADS Vehicle Speed Control Operation Status"
+    },
+    {
+      "spn": 15250,
+      "name": "Source Address of Controlling Device for ADS Vehicle \nSpeed Control Command"
+    },
+    {
+      "spn": 15251,
+      "name": "ADS Vehicle Speed Control Command Feedback"
+    },
+    {
+      "spn": 23056,
+      "name": "ADSS1 Embedded Integrity Support"
+    },
+    {
+      "spn": 23057,
+      "name": "ADSS1 Counter"
+    },
+    {
+      "spn": 23058,
+      "name": "ADSS1 CRC"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63948,
+  "name": "Auxiliary Input/Output Status 8",
+  "acronym": "AUXIO8",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23683,
+      "name": "Auxiliary I/O Channel #26"
+    },
+    {
+      "spn": 23684,
+      "name": "Auxiliary I/O Channel #25"
+    },
+    {
+      "spn": 23685,
+      "name": "Auxiliary I/O Channel #24"
+    },
+    {
+      "spn": 23686,
+      "name": "Auxiliary I/O Channel #23"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64731,
+  "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot 3",
+  "acronym": "AT1DPF1S3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5632,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Analysis Request Frequency 1",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "MHz",
+      "min": 0,
+      "max": 6425.5,
+      "description": "First requested analysis frequency for the diesel particulate filter 1 soot sensor."
+    },
+    {
+      "spn": 5633,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Analysis Request Frequency 2",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "MHz",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Second requested analysis frequency for the diesel particulate filter 1 soot sensor."
+    },
+    {
+      "spn": 5634,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Analysis Request Frequency 3",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "MHz",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Third requested analysis frequency for the diesel particulate filter 1 soot sensor."
+    },
+    {
+      "spn": 5635,
+      "name": "Aftertreatment 1 Diesel Particulate Filter 1 Soot Sensor Analysis Request Frequency 4",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "MHz",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Fourth requested analysis frequency for the diesel particulate filter 1 soot sensor."
+    }
+  ]
+}

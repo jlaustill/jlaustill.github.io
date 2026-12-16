@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 32512,
+  "name": "Tire Sensor Identification Command",
+  "acronym": "TSIC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7583,
+      "name": "Number of Tire Sensors"
+    },
+    {
+      "spn": 7584,
+      "name": "Tire Number"
+    },
+    {
+      "spn": 7585,
+      "name": "Tire Location"
+    },
+    {
+      "spn": 7586,
+      "name": "Tire Sensor Identification Number"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64953,
+  "name": "Tire Pressure Reference Information",
+  "acronym": "TPRI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3190,
+      "name": "Tire Location",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 255,
+      "description": "Identifies the tire to which the parametric data in this PGN belongs. The low 4 bits give a position number counted left to right, facing the vehicle's normal direction of travel (forward). The high 4 bits give a position number counted front to back along the vehicle. A value of 0xFF means not available. Output devices are advised to increase each position number by 1 (giving 1 to 15 instead of 0 to 14) when presenting it to drivers and service technicians. Examples: for tire pressure, location 0x00 is the left front tire. Location 0x23 is the right outside rear tire on a tractor with 3 axles and dual axle per side (3rd axle, 4th tire).",
+      "verify": "a value table is expected but was not found"
+    },
+    {
+      "spn": 3191,
+      "name": "Reference Tire Pressure",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 8,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 2000,
+      "description": "Reference tire pressure used as the basis for tire pressure monitoring."
+    }
+  ]
+}

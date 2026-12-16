@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 7168,
+  "name": "Transmission Control 3 (Obsolete, see PGN 16896)",
+  "acronym": "TC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7037,
+      "name": "Transmission Override Control Mode (obsolete, use SPN 23369)"
+    },
+    {
+      "spn": 7038,
+      "name": "Transmission Override Control Mode Priority (obsolete, use SPN 23370)"
+    },
+    {
+      "spn": 7041,
+      "name": "Message Counter (obsolete, use SPN 23375)"
+    },
+    {
+      "spn": 7039,
+      "name": "Transmission Requested Output Shaft Speed (obsolete, use SPN 23371)"
+    },
+    {
+      "spn": 7040,
+      "name": "Transmission Requested Torque / Torque Limit (obsolete, use SPN 23372)"
+    },
+    {
+      "spn": 21251,
+      "name": "Transmission Auto-Neutral (Auto-Return) Enable Switch (obsolete, use SPN 23373)"
+    },
+    {
+      "spn": 21252,
+      "name": "Transmission Auto-Neutral (Auto-Return) Request (obsolete, use SPN 23374)"
+    },
+    {
+      "spn": 7042,
+      "name": "Message Checksum (obsolete, use SPN 23376)"
+    }
+  ]
+}

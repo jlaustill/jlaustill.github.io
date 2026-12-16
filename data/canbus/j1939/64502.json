@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64502,
+  "name": "Vehicle Position 2",
+  "acronym": "VP2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 8128,
+      "name": "Total Number of Satellites in View"
+    },
+    {
+      "spn": 8129,
+      "name": "Horizontal Dilution of Precision"
+    },
+    {
+      "spn": 8130,
+      "name": "Vertical Dilution of Precision"
+    },
+    {
+      "spn": 8131,
+      "name": "Position Dilution of Precision"
+    },
+    {
+      "spn": 8132,
+      "name": "Time Dilution of Precision"
+    }
+  ]
+}

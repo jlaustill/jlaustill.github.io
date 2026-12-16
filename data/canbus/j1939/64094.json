@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64094,
+  "name": "EV Charge Profile",
+  "acronym": "EVCHGPROF",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21072,
+      "name": "EV Selected Schedule ID"
+    },
+    {
+      "spn": 21073,
+      "name": "EV Profile Entry Max Power"
+    },
+    {
+      "spn": 21074,
+      "name": "EV Profile Entry Start"
+    }
+  ]
+}

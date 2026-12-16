@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 126720,
+  "id": "0x1ef00ManufacturerProprietaryFastPacketAddressed",
+  "name": "0x1EF00: Manufacturer Proprietary fast-packet addressed",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "transport": "fast",
+  "lengthBytes": 223,
+  "complete": false,
+  "missing": [
+    "Fields",
+    "FieldLengths",
+    "Resolution",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Manufacturer Code",
+      "startBit": 0,
+      "bitLength": 11,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2044,
+      "lookup": "MANUFACTURER_CODE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 11,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "Industry Code",
+      "startBit": 13,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 6,
+      "lookup": "INDUSTRY_CODE"
+    },
+    {
+      "name": "Data",
+      "startBit": 16,
+      "bitLength": 1768,
+      "kind": "binary",
+      "scale": 1,
+      "offset": 0
+    }
+  ],
+  "fallback": true,
+  "explanation": "Manufacturer-proprietary PGN 0x1EF00 (126720), an addressed (PDU1) fast-packet PGN. Analysis tools show this PGN when it has not yet been reverse engineered."
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "SEATALK_PILOT_MODE",
+  "kind": "states",
+  "values": {
+    "64": "Standby",
+    "66": "Auto",
+    "70": "Wind",
+    "74": "Track"
+  }
+}

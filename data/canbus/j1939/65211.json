@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65211,
+  "name": "Trip Fan Information",
+  "acronym": "TFI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 16,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 994,
+      "name": "Trip Fan On Time",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time the fan has been on since the last trip reset, whether triggered automatically or manually. The engine system, a manual switch, or the A/C system can request the fan. The time is credited to whichever system requested the fan first, and the three category values add up to the trip fan on time. If a component outside these categories requests the fan, the time goes to the Engine System category by default."
+    },
+    {
+      "spn": 995,
+      "name": "Trip Fan On Time Due to the Engine System",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time the fan has been on because of engine triggers (excluding operator manual switch and A/C system) since the last trip reset. Time counts here only when the engine system requested the fan first or was the only system requesting it."
+    },
+    {
+      "spn": 996,
+      "name": "Trip Fan On Time Due to a Manual Switch",
+      "startBit": 64,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time the fan has been on because the operator activated it manually (excluding automatic triggers) since the last trip reset. Time counts here only when the manual switch requested the fan first or was the only requester."
+    },
+    {
+      "spn": 997,
+      "name": "Trip Fan On Time Due to the A/C System",
+      "startBit": 96,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.05,
+      "offset": 0,
+      "unit": "hr",
+      "min": 0,
+      "max": 210554060.75,
+      "description": "Total time the fan has been on because of the A/C system since the last trip reset. Time counts here only when the A/C system requested the fan first or was the only requester."
+    }
+  ]
+}

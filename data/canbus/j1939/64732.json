@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64732,
+  "name": "Cruise Control / Vehicle Speed 3",
+  "acronym": "CCVS3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "Every 1 s and on change, at most every 100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5606,
+      "name": "Adaptive Cruise Control Readiness Status",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether an application is ready to act on commands sent by the controller of an adaptive cruise control system. Off means the cruise control system is not set up to take commands from such a controller, and on means it is set up to take them. Error means a fault stops the system from reacting to those commands although it is configured. Code 3 also covers not supported."
+    },
+    {
+      "spn": 5607,
+      "name": "Cruise Control System Command State",
+      "startBit": 2,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "No command",
+        "1": "Disabled by disable command",
+        "2": "Disabled by pause command",
+        "3": "Reactivated by resume command",
+        "4": "Resume without set speed",
+        "5-6": "Reserved",
+        "7": "Not supported"
+      },
+      "description": "Current state of the cruise control system, set by the Cruise Control System Commands. These are SPN 5603 (Cruise Control Disable Command), SPN 5604 (Cruise Control Resume Command) and SPN 5605 (Cruise Control Pause Command). Code 3 is reported for as long as Cruise Control States (SPN 527) equals Resume (binary 100), and the value changes to the appropriate one once that state ends. Code 4 means the cruise control device received a resume command but no previous set speed exists."
+    },
+    {
+      "spn": 5608,
+      "name": "Source Address of Device Disabling Cruise Control",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "source address",
+      "min": 0,
+      "max": 255,
+      "description": "Source address of the SAE J1939 device that is currently sending Cruise Control Disable Command (SPN 5603). If several devices send the command with value 01, this parameter holds the source address of the device that began sending 01 first. If that device stops sending 01, the parameter changes to the source address of a device that still sends 01. The device that can receive and process Cruise Control Disable Command (SPN 5603) supports this parameter. The value 254 (0xFE) means the parameter is supported but no device is currently inhibiting cruise control with that command."
+    },
+    {
+      "spn": 5609,
+      "name": "Source Address of Device Pausing Cruise Control",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "source address",
+      "min": 0,
+      "max": 255,
+      "description": "Source address of the SAE J1939 device that is currently sending Cruise Control Pause Command (SPN 5605). If several devices send the command with value 01, this parameter holds the source address of the device that began sending 01 first. If that device stops sending 01, the parameter changes to the source address of a device that still sends 01. The device that can receive and process Cruise Control Pause Command (SPN 5605) supports this parameter. The value 254 (0xFE) means the parameter is supported but no device is currently inhibiting cruise control with that command.",
+      "note": "The source text says the fallback address is that of a device still sending the Cruise Control Disable Command, which conflicts with this being the Pause Command source address. The description uses the consistent Pause Command reading."
+    }
+  ]
+}

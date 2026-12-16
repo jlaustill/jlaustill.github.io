@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65016,
+  "id": "utilityTotalAcPower",
+  "name": "Utility Total AC Power",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Real Power",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -2000000000,
+      "unit": "W",
+      "signed": true,
+      "min": -2000000000,
+      "max": 2294967292
+    },
+    {
+      "name": "Apparent Power",
+      "startBit": 32,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -2000000000,
+      "unit": "VA",
+      "signed": true,
+      "min": -2000000000,
+      "max": 2294967292
+    }
+  ]
+}

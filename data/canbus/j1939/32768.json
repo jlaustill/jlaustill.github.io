@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 32768,
+  "name": "Hybrid or EV System Control 1",
+  "acronym": "HSC1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7557,
+      "name": "Hybrid or EV System Protection Override Request"
+    },
+    {
+      "spn": 7558,
+      "name": "Hybrid or EV System Propulsion Disable Request"
+    },
+    {
+      "spn": 7559,
+      "name": "Hybrid or EV System Regenerative Braking Disable Request"
+    },
+    {
+      "spn": 7560,
+      "name": "Hybrid or EV System Shutdown Command"
+    },
+    {
+      "spn": 7888,
+      "name": "Operator Vehicle Mode Request"
+    },
+    {
+      "spn": 7889,
+      "name": "Hybrid Propulsion Mode Request"
+    },
+    {
+      "spn": 7890,
+      "name": "External Energy Source Connection Demand"
+    },
+    {
+      "spn": 10148,
+      "name": "HVES Charge Consent"
+    },
+    {
+      "spn": 13154,
+      "name": "Connected Energy Source Type"
+    },
+    {
+      "spn": 7891,
+      "name": "Stored Energy Source Charge/Discharge Rate Request"
+    },
+    {
+      "spn": 7892,
+      "name": "Stored Energy Source Set Point Request"
+    },
+    {
+      "spn": 9706,
+      "name": "Hybrid Propulsion Mode Requested Maximum Speed"
+    },
+    {
+      "spn": 9707,
+      "name": "Hybrid Propulsion Mode Requested Distance"
+    }
+  ]
+}

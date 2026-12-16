@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64155,
+  "name": "High Voltage Energy Storage Pack 22 Configuration",
+  "acronym": "HVESP22CFG",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16963,
+      "name": "HVESP22 Nominal Voltage"
+    },
+    {
+      "spn": 16964,
+      "name": "HVESP22 Recommended Minimum Operating Voltage"
+    },
+    {
+      "spn": 16965,
+      "name": "HVESP22 Recommended Maximum Operating Voltage"
+    },
+    {
+      "spn": 16966,
+      "name": "HVESP22 Recommended Minimum State Of Charge"
+    },
+    {
+      "spn": 16967,
+      "name": "HVESP22 Recommended Maximum State Of Charge"
+    },
+    {
+      "spn": 16968,
+      "name": "HVESP22 Recommended Maximum Operating Temperature"
+    },
+    {
+      "spn": 16969,
+      "name": "HVESP22 Recommended Minimum Operating Temperature"
+    },
+    {
+      "spn": 16970,
+      "name": "HVESP22 Cell Maximum Voltage Limit"
+    },
+    {
+      "spn": 16971,
+      "name": "HVESP22 Cell Minimum Voltage Limit"
+    },
+    {
+      "spn": 16972,
+      "name": "HVESP22 Nominal Rated Capacity"
+    }
+  ]
+}

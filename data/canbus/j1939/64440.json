@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64440,
+  "name": "DC/DC Converter 4 Lifetime Data",
+  "acronym": "DCDC4LD",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9030,
+      "name": "DC/DC 4 Total High Side Energy"
+    },
+    {
+      "spn": 9031,
+      "name": "DC/DC 4 Total Low Side Energy"
+    },
+    {
+      "spn": 9032,
+      "name": "DC/DC 4 Total High Side Charge"
+    },
+    {
+      "spn": 9033,
+      "name": "DC/DC 4 Total Low Side Charge"
+    }
+  ]
+}

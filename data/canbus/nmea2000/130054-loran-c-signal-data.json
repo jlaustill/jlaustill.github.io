@@ -1,0 +1,75 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 130054,
+  "id": "loranCSignalData",
+  "name": "Loran-C Signal Data",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "fast",
+  "lengthBytes": 15,
+  "complete": false,
+  "missing": [
+    "SampleData",
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Group Repetition Interval (GRI)",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "Station identifier",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "text",
+      "offset": 0
+    },
+    {
+      "name": "Station SNR",
+      "startBit": 40,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.01,
+      "offset": 0,
+      "unit": "dB",
+      "signed": true,
+      "min": -327.67,
+      "max": 327.64
+    },
+    {
+      "name": "Station ECD",
+      "startBit": 56,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    },
+    {
+      "name": "Station ASF",
+      "startBit": 88,
+      "bitLength": 32,
+      "kind": "duration",
+      "scale": 1e-09,
+      "offset": 0,
+      "unit": "s",
+      "signed": true,
+      "min": -2.147483647,
+      "max": 2.147483644
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61580,
+  "name": "Motor/Generator 4 Inverter Control Status 3",
+  "acronym": "MG4IS3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23456,
+      "name": "Motor/Generator 4 Inverter Control Status 3 CRC"
+    },
+    {
+      "spn": 23457,
+      "name": "Motor/Generator 4 Inverter Control Status 3 Counter"
+    },
+    {
+      "spn": 23458,
+      "name": "Motor/Generator 4 Motor Angle"
+    }
+  ]
+}

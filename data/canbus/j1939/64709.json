@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64709,
+  "name": "Aftertreatment 1 SCR Exhaust Gas Temperature 2",
+  "acronym": "A1SCREGT2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5862,
+      "name": "Aftertreatment 1 SCR Intermediate Temperature"
+    },
+    {
+      "spn": 5863,
+      "name": "Aftertreatment 1 SCR Intermediate Temperature Preliminary FMI"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61561,
+  "name": "Power Converter 1 Low Voltage",
+  "acronym": "PC1ILV",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20566,
+      "name": "Power Converter 1 Switched Ignition Voltage"
+    },
+    {
+      "spn": 20567,
+      "name": "Power Converter 1 Unswitched SLI Voltage"
+    }
+  ]
+}

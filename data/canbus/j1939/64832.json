@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64832,
+  "name": "Aftertreatment 1 SCR Dosing System Requests 2",
+  "acronym": "A1SCRDSR2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "500 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 4352,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser Fault Suppression Request",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Error suppression off",
+        "1": "Error suppression on",
+        "2": "Reserved",
+        "3": "Not available"
+      },
+      "description": "Warning from an external device of conditions that call for suppressing potential doser faults caused by environmental conditions."
+    },
+    {
+      "spn": 4353,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Doser Heating Mode Request",
+      "startBit": 4,
+      "bitLength": 3,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 7,
+      "states": {
+        "0": "Heater off",
+        "1": "Heater economy mode",
+        "2": "Heater automatic mode",
+        "3": "Heater on",
+        "4-6": "Reserved",
+        "7": "Not available"
+      },
+      "description": "Requested heating mode for the diesel exhaust fluid doser of aftertreatment 1."
+    },
+    {
+      "spn": 4354,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Line Heater 1 Request",
+      "startBit": 8,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "request for heater to be inactive",
+        "1": "request for heater to be active",
+        "2": "reserved for future assignment by SAE",
+        "3": "Not available"
+      },
+      "description": "Request for diesel exhaust fluid line heater 1 for aftertreatment system 1 (exhaust bank 1)."
+    },
+    {
+      "spn": 4355,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Line Heater 2 Request",
+      "startBit": 10,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "request for heater to be inactive",
+        "1": "request for heater to be active",
+        "2": "reserved for future assignment by SAE",
+        "3": "Not available"
+      },
+      "description": "Request for diesel exhaust fluid line heater 2 for aftertreatment system 1 (exhaust bank 1)."
+    },
+    {
+      "spn": 4356,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Line Heater 3 Request",
+      "startBit": 12,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "request for heater to be inactive",
+        "1": "request for heater to be active",
+        "2": "reserved for future assignment by SAE",
+        "3": "Not available"
+      },
+      "description": "Request for diesel exhaust fluid line heater 3 for aftertreatment system 1 (exhaust bank 1)."
+    },
+    {
+      "spn": 4357,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Line Heater 4 Request",
+      "startBit": 14,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "request for heater to be inactive",
+        "1": "request for heater to be active",
+        "2": "reserved for future assignment by SAE",
+        "3": "Not available"
+      },
+      "description": "Request for diesel exhaust fluid line heater 4 for aftertreatment system 1 (exhaust bank 1)."
+    },
+    {
+      "spn": 5137,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 1 Heater Command",
+      "startBit": 16,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Command for the Aftertreatment 1 Diesel Exhaust Fluid Tank Heater. 0% means no heating is applied and 100% means full heating is applied. SPN 3363 reports the actual measurement for the Aftertreatment 2 Diesel Exhaust Fluid Tank Heater.",
+      "note": "The source text names the Aftertreatment 2 heater in the reference to SPN 3363, while the command is for Aftertreatment 1 (example value 1). The two heaters may differ."
+    },
+    {
+      "spn": 5414,
+      "name": "Aftertreatment 1 Diesel Exhaust Fluid Tank 2 Heater Command",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Command for aftertreatment 1 diesel exhaust fluid tank 2 heater. SPN 4372 gives the measured value for aftertreatment 1 diesel exhaust fluid tank 2 heater."
+    }
+  ]
+}

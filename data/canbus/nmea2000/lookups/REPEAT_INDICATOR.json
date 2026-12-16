@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "REPEAT_INDICATOR",
+  "kind": "states",
+  "values": {
+    "0": "Initial",
+    "1": "First retransmission",
+    "2": "Second retransmission",
+    "3": "Final retransmission"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64570,
+  "name": "Gaseous Fuel Supply Pressure 1",
+  "acronym": "GFSP1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7063,
+      "name": "Engine Gaseous Fuel Supply Pressure 2"
+    },
+    {
+      "spn": 7064,
+      "name": "Engine Gaseous Fuel Supply Unit Intake Pressure"
+    },
+    {
+      "spn": 7065,
+      "name": "Engine Gaseous Fuel Supply Shutoff Valve 1 Intake Pressure"
+    },
+    {
+      "spn": 7066,
+      "name": "Engine Gaseous Fuel Supply Shutoff Valve 2 Intake Pressure"
+    }
+  ]
+}

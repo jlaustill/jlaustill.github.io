@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64395,
+  "name": "Economy Mode Inactive Hours",
+  "acronym": "EMIH",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9578,
+      "name": "Economy Mode Total Hours Inactive"
+    },
+    {
+      "spn": 9579,
+      "name": "Economy Mode Trip Hours Inactive"
+    }
+  ]
+}

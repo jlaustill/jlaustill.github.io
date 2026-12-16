@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64528,
+  "name": "Ambient Conditions 3",
+  "acronym": "AMB3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7781,
+      "name": "Barometric Absolute Pressure 2"
+    },
+    {
+      "spn": 7850,
+      "name": "Engine Intake 2 Air Temperature"
+    },
+    {
+      "spn": 12852,
+      "name": "Engine Power Derate Relative Humidity Difference"
+    }
+  ]
+}

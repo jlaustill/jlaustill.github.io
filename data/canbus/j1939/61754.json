@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61754,
+  "name": "Engine Pre-Chamber Fuel Valve Start of Actuation Command 3",
+  "acronym": "EPCSOAC3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 9619,
+      "name": "Engine Pre-Chamber Fuel Valve 9 Start of Actuation Command"
+    },
+    {
+      "spn": 9620,
+      "name": "Engine Pre-Chamber Fuel Valve 10 Start of Actuation Command"
+    },
+    {
+      "spn": 9621,
+      "name": "Engine Pre-Chamber Fuel Valve 11 Start of Actuation Command"
+    },
+    {
+      "spn": 9622,
+      "name": "Engine Pre-Chamber Fuel Valve 12 Start of Actuation Command"
+    }
+  ]
+}

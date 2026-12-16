@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schema/lookup.schema.json",
+  "name": "RANGE_RESIDUAL_MODE",
+  "kind": "states",
+  "values": {
+    "0": "Range residuals were used to calculate data",
+    "1": "Range residuals were calculated after the position"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61839,
+  "name": "Impostor PG Alert",
+  "acronym": "IPGA",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10840,
+      "name": "Impostor PG Event Detection Counter"
+    },
+    {
+      "spn": 10841,
+      "name": "Impostor PG Source Address"
+    },
+    {
+      "spn": 10842,
+      "name": "Impostor PG Destination Address"
+    },
+    {
+      "spn": 10843,
+      "name": "Impostor PGN"
+    },
+    {
+      "spn": 10844,
+      "name": "Time Since Last Impostor PG Detected"
+    }
+  ]
+}

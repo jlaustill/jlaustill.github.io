@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64168,
+  "name": "Transmission 1 History",
+  "acronym": "T1HIST",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 15221,
+      "name": "Transmission 1 Total Hours of Operation"
+    },
+    {
+      "spn": 15222,
+      "name": "Transmission 1 Total Output Shaft Revolutions"
+    },
+    {
+      "spn": 15223,
+      "name": "Transmission 1 Operation Time Since Rebuild"
+    }
+  ]
+}

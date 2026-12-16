@@ -1,0 +1,66 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64355,
+  "name": "Vehicle Fire Suppression System Module 1 Names",
+  "acronym": "VFSSM1NAMES",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 10973,
+      "name": "VFSS Module 1 Name"
+    },
+    {
+      "spn": 10974,
+      "name": "VFSS Module 1 Detector Zone 1 Name"
+    },
+    {
+      "spn": 10975,
+      "name": "VFSS Module 1 Detector Zone 2 Name"
+    },
+    {
+      "spn": 10976,
+      "name": "VFSS Module 1 Detector Zone 3 Name"
+    },
+    {
+      "spn": 10977,
+      "name": "VFSS Module 1 Detector Zone 4 Name"
+    },
+    {
+      "spn": 10978,
+      "name": "VFSS Module 1 Detector Zone 5 Name"
+    },
+    {
+      "spn": 10979,
+      "name": "VFSS Module 1 Detector Zone 6 Name"
+    },
+    {
+      "spn": 10980,
+      "name": "VFSS Module 1 Detector Zone 7 Name"
+    },
+    {
+      "spn": 10981,
+      "name": "VFSS Module 1 Detector Zone 8 Name"
+    },
+    {
+      "spn": 10982,
+      "name": "VFSS Module 1 Heat Zone 1 Name"
+    },
+    {
+      "spn": 10983,
+      "name": "VFSS Module 1 Heat Zone 2 Name"
+    },
+    {
+      "spn": 10984,
+      "name": "VFSS Module 1 Release Zone 1 Name"
+    },
+    {
+      "spn": 10985,
+      "name": "VFSS Module 1 Release Zone 2 Name"
+    }
+  ]
+}

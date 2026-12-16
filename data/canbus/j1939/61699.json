@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61699,
+  "name": "Generator Trip Energy",
+  "acronym": "GTRACE",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7831,
+      "name": "Generator Trip kW Hours Export"
+    },
+    {
+      "spn": 7832,
+      "name": "Generator Trip kVAr Hours Export"
+    }
+  ]
+}

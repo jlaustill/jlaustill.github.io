@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63923,
+  "name": "Route Attributes Profile",
+  "acronym": "RTAP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23919,
+      "name": "Distance Between Route Attribute Waypoints"
+    },
+    {
+      "spn": 23920,
+      "name": "Number of Route Attribute Waypoints"
+    },
+    {
+      "spn": 23921,
+      "name": "Route Waypoint Grade"
+    },
+    {
+      "spn": 23922,
+      "name": "Route Waypoint Speed Limit"
+    },
+    {
+      "spn": 23923,
+      "name": "Route Waypoint Relative Wind Heading"
+    },
+    {
+      "spn": 23924,
+      "name": "Route Waypoint Wind Speed"
+    },
+    {
+      "spn": 23925,
+      "name": "Route Waypoint Temperature"
+    },
+    {
+      "spn": 23926,
+      "name": "Route Waypoint Barometric Pressure"
+    },
+    {
+      "spn": 23927,
+      "name": "Route Waypoint Altitude"
+    },
+    {
+      "spn": 23928,
+      "name": "Route Waypoint Traffic Ratio"
+    }
+  ]
+}

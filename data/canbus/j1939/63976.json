@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63976,
+  "name": "Engine Protection Torque Derate Information",
+  "acronym": "EPTDI",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 1569,
+      "name": "Engine Protection Torque Derate"
+    },
+    {
+      "spn": 23389,
+      "name": "Engine Protection Torque Derate SPN"
+    },
+    {
+      "spn": 23390,
+      "name": "Engine Protection Torque Derate FMI"
+    },
+    {
+      "spn": 23391,
+      "name": "Engine Protection Torque Derate Reason Code"
+    },
+    {
+      "spn": 23723,
+      "name": "Engine Protection Torque Reduction"
+    },
+    {
+      "spn": 25407,
+      "name": "Engine Protection Next Torque Reduction"
+    },
+    {
+      "spn": 25408,
+      "name": "Engine Protection Time to Next Torque Reduction"
+    }
+  ]
+}

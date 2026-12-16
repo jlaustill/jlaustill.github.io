@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 47616,
+  "name": "Proprietarily Configurable Message #10",
+  "acronym": "PCM10",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-74",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome."
+}

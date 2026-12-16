@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64018,
+  "name": "Motor/Generator Location Extended",
+  "acronym": "MGLE",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22253,
+      "name": "Number of Axle Instances Being Reported"
+    },
+    {
+      "spn": 22254,
+      "name": "Axle Instance"
+    },
+    {
+      "spn": 22255,
+      "name": "Motor/Generator Location"
+    },
+    {
+      "spn": 22256,
+      "name": "Motor/Generator Identification"
+    },
+    {
+      "spn": 22257,
+      "name": "Motor/Generator Rotation Versus Vehicle Direction"
+    },
+    {
+      "spn": 22258,
+      "name": "Vehicle Segment"
+    },
+    {
+      "spn": 22259,
+      "name": "Trailer Type"
+    },
+    {
+      "spn": 22260,
+      "name": "Motor/Generator Source Address"
+    }
+  ]
+}

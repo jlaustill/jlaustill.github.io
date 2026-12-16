@@ -1,0 +1,63 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65019,
+  "id": "generatorPhaseCAcReactivePower",
+  "name": "Generator Phase C AC Reactive Power",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 3,
+  "transport": "single",
+  "lengthBytes": 8,
+  "complete": false,
+  "missing": [
+    "Interval"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "Reactive Power",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -2000000000,
+      "unit": "VAR",
+      "signed": true,
+      "min": -2000000000,
+      "max": 2294967292
+    },
+    {
+      "name": "Power factor",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 6.10352e-05,
+      "offset": 0,
+      "unit": "Cos Phi",
+      "signed": false,
+      "min": 0,
+      "max": 3.999755859375
+    },
+    {
+      "name": "Power Factor Lagging",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "POWER_FACTOR"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 50,
+      "bitLength": 14,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    }
+  ]
+}

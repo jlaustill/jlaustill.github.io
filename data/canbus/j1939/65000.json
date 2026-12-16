@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65000,
+  "name": "Bus #1/Generator Sync Check Status",
+  "acronym": "BGSC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 2530,
+      "name": "Bus #1/Generator Dead Bus"
+    },
+    {
+      "spn": 2526,
+      "name": "Bus #1/Generator Phase Match"
+    },
+    {
+      "spn": 2528,
+      "name": "Bus #1/Generator Frequency Match"
+    },
+    {
+      "spn": 2527,
+      "name": "Bus #1/Generator Voltage Match"
+    },
+    {
+      "spn": 2529,
+      "name": "Bus #1/Generator In Sync"
+    },
+    {
+      "spn": 2516,
+      "name": "Bus #1/Generator AC Phase Difference"
+    }
+  ]
+}

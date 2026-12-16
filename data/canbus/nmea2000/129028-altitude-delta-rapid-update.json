@@ -1,0 +1,99 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 129028,
+  "id": "altitudeDeltaRapidUpdate",
+  "name": "Altitude Delta, Rapid Update",
+  "standards": [
+    "NMEA 2000"
+  ],
+  "priority": 2,
+  "transport": "single",
+  "lengthBytes": 8,
+  "rateMs": 100,
+  "complete": false,
+  "missing": [
+    "SampleData"
+  ],
+  "layout": "known",
+  "signals": [
+    {
+      "name": "SID",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 252
+    },
+    {
+      "name": "Time Delta",
+      "startBit": 8,
+      "bitLength": 8,
+      "kind": "duration",
+      "scale": 0.005,
+      "offset": 0,
+      "unit": "s",
+      "signed": false,
+      "min": 0,
+      "max": 1.26
+    },
+    {
+      "name": "GNSS Quality",
+      "startBit": 16,
+      "bitLength": 4,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 13,
+      "lookup": "GNS_METHOD"
+    },
+    {
+      "name": "Direction",
+      "startBit": 20,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "signed": false,
+      "min": 0,
+      "max": 2,
+      "lookup": "DIRECTION_REFERENCE"
+    },
+    {
+      "name": "Reserved",
+      "startBit": 22,
+      "bitLength": 2,
+      "kind": "reserved",
+      "scale": 1,
+      "offset": 0
+    },
+    {
+      "name": "COG",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.0001,
+      "offset": 0,
+      "unit": "rad",
+      "signed": false,
+      "min": 0,
+      "max": 6.2831852
+    },
+    {
+      "name": "Altitude Delta",
+      "startBit": 40,
+      "bitLength": 24,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "m",
+      "signed": true,
+      "min": -8388.607,
+      "max": 8388.604
+    }
+  ]
+}

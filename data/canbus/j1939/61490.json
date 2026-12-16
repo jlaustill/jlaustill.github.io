@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61490,
+  "name": "Linear Displacement Sensor",
+  "acronym": "LDISP",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5823,
+      "name": "Measured Linear Displacement"
+    },
+    {
+      "spn": 5824,
+      "name": "Linear Displacement Sensor Sensor Figure of Merit"
+    }
+  ]
+}

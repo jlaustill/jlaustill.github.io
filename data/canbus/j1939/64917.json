@@ -1,0 +1,96 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64917,
+  "name": "Transmission Fluids 2",
+  "acronym": "TRF2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 3359,
+      "name": "Transmission Oil Filter Restriction Switch",
+      "startBit": 0,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "No restriction",
+        "1": "Restriction exists on oil filter",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that indicates whether the transmission oil filter is clogged."
+    },
+    {
+      "spn": 3533,
+      "name": "Transmission Oil Level Switch",
+      "startBit": 2,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Empty",
+        "1": "Full or not empty",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch that indicates whether the transmission oil level is full or empty."
+    },
+    {
+      "spn": 5345,
+      "name": "Transmission Overheat Indicator",
+      "startBit": 4,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Transmission Overheat Indicator is off",
+        "1": "Transmission Overheat Indicator is on continuously",
+        "2": "Transmission Overheat Indicator is flashing",
+        "3": "Not available"
+      },
+      "description": "Warning signal from the transmission that its fluid temperature is higher than normal acceptable limits, so transmission operation may be altered or restricted. Any difference in meaning between continuous and flashing is left to the transmission manufacturer. The indicator is typically a lamp."
+    },
+    {
+      "spn": 3823,
+      "name": "Transmission Torque Converter Oil Outlet Temperature",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the oil at the transmission torque converter outlet."
+    },
+    {
+      "spn": 4177,
+      "name": "Transmission Oil Life Remaining",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Remaining transmission oil life in percent. 100% means the oil is new and 0% means it is at the end of its life."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64118,
+  "name": "Power Converter 2 Temperature",
+  "acronym": "PC2IT",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 20680,
+      "name": "Power Converter 2 Temperature 1"
+    },
+    {
+      "spn": 20681,
+      "name": "Power Converter 2 Temperature 2"
+    },
+    {
+      "spn": 20682,
+      "name": "Power Converter 2 Temperature 3"
+    },
+    {
+      "spn": 20683,
+      "name": "Power Converter 2 Temperature 4"
+    }
+  ]
+}

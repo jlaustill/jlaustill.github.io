@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61937,
+  "name": "Motor/Generator 4 Inverter Mode Feedback 1",
+  "acronym": "MG4IMF1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 11933,
+      "name": "Motor/Generator 4 Inverter Mode Feedback 1 CRC"
+    },
+    {
+      "spn": 11934,
+      "name": "Motor/Generator 4 Inverter Mode Feedback 1 Counter"
+    },
+    {
+      "spn": 11935,
+      "name": "Motor/Generator 4 Inverter Control Limits Override Mode"
+    },
+    {
+      "spn": 11936,
+      "name": "Motor/Generator 4 Inverter Control Setpoint Mode"
+    },
+    {
+      "spn": 11923,
+      "name": "Motor/Generator 4 Inverter HVIL Status"
+    },
+    {
+      "spn": 24344,
+      "name": "Motor/Generator 4 Rotor Position Sensing Status"
+    },
+    {
+      "spn": 25434,
+      "name": "Motor/Generator 4 Inverter Safe Torque Off Request Feedback"
+    }
+  ]
+}

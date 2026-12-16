@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64542,
+  "name": "Vehicle Electrical Power 16",
+  "acronym": "VEP16",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22746,
+      "name": "SLI Battery Pack 1 Battery 1 charge current limit"
+    },
+    {
+      "spn": 22747,
+      "name": "SLI Battery Pack 1 Battery 2 charge current limit"
+    },
+    {
+      "spn": 22748,
+      "name": "SLI Battery Pack 1 Battery 3 charge current limit"
+    },
+    {
+      "spn": 22749,
+      "name": "SLI Battery Pack 1 Battery 4 charge current limit"
+    }
+  ]
+}

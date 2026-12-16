@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65194,
+  "name": "Alternate Fuel 2",
+  "acronym": "AF2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 7,
+  "lengthBytes": 8,
+  "rate": "On request",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1116,
+      "name": "Engine Gaseous Fuel Correction Factor",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 250,
+      "description": "Percentage correction to a predefined gaseous fuel energy (energy per unit volume). The actual fuel energy used to control the engine is the gaseous fuel correction factor multiplied by the energy of the gas."
+    },
+    {
+      "spn": 1692,
+      "name": "Engine Desired Absolute Intake Manifold Pressure (Turbo Boost Limit)",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.1,
+      "offset": 0,
+      "unit": "kPa",
+      "min": 0,
+      "max": 6425.5,
+      "description": "Desired absolute intake manifold pressure of the engine."
+    },
+    {
+      "spn": 1693,
+      "name": "Engine Turbocharger Wastegate Valve Position",
+      "startBit": 24,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Position of the turbocharger wastegate valve itself, not the electronic wastegate control valve."
+    },
+    {
+      "spn": 1694,
+      "name": "Engine Gas Mass Flow Sensor Fueling Correction",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -125,
+      "unit": "%",
+      "min": -125,
+      "max": 125,
+      "description": "Amount of fuel the Gas Mass Flow Sensor senses should be added or subtracted, compared with the maximum amount the control system allows the sensor to add or subtract."
+    }
+  ]
+}

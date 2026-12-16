@@ -1,0 +1,235 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65264,
+  "name": "Power Takeoff Information",
+  "acronym": "PTO",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 90,
+      "name": "Power Takeoff Oil Temperature",
+      "startBit": 0,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 1,
+      "offset": -40,
+      "unit": "deg C",
+      "min": -40,
+      "max": 210,
+      "description": "Temperature of the lubricant in the device that transmits engine power to auxiliary equipment."
+    },
+    {
+      "spn": 186,
+      "name": "Power Takeoff Speed",
+      "startBit": 8,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Rotational speed of the device that transmits engine power to auxiliary equipment."
+    },
+    {
+      "spn": 187,
+      "name": "Power Takeoff Set Speed",
+      "startBit": 24,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.125,
+      "offset": 0,
+      "unit": "rpm",
+      "min": 0,
+      "max": 8031.875,
+      "description": "Rotational speed the operator selects for the device that transmits engine power to auxiliary equipment."
+    },
+    {
+      "spn": 980,
+      "name": "Engine PTO Governor Enable Switch",
+      "startBit": 40,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the PTO governor toggle switch is in the enabled (ON) position, so the PTO control function can be managed."
+    },
+    {
+      "spn": 979,
+      "name": "Engine Remote PTO Governor Preprogrammed Speed Control Switch",
+      "startBit": 42,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the remote PTO governor toggle switch is in the enabled (ON) position. When the switch is enabled and other conditions are met, the remote PTO governor feature is active and the governor controls at the preprogrammed speed."
+    },
+    {
+      "spn": 978,
+      "name": "Engine Remote PTO Governor Variable Speed Control Switch",
+      "startBit": 44,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Whether the remote PTO governor toggle switch is in the enabled (ON) position. When the switch is enabled and other conditions are met, the remote PTO governor feature is active and the governor controls at a variable speed."
+    },
+    {
+      "spn": 984,
+      "name": "Engine PTO Governor Set Switch",
+      "startBit": 48,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal showing that the PTO control activator is in the \"set\" position for the engine PTO governor set speed."
+    },
+    {
+      "spn": 983,
+      "name": "Engine PTO Governor Coast/Decelerate Switch",
+      "startBit": 50,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal showing that the PTO control activator is set to \"coast/decelerate\" the PTO governor set speed."
+    },
+    {
+      "spn": 982,
+      "name": "Engine PTO Governor Resume Switch",
+      "startBit": 52,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal showing that the PTO control activator is set to \"resume\" an earlier established PTO governor set speed."
+    },
+    {
+      "spn": 981,
+      "name": "Engine PTO Governor Accelerate Switch",
+      "startBit": 54,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal showing that the PTO control activator is set to \"accelerate\" the PTO governor set speed."
+    },
+    {
+      "spn": 2897,
+      "name": "Operator Engine PTO Governor Memory Select Switch",
+      "startBit": 56,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "PTO set speed memory 1 selected",
+        "1": "PTO set speed memory 2 selected",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Measured state of the operator's engine PTO governor memory select switch. The switch chooses which of two memory locations stores the dynamically assigned speed value. The PTO governor set switch sets that speed, and the PTO governor accelerate and coast/decelerate switches change it."
+    },
+    {
+      "spn": 3447,
+      "name": "Remote PTO Governor Preprogrammed Speed Control Switch #2",
+      "startBit": 58,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      },
+      "description": "Switch signal showing that remote PTO governor toggle switch #2 is in the enabled (ON) position. When the switch is enabled and other conditions are met, the remote PTO governor control feature activates and the PTO governor controls at preprogrammed speed #2. This is a physical switch input, which differs from the 1 to 8 preprogrammed set speeds, although the PTO set speed tied to this toggle switch is user defined."
+    },
+    {
+      "spn": 3448,
+      "name": "Auxiliary Input Ignore Switch",
+      "startBit": 60,
+      "bitLength": 2,
+      "kind": "states",
+      "scale": 1,
+      "offset": 0,
+      "min": 0,
+      "max": 3,
+      "description": "Switch signal that overrides the ability of other switch inputs to disable an engine operating condition. It can keep the PTO engaged when another switch input changes state. For example, if the PTO normally disengages when the clutch is pressed, this switch lets the user run the PTO while pressing the clutch.",
+      "states": {
+        "0": "Off",
+        "1": "On",
+        "2": "Error",
+        "3": "Not available"
+      }
+    }
+  ]
+}

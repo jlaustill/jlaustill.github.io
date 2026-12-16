@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64737,
+  "name": "Fuel Economy 2 (Liquid)",
+  "acronym": "LFE2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "100 ms",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1600,
+      "name": "High Resolution Engine Fuel Rate",
+      "startBit": 0,
+      "bitLength": 32,
+      "kind": "scaled",
+      "scale": 0.001,
+      "offset": 0,
+      "unit": "L/h",
+      "min": 0,
+      "max": 4211081.215,
+      "description": "Amount of fuel the engine consumes per unit of time. SPN 183 gives the same value with a different resolution."
+    }
+  ]
+}

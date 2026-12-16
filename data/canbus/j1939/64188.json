@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64188,
+  "name": "Direct Lamp Control Data 3",
+  "acronym": "DLCD3",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 13129,
+      "name": "Transmission Oil Temperature High Lamp Data"
+    },
+    {
+      "spn": 13130,
+      "name": "Transmission Oil Pressure Low Lamp Data"
+    }
+  ]
+}

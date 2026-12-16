@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61594,
+  "name": "Motor/Generator 4 Inverter Thermal Performance Status",
+  "acronym": "MG4ITPS",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 22957,
+      "name": "Motor/Generator 4 Inverter Thermal Capability Used"
+    },
+    {
+      "spn": 22958,
+      "name": "Motor/Generator 4 Inverter Thermal Capability Limit"
+    }
+  ]
+}

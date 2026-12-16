@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 62206,
+  "name": "High Voltage Energy Storage Pack 22 Data 7",
+  "acronym": "HVESP22D7",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16896,
+      "name": "HVESP22 Discharge Energy Capacity"
+    },
+    {
+      "spn": 16897,
+      "name": "HVESP22 Charge Energy Capacity"
+    },
+    {
+      "spn": 16898,
+      "name": "HVESP22 Maximum Charge Voltage Limit"
+    }
+  ]
+}

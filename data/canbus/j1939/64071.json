@@ -1,0 +1,22 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64071,
+  "name": "Engine Fuel Actuator Service Mode",
+  "acronym": "EFASM",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 21141,
+      "name": "Fuel Actuator 1 Service Mode Request"
+    },
+    {
+      "spn": 21142,
+      "name": "Fuel Actuator 2 Service Mode Request"
+    }
+  ]
+}

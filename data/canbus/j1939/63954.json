@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 63954,
+  "name": "Brake Temperature 2",
+  "acronym": "BKT2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 23663,
+      "name": "Brake Temperature, Rear Axle #2, Left Wheel"
+    },
+    {
+      "spn": 23664,
+      "name": "Brake Temperature, Rear Axle #2, Right Wheel"
+    },
+    {
+      "spn": 23665,
+      "name": "Brake Temperature, Rear Axle #3, Left Wheel"
+    },
+    {
+      "spn": 23666,
+      "name": "Brake Temperature, Rear Axle #3, Right Wheel"
+    }
+  ]
+}

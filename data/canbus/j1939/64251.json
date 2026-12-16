@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64251,
+  "name": "Evaporative System Pressure and Control",
+  "acronym": "ESPC",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 12744,
+      "name": "EVAP System Purge Pressure"
+    },
+    {
+      "spn": 12745,
+      "name": "EVAP System Vapor Pressure"
+    },
+    {
+      "spn": 12746,
+      "name": "EVAP System Purge Valve Command"
+    },
+    {
+      "spn": 12747,
+      "name": "EVAP System Purge Valve Position"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 61650,
+  "name": "Engine Electronic Controller 18",
+  "acronym": "EEC18",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 7094,
+      "name": "Engine Cylinder Head Bypass Actuator 1 Command"
+    },
+    {
+      "spn": 6330,
+      "name": "Engine Intake Air Source Valve"
+    },
+    {
+      "spn": 8151,
+      "name": "Engine Exhaust Gas Restriction Valve Position"
+    }
+  ]
+}

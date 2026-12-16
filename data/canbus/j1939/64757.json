@@ -1,0 +1,55 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64757,
+  "name": "Charge Air Cooler 2 Precooler",
+  "acronym": "CAC2P",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1 sec",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 5286,
+      "name": "Engine Charge Air Cooler 2 Precooler Intake Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion air measured at the intake of charge air cooler 2 precooler."
+    },
+    {
+      "spn": 5287,
+      "name": "Engine Charge Air Cooler 2 Precooler Outlet Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the combustion air measured at the outlet of charge air cooler 2 precooler."
+    },
+    {
+      "spn": 5288,
+      "name": "Engine Charge Air Cooler 2 Precooler Efficiency",
+      "startBit": 32,
+      "bitLength": 8,
+      "kind": "scaled",
+      "scale": 0.4,
+      "offset": 0,
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "description": "Efficiency of the precooler of engine charge air cooler 2 (CAC2): how well the precooler lowers the temperature of the gas routed through it. 0% means no temperature reduction and 100% means maximum cooling. Efficiency = (CAC2 precooler intake temperature - CAC2 precooler outlet temperature) / (CAC2 precooler intake temperature - engine coolant temperature). The calculation assumes the CAC2 precooler uses engine coolant as its cooling fluid."
+    }
+  ]
+}

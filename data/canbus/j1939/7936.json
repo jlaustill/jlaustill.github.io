@@ -1,0 +1,62 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 7936,
+  "name": "High Voltage Energy Storage Pack 23 Control 1",
+  "acronym": "HVESP23C1",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 16973,
+      "name": "HVESP23 High-Voltage Bus Connect Command"
+    },
+    {
+      "spn": 16974,
+      "name": "HVESP23 Power-Down Command"
+    },
+    {
+      "spn": 16975,
+      "name": "HVESP23 High-Voltage Bus Active Isolation Test Command"
+    },
+    {
+      "spn": 16976,
+      "name": "HVESP23 High-Voltage Bus Passive Isolation Test Command"
+    },
+    {
+      "spn": 16977,
+      "name": "HVESP23 Cell Balancing Command"
+    },
+    {
+      "spn": 16978,
+      "name": "HVESP23 Enable Internal Charger Command"
+    },
+    {
+      "spn": 16979,
+      "name": "HVESP23 Operation Consent"
+    },
+    {
+      "spn": 16980,
+      "name": "HVESP23 High-Voltage Bus High Side Resistor Connect Request"
+    },
+    {
+      "spn": 16981,
+      "name": "HVESP23 High-Voltage Bus Low Side Resistor Connect Request"
+    },
+    {
+      "spn": 20901,
+      "name": "HVESP23 Thermal Management Maintenance Request"
+    },
+    {
+      "spn": 16982,
+      "name": "HVESP23 Control 1 Counter"
+    },
+    {
+      "spn": 16983,
+      "name": "HVESP23 Control 1 CRC"
+    }
+  ]
+}

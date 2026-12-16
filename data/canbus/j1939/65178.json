@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 65178,
+  "name": "Turbocharger Information 2",
+  "acronym": "TCI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939-71",
+  "priority": 6,
+  "lengthBytes": 8,
+  "rate": "1s",
+  "layout": "known",
+  "signals": [
+    {
+      "spn": 1172,
+      "name": "Engine Turbocharger 1 Compressor Intake Temperature",
+      "startBit": 0,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air entering the compressor side of the turbocharger."
+    },
+    {
+      "spn": 1173,
+      "name": "Engine Turbocharger 2 Compressor Intake Temperature",
+      "startBit": 16,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air entering the compressor side of the turbocharger."
+    },
+    {
+      "spn": 1174,
+      "name": "Engine Turbocharger 3 Compressor Intake Temperature",
+      "startBit": 32,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air entering the compressor side of the turbocharger."
+    },
+    {
+      "spn": 1175,
+      "name": "Engine Turbocharger 4 Compressor Intake Temperature",
+      "startBit": 48,
+      "bitLength": 16,
+      "kind": "scaled",
+      "scale": 0.03125,
+      "offset": -273,
+      "unit": "deg C",
+      "min": -273,
+      "max": 1734.96875,
+      "description": "Temperature of the air entering the compressor side of the turbocharger."
+    }
+  ]
+}

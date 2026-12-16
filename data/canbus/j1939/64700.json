@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 64700,
+  "name": "Aftertreatment 2 SCR Service Information 2",
+  "acronym": "A2SCRSI2",
+  "standards": [
+    "J1939"
+  ],
+  "definedIn": "J1939DA",
+  "layout": "unknown",
+  "note": "Only the names are public so far. Contributions of the bit layout are welcome.",
+  "signals": [
+    {
+      "spn": 5964,
+      "name": "Aftertreatment 2 Total Diesel Exhaust Fluid Used"
+    }
+  ]
+}

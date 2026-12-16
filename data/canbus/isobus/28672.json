@@ -1,0 +1,165 @@
+{
+  "$schema": "../schema/message.schema.json",
+  "pgn": 28672,
+  "name": "Authentication Server to Authentication Client",
+  "acronym": "AUTH12",
+  "standards": [
+    "ISOBUS"
+  ],
+  "definedIn": "ISO 11783",
+  "priority": 0,
+  "layout": "multiplexed",
+  "note": "ISOBUS Authentication is multiplexed: a message-code field selects which signals fill these bytes. The selector values for each signal set are not in the public tables yet.",
+  "signals": [
+    {
+      "spn": 13235,
+      "name": "Auth_ServerRandomChallengeResponse error code",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13241,
+      "name": "Auth_ServerSignedChallengeResponse error code",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13283,
+      "name": "Auth_ServerAuthenticationInfoResponse number of authenticated clients or clients that attempted to authenticate since last power cycle to follow",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13224,
+      "name": "Auth_ServerAuthenticationStatus error code",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13226,
+      "name": "Auth_ServerCertificateResponse error code",
+      "startBit": 8,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13234,
+      "name": "Auth_ClientCertificateRequest authentication type",
+      "startBit": 16,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13239,
+      "name": "Auth_ClientRandomChallengeRequest authentication type",
+      "startBit": 16,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13225,
+      "name": "Auth_ServerAuthenticationStatus authentication status",
+      "startBit": 16,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13236,
+      "name": "Auth_ServerRandomChallengeResponse authentication type",
+      "startBit": 20,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13240,
+      "name": "Auth_ClientSignedChallengeRequest authentication type",
+      "startBit": 20,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13242,
+      "name": "Auth_ServerSignedChallengeResponse authentication type",
+      "startBit": 20,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13284,
+      "name": "Auth_ClientAuthenticationInfoRequest authentication type",
+      "startBit": 20,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13222,
+      "name": "Auth_ServerAuthenticationStatus authentication type",
+      "startBit": 20,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13227,
+      "name": "Auth_ServerCertificateResponse authentication type",
+      "startBit": 20,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13232,
+      "name": "Auth_ClientCertificateRequest requested certificate format",
+      "startBit": 24,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13223,
+      "name": "Auth_ServerAuthenticationStatus authentication sub-status",
+      "startBit": 24,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13228,
+      "name": "Auth_ServerCertificateResponse certificate format",
+      "startBit": 24,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13233,
+      "name": "Auth_ClientCertificateRequest requested certificate type",
+      "startBit": 32,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13229,
+      "name": "Auth_ServerCertificateResponse certificate type",
+      "startBit": 32,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13230,
+      "name": "Auth_ServerCertificateResponse length of server certificate in bytes",
+      "startBit": 40,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13237,
+      "name": "Auth_ServerRandomChallengeResponse length of challenge in bytes",
+      "startBit": 40,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13243,
+      "name": "Auth_ServerSignedChallengeResponse length of signed challenge in bytes",
+      "startBit": 40,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13231,
+      "name": "Auth_ServerCertificateResponse actual certificate data",
+      "startBit": 56,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13238,
+      "name": "Auth_ServerRandomChallengeResponse challenge data",
+      "startBit": 56,
+      "verify": "position or length could not be read from the source"
+    },
+    {
+      "spn": 13244,
+      "name": "Auth_ServerSignedChallengeResponse signed challenge data",
+      "startBit": 56,
+      "verify": "position or length could not be read from the source"
+    }
+  ]
+}
