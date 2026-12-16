@@ -128,7 +128,7 @@
         "7": "Not available"
       },
       "description": "Present limit status reported by the tractor ECU for persistent rear PTO shaft speed commands. Operator limited means the request cannot be implemented. Limited high means only lower command values change the result, and limited low means only higher command values do. Code 7 means the parameter is not supported.",
-      "note": "The input lists a bit length of 2, but the source defines codes 0 to 7, which need 3 bits; the table follows the source.",
+      "note": "The source defines codes 0 to 7, which need 3 bits, but gives the field a length of 2 bits.",
       "verify": "the value table does not match the field width"
     },
     {

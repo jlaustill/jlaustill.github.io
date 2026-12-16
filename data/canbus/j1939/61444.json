@@ -139,8 +139,7 @@
         "14": "Error",
         "15": "Not available"
       },
-      "description": "Phase of a starting action, or the reason a start cannot take place. Start finished means the starter is no longer active after having been engaged, and the mode returns to 0 after 50 ms. Engine not ready for start refers to preheating, and driveline engaged also covers other transmission inhibits. Code 13 is a legacy error code that only older implementations use; new implementations report 14.",
-      "note": "The parsed table split the legacy error entry across codes 13 and 14; the source gives code 13 as the legacy error and code 14 as the error."
+      "description": "Phase of a starting action, or the reason a start cannot take place. Start finished means the starter is no longer active after having been engaged, and the mode returns to 0 after 50 ms. Engine not ready for start refers to preheating, and driveline engaged also covers other transmission inhibits. Code 13 is a legacy error code that only older implementations use; new implementations report 14."
     },
     {
       "spn": 2432,

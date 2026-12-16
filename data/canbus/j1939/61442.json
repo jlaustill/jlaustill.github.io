@@ -84,7 +84,7 @@
         "3": "Not available"
       },
       "description": "State signal showing whether the transmission torque converter lockup clutch is changing between applied and released. The broadcast value goes to 01 immediately when applying or releasing the lockup clutch begins. The value returns to 0 once the transition is complete. This signal is a companion to SPN 573, Transmission Torque Converter Lockup Engaged.",
-      "note": "The source text is cut off after \"and then set to\", so the condition for returning the value is missing. The parsed label for code 0 was broken and held text from the description; the table follows the source."
+      "note": "The source text is cut off after \"and then set to\", so the condition for returning the value is missing."
     },
     {
       "spn": 191,

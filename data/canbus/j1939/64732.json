@@ -50,8 +50,7 @@
         "5-6": "Reserved",
         "7": "Not supported"
       },
-      "description": "Current state of the cruise control system, set by the Cruise Control System Commands. These are SPN 5603 (Cruise Control Disable Command), SPN 5604 (Cruise Control Resume Command) and SPN 5605 (Cruise Control Pause Command). Code 3 is reported for as long as Cruise Control States (SPN 527) equals Resume (binary 100), and the value changes to the appropriate one once that state ends. Code 4 means the cruise control device received a resume command but no previous set speed exists.",
-      "note": "The parsed table had code 4 merged with trailing text from code 3; the table follows the source."
+      "description": "Current state of the cruise control system, set by the Cruise Control System Commands. These are SPN 5603 (Cruise Control Disable Command), SPN 5604 (Cruise Control Resume Command) and SPN 5605 (Cruise Control Pause Command). Code 3 is reported for as long as Cruise Control States (SPN 527) equals Resume (binary 100), and the value changes to the appropriate one once that state ends. Code 4 means the cruise control device received a resume command but no previous set speed exists."
     },
     {
       "spn": 5608,
