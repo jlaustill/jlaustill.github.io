@@ -91,13 +91,12 @@
         "1": "Momentary operator control request",
         "2": "Manual operator control request",
         "3": "Automatic operator control request",
-        "4-11": "Not defined in source",
         "12-13": "Reserved",
         "14": "Error indicator",
         "15": "Not installed"
       },
       "description": "Left blade control mode operator control state set by the user for the land leveling system. The value follows the current operator control state for the left edge of the blade, and it sets the control mode (auto or manual) for the left side. On this system, the left and right sides of the blade adjust independently, either to change elevation from a given reference point or to change the blade angle (blade tilt, also called cross slope), depending on what the operator requests. The parameter is for systems that control the blade with two parameters (right and left). Systems that use one parameter for blade position, namely elevation, use the Blade Control Mode Switch parameter instead. Only one state is active at a time. Four switch types are covered. A two-state toggle button always sits in the manual or the auto position, and reports a manual or automatic request. A momentary rocker switch rests at no button pressed (no change), can be pressed to manual or to auto, and returns to rest on release. A momentary contact button pair works the same way, with separate manual and auto buttons. A single momentary contact button is pressed once to toggle: the receiving controller tracks whether the blade is in auto or manual, so one press from manual switches to auto, and the next press returns the blade to manual. Reading both manual and auto as pressed at once is an invalid input and reports Error Indicator. The state can be read in two ways: directly from the operator control input, or by a secondary control that reads that input and relays it over the data link. The parameter gives other controls the actual operator control state, and other systems with automated blade controls can use it because it is an actual operator control value.",
-      "note": "The source marks only the binary values 1100 and 1101 as reserved and gives no meaning for 0100 through 1011, so that range is left undefined instead of being labelled Reserved."
+      "note": "The source document defines no meaning for codes 4 to 11."
     },
     {
       "spn": 3335,
@@ -180,7 +179,7 @@
         "14": "Error",
         "15": "Not installed"
       },
-      "description": "Side-shift offset operator control state chosen by the user for the land leveling system. An implement moving in a side-shift direction travels sideways, usually along its long axis. The desired side-shift offset is the distance from a chosen vertical reference point to the blade center. Only one state is active at a time. The state reported depends on the switch type in use. A momentary rocker switch rests in a neutral position with no button pressed; the user presses it to the increment position or the decrement position, and it springs back to neutral on release. A momentary contact button pair works the same way: no button pressed is the default, and the increment and decrement buttons each return to that default on release. Values: 0000 no operator control request (neutral or no button pressed); 0001 increment request (increment button pressed); 0010 decrement request (decrement button pressed); 0011 to 1101 reserved; 1110 error; 1111 not installed. Only one state is active at a time. The same codes apply to a momentary rocker switch and a pair of momentary buttons. Both rest at no request and return to it when released.",
+      "description": "Side-shift offset operator control state chosen by the user for the land leveling system. An implement moving in a side-shift direction travels sideways, usually along its long axis. The desired side-shift offset is the distance from a chosen vertical reference point to the blade center. Only one state is active at a time. The state reported depends on the switch type in use. A momentary rocker switch rests in a neutral position with no button pressed; the user presses it to the increment position or the decrement position, and it springs back to neutral on release. A momentary contact button pair works the same way: no button pressed is the default, and the increment and decrement buttons each return to that default on release. Only one state is active at a time. The same codes apply to a momentary rocker switch and a pair of momentary buttons. Both rest at no request and return to it when released.",
       "note": "The source text is cut off after the rocker switch explanation (Neutral position = ), so the value definitions are missing."
     },
     {

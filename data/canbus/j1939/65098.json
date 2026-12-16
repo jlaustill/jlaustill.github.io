@@ -65,7 +65,7 @@
         "2": "Reserved",
         "3": "Take no action"
       },
-      "description": "State signal for a transmission request that the display of Transmission Requested Range (SPN 162) be blanked or not blanked. Devices such as the shift console, instrument cluster or cab display can use it. The transmission manufacturer decides what causes this state and may blank the display on certain events; typically it points to a shift selector problem. A transmission that supports this parameter and also Transmission Requested Range Display Flash State treats the active states of the two as mutually exclusive, so both are never active together. Values: 00 inactive (display not blanked); 01 active (display blanked); 10 reserved; 11 take no action."
+      "description": "State signal for a transmission request that the display of Transmission Requested Range (SPN 162) be blanked or not blanked. Devices such as the shift console, instrument cluster or cab display can use it. The transmission manufacturer decides what causes this state and may blank the display on certain events; typically it points to a shift selector problem. A transmission that supports this parameter and also Transmission Requested Range Display Flash State treats the active states of the two as mutually exclusive, so both are never active together."
     },
     {
       "spn": 1849,

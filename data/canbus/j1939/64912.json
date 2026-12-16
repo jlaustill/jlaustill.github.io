@@ -26,11 +26,10 @@
       "states": {
         "0": "SAE J1995",
         "1-13": "Not defined",
-        "14": "Not listed in source",
         "15": "Not available"
       },
       "description": "The standardized way the torque data for the Advertised Engine Torque Curve (AETC) was gathered. For example, heavy duty diesel engine specifications in North America are typically built on SAE J1995. Other SAE, ISO, or DIN standards may be added later where applicable.",
-      "note": "The source table skips 1110 and does not say whether it is reserved, so that value is left unlisted."
+      "note": "The source document defines no meaning for code 14."
     },
     {
       "spn": 3559,

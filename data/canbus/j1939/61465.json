@@ -10,7 +10,7 @@
   "definedIn": "J1939-71",
   "priority": 3,
   "lengthBytes": 8,
-  "rate": "Engine speed dependent when knock present, once every 5 seconds otherwise",
+  "rate": "Engine speed dependent while knock is present, otherwise every 5 s",
   "layout": "known",
   "signals": [
     {

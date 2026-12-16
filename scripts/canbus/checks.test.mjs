@@ -74,7 +74,12 @@ describe('checkLayout', () => {
     expect(checkLayout({ path: 'j1939/61444.json', data })).toEqual(['j1939/61444.json: 2 shares bit 4 with 1']);
   });
 
-  it('skips multiplexed messages and signals that already carry a verify warning', () => {
+  it('still checks a signal whose warning is not about its position', () => {
+    const data = message({ signals: [{ spn: 1, name: 'A', startBit: 0, bitLength: 8 }, { spn: 2, name: 'B', startBit: 0, bitLength: 8, verify: 'a value table is expected but was not found' }] });
+    expect(checkLayout({ path: 'j1939/61444.json', data })).toEqual(['j1939/61444.json: 2 shares bit 0 with 1']);
+  });
+
+  it('skips multiplexed messages and signals that already carry a layout warning', () => {
     const overlapping = [{ spn: 1, name: 'A', startBit: 0, bitLength: 8 }, { spn: 2, name: 'B', startBit: 0, bitLength: 8, verify: 'shares bits' }];
     expect(checkLayout({ path: 'j1939/61444.json', data: message({ signals: overlapping }) })).toEqual([]);
     expect(checkLayout({ path: 'j1939/61444.json', data: message({ layout: 'multiplexed', signals: overlapping.map(({ verify: _verify, ...s }) => s) }) })).toEqual([]);

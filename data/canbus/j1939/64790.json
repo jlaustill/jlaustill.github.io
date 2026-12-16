@@ -50,13 +50,12 @@
         "1": "Child",
         "2": "Small adult",
         "3": "Adult",
-        "4": "Reserved or Large adult (source lists both)",
+        "4": "Reserved or large adult",
         "5": "Error - classification of occupant cannot be determined",
-        "6": "Reserved",
         "7": "Not available"
       },
       "description": "State of the occupant classification system for the passenger seat.",
-      "note": "The source lists value 100 twice, as both reserved and large adult, and does not list 110. Value 6 is filled as Reserved to cover the gap."
+      "note": "The source document lists code 4 as both reserved and large adult, and defines no meaning for code 6."
     },
     {
       "spn": 4965,

@@ -36,7 +36,7 @@
       "offset": 0,
       "min": 0,
       "max": 15,
-      "description": "Current state or mode of operation of the second fan drive. Fan off means the fan clutch is disengaged and the fan is inactive. Engine system, general means the fan is active because of an engine system not otherwise defined. The temperature codes mean the fan is active because of high temperature of that fluid or air. Default operation means the fan runs because an error condition forced default operation. Reverse operation means the fan turns opposite to its normal direction. Manual control means the operator requested the fan. For the transmission retarder, A/C system and timer codes the fan runs as that function requires, and for engine brake it runs to assist engine braking.",
+      "description": "Current state or mode of operation of the second fan drive. Fan off means the clutch is released and the fan does not run. Engine system, general means the fan runs for an engine system that no other code covers. The temperature codes (air, oil, coolant, transmission oil, hydraulic oil) mean the fan runs because that fluid or the air is too hot. Default operation means the fan runs because an error condition forced default operation. Reverse operation means the fan turns opposite to its normal direction. Manual control means the operator requested the fan. For the transmission retarder, A/C system and timer codes the fan runs as that function requires, and for engine brake it runs to assist engine braking.",
       "states": {
         "0": "Fan off",
         "1": "Engine system, general",

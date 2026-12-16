@@ -35,15 +35,19 @@ export function checkFileName({ path, data }) {
 
 const MAX_BITS = 1785 * 8; // largest J1939 transport-protocol message
 
+// A `verify` warning that is about position exempts a signal from the layout check; other
+// warnings (a missing value table, a suspicious maximum) do not.
+const LAYOUT_WARNING = /shares bits|extends past|position or length/i;
+
 // Signals with a position must fit in the message and must not share bits, unless
-// the message is multiplexed or the signal already carries a `verify` warning.
+// the message is multiplexed or the signal already carries a layout warning.
 export function checkLayout({ path, data }) {
   if (isLookupPath(path) || data.layout !== 'known') return [];
   const problems = [];
   const lengthBits = Number.isInteger(data.lengthBytes) ? data.lengthBytes * 8 : MAX_BITS;
   const owner = new Map();
   for (const signal of data.signals ?? []) {
-    if (signal.startBit === undefined || signal.bitLength === undefined || signal.verify) continue;
+    if (signal.startBit === undefined || signal.bitLength === undefined || LAYOUT_WARNING.test(signal.verify ?? '')) continue;
     const label = signal.spn ?? signal.name;
     const end = signal.startBit + signal.bitLength;
     if (end > lengthBits) problems.push(`${path}: ${label} ends at bit ${end}, past the message's ${lengthBits} bits`);

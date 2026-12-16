@@ -10,7 +10,7 @@
   "definedIn": "J1939-71",
   "priority": 3,
   "lengthBytes": 8,
-  "rate": "50 msec (preferred) or Engine Speed Dependent (if required by application)",
+  "rate": "Preferably every 50 ms, or engine speed dependent if the application requires it",
   "layout": "known",
   "signals": [
     {
@@ -83,7 +83,7 @@
         "2": "Error",
         "3": "Not available"
       },
-      "description": "State of the low idle switch on accelerator pedal 2. The low idle switch itself is defined in SAE J1843. Values: 00 pedal 2 not in low idle condition; 01 pedal 2 in low idle condition; 10 error; 11 not available. The same switch for pedal 1 is SPN 558 and for pedal 3 is SPN 2971."
+      "description": "State of the low idle switch on accelerator pedal 2. The low idle switch itself is defined in SAE J1843. The same switch for pedal 1 is SPN 558 and for pedal 3 is SPN 2971."
     },
     {
       "spn": 91,

@@ -10,7 +10,7 @@
   "definedIn": "J1939-71",
   "priority": 6,
   "lengthBytes": 8,
-  "rate": "Every 10 seconds and on change but no faster than 1 second.",
+  "rate": "Every 10 s and on change, at most every 1 s",
   "layout": "known",
   "signals": [
     {

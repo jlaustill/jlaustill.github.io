@@ -10,7 +10,7 @@
   "definedIn": "J1939-71",
   "priority": 6,
   "lengthBytes": 8,
-  "rate": "Every 1 sec and on change but no faster than 100 ms",
+  "rate": "Every 1 s and on change, at most every 100 ms",
   "layout": "known",
   "signals": [
     {
@@ -29,7 +29,7 @@
         "2": "Error",
         "3": "Not available"
       },
-      "description": "Readiness state of an application to respond to commands from an adaptive cruise control system controller. Off means the cruise control system is not configured to accept commands from an adaptive cruise controller, and on means it is. Error means a condition prevents the system from responding to such commands even though it is configured. Code 3 also covers not supported."
+      "description": "Whether an application is ready to act on commands sent by the controller of an adaptive cruise control system. Off means the cruise control system is not set up to take commands from such a controller, and on means it is set up to take them. Error means a fault stops the system from reacting to those commands although it is configured. Code 3 also covers not supported."
     },
     {
       "spn": 5607,

@@ -10,7 +10,7 @@
   "definedIn": "J1939-71",
   "priority": 3,
   "lengthBytes": 8,
-  "rate": "Every 1 s and on change of switch state, at most every 100 ms",
+  "rate": "Every 1 s and on any change of switch state, at most every 100 ms",
   "layout": "known",
   "signals": [
     {

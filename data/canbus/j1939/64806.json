@@ -10,7 +10,7 @@
   "definedIn": "J1939-71",
   "priority": 3,
   "lengthBytes": 8,
-  "rate": "Every 100 ms and on change of state, at most every 20 ms. Legacy definition for systems implemented before July 2010: every 100 ms or on change of state, at most every 20 ms",
+  "rate": "Every 100 ms and on any change of state, at most every 20 ms. Systems implemented before July 2010 (legacy definition): every 100 ms or on any change of state, at most every 20 ms",
   "layout": "known",
   "signals": [
     {

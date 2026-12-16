@@ -50,7 +50,7 @@
       "min": 0,
       "max": 7.844,
       "description": "Relative dielectric constant of the engine oil, a measure of oil quality.",
-      "note": "Source says \"relative dielectricity\"; rewritten as relative dielectric constant, which is the usual meaning."
+      "note": "The source document says \"relative dielectricity\", which usually means relative dielectric constant."
     }
   ]
 }

@@ -10,7 +10,7 @@
   "definedIn": "J1939-71",
   "priority": 4,
   "lengthBytes": 8,
-  "rate": "50 msec (preferred) or Engine Speed Dependent (if required by application)",
+  "rate": "Preferably every 50 ms, or engine speed dependent if the application requires it",
   "layout": "known",
   "signals": [
     {
